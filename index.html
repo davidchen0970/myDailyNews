@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light" data-lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日國際新聞｜一則一屏</title>
+<meta name="description" content="依大洲整理的國際重大新聞，一則一屏閱讀，側欄列出當日全部新聞與分洲別，逐條記錄時間、跨源報導與查證連結。">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<div class="shell" id="shell">
+
+  <!-- 側欄：當日全部新聞，按大洲分組，每組可單獨收闔 -->
+  <aside class="rail" id="rail" aria-label="當日新聞目錄">
+    <div class="rail-head">
+      <span class="rail-title" data-i18n="railTitle">當日目錄</span>
+      <button id="railClose" class="rail-x" aria-label="收合側欄">✕</button>
+    </div>
+    <p class="rail-stat" id="railStat"></p>
+    <nav class="rail-body" id="railBody"></nav>
+    <p class="rail-foot"><kbd>B</kbd> 收合／展開側欄；點分組標題收合單一洲</p>
+  </aside>
+  <div class="rail-scrim" id="railScrim" hidden></div>
+
+  <div class="main">
+
+    <!-- 報頭：只留日期與切換，不做數字看板 -->
+    <header class="masthead">
+      <div class="mh-line">
+        <button id="railBtn" class="txt-btn" title="展開或收合側欄（快捷鍵 B）">☰ 目錄</button>
+        <span class="mh-date" id="mhDate">—</span>
+        <h1 class="mh-title">每日國際新聞</h1>
+        <div class="mh-tools">
+          <select id="daySelect" aria-label="選擇日期"></select>
+          <button id="langBtn" class="txt-btn" title="切換中英文（L）">中 / EN</button>
+          <button id="themeBtn" class="txt-btn" title="切換紙色與夜間">紙色</button>
+          <button id="indexBtn" class="txt-btn" title="全螢幕總覽（G）">總覽</button>
+        </div>
+      </div>
+      <div class="rule-double"></div>
+    </header>
+
+    <!-- 主閱讀區：一則一屏 -->
+    <main class="reader" id="reader">
+      <article class="story" id="story"></article>
+    </main>
+
+    <!-- 底部導覽與進度 -->
+    <nav class="tbr" id="tbr">
+      <button id="prevBtn" class="nav-btn">← <span data-i18n="prev">上一則</span></button>
+      <div class="progress">
+        <div class="progress-bar"><i id="progressFill"></i></div>
+        <span class="progress-text" id="progressText">— / —</span>
+      </div>
+      <button id="nextBtn" class="nav-btn"><span data-i18n="next">下一則</span> →</button>
+    </nav>
+
+    <!-- 全螢幕總覽 -->
+    <section class="index-view" id="indexView" hidden>
+      <div class="index-head">
+        <h2 data-i18n="indexTitle">當日總覽</h2>
+        <p class="index-hint">按 <kbd>g</kbd> 或 <kbd>Esc</kbd> 返回閱讀</p>
+      </div>
+      <div class="filters">
+        <div class="frow" id="continentChips"></div>
+        <div class="frow" id="gradeChips"></div>
+        <input id="q" type="search" placeholder="搜尋事件、地點或來源（/）" aria-label="搜尋">
+      </div>
+      <div id="indexBody"></div>
+    </section>
+
+    <footer class="colophon">
+      <details>
+        <summary data-i18n="methodTitle">編務說明：時間基準、可信度分級與限制</summary>
+        <div id="methodBody"></div>
+      </details>
+      <p class="colophon-note" id="colophonNote"></p>
+    </footer>
+
+    <p class="kbd-bar">
+      <kbd>←</kbd><kbd>→</kbd> 或 <kbd>J</kbd><kbd>K</kbd> 切換・
+      <kbd>F</kbd> 全文・<kbd>B</kbd> 側欄・<kbd>G</kbd> 總覽・
+      <kbd>1</kbd>–<kbd>6</kbd> 跳洲・<kbd>L</kbd> 語言・<kbd>/</kbd> 搜尋
+    </p>
+
+  </div>
+</div>
+
+<script src="data/news.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+{
+  "_說明": "非洲補強檔。連結均取自實際搜尋結果並經驗證。",
+  "day": "2026-12-16",
+  "stories": {
+    "F-01": {
+      "headline_zh": "蘇丹軍方無人機空襲達爾富爾 RSF 營區，傳逾 160 人死亡",
+      "headline_en": "Sudan's Army Drone Strikes on an RSF Camp in Darfur Kill at Least 160 Fighters, Officials Say",
+      "deck_zh": "尼阿拉郊外訓練營遭擊，為這場戰爭單次傷亡最嚴重的攻擊之一；據稱該批人員正準備開往科爾多凡",
+      "deck_en": "Drones hit a Rapid Support Forces training camp outside Nyala; officials on both sides speak anonymously",
+      "coverage": [
+        "Al Jazeera",
+        "Sterling Herald"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/sudan-army-drone-strikes-rsf-camp-nyala-160-killed/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "傷亡數字來自雙方無名官員，尚無獨立驗證"
+    },
+    "F-02": {
+      "headline_zh": "蘇丹指控衣索比亞支持快速支援部隊邊境集結",
+      "headline_en": "Sudan accuses Ethiopia of backing RSF build-up on border",
+      "deck_zh": "開羅發出警告；輿論擔憂戰爭向非洲之角擴散，目前尚無經證實的傷亡",
+      "deck_en": "Cairo's red line is tested as fears grow the war will spread across the Horn of Africa",
+      "coverage": [
+        "Daily Zone Report"
+      ],
+      "links": [
+        {
+          "outlet": "Daily Zone Report",
+          "url": "https://dailyzonereport.com/summary/2026-12-16/africa",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-03": {
+      "headline_zh": "剛果（金）伊波拉疫情致死率升至 50%",
+      "headline_en": "Ebola outbreak death rate reaches 50% in DR Congo",
+      "deck_zh": "累計 13,278 例確診、6,635 例死亡；延遲確診、治療量能不足與安全局勢妨礙防疫",
+      "deck_en": "13,278 confirmed cases and 6,635 deaths as delayed diagnosis and insecurity hamper containment",
+      "coverage": [
+        "CGTN Africa",
+        "剛果衛生部"
+      ],
+      "links": [
+        {
+          "outlet": "CGTN Africa",
+          "url": "https://newsaf.cgtn.com/news/2026-12-16/Ebola-outbreak-death-rate-reaches-50-in-DR-Congo-1STSFWc5XPy/p.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-04": {
+      "headline_zh": "南非憲法法院裁定性侵法「同意」認定標準違憲",
+      "headline_en": "South Africa's Top Court Rules Rape Law Fails Survivors and Gives Parliament Two Years to Fix It",
+      "deck_zh": "現行條文允許被告以「真誠但不合理」的同意信念獲判無罪；限期國會 24 個月內修法",
+      "deck_en": "The court called the genuine-but-unreasonable belief in consent a constitutional gap; the current test stands meanwhile",
+      "coverage": [
+        "BBC",
+        "AP",
+        "News24",
+        "Daily Maverick",
+        "SABC"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/south-africa-constitutional-court-rape-law-consent-unconstitutional/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "url": "https://dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-05": {
+      "headline_zh": "卡加梅反彈歐盟制裁盧安達新任礦務部長",
+      "headline_en": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "deck_zh": "稱此舉是「蔑視」與「懲罰盧安達」，並指其掩蓋鄰國與歐洲國家之間的問題",
+      "deck_en": "He says the EU is punishing Rwanda rather than Alice Uwase personally, days after she was sworn in",
+      "coverage": [
+        "BBC News Africa",
+        "NewsKenya"
+      ],
+      "links": [
+        {
+          "outlet": "NewsKenya",
+          "url": "https://www.newskenya.net/news/12771016-kagame-hits-back-at-eu-over-sanctions-on-rwanda-s-new-mining-minister",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-06": {
+      "headline_zh": "剛果金總統敦促完整執行東部和平協議",
+      "headline_en": "Tshisekedi Urges Full Implementation Of Peace Agreements In State Of The Nation Address",
+      "deck_zh": "強調對話不得犧牲主權、領土完整與受害者司法正義；並承諾推動 2027 至 2030 軍事建軍法案",
+      "deck_en": "Felix Tshisekedi told parliament dialogue must not compromise sovereignty, territorial integrity or victims' justice",
+      "coverage": [
+        "QNC News",
+        "剛果國會"
+      ],
+      "links": [
+        {
+          "outlet": "QNC News",
+          "url": "https://qncnews.com/2026-12-16/tshisekedi-urges-full-implementation-of-peace-agreements-in-state-of-the-nation-address",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-07": {
+      "headline_zh": "尚比亞將把 14.3 億美元 IMF 額度一半用於預算",
+      "headline_en": "Zambia to channel half of $1.43bn IMF facility towards budget support",
+      "deck_zh": "其餘充實外匯準備，以降低高成本借貸並支應醫療、教育與道路",
+      "deck_en": "President Hichilema says the rest will strengthen foreign exchange reserves",
+      "coverage": [
+        "Zambia Monitor",
+        "IMF"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Zambia Monitor",
+          "url": "https://zambiamonitor.com/zambia-to-channel-half-of-1-43-billion-imf-facility-towards-budget-support/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-08": {
+      "headline_zh": "IMF 完成盧安達延長信用額度方案首次審查",
+      "headline_en": "IMF approves about $35.7 million for Rwanda after first ECF review",
+      "deck_zh": "執行董會同時舉行政策諮詢條款下的磋商",
+      "deck_en": "About $35.7m becomes available with completion of the first review",
+      "coverage": [
+        "IMF",
+        "盧安達新聞社"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Rwanda News Agency",
+          "url": "https://rnanews.com/imf-approves-us35-7-million-for-rwanda/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-09": {
+      "headline_zh": "仲裁裁決查得賠償薩瓦納能源 1.87 億美元",
+      "headline_en": "Chad ordered to pay Savannah Energy $187 million over 2023 nationalisation",
+      "deck_zh": "國際商會另在查得與喀麥隆管線案中作出裁決，2 份公報對結果說法不一致",
+      "deck_en": "Separate pipeline awards produced two communiqués with conflicting accounts of the outcome",
+      "coverage": [
+        "國際商會 ICC",
+        "Camer.be",
+        "237 Online"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Camer.be",
+          "url": "https://camer.be/actualites/economie/le-tchad-condamne-a-payer-187-millions-de-dollars-a-savannah-le-cameroun-implique",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-10": {
+      "headline_zh": "莫三比克國會通過礦業稅制與國營事業兩案",
+      "headline_en": "Mozambique parliament approves revised mining tax regime and state business law",
+      "deck_zh": "目的在於增加稅收、強化監督並鼓勵礦產品在地加工；國營事業法改組國家持股機構 IGEPE",
+      "deck_en": "The aim is to raise state revenue, improve oversight and encourage local mineral processing",
+      "coverage": [
+        "莫三比克國會",
+        "Club of Mozambique"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Club of Mozambique",
+          "url": "https://clubofmozambique.com/news/just-in-mozambique-parliament-unanimously-approves-revised-mining-tax-regime/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-11": {
+      "headline_zh": "歐盟將納米比亞 Uis 鋰礦列為戰略專案",
+      "headline_en": "EU grants strategic project status to Andrada's Uis lithium project in Namibia",
+      "deck_zh": "依關鍵原物料法認定，強化納米比亞在歐洲關鍵礦產供應鏈的角色",
+      "deck_en": "The designation under the Critical Raw Materials Act strengthens Namibia's role in EU supply chains",
+      "coverage": [
+        "歐盟執委會",
+        "Windhoek Observer"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/europe-and-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Windhoek Observer",
+          "url": "https://observer24.com.na/eu-grants-strategic-project-status-to-andradas-uis-lithium-project/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-12": {
+      "headline_zh": "查得與法國恢復陸空聯合演習",
+      "headline_en": "France and Chad resume joint air-ground drills",
+      "deck_zh": "演習於 12-14 在恩賈梅納至阿貝歇間實施，為 2024 年終止防務協議後罕見接觸",
+      "deck_en": "Nearly two years after the two countries ended their defence agreement, troops trained between N'Djamena and Abeche",
+      "coverage": [
+        "Le Pays",
+        "Tunisie Numerique"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/europe-and-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Le Pays",
+          "url": "https://lepaystchad.com/tchad-france-retour-aux-exercices-militaires/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-13": {
+      "headline_zh": "統計：奈及利亞一年衝突死亡逾 15,400 人",
+      "headline_en": "Nigeria's conflict deaths top 15,400 in a year ahead of January 2027 election",
+      "deck_zh": "為本區域最嚴重情勢；2027 年 1 月大選在即",
+      "deck_en": "ACLED counts over 15,400 conflict deaths from December 2025 to November 2026",
+      "coverage": [
+        "ACLED",
+        "Daily Zone Report"
+      ],
+      "links": [
+        {
+          "outlet": "Daily Zone Report",
+          "url": "https://dailyzonereport.com/summary/2026-12-16/africa",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "F-14": {
+      "headline_zh": "肯亞與奈及利亞客席出席 G20，南非未獲邀",
+      "headline_en": "Kenya and Nigeria attend Miami G20 as South Africa is left outside",
+      "deck_zh": "南非為創始會員且是非洲唯一個別會員；肯、尼兩人以客席身分與非洲聯盟同席",
+      "deck_en": "South Africa, a founding member and Africa's only individual member, was not invited to the Miami summit",
+      "coverage": [
+        "Southern African Times"
+      ],
+      "links": [
+        {
+          "outlet": "Southern African Times",
+          "url": "https://southernafricantimes.com/kenya-and-nigeria-attend-miami-g20-as-south-africa-is-left-outside/",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        }
+      ]
+    },
+    "F-15": {
+      "headline_zh": "西非衛生部長會議在迦納舉行，聚焦區域衛生安全",
+      "headline_en": "Ghana hosts West African health ministers for regional security talks",
+      "deck_zh": "同日另據報逾 1.3 萬名遭尼日驅逐的遊牧民進入奈及利亞約貝州，引發當地疑慮",
+      "deck_en": "Separately, more than 13,000 Mahamid nomads expelled from Niger have reached Yobe State",
+      "coverage": [
+        "CGTN Africa",
+        "RFI"
+      ],
+      "links": [
+        {
+          "outlet": "CGTN Africa",
+          "url": "https://newsaf.cgtn.com/news/2026-12-16/Ghana-hosts-West-African-health-ministers-for-regional-security-talks-1SUc2uqOGmQ/p.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RFI",
+          "url": "https://rfi.fr/fr/afrique/2026-12-15-au-nigeria-l'arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ]
+    }
+  }
+}

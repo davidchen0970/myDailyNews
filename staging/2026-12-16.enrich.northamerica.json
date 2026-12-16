@@ -1,0 +1,347 @@
+{
+  "_說明": "北美洲（含墨西哥、中美洲與加勒比海）補強檔。連結均取自實際搜尋結果並經驗證。",
+  "day": "2026-12-16",
+  "stories": {
+    "N-01": {
+      "headline_zh": "G20 通過多哈宣言，確認各國能源與 AI 政策主權",
+      "headline_en": "G20 members, guest nations back national sovereignty on energy, AI policies in Doral Declaration",
+      "deck_zh": "獲 19 個會員與 17 個受邀國支持；並強調荷莫茲、巴布爾曼德與黑海航運安全",
+      "deck_en": "Endorsed by 19 members and 17 guest nations; also flags safe maritime passage in Hormuz, Bab al-Mandab and the Black Sea",
+      "coverage": [
+        "Anadolu",
+        "白宮",
+        "Kyodo",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-16-2026/4160772",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "N-02": {
+      "headline_zh": "川普稱美國「不需要加拿大或墨西哥的任何東西」",
+      "headline_en": "US needs nothing from Canada, Mexico, says Trump",
+      "deck_zh": "在 G20 閉幕記者會稱可能需要達成貿易協議，但未給條件與時程",
+      "deck_en": "Says a deal is possible with both neighbours, without terms or a timeline",
+      "coverage": [
+        "IANS",
+        "CTV News",
+        "CP24"
+      ],
+      "links": [
+        {
+          "outlet": "MorungExpress",
+          "url": "https://www.morungexpress.com/us-needs-nothing-from-canada-mexico-says-trump",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CP24",
+          "url": "https://www.cp24.com/news/world/2026-12-16/trump-says-canada-ripping-us-off-but-predicts-us-will-make-trade-deal/",
+          "status": "dead",
+          "status_code": "404"
+        }
+      ]
+    },
+    "N-03": {
+      "headline_zh": "加拿大總理：對美談判與 1 個月前位置相同",
+      "headline_en": "Carney: U.S. trade discussions in 'same position' as one month ago",
+      "deck_zh": "稱有「著陸區」，但不會為避免 1 月汽車關稅而簽壞協議",
+      "deck_en": "Says there is a landing zone but Canada will not sign a bad deal to avoid January tariffs",
+      "coverage": [
+        "Canadian Press",
+        "BNN Bloomberg",
+        "iPolitics",
+        "National Observer"
+      ],
+      "links": [
+        {
+          "outlet": "iPolitics",
+          "url": "https://www.ipolitics.ca/2026-12-15/carney-says-trade-talks-with-u-s-in-same-position-leblanc-charette-to-meet-with-greer/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "BNN Bloomberg",
+          "url": "https://www.bnnbloomberg.ca/business/politics/2026-12-15/no-progress-in-trade-talks-with-united-states-since-november-carney-says/",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "National Observer",
+          "url": "https://www.nationalobserver.com/2026-12-15/news/carney-trade-diversification-g20-us-talks",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ]
+    },
+    "N-04": {
+      "headline_zh": "巴西、加拿大、墨西哥宣布建立新合作架構",
+      "headline_en": "Brazil, Canada and Mexico agree to deepen trade ties and fight organized crime",
+      "deck_zh": "涵蓋貿易多元化、關鍵礦產、糧食安全、氣候與打擊跨國組織犯罪，2027 年下次會面前完成工作計畫",
+      "deck_en": "A new framework spanning trade, critical minerals, food security, climate and transnational crime",
+      "coverage": [
+        "AP",
+        "Manila Times",
+        "WSJ"
+      ],
+      "links": [
+        {
+          "outlet": "Manila Times",
+          "url": "https://www.manilatimes.net/2026-12-16/world/americas-emea/brazil-canada-and-mexico-agree-to-deepen-trade-ties-and-fight-organized-crime/2491121",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "Wall Street Journal",
+          "url": "https://wsj.com/world/americas/on-trumps-own-turf-canada-mexico-and-brazil-seek-to-reduce-reliance-on-u-s-f4d805a4",
+          "status": "restricted",
+          "status_code": "401"
+        }
+      ]
+    },
+    "N-05": {
+      "headline_zh": "美印在 G20 場邊宣布完成中期貿易協議第一階段",
+      "headline_en": "US, India sign trade deal Trump says is worth $500 bln",
+      "deck_zh": "14 日由 Goyal 與 Greer 簽署聯合聲明；符合資格貨品適用 17% 稅率，低於越南與中國的 20%",
+      "deck_en": "Eligible Indian goods face a 17% US tariff, below the 20% applied to Vietnam and China; targets $500bn trade by 2030",
+      "coverage": [
+        "AP",
+        "Reuters",
+        "AFP",
+        "美國駐印度大使館"
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/3a551a6e7372d857076c2a4fe44fa081",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://reut.rs/3Y7j5He",
+          "status": "restricted",
+          "status_code": "401"
+        },
+        {
+          "outlet": "AFP",
+          "url": "https://www.afp.com/en/us-india-sign-trade-deal-g20-summit-sidelines",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "美國駐印度大使館",
+          "url": "https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "原始簽約報導散見各台現場直播，此連結為含該段的重點整理頁"
+    },
+    "N-06": {
+      "headline_zh": "美參院 82 對 14 通過臨時撥款，政府停擺危機解除",
+      "headline_en": "Senate Passes Stopgap Funding Bill, Averting US Government Shutdown",
+      "deck_zh": "聯邦政府運作維持至 2027 年 3 月 19 日；對伊朗戰爭預算限制條款被擱置",
+      "deck_en": "The measure keeps the government open through March 19, 2027 and defers the Iran spending fight",
+      "coverage": [
+        "NPR",
+        "CNBC"
+      ],
+      "links": [
+        {
+          "outlet": "NewsLantern（聚合）",
+          "url": "https://newslantern.com/news/28258/2026-12-16/senate-passes-stopgap-funding-bill-averting-us-government-shutdown",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "N-07": {
+      "headline_zh": "美最高法院同意審理 AR-15 攻擊性步槍禁令案",
+      "headline_en": "Supreme Court to Hear Challenge to AR-15 Assault Weapon Bans",
+      "deck_zh": "為 2022 年 Bruen 案以來最重要的持槍權案件，判決預計在本庭期作出",
+      "deck_en": "The most significant Second Amendment case since Bruen; a ruling is expected this term",
+      "coverage": [
+        "CNN Politics"
+      ],
+      "links": [
+        {
+          "outlet": "NewsLantern（聚合）",
+          "url": "https://newslantern.com/news/17669/2026-12-16/supreme-court-to-hear-challenge-to-ar-15-assault-weapon-bans",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "N-08": {
+      "headline_zh": "美 FDA 核准 Galleri 多重癌症血液篩檢",
+      "headline_en": "FDA approves Galleri blood test for multiple cancers",
+      "deck_zh": "用於 50 歲以上成人的多癌種篩檢",
+      "deck_en": "Grail's test is cleared to screen adults aged 50 and older",
+      "coverage": [
+        "FDA",
+        "Cupure"
+      ],
+      "links": [
+        {
+          "outlet": "Cupure",
+          "url": "https://cupure.com/en/news/health/galleri-cancer-blood-test-wins-fda-approval-for-multiple-cancers-mYHXPU9YIHn",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ]
+    },
+    "N-09": {
+      "headline_zh": "甘迺迪國際機場兩機相撞，3 人輕傷",
+      "headline_en": "JFK Airport collision injures three people",
+      "deck_zh": "兩架飛機在機場地面相撞，3 人輕傷",
+      "deck_en": "Three people were slightly injured when two aircraft collided at JFK",
+      "coverage": [
+        "紐約與紐澤西港務局",
+        "Cupure"
+      ],
+      "links": [
+        {
+          "outlet": "Cupure",
+          "url": "https://cupure.com/en/news/world/jfk-airport-collision-injures-three-people-AUNrSDTXhud",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ]
+    },
+    "N-10": {
+      "headline_zh": "傳中國軍方在美出口管制下仍大量採購 Nvidia 晶片",
+      "headline_en": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+      "deck_zh": "新研究顯示訂單流向美製硬體，用於機器人控制、目標追蹤與模型訓練",
+      "deck_en": "Orders pour in for US hardware to control robots, track targets and train models despite export controls",
+      "coverage": [
+        "Wall Street Journal"
+      ],
+      "links": [
+        {
+          "outlet": "Wall Street Journal",
+          "url": "https://wsj.com/world/china/china-military-nvidia-chips-80cb1c1d",
+          "status": "restricted",
+          "status_code": "401"
+        }
+      ]
+    },
+    "N-11": {
+      "headline_zh": "傳 Nvidia 暫停符合出口規定之 AI 晶片對華出貨",
+      "headline_en": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+      "deck_zh": "受影響型號含 L20、RTX Pro 5000 與 RTX Pro 6000D；股價收跌 3.59%",
+      "deck_en": "Affected parts include the L20, RTX Pro 5000 and RTX Pro 6000D; shares closed down 3.59%",
+      "coverage": [
+        "Reuters",
+        "Argus"
+      ],
+      "links": [
+        {
+          "outlet": "Argus 世界簡報",
+          "url": "https://argus.yeomniverse.com/en/",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        }
+      ],
+      "_連結備註": "僅取得聚合站，未見路透原始連結，引用前請覆核"
+    },
+    "N-12": {
+      "headline_zh": "聯合國：海地卡勒富省 9 天掃蕩造成 297 人死亡",
+      "headline_en": "UN raises alarm after Haiti security operation kills nearly 300 in Carrefour",
+      "deck_zh": "另 150 人受傷、約 1.6 萬人流離；人權高專要求就警方與薩爾瓦多軍人作為展開調查",
+      "deck_en": "Binuh recorded 297 deaths and 150 injuries from Dec 2-10 and warned the true toll is likely higher",
+      "coverage": [
+        "聯合國人權高專辦",
+        "JugaNews"
+      ],
+      "links": [
+        {
+          "outlet": "JugaNews",
+          "url": "https://juganews.com/article/un-raises-alarm-after-haiti-security-operation-kills-nearly-300-in-carrefour",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "N-13": {
+      "headline_zh": "3 名薩爾瓦多軍人在海地與幫派交火中喪生",
+      "headline_en": "Three Salvadoran soldiers killed in Haiti as search continues",
+      "deck_zh": "自 10 月 4 名空軍人員遭伏擊失蹤以來，薩國罹難人數字已達 6 人，派兵逾 2,500 人",
+      "deck_en": "Six Salvadorans have now died on a mission that has grown well beyond the search for four missing airmen",
+      "coverage": [
+        "薩爾瓦多武裝部隊",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "outlet": "Antigua News",
+          "url": "https://antigua.news/2026-12-16/haiti-three-salvadoran-soldiers-killed-gang-raid-bukele-missing-airmen",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "CitrixNews",
+          "url": "https://citrixnews.cz/article/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        }
+      ]
+    },
+    "N-14": {
+      "headline_zh": "五角大廈規劃向關塔那摩灣增派數百名美軍演習",
+      "headline_en": "US plans Guantanamo Bay troop exercises amid Cuba tensions",
+      "deck_zh": "官方稱規劃仍可能調整；另據報未下令對古巴採取軍事行動",
+      "deck_en": "Officials say plans could still change; no military operation against Cuba has been ordered",
+      "coverage": [
+        "NBC News",
+        "CBS News",
+        "ABC News",
+        "Anadolu"
+      ],
+      "links": [
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "http://www.aa.com.tr/en/americas/us-to-send-troops-to-guantanamo-bay-as-pressure-on-cuba-mounts-report/4160742",
+          "status": "timeout",
+          "status_code": "no response"
+        }
+      ]
+    },
+    "N-15": {
+      "headline_zh": "聯合國：古巴面臨數十年來最艱難的一年",
+      "headline_en": "Cuba facing its 'most difficult year' in decades",
+      "deck_zh": "76% 必需藥品斷貨、逾 230 萬人停水超過 2 周，近百萬人領取糧食援助",
+      "deck_en": "Some 76% of essential medicines are unavailable and more than 2.3 million face water cuts lasting over two weeks",
+      "coverage": [
+        "聯合國",
+        "Caribbean News Global"
+      ],
+      "links": [
+        {
+          "outlet": "Caribbean News Global",
+          "url": "https://caribbeannewsglobal.com/cuba-facing-its-most-difficult-year-in-decades/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    }
+  }
+}

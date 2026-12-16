@@ -1,0 +1,1764 @@
+{
+ "_meta": {
+  "說明": "來源名稱對照表。zh 為 null 代表查無通行譯名；verified 為 false 代表未能查證其身份，不宜單獨作為事實來源。",
+  "來源": [
+   "sources-zh.part-americas-africa.json",
+   "sources-zh.part-asia.json"
+  ],
+  "機構數": 137,
+  "查無譯名": [
+   "1News",
+   "237 Online",
+   "AGP",
+   "AM 530",
+   "AfrikaKompas",
+   "Agence Europe",
+   "Antigua News",
+   "Argus",
+   "BNN Bloomberg",
+   "Buenos Aires Times",
+   "CNBC",
+   "CP24",
+   "CTV News",
+   "Camer.be",
+   "Caribbean News Global",
+   "Cenit",
+   "CitrixNews",
+   "Club of Mozambique",
+   "Colombia One",
+   "Cupure",
+   "Cyprus Inform",
+   "Daily Maverick",
+   "Daily Zone Report",
+   "Eastora News",
+   "Fórsa",
+   "Imprensa Mercosul",
+   "JugaNews",
+   "LATAM Daily Brief",
+   "Latin American News",
+   "Latin Times",
+   "Le Pays",
+   "MercoPress",
+   "Milex",
+   "Monitor the Situation",
+   "Nation Africa",
+   "National Observer",
+   "News24",
+   "NewsKenya",
+   "NewsLantern",
+   "Newz Fast",
+   "Oceania Aviation Insider",
+   "Overmorrow",
+   "Polidato",
+   "Prensa Mercosur",
+   "QNC News",
+   "RBC-Ukraine",
+   "Smart Seithi",
+   "Southern African Times",
+   "Stuff",
+   "The Overmorrow",
+   "The Rio Times",
+   "The Sterling Herald",
+   "Tunisie Numerique",
+   "UNITED24 Media",
+   "Weekend in Europe",
+   "Windhoek Observer",
+   "Woolworths",
+   "Zambia Monitor",
+   "iPolitics"
+  ],
+  "未經查證": [
+   "AGP",
+   "Argus",
+   "Cenit",
+   "CitrixNews",
+   "Cupure",
+   "Cyprus Inform",
+   "Daily Zone Report",
+   "Eastora News",
+   "Imprensa Mercosul",
+   "JugaNews",
+   "LATAM Daily Brief",
+   "Latin American News",
+   "Monitor the Situation",
+   "NewsLantern",
+   "Newz Fast",
+   "Overmorrow",
+   "Polidato",
+   "Prensa Mercosur",
+   "QNC News",
+   "Smart Seithi",
+   "Southern African Times",
+   "The Sterling Herald",
+   "Weekend in Europe"
+  ]
+ },
+ "1News": {
+  "zh": null,
+  "aliases": [
+   "1News",
+   "1 News",
+   "One News"
+  ],
+  "type": "broadcast",
+  "place": "紐西蘭",
+  "verified": true,
+  "note": "紐西蘭國營電視台 TVNZ 的新聞品牌（含 1news.co.nz 網站與晚間新聞節目）。無公認中文譯名，建議站上標示為「紐西蘭 TVNZ 1News」；站上該筆連結曾被標記失效，屬網站改版位移，非媒體不存在"
+ },
+ "237 Online": {
+  "zh": null,
+  "aliases": [
+   "237 Online",
+   "237online",
+   "237online.com"
+  ],
+  "type": "aggregator",
+  "place": "喀麥隆",
+  "verified": true,
+  "note": "喀麥隆法文網站，站名取自該國國際電話區號 237，自稱喀麥隆第一新聞網站；以轉載與彙整為主的地方入口"
+ },
+ "ABC News": {
+  "zh": "美國廣播公司新聞",
+  "aliases": [
+   "ABC News",
+   "ABC",
+   "abcnews.com"
+  ],
+  "type": "broadcast",
+  "place": "美國",
+  "verified": true,
+  "note": "迪士尼旗下 ABC 系統的美國電視新聞品牌；站上引用的域名為 abcnews.com，是美國 ABC"
+ },
+ "ACLED": {
+  "zh": "武裝衝突地點與事件資料專案",
+  "aliases": [
+   "ACLED",
+   "Armed Conflict Location & Event Data",
+   "Armed Conflict Location and Event Data Project"
+  ],
+  "type": "research",
+  "place": "英國",
+  "verified": true,
+  "note": "2005 年由政治學者 Clionadh Raleigh 創立的非營利衝突資料庫，總部倫敦，以公開資料建檔暴力事件與死傷；屬研究統計機構，其死傷數為推估口徑，與官方通報不會完全一致"
+ },
+ "AFP": {
+  "zh": "法新社",
+  "aliases": [
+   "AFP",
+   "Agence France-Presse",
+   "法新社"
+  ],
+  "type": "wire",
+  "place": "法國",
+  "verified": true,
+  "note": "設於巴黎的國際通訊社，1944 年成立，為三大通訊社之一，資本採國家監理的獨立結構"
+ },
+ "AGP": {
+  "zh": null,
+  "aliases": [
+   "AGP",
+   "巴西最高法院（AGP 彙報）"
+  ],
+  "type": "other",
+  "place": "不明",
+  "verified": false,
+  "note": "查證結果：站上僅寫「巴西最高法院（AGP 彙報）」，未附 AGP 連結，該筆唯一連結是 LATAM Daily Brief 的摘要頁；該頁需一般瀏覽器通過反自動化檢查才能開啟，查無發行人與編採體制，因此無法據此定位 AGP。字面上有兩種可能：其一是巴拉那州庫里蒂巴《Gazeta do Povo》集團曾設的通訊社 Agência de Notícias Gazeta do Povo（2009 年設立、2021 年停業，實查其稿源已不再更新）；其二是以人工智慧產稿與新聞稿發行為主的 Newsmatics 平台（官網自報為「AI 驅動的知識平台與新聞稿發行服務」，旗下有以三字母縮寫命名的行業簡報），站上另一檔對照表採此說。無論何者，皆不得單獨作為事實來源；本筆建議維持 C 級，並改引巴西最高法院裁決公告或巴西在地媒體"
+ },
+ "AM 530": {
+  "zh": null,
+  "aliases": [
+   "AM 530",
+   "Somos Radio",
+   "Somos Radio AM 530",
+   "am530somosradio.com"
+  ],
+  "type": "broadcast",
+  "place": "阿根廷",
+  "verified": true,
+  "note": "布宜諾斯艾利斯的 Somos Radio（AM 530），由五月廣場母親協會持有，編採路線鮮明批判米雷政府；站上阿根廷接任南方市場主席一筆即出自其評論節目，屬立場性媒體而非通訊社"
+ },
+ "AP": {
+  "zh": "美聯社",
+  "aliases": [
+   "AP",
+   "Associated Press",
+   "apnews.com",
+   "The Associated Press",
+   "AP News",
+   "美聯社"
+  ],
+  "type": "wire",
+  "place": "美國",
+  "verified": true,
+  "note": "1846 年成立的美國合作制通訊社，會員為各地報社，是國際新聞的主要原始來源之一"
+ },
+ "ASIATODAY": {
+  "zh": "南韓《Asia Today》（ASIATODAY）",
+  "aliases": [
+   "ASIATODAY",
+   "Asia Today",
+   "아시아투데이"
+  ],
+  "type": "paper",
+  "place": "南韓",
+  "verified": true,
+  "note": "南韓綜合日報《아시아투데이》（Asia Today）的英文網站 en.asiatoday.co.kr，官網版權列「ASIATODAY CO., LTD.」，韓文站自我定位為「綜合日報」。屬有編採體的報紙媒體，並非聚合站，與內容農場類應分級處理；無通行中文譯名，此處保留品牌名"
+ },
+ "AfrikaKompas": {
+  "zh": null,
+  "aliases": [
+   "AfrikaKompas",
+   "Afrika Kompas",
+   "afrikakompas.com"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": true,
+  "note": "以 6 種語言報導 54 個非洲國家的摘要入口，自述每個數字都附出處，並發每日區域彙整（站上引用的「歐洲與非洲今日」「非洲今日商業」即其產品）；屬彙整型站點，可當索引但不是原始採訪"
+ },
+ "Agence Europe": {
+  "zh": null,
+  "aliases": [
+   "Agence Europe",
+   "Bulletin Quotidien Europe"
+  ],
+  "type": "paper",
+  "place": "比利時",
+  "verified": true,
+  "note": "1953 年 3 月起發稿的布魯塞爾歐盟議題法文日報，訂閱制、讀者以歐盟圈為主，無公認中文名"
+ },
+ "Al Jazeera": {
+  "zh": "半島電視台",
+  "aliases": [
+   "Al Jazeera",
+   "Al Jazeera English",
+   "AJE",
+   "Al-Jazeera",
+   "半島電視台"
+  ],
+  "type": "broadcast",
+  "place": "卡達",
+  "verified": true,
+  "note": "卡達資助的國際新聞網，阿語台立場貼近伊斯蘭世界與多哈外交政策、英語台相對溫和；屬外國政府資金的媒體"
+ },
+ "Al-Masirah": {
+  "zh": "馬西拉衛星電視台",
+  "aliases": [
+   "Al-Masirah",
+   "Al-Masirah TV",
+   "Al Masirah",
+   "Masirah TV"
+  ],
+  "type": "broadcast",
+  "place": "葉門",
+  "verified": true,
+  "note": "葉門胡塞武裝持有的電視頻道，2012 年開播、營運據點在黎巴嫩貝魯特；「馬西拉」為音譯（阿拉伯文原意「道路」）。屬交戰方官方口徑，其對沙烏地境內攻擊的宣稱多無第三國證實，站上引用時請保留「胡塞武裝聲稱」的限定語"
+ },
+ "Anadolu": {
+  "zh": "亞納杜魯社",
+  "aliases": [
+   "Anadolu",
+   "Anadolu Agency",
+   "AA",
+   "Agency Anadolu",
+   "亞納杜魯通訊社",
+   "安那杜通訊社"
+  ],
+  "type": "wire",
+  "place": "土耳其",
+  "verified": true,
+  "note": "土耳其官營通訊社（Anadolu Ajansi，總部安卡拉，以 13 種語言發稿）；站上也以 anews.com.tr（A News）連結，該站屬亞納杜魯社體系的英語影音平台。採台灣慣用譯名「亞納杜魯社」，字面義為「安納托里亞社」"
+ },
+ "Anadolu Agency": {
+  "zh": "安納杜魯通訊社",
+  "aliases": [
+   "Anadolu Agency",
+   "Anadolu",
+   "AA"
+  ],
+  "type": "wire",
+  "place": "土耳其",
+  "verified": true,
+  "note": "土耳其官營通訊社，總部安卡拉、以 13 種語言在百餘國派稿，立場配合安卡拉政策；站上另有一筆 anews.com.tr（A News）連結也掛 Anadolu Agency，該網域並非 aa.com.tr，掛名應個別核對"
+ },
+ "Antigua News": {
+  "zh": null,
+  "aliases": [
+   "Antigua News",
+   "antigua.news"
+  ],
+  "type": "portal",
+  "place": "安地卡及巴布達",
+  "verified": true,
+  "note": "以安地卡與巴布達及加勒比區域為主的英文新聞站，自述以機構視角報導並提供即時新聞；屬加勒比地方媒體，無公認中文名"
+ },
+ "Argus": {
+  "zh": null,
+  "aliases": [
+   "Argus",
+   "Argus 世界簡報",
+   "argus.yeomniverse.com",
+   "Reuters（經 Argus 轉載）"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "個人維護的世界情勢地圖與每日摘要站，關於頁明寫「Argus 不是記者寫的，每天早上由 AI 蒐集並摘要公開報導」，無具名發行人與編輯部；站上「Reuters（經 Argus 轉載）」應改回直接引用路透社"
+ },
+ "Arirang": {
+  "zh": "阿里郎國際電視台",
+  "aliases": [
+   "Arirang",
+   "Arirang TV",
+   "Arirang（12:00 KST）"
+  ],
+  "type": "broadcast",
+  "place": "南韓",
+  "verified": true,
+  "note": "韓國國際廣播財團（Korea International Broadcasting Foundation）經營的對外多語頻道（官網自報）。站上「Arirang」與「Arirang（12:00 KST）」為同一媒體，後者只是把自報時間寫進來源名，請合併"
+ },
+ "BBC": {
+  "zh": "英國廣播公司",
+  "aliases": [
+   "BBC",
+   "BBC News",
+   "BBC News Africa",
+   "BBC World Service"
+  ],
+  "type": "broadcast",
+  "place": "英國",
+  "verified": true,
+  "note": "英國公共廣播機構；站上的「BBC」與「BBC News Africa」是同一機構、後者為其非洲頻道，兩筆應視為同源"
+ },
+ "BNN Bloomberg": {
+  "zh": null,
+  "aliases": [
+   "BNN Bloomberg",
+   "BNN",
+   "Business News Network"
+  ],
+  "type": "broadcast",
+  "place": "加拿大",
+  "verified": true,
+  "note": "Bell Media 的加拿大財經電視台與彭博的授權合作品牌，財經稿多直接採用彭博與加拿大通訊社；與美國彭博社不是同一編輯部"
+ },
+ "Bangkok Post": {
+  "zh": "曼谷郵報",
+  "aliases": [
+   "Bangkok Post",
+   "曼谷郵報"
+  ],
+  "type": "paper",
+  "place": "泰國",
+  "verified": true,
+  "note": "1946 年 8 月 1 日創刊的泰國英文日報，官網 bangkokpost.com 已實連確認"
+ },
+ "Bank Indonesia": {
+  "zh": "印尼中央銀行",
+  "aliases": [
+   "Bank Indonesia",
+   "BI",
+   "印度尼西亞銀行",
+   "印尼央行"
+  ],
+  "type": "centralbank",
+  "place": "印尼",
+  "verified": true,
+  "note": "印度尼西亞中央銀行（官網自報為印尼央行，任務為維持印尼盾幣值穩定），屬官方發布。站上引用其利率決議的那筆（本次實為加息至 6.25%）；利率結論請以央行新聞稿或直接引稿的新聞站為準，不要取道聚合站"
+ },
+ "Bloomberg": {
+  "zh": "彭博社",
+  "aliases": [
+   "Bloomberg",
+   "Bloomberg News",
+   "Bloomberg LP",
+   "彭博"
+  ],
+  "type": "portal",
+  "place": "美國",
+  "verified": true,
+  "note": "彭博集團的新聞部門，以金融資料終端與財經報導為主；與加拿大 BNN Bloomberg 是授權合作關係，編輯部不同"
+ },
+ "Breitbart": {
+  "zh": "布賴特巴特新聞網",
+  "aliases": [
+   "Breitbart",
+   "Breitbart News",
+   "Breitbart News Network",
+   "World News ( Breitbart 轉載)"
+  ],
+  "type": "portal",
+  "place": "美國",
+  "verified": true,
+  "note": "美國右翼民粹的新聞與評論網站，官網自述提供代理式新聞與觀點，具鮮明意識形態立場；站上其稿多經聚合站 article.wn.com 轉出，宜回到原始發稿媒體"
+ },
+ "Buenos Aires Herald": {
+  "zh": "布宜諾斯艾利斯先驅報",
+  "aliases": [
+   "Buenos Aires Herald",
+   "The Herald",
+   "buenosairesherald.com"
+  ],
+  "type": "paper",
+  "place": "阿根廷",
+  "verified": true,
+  "note": "1876 年由英國僑民創立的阿根廷英文報，站頭自述 150 年歷史、現為週刊；與 Buenos Aires Times 是兩家不同的阿根廷英文媒體，不可合併"
+ },
+ "Buenos Aires Times": {
+  "zh": null,
+  "aliases": [
+   "Buenos Aires Times",
+   "BA Times",
+   "batimes.com.ar"
+  ],
+  "type": "paper",
+  "place": "阿根廷",
+  "verified": true,
+  "note": "隸屬阿根廷 Grupo Perfil 集團的英文媒體，官網自稱該國唯一英文日報；與 Buenos Aires Herald 為兩家不同機構，站上兩筆應保留區分"
+ },
+ "CBS News": {
+  "zh": "哥倫比亞廣播公司新聞",
+  "aliases": [
+   "CBS News",
+   "CBS",
+   "CBS News 24/7"
+  ],
+  "type": "broadcast",
+  "place": "美國",
+  "verified": true,
+  "note": "美國三大電視網之一 CBS 的新聞部門，另有 CBS News 24/7 全天候頻道"
+ },
+ "CGTN Africa": {
+  "zh": "中國國際電視台非洲部",
+  "aliases": [
+   "CGTN Africa",
+   "CGTN",
+   "China Global Television Network Africa",
+   "China Global Television Network"
+  ],
+  "type": "broadcast",
+  "place": "肯亞",
+  "verified": true,
+  "note": "中國國際電視台（CGTN）設於奈洛比的非洲服務，官網自述以中國觀點報導世界新聞；屬中國官方對外媒體，引用時宜與當地媒體互證"
+ },
+ "CNA": {
+  "zh": "亞洲新聞台",
+  "aliases": [
+   "CNA",
+   "Channel NewsAsia",
+   "Channel News Asia"
+  ],
+  "type": "broadcast",
+  "place": "新加坡",
+  "verified": true,
+  "note": "新加坡公營媒體集團 Mediacorp 旗下國際新聞台（官網自報「Real-Time Coverage out of Asia and Singapore - CNA」）。同名警示：台灣的中央通訊社縮寫也是 CNA，賽普勒斯官營的 Cyprus News Agency 縮寫亦為 CNA，三者不可互換；站上此筆屬新加坡"
+ },
+ "CNBC": {
+  "zh": null,
+  "aliases": [
+   "CNBC",
+   "CNBC International"
+  ],
+  "type": "broadcast",
+  "place": "美國",
+  "verified": true,
+  "note": "NBCUniversal 旗下的 24 小時財經電視台，國際版分部在倫敦與新加坡；中文報導慣用原文縮寫，無公認中文名"
+ },
+ "CNN Politics": {
+  "zh": "CNN 政治頻道",
+  "aliases": [
+   "CNN Politics",
+   "CNN",
+   "edition.cnn.com/politics"
+  ],
+  "type": "portal",
+  "place": "美國",
+  "verified": true,
+  "note": "美國有線電視新聞網（CNN）的政治報導部門；站上引用的是其政治線，不是整個頻道"
+ },
+ "CP24": {
+  "zh": null,
+  "aliases": [
+   "CP24",
+   "CP24.com"
+  ],
+  "type": "broadcast",
+  "place": "加拿大",
+  "verified": true,
+  "note": "Bell Media 旗下的多倫多 24 小時新聞台，以大多倫多地區為主，全國稿多取自 CTV News 與加拿大通訊社"
+ },
+ "CTV News": {
+  "zh": null,
+  "aliases": [
+   "CTV News",
+   "CTV",
+   "CTVNews",
+   "CTV Television Network"
+  ],
+  "type": "broadcast",
+  "place": "加拿大",
+  "verified": true,
+  "note": "Bell Media 旗下 CTV 電視網的新聞品牌（含地方與全國節目）；站上「CTV」與「CTV News」兩筆同指一家"
+ },
+ "Camer.be": {
+  "zh": null,
+  "aliases": [
+   "Camer.be"
+  ],
+  "type": "aggregator",
+  "place": "喀麥隆",
+  "verified": true,
+  "note": "喀麥隆法文入口網站，含自營影音單元與大量轉載，主打喀麥隆與僑民議題；屬彙整型入口，站上引用的國際商會仲裁案應改查仲裁裁定與當事國公報"
+ },
+ "Canadian Press": {
+  "zh": "加拿大通訊社",
+  "aliases": [
+   "Canadian Press",
+   "CP",
+   "The Canadian Press",
+   "canadianpressnews.ca"
+  ],
+  "type": "wire",
+  "place": "加拿大",
+  "verified": true,
+  "note": "加拿大國家通訊社，由各報社共同持有的合作制機構；其稿常被 BNN Bloomberg、iPolitics、National Observer 轉載，站上以這些品牌名引用時實際作者常是加拿大通訊社"
+ },
+ "Caribbean News Global": {
+  "zh": null,
+  "aliases": [
+   "Caribbean News Global",
+   "CNG",
+   "caribbeannewsglobal.com"
+  ],
+  "type": "portal",
+  "place": "加勒比區域",
+  "verified": true,
+  "note": "以加勒比區域與全球議題為主的線上入口，自述提供區域事務的深度思考，混合原創評論與轉載；屬區域性入口網站"
+ },
+ "Cenit": {
+  "zh": null,
+  "aliases": [
+   "Cenit",
+   "Cenit S.A.",
+   "Cenit Transporte",
+   "cenit-transporte.com"
+  ],
+  "type": "corporate",
+  "place": "哥倫比亞",
+  "verified": false,
+  "note": "Ecopetrol 集團旗下負責原油與油品管線運輸的子公司，與 Ecopetrol 同屬當事企業；站上兩筆引用其實是同一集團的說法"
+ },
+ "CitrixNews": {
+  "zh": null,
+  "aliases": [
+   "CitrixNews",
+   "citrixnews.cz"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "網域為捷克的模板式新聞站，About 與 Contact 頁僅有制式自我介紹，查無編輯部、負責人或地址；站上以它引述海地與薩爾瓦多新聞，不宜單獨作為事實來源"
+ },
+ "Club of Mozambique": {
+  "zh": null,
+  "aliases": [
+   "Club of Mozambique",
+   "Club of Mozambique News Agency",
+   "clubofmozambique.com"
+  ],
+  "type": "portal",
+  "place": "莫三比克",
+  "verified": true,
+  "note": "莫三比克的新聞與商業入口（另經營產業園區等平台，並銷售投資訊息與廠商上架服務）；商業推廣色彩明顯，引用其政策消息宜回查莫三比克官方公報"
+ },
+ "Colombia One": {
+  "zh": null,
+  "aliases": [
+   "Colombia One",
+   "ColombiaOne",
+   "colombiaone.com"
+  ],
+  "type": "portal",
+  "place": "哥倫比亞",
+  "verified": true,
+  "note": "以英文報導哥倫比亞新聞、文化與僑民事務的入口網站，服務西語以外讀者；屬外語小型媒體，重大消息多轉引當地媒體"
+ },
+ "Cupure": {
+  "zh": null,
+  "aliases": [
+   "Cupure",
+   "cupure.com"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "以 7 種語言發稿的多語新聞入口，關於頁自述自行寫稿但每篇列出原始來源連結，App 由一家設計工作室開發；未揭露公司與編輯部，屬彙整型站點"
+ },
+ "Cyprus Inform": {
+  "zh": null,
+  "aliases": [
+   "Cyprus Inform",
+   "KIP Inform",
+   "kiprinform.com",
+   "Kiprinform"
+  ],
+  "type": "portal",
+  "place": "賽普勒斯",
+  "verified": false,
+  "note": "賽普勒斯多語入口網站，新聞之外兼營地產、餐飲、旅遊等生活服務；屬民間網站，不是賽普勒斯官方通訊社"
+ },
+ "Cyprus Mail": {
+  "zh": "賽普勒斯郵報",
+  "aliases": [
+   "Cyprus Mail"
+  ],
+  "type": "paper",
+  "place": "賽普勒斯",
+  "verified": true,
+  "note": "1945 年創刊、賽普勒斯共和國唯一的英文日報（cyprus-mail.com 已實連確認，官網自報 1945 年以來可信報導）；譯名採直譯。重要警示：它與上述 Cyprus Inform（kiprinform.com）是兩家不同機構，不可合併；站上現行被標為「Cyprus Mail」的連結實際指向 kiprinform.com，請先修正來源名稱再套用本譯名"
+ },
+ "Daily Maverick": {
+  "zh": null,
+  "aliases": [
+   "Daily Maverick",
+   "DailyMaverick",
+   "dailymaverick.co.za"
+  ],
+  "type": "portal",
+  "place": "南非",
+  "verified": true,
+  "note": "南非具影響力的調查報導與評論網站（標語 Defend Truth），以深度報導聞名；屬獨立媒體，無公認中文名"
+ },
+ "Daily Pakistan": {
+  "zh": "每日巴基斯坦報",
+  "aliases": [
+   "Daily Pakistan",
+   "Daily Pakistan English"
+  ],
+  "type": "paper",
+  "place": "巴基斯坦",
+  "verified": true,
+  "note": "巴基斯坦英文版日報網站（en.dailypakistan.com.pk 已實連確認）；譯名採直譯。其報導立場偏巴方官方，涉及巴阿、巴印安全事件時建議與路透社或當地獨立媒體交叉"
+ },
+ "Daily Zone Report": {
+  "zh": null,
+  "aliases": [
+   "Daily Zone Report",
+   "dailyzonereport.com",
+   "Daily Zone Report（彙整）"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "關於頁自述每 10 分鐘從公開 RSS、GDELT 資料集與選定的公開社群及 Telegram 頻道抓取標題，再依事件彙整；沒有採訪團隊，不宜單獨作為事實來源"
+ },
+ "ENAC": {
+  "zh": "義大利民航局",
+  "aliases": [
+   "ENAC",
+   "Ente Nazionale per l'Aviazione Civile",
+   "Italian Civil Aviation Authority"
+  ],
+  "type": "gov",
+  "place": "義大利",
+  "verified": true,
+  "note": "義大利國家民航局（隸屬基礎建設與運輸部），是航運與罷工公告的官方來源；此處不是歐洲其他同名航管機構"
+ },
+ "Eastora News": {
+  "zh": null,
+  "aliases": [
+   "Eastora News",
+   "Eastora News 轉述",
+   "Eastora Live"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "架在部落格平台上的即時標題站（live.eastoranews.com），內容為中東與世界新聞的逐條轉貼；查無編採名單、經營者與地址，不宜單獨作為事實來源"
+ },
+ "Ecopetrol": {
+  "zh": "哥倫比亞國家石油公司",
+  "aliases": [
+   "Ecopetrol",
+   "Ecopetrol S.A."
+  ],
+  "type": "corporate",
+  "place": "哥倫比亞",
+  "verified": true,
+  "note": "哥倫比亞政府主導的上市石油公司，管線遇襲與停產訊息出自其對外通報；屬事件當事方說法，宜與哥國官方（陸軍、部會）交叉核對"
+ },
+ "Euronews": {
+  "zh": "歐洲新聞台",
+  "aliases": [
+   "Euronews",
+   "euronews"
+  ],
+  "type": "broadcast",
+  "place": "法國",
+  "verified": true,
+  "note": "設於里昂的泛歐多語新聞電視網，1993 年開播，由私人投資持股，不是歐盟官方頻道"
+ },
+ "European Pravda": {
+  "zh": "歐洲真理報",
+  "aliases": [
+   "European Pravda",
+   "Європейська правда",
+   "Epravda"
+  ],
+  "type": "portal",
+  "place": "烏克蘭",
+  "verified": true,
+  "note": "《烏克蘭真理報》旗下專跑歐盟議題的姊妹版（Pravda 字面義為真理），同一編輯系統；與俄系 news-pravda.com 轉載網毫無關係"
+ },
+ "FDA": {
+  "zh": "美國食品藥物管理局",
+  "aliases": [
+   "FDA",
+   "U.S. Food and Drug Administration",
+   "Food and Drug Administration",
+   "US FDA"
+  ],
+  "type": "gov",
+  "place": "美國",
+  "verified": true,
+  "note": "美國衛生與人類服務部旗下的食品與藥品監管機關，其核准訊息屬官方來源；站上該筆為美國 FDA"
+ },
+ "Financial Times": {
+  "zh": "英國金融時報",
+  "aliases": [
+   "Financial Times",
+   "FT",
+   "Financial Times（原文）"
+  ],
+  "type": "paper",
+  "place": "英國",
+  "verified": true,
+  "note": "1888 年創立的財經日報，2015 年起隸屬日本日經集團；站上該筆為付費牆內容，讀者需訂閱才看得到原文"
+ },
+ "Foro Penal": {
+  "zh": "刑罰論壇",
+  "aliases": [
+   "Foro Penal",
+   "Foro Penal Venezolano"
+  ],
+  "type": "ngo",
+  "place": "委內瑞拉",
+  "verified": true,
+  "note": "2005 年成立的委內瑞拉人權組織（律師團體），以統計政治犯與羈押人數聞名，數字被聯合國與國際媒體引用；立場反對馬杜羅政府"
+ },
+ "France 24": {
+  "zh": "法國24新聞台",
+  "aliases": [
+   "France 24",
+   "FRANCE 24",
+   "France24"
+  ],
+  "type": "broadcast",
+  "place": "法國",
+  "verified": true,
+  "note": "法國對外多語新聞頻道，與法國國際廣播電台同屬 France Médias 集團、獲國家預算補助，代表法國官方視角"
+ },
+ "Fórsa": {
+  "zh": null,
+  "aliases": [
+   "Fórsa",
+   "Forrsa"
+  ],
+  "type": "ngo",
+  "place": "愛爾蘭",
+  "verified": true,
+  "note": "愛爾蘭公部門與私部門工會，2016 年 1 月由三工會合併而成，Fórsa 是愛爾蘭語「力量」；屬工會立場發言，無公認中文名"
+ },
+ "IANS": {
+  "zh": "印度亞洲國際通訊社",
+  "aliases": [
+   "IANS",
+   "IANS Live",
+   "Asian News International",
+   "ianslive.in",
+   "Indo-Asian News Service",
+   "印度亞洲國際新聞社",
+   "印度亞洲國際通訊社",
+   "印亞新聞社"
+  ],
+  "type": "wire",
+  "place": "印度",
+  "verified": true,
+  "note": "印度主要通訊社之一（Asian News International）；站上以它引述美國新聞，屬轉載通訊社稿，事件當事地在美國"
+ },
+ "IMF": {
+  "zh": "國際貨幣基金組織",
+  "aliases": [
+   "IMF",
+   "International Monetary Fund",
+   "國際貨幣基金",
+   "貨幣基金組織",
+   "國際貨幣基金組織"
+  ],
+  "type": "gov",
+  "place": "國際組織（總部華盛頓）",
+  "verified": true,
+  "note": "1944 年設立的政府間金融機構，發布會員國貸款審查與經濟評估；屬官方機構公告，不是新聞媒體"
+ },
+ "INA": {
+  "zh": "伊拉克通訊社",
+  "aliases": [
+   "INA",
+   "Iraqi News Agency",
+   "Iraq News Agency",
+   "伊拉克通訊社 INA"
+  ],
+  "type": "wire",
+  "place": "伊拉克",
+  "verified": true,
+  "note": "1959 年 3 月成立、總部巴格達的伊拉克官營通訊社，為阿拉伯世界第 2 老的通訊社。站上的「INA」與已譯「伊拉克通訊社 INA」為同一家，請整併為同一筆；另注意與印度 IANS、愛爾蘭工會等縮寫相近者無關"
+ },
+ "ISPR": {
+  "zh": "巴基斯坦三軍公關署",
+  "aliases": [
+   "ISPR",
+   "Inter-Services Public Relations",
+   "三軍公關署 ISPR"
+  ],
+  "type": "gov",
+  "place": "巴基斯坦",
+  "verified": true,
+  "note": "巴基斯坦武裝部隊的新聞公關單位（ispr.info，官網對爬蟲回傳 403），屬軍方發布而非新聞媒體。站上的「ISPR」與已譯「三軍公關署 ISPR」為同一家，請整併為同一筆；其傷亡數字均為軍方單方宣稱"
+ },
+ "Il Sole 24 Ore": {
+  "zh": "24小時太陽報",
+  "aliases": [
+   "Il Sole 24 Ore",
+   "Il Sole 24 Ore Radiocor",
+   "Radiocor",
+   "Sole 24 Ore"
+  ],
+  "type": "paper",
+  "place": "義大利",
+  "verified": true,
+  "note": "義大利主要財經日報；Radiocor 是其所屬通訊社，radiocor.it 現已直接轉回 24 太陽報官網，站上兩筆屬同一集團"
+ },
+ "Imprensa Mercosul": {
+  "zh": null,
+  "aliases": [
+   "Imprensa Mercosul",
+   "imprensamercosul",
+   "Imprensa do Mercosul"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "與 Prensa Mercosur 為同系列的葡文版本（站上「Imprensa Mercosul」與小寫「imprensamercosul」兩種寫法已合併為同一 key），未揭露發行主體；屬南美區域型轉載站，引用應回溯原始來源"
+ },
+ "Iran International": {
+  "zh": "伊朗國際電視台",
+  "aliases": [
+   "Iran International",
+   "IranIntl",
+   "Iran International English",
+   "iranintl.news",
+   "iranintl.com"
+  ],
+  "type": "broadcast",
+  "place": "英國",
+  "verified": true,
+  "note": "以波斯語為主、設於英國倫敦的衛星頻道，資金來自沙烏地阿拉伯方面，立場明確反對德黑蘭政權；報導具單一政治取向，引用時宜與伊朗官方通訊社互證"
+ },
+ "Jiji Press": {
+  "zh": "時事通信社",
+  "aliases": [
+   "Jiji Press",
+   "Jiji",
+   "時事通信社"
+  ],
+  "type": "wire",
+  "place": "日本",
+  "verified": true,
+  "note": "日本兩大通訊社之一，英文站 jen.jiji.com 已實連確認；站上「Jiji」與「Jiji Press」為同一家，已合併"
+ },
+ "JugaNews": {
+  "zh": null,
+  "aliases": [
+   "JugaNews",
+   "Juga News"
+  ],
+  "type": "aggregator",
+  "place": "英國",
+  "verified": false,
+  "note": "實連官網「關於」頁查證：自我定位為獨立英國新聞摘要站，明言以 AI 輔助工具起草、不宣稱第一線原創採訪。站上卻引用它的南美報導（阿根廷巴士事故與智利鋁業投資兩筆），屬地區與產製方式都不對口的二手摘要，不宜單獨作為事實來源"
+ },
+ "Kathmandu Post": {
+  "zh": "加德都滿郵報",
+  "aliases": [
+   "Kathmandu Post",
+   "The Kathmandu Post"
+  ],
+  "type": "paper",
+  "place": "尼泊爾",
+  "verified": true,
+  "note": "1993 年 2 月創刊的尼泊爾主要英文日報，為 Kantipur Publications 旗下（該社同時發行尼泊爾發行量最大的尼瓦爾語報《Kantipur》）"
+ },
+ "Khaosod English": {
+  "zh": "Khaosod 新聞網英文版",
+  "aliases": [
+   "Khaosod English",
+   "Khaosod"
+  ],
+  "type": "paper",
+  "place": "泰國",
+  "verified": true,
+  "note": "泰國 Matichon 集團旗下《Khaosod（泰文原意「快訊／新鮮新聞」）》的英文網站，2013 年 4 月 9 日上線、編採獨立，官網對爬蟲回傳 403。無台灣通行譯名，故保留品牌名 Khaosod；該報也與新華社簽有內容量交換協議，引用其轉貼的陸方稿件時請留意"
+ },
+ "Kyodo": {
+  "zh": "共同社",
+  "aliases": [
+   "Kyodo",
+   "Kyodo News",
+   "共同社",
+   "共同通信社"
+  ],
+  "type": "wire",
+  "place": "日本",
+  "verified": true,
+  "note": "1945 年設立、總部東京的非營利合作制通訊社；站上「Kyodo」與「Kyodo News」為同一家，已合併"
+ },
+ "LATAM Daily Brief": {
+  "zh": null,
+  "aliases": [
+   "LATAM Daily Brief",
+   "AGP",
+   "AGP Executive Report",
+   "Affinity Group Publishing",
+   "Newsmatics"
+  ],
+  "type": "aggregator",
+  "place": "不明（Newsmatics 發行網路）",
+  "verified": false,
+  "note": "關於頁自述為 Affinity Group Publishing（AGP，由 Newsmatics 經營、宣稱旗下 3,900 個以上發行站）的成員站，每日報告頁明載內容為新聞標題的 AI 摘要、中性來源加權以降低偏誤；站上「巴西最高法院（AGP 彙報）」一筆極易被誤認為法院官方發布，實為該 AI 摘要網，且站上「LATAM Daily Brief」與「AGP」兩筆屬同一系統"
+ },
+ "Latin American News": {
+  "zh": null,
+  "aliases": [
+   "Latin American News",
+   "latin-american.news",
+   "Latin america News"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "自述拉美最新消息的轉載入口站，關於頁仍是範本佔位文字（lorem ipsum），查無編採體制與經營者，不宜單獨作為事實來源"
+ },
+ "Latin Times": {
+  "zh": null,
+  "aliases": [
+   "Latin Times",
+   "The Latin Times",
+   "latintimes.com"
+  ],
+  "type": "portal",
+  "place": "美國",
+  "verified": true,
+  "note": "關於頁自述是要「讓美國拉丁裔族群有更多發聲管道」的英文站（IBT 系統），讀者是美國境內的拉丁裔，不是駐拉美的外電媒體；無公認中文名"
+ },
+ "Le Pays": {
+  "zh": null,
+  "aliases": [
+   "Le Pays",
+   "lepaystchad.com",
+   "Journal Le Pays"
+  ],
+  "type": "paper",
+  "place": "查德",
+  "verified": true,
+  "note": "查德（恩賈梅納）的法文私營媒體，自述要把查德說給世界聽，站上連結為 lepaystchad.com；布吉納法索另有同名日報（lepays.bf）與瑞士侏羅地區同名週報，三者不可互換"
+ },
+ "Lowy Institute": {
+  "zh": "洛伊研究所",
+  "aliases": [
+   "Lowy Institute",
+   "Lowy Institute for International Policy"
+  ],
+  "type": "research",
+  "place": "澳洲",
+  "verified": true,
+  "note": "2003 年 4 月由 Frank Lowy 出資創立、位於雪梨的國際政策智庫（獨立非營利），招牌產出為洛伊研究所民調與太平洋防務研究。站上引用「澳洲過度依賴美國防務」結論的那筆，但唯一連結指向內容農場 Newz Fast，建議改列洛伊研究所原始連結"
+ },
+ "Manila Times": {
+  "zh": "馬尼拉時報",
+  "aliases": [
+   "Manila Times",
+   "The Manila Times"
+  ],
+  "type": "paper",
+  "place": "菲律賓",
+  "verified": true,
+  "note": "菲律賓現存最老的英文日報（總部馬尼拉），官網 manilatimes.net 已實連確認；譯名採直譯"
+ },
+ "MercoPress": {
+  "zh": null,
+  "aliases": [
+   "MercoPress",
+   "Merco Press",
+   "South Atlantic News Agency"
+  ],
+  "type": "wire",
+  "place": "烏拉圭",
+  "verified": true,
+  "note": "設於蒙特維多、自稱南大西洋通訊社的英文通訊網，聚焦南方共同市場、阿根廷、烏拉圭與福克蘭議題；屬區域性通訊社，無公認中文名"
+ },
+ "Milex": {
+  "zh": null,
+  "aliases": [
+   "Milex",
+   "MIL€X",
+   "Milex（經二手轉述）",
+   "milex.org"
+  ],
+  "type": "research",
+  "place": "義大利",
+  "verified": true,
+  "note": "MIL€X 義大利軍費開支觀察站，由反戰團體支持的軍購監督組織，用詞（如意大利文 riarmo＝重整軍備）自帶批判立場；站上該筆的原始報導是路透社，實際取的卻是俄系 Pravda 轉載網且連結已失效，引用前必須覆核"
+ },
+ "Monitor the Situation": {
+  "zh": null,
+  "aliases": [
+   "Monitor the Situation",
+   "MTS",
+   "monitor-the-situation.com"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "方法頁自述為兩位個人建置的即時事件地圖，資料取自 BBC、半島電視台、衛報、聯合國等 RSS 與公開社群帳號，再經 AI 處理與嚴重度評分；沒有自己的採訪團隊，引用應回到它所列的原始媒體"
+ },
+ "MorungExpress": {
+  "zh": "莫倫快報",
+  "aliases": [
+   "MorungExpress",
+   "Morung Express"
+  ],
+  "type": "paper",
+  "place": "印度",
+  "verified": true,
+  "note": "印度東北部那加蘭邦的地方英文日報（官網自報那加蘭邦與東北區新聞），屬區域媒體；譯名採直譯。站上引用它轉載的美加貿易新聞，實際源頭並非其第一線採訪"
+ },
+ "NBC News": {
+  "zh": "全國廣播公司新聞",
+  "aliases": [
+   "NBC News",
+   "NBC",
+   "NBCNews.com"
+  ],
+  "type": "broadcast",
+  "place": "美國",
+  "verified": true,
+  "note": "NBCUniversal 的新聞部門，與 MSNBC、CNBC 同集團但品牌與編輯部各異"
+ },
+ "NK News": {
+  "zh": "北韓新聞網（NK News）",
+  "aliases": [
+   "NK News",
+   "NKNews"
+  ],
+  "type": "research",
+  "place": "美國",
+  "verified": true,
+  "note": "訂閱制的北韓專業新聞網站（美國登記、首爾設主要採訪中心，另於華盛頓與倫敦派人），隸屬 Korea Risk Group，內容混合記者報導與公開情報分析。無公認中文譯名，此處為功能性譯名；其對平壤核武、飛彈消息多為二手判讀，引用時宜標註「專業網站判讀」"
+ },
+ "NPR": {
+  "zh": "全國公共廣播電台",
+  "aliases": [
+   "NPR",
+   "National Public Radio"
+  ],
+  "type": "broadcast",
+  "place": "美國",
+  "verified": true,
+  "note": "美國非營利公共廣播聯盟，由地方電台會員共同組成，以新聞與深度報導為主"
+ },
+ "Nation Africa": {
+  "zh": null,
+  "aliases": [
+   "Nation Africa",
+   "nation.africa",
+   "Daily Nation"
+  ],
+  "type": "portal",
+  "place": "肯亞",
+  "verified": true,
+  "note": "東非最大媒體集團 Nation Media Group 旗下的跨非洲英文平台，紙媒為肯亞《每日國家報》Daily Nation，站內分肯亞、烏干達、坦尚尼亞等版本；無公認中文名"
+ },
+ "National Observer": {
+  "zh": null,
+  "aliases": [
+   "National Observer",
+   "nationalobserver.com"
+  ],
+  "type": "portal",
+  "place": "加拿大",
+  "verified": true,
+  "note": "加拿大網路調查媒體（由前 rabble.ca 團隊另立），以環境與公共政策調查為主；屬小型非營利編輯部"
+ },
+ "News24": {
+  "zh": null,
+  "aliases": [
+   "News24",
+   "news24.com",
+   "24.com"
+  ],
+  "type": "portal",
+  "place": "南非",
+  "verified": true,
+  "note": "南非最大的商業新聞網站，屬 Naspers／Media24 系統；商業入口，國內稿多取自旗下報紙與通訊社"
+ },
+ "NewsKenya": {
+  "zh": null,
+  "aliases": [
+   "NewsKenya",
+   "newskenya.net",
+   "Kenya News Hub"
+  ],
+  "type": "aggregator",
+  "place": "肯亞",
+  "verified": true,
+  "note": "頁面自稱肯亞新聞中心的聚合站，稿源為 Tuko.co.ke、Mwakilishi、Capital FM 等本地媒體轉貼；引用應回到原始發稿媒體"
+ },
+ "NewsLantern": {
+  "zh": null,
+  "aliases": [
+   "NewsLantern",
+   "NewsLantern（聚合）",
+   "newslantern.com",
+   "News Lantern"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "關於頁自述每小時抓取 BBC、衛報、NPR、天空新聞、半島等媒體的 RSS，再改寫成數句摘要、每日一期；屬自我聲明的聚合站，站上兩筆美國新聞引用的是它的摘要，應回溯其列出的原始媒體"
+ },
+ "Newz Fast": {
+  "zh": null,
+  "aliases": [
+   "Newz Fast",
+   "Newzfast",
+   "Newz Fast Global",
+   "newzfast.co.in",
+   "NewzFast",
+   "Newzfast 轉述"
+  ],
+  "type": "aggregator",
+  "place": "印度",
+  "verified": false,
+  "note": "印度網域的多國版本摘要站（美、英、澳、法、日版），關於頁僅列紐約信箱式地址、未具名經營者與編輯部；站上多筆澳洲新聞以其為來源，屬彙整站，宜回到原始發稿媒體"
+ },
+ "Nikkei": {
+  "zh": "日本經濟新聞",
+  "aliases": [
+   "Nikkei",
+   "Nikkei Asia",
+   "Nikkei Asian Review",
+   "日經亞洲",
+   "日本經濟新聞",
+   "日經"
+  ],
+  "type": "paper",
+  "place": "日本",
+  "verified": true,
+  "note": "站上「Nikkei」與「Nikkei Asia」同屬日本經濟新聞社：前者為《日本經濟新聞》（官網首頁自報日文報號），後者為該社國際英文版《Nikkei Asia》（2013 至 2020 年名 Nikkei Asian Review），並非另一家機構，已合併"
+ },
+ "Oceania Aviation Insider": {
+  "zh": null,
+  "aliases": [
+   "Oceania Aviation Insider"
+  ],
+  "type": "other",
+  "place": "紐西蘭",
+  "verified": true,
+  "note": "2022 年起以紐西蘭為基地的航空垂直專業網站（官網自報為紐西蘭的航空新聞站，涵蓋大洋洲航空與軍航動態），有小團隊但屬專業興趣媒體，無通行中文譯名。站上曾以它作為紐西蘭空軍新設單位的唯一來源（該筆為 C 級），建議與國防部公告交叉"
+ },
+ "Overmorrow": {
+  "zh": null,
+  "aliases": [
+   "Overmorrow",
+   "The Overmorrow",
+   "overmorrownews.com"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "實連官網查證：自我定位為「明天會發生，過後天報導它」的前瞻式簡報，內容以「預定事件加最可能結果與機率」撰寫，並自報「本版查源受限：8 份參考頭版只讀到 3 份、86 個引用頁面最終只開啟 13 個」。站上「Overmorrow」與「The Overmorrow」為同一站（overmorrownews.com），已合併。風險最高的一類來源：把機率最高的預測當既成事實引用；站上引用它的 3 筆（歐洲央行決策、捷克國會表決、愛爾蘭工會罷免投票）建議改引央行與國會原始公告"
+ },
+ "PACNEWS": {
+  "zh": "太平洋新聞簡報",
+  "aliases": [
+   "PACNEWS",
+   "IslandsBusiness (PACNEWS)",
+   "Islands Business PACNEWS",
+   "PACNEWS ONE",
+   "PACNEWS TWO",
+   "PACNEWS THREE"
+  ],
+  "type": "wire",
+  "place": "斐濟",
+  "verified": true,
+  "note": "PACNEWS 為 PINA 供稿的每日簡報（分 PACNEWS ONE／TWO／THREE），現經斐濟《Islands Business》網站分發——站上連結 islandsbusiness.com/pacnews/ 的稿件作者欄位直接標示 PINA。因此站上「PINA」「PACNEWS」「IslandsBusiness (PACNEWS)」三筆實為同一稿源；本檔先合併 PACNEWS 與 IslandsBusiness (PACNEWS)，若要更精簡可再與 PINA 整併。PINA 的官方站 pacnews.org 現回傳伺服器錯誤，而《Islands Business》本身是斐濟商業雜誌（1970 年代創刊），引用其原創分析時應另列"
+ },
+ "PCRIC": {
+  "zh": "太平洋巨災風險保險公司",
+  "aliases": [
+   "PCRIC",
+   "Pacific Catastrophe Risk Insurance Company"
+  ],
+  "type": "other",
+  "place": "斐濟",
+  "verified": true,
+  "note": "由太平洋島國政府為會員、早期由世界銀行與歐盟支持的巨災指數保險機制（官網自報全名，總部斐濟蘇瓦）；它發布的是風險與理賠評估，並非新聞採訪。站上把它與世界糧食計劃署並列的那筆，實際連結只有太平洋新聞簡報，建議補上 PCRIC 原始報告連結"
+ },
+ "PINA": {
+  "zh": "太平洋島國新聞協會",
+  "aliases": [
+   "PINA",
+   "Pacific Islands News Association"
+  ],
+  "type": "agency",
+  "place": "斐濟",
+  "verified": true,
+  "note": "太平洋島國媒體業者組成的協會（官網自報地址為斐濟蘇瓦 Amy Street 105），pina.com.fj 彙整會員媒體稿源。它不是內容農場，而是協會型的稿源池；不過站上引用仍屬二手彙整，重要事實宜回溯原國媒體"
+ },
+ "Polidato": {
+  "zh": null,
+  "aliases": [
+   "Polidato",
+   "polidato.com"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "地緣政治即時摘要站（短訊、國家緊張度指標、事件地圖），方法頁說明產製方式但未具名經營者與編採；站上以它引述歐洲議會表決，宜改引議會新聞室"
+ },
+ "Port Authority": {
+  "zh": "紐約與紐澤西港務局",
+  "aliases": [
+   "Port Authority",
+   "PANYNJ",
+   "紐約與紐澤西港務局",
+   "Port Authority of New York and New Jersey"
+  ],
+  "type": "gov",
+  "place": "美國",
+  "verified": true,
+  "note": "紐約與紐澤西兩州合設的港務機構（panynj.gov），管理甘迺迪機場等設施；屬事故當事機關的新聞稿，不是新聞媒體"
+ },
+ "Prensa Mercosur": {
+  "zh": null,
+  "aliases": [
+   "Prensa Mercosur",
+   "Imprensa Mercosul",
+   "imprensamercosul",
+   "Prensa Mercosur Brasil",
+   "Periódico digital del Mercosur"
+  ],
+  "type": "aggregator",
+  "place": "拉丁美洲（通訊網，未揭露所在地）",
+  "verified": false,
+  "note": "自稱南方市場獨立數位報，實為跨國通訊記者網絡（自列 20 餘國通訊記者、以西語與葡語發稿）；葡語版網域 imprensamercosul.org 的頁面標題仍寫 Prensa Mercosur、且共用同一套外掛與合作名單，可確認站上「Prensa Mercosur」「Imprensa Mercosul」「imprensamercosul」三筆實為同一網站群的西語與葡語版。內容多為轉載與地方投稿，不宜單獨作為事實來源"
+ },
+ "Press TV": {
+  "zh": "伊朗普雷斯衛星電視台",
+  "aliases": [
+   "Press TV",
+   "PressTV",
+   "PRESSTV"
+  ],
+  "type": "broadcast",
+  "place": "伊朗",
+  "verified": true,
+  "note": "伊朗國家廣播電視（IRIB）旗下的英文與法文國際頻道，2007 年 7 月 8 日開播、總部德黑蘭，屬伊朗官營外宣；「普雷斯」為音譯，無其他通行譯名。站上舊連結 presstv.co.uk 已死鏈，目前主域為 presstv.ir"
+ },
+ "QNC News": {
+  "zh": null,
+  "aliases": [
+   "QNC News",
+   "qncnews.com"
+  ],
+  "type": "aggregator",
+  "place": "肯亞",
+  "verified": false,
+  "note": "站內標示奈洛比、作者僅署名「Qncnews Writer」，關於頁為制式自我介紹、未揭露編輯部與負責人；內容多為轉載通訊社稿（例：義大利軍費一筆即路透社稿），不宜單獨作為事實來源"
+ },
+ "RBC-Ukraine": {
+  "zh": null,
+  "aliases": [
+   "RBC-Ukraine",
+   "RBC-Ukraine（英文）",
+   "РБК-Україна",
+   "NewsUkraine.rbc.ua"
+  ],
+  "type": "portal",
+  "place": "烏克蘭",
+  "verified": true,
+  "note": "2006 年由俄資 RBC 集團創立的烏克蘭財經政治入口，2014 年宣布與俄母體分家、2015 年起由烏克蘭媒體人全資持有並在商標訴訟勝訴；立場支持基輔，無公認中文名"
+ },
+ "RFI": {
+  "zh": "法國國際廣播電台",
+  "aliases": [
+   "RFI",
+   "Radio France Internationale"
+  ],
+  "type": "broadcast",
+  "place": "法國",
+  "verified": true,
+  "note": "法國官方對外廣播，是非洲語音覆蓋最廣的西方電台之一；站上另有「義大利鐵路網 RFI」為同名不同機構，兩者不可互換"
+ },
+ "Radio New Zealand": {
+  "zh": "紐西蘭廣播電台",
+  "aliases": [
+   "Radio New Zealand",
+   "RNZ",
+   "RNZ Pacific",
+   "RNZ International",
+   "Radio NZ"
+  ],
+  "type": "broadcast",
+  "place": "紐西蘭",
+  "verified": true,
+  "note": "紐西蘭的公營廣播機構（屬 Crown entity，官網自報為公共服務廣播）。「RNZ Pacific」是其面向太平洋的國際服務（舊名 RNZ International），與 Radio New Zealand 為同一機構，已合併。站上另有「Scoop (RNZ 稿)」，那是紐西蘭新聞稿平台 Scoop 轉載 RNZ 稿，源頭仍是 RNZ"
+ },
+ "Reuters": {
+  "zh": "路透社",
+  "aliases": [
+   "Reuters",
+   "Reuters（The Edge Malaysia 轉載）",
+   "Reuters（經 Argus 轉載）",
+   "Thomson Reuters",
+   "REUTERS",
+   "Reuters Agency",
+   "路透社"
+  ],
+  "type": "wire",
+  "place": "英國",
+  "verified": true,
+  "note": "倫敦總部、隸屬湯森路透的國際通訊社；站上多筆以「轉載」「經某某轉引」形式出現，引用時應盡量回溯原始連結"
+ },
+ "Rwanda News Agency": {
+  "zh": "盧安達通訊社",
+  "aliases": [
+   "Rwanda News Agency",
+   "RNA",
+   "RNA NEWS",
+   "rnanews.com",
+   "Agence Rwandaise d'Information",
+   "盧安達新聞社"
+  ],
+  "type": "wire",
+  "place": "盧安達",
+  "verified": true,
+  "note": "盧安達官營通訊社（英、法雙語），BBC 國別媒體指南列其為政府所有、報導以政府活動為主；站上既有寫法為盧安達新聞社，建議統一"
+ },
+ "SABC": {
+  "zh": "南非廣播公司",
+  "aliases": [
+   "SABC",
+   "South African Broadcasting Corporation",
+   "Sabc News"
+  ],
+  "type": "broadcast",
+  "place": "南非",
+  "verified": true,
+  "note": "南非公共廣播電視集團，旗下 SABC News 為其主要英文新聞平台；國家資金的公共媒體，報導取向與執政黨關係密切，引用時宜與其他南非媒體互證"
+ },
+ "SBS": {
+  "zh": "首爾廣播系統",
+  "aliases": [
+   "SBS",
+   "SBS News",
+   "SBS NEWS",
+   "SBS English",
+   "Seoul Broadcasting System"
+  ],
+  "type": "broadcast",
+  "place": "南韓",
+  "verified": true,
+  "note": "站上三筆「SBS」「SBS News」「SBS NEWS」均指向 news.sbs.co.kr（南韓 SBS 新聞網英文版，發行主體 SBSi，登記地址首爾陽川區，發行人與責任編輯均具名），為同一家，已合併。同名警示：澳洲 SBS 為 Special Broadcasting Service（1975 年設立的多元文化公廣機構），與南韓 SBS 是完全不同的兩家機構；站上若在澳洲新聞中引用 SBS，必須另列新 key"
+ },
+ "Sky News": {
+  "zh": "天空新聞台",
+  "aliases": [
+   "Sky News",
+   "Sky"
+  ],
+  "type": "broadcast",
+  "place": "英國",
+  "verified": true,
+  "note": "英國 24 小時新聞頻道（Sky 集團、Comcast 體系），與美國 NBC News 同集團但各有編輯部，不應互為出處"
+ },
+ "Smart Seithi": {
+  "zh": null,
+  "aliases": [
+   "Smart Seithi"
+  ],
+  "type": "aggregator",
+  "place": "印度",
+  "verified": false,
+  "note": "實連官網「我們如何運作」頁查證：seithi 為泰米爾語「新聞」，網站支援英文與泰米爾、印地、孟加拉等 8 種語言，自述每天四次從 19 類共 65 個新聞源匯入，摘要、翻譯與查核「以 AI 起草」，並明言「已結束日子的重大新聞，以維基百科「當前事件」頁面為指引」。無發行人與編採名單，不宜單獨作為事實來源"
+ },
+ "South China Morning Post": {
+  "zh": "南華早報",
+  "aliases": [
+   "South China Morning Post",
+   "SCMP"
+  ],
+  "type": "paper",
+  "place": "香港",
+  "verified": true,
+  "note": "1903 年創刊的香港英文日報，2016 年起由阿里巴巴集團持有。站上另有「World News (SCMP 稿轉載)」，那是轉載站 article.wn.com 轉貼，並非直接引用南華早報"
+ },
+ "Southern African Times": {
+  "zh": null,
+  "aliases": [
+   "Southern African Times",
+   "The Southern African Times",
+   "southernafricantimes.com"
+  ],
+  "type": "portal",
+  "place": "南非",
+  "verified": false,
+  "note": "自述報導南非與整個南部非洲（波札那、史瓦帝尼、萊索托、馬拉威、莫三比克、納米比亞、尚比亞、辛巴威）新聞的入口站；關於頁沒有發行人、編輯部與地址揭露，無法確認經營者"
+ },
+ "Straits Times": {
+  "zh": "海峽時報",
+  "aliases": [
+   "Straits Times",
+   "The Straits Times",
+   "Straitis Times"
+  ],
+  "type": "paper",
+  "place": "新加坡",
+  "verified": true,
+  "note": "新加坡報業控股（SPH Media）旗下英文日報，正式名稱為 The Straits Times（站上來源欄寫為 Straits Times）。它與 CNA 同屬新加坡媒體體系但為不同品牌；站上曾以該報引述紐西蘭礦災，屬跨區轉載而非新加坡本地事件"
+ },
+ "Stuff": {
+  "zh": null,
+  "aliases": [
+   "Stuff",
+   "stuff.co.nz",
+   "Stuff.co.nz"
+  ],
+  "type": "portal",
+  "place": "紐西蘭",
+  "verified": true,
+  "note": "紐西蘭最大商業新聞網站，站上引用的域名為 stuff.co.nz；與其他地區同名網站無關。此筆屬大洋洲範圍，若亞洲／大洋洲對照表已收錄，以該檔為準"
+ },
+ "THAILAND.GO.TH": {
+  "zh": "泰國政府入口網",
+  "aliases": [
+   "THAILAND.GO.TH",
+   "thailand.go.th",
+   "Sawasdee Thailand"
+  ],
+  "type": "gov",
+  "place": "泰國",
+  "verified": true,
+  "note": "泰國政府官方入口網站（首頁自報「SAWASDEE THAILAND」），屬政府發布而非新聞媒體；站上引用皇家火葬儀式時程即以此為據，高時效性的行程建議一律以官方公告為準"
+ },
+ "Thai PBS": {
+  "zh": "泰國公共電視",
+  "aliases": [
+   "Thai PBS",
+   "Thai PBS World",
+   "ThaiPBS"
+  ],
+  "type": "broadcast",
+  "place": "泰國",
+  "verified": true,
+  "note": "泰國公共電視台，Thai PBS World（thaipbsworld.com）為其國際英文版；屬公共媒體而非政府部門，但仍偏泰國官方視角"
+ },
+ "The Edge Malaysia": {
+  "zh": "大馬《The Edge》財經媒體",
+  "aliases": [
+   "The Edge Malaysia",
+   "The Edge"
+  ],
+  "type": "paper",
+  "place": "馬來西亞",
+  "verified": true,
+  "note": "馬來西亞 The Edge Media Group（總部雪蘭莪州八打靈再也）旗下財經媒體，官網自報為馬來西亞領導級的財經新聞機構；無通行中文譯名，故保留品牌名。警示：勿與馬來西亞華文日報《東方日報》混為一家。站上「Reuters（The Edge Malaysia 轉載）」一筆實質是該站轉載路透社稿，建議以路透社為源頭"
+ },
+ "The Guardian": {
+  "zh": "衛報",
+  "aliases": [
+   "The Guardian",
+   "Guardian",
+   "theguardian.com"
+  ],
+  "type": "paper",
+  "place": "英國",
+  "verified": true,
+  "note": "英國具影響力的晨報，由 Scott Trust 持有、編採偏自由派；站上引用的是英國衛報"
+ },
+ "The Independent": {
+  "zh": "獨立報",
+  "aliases": [
+   "The Independent",
+   "Independent",
+   "i"
+  ],
+  "type": "paper",
+  "place": "英國",
+  "verified": true,
+  "note": "1986 年創刊的英國媒體，2016 年 3 月停印、僅存網路版，現由 Lebedev 家族的 ESI Media 持有，編採居中偏自由"
+ },
+ "The Nation": {
+  "zh": "泰國國家報",
+  "aliases": [
+   "The Nation",
+   "The Nation Thailand",
+   "Nation Thailand"
+  ],
+  "type": "paper",
+  "place": "泰國",
+  "verified": true,
+  "note": "1971 年創刊的泰國英文報，2019 年 6 月停出紙本、僅餘線上版（nationthailand.com）。同名警示：肯亞《Daily Nation》與英國《Observer》系同名報刊與它無關；非洲區引用同名者請另行標示"
+ },
+ "The Overmorrow": {
+  "zh": null,
+  "aliases": [
+   "The Overmorrow",
+   "Overmorrow"
+  ],
+  "type": "aggregator",
+  "place": "捷克",
+  "verified": true,
+  "note": "自我定位為「提前兩天寫好的報紙」：方法頁明載每期每篇都是對未來事件的預測並附機率與檢驗規則，存檔頁大量標示結果待驗；內容不是已發生的事實報導，站上多筆歐洲新聞以其為唯一連結，必須退回原始來源覆核"
+ },
+ "The Rio Times": {
+  "zh": null,
+  "aliases": [
+   "The Rio Times",
+   "Rio Times",
+   "riotimesonline.com"
+  ],
+  "type": "portal",
+  "place": "巴西",
+  "verified": true,
+  "note": "2009 年起發稿的裡約英文新聞站，自述以市場與政治數據為強項；站上引用的拉美每日宏觀綜述即其產品"
+ },
+ "The Star": {
+  "zh": "星報",
+  "aliases": [
+   "The Star",
+   "The Star Malaysia"
+  ],
+  "type": "paper",
+  "place": "馬來西亞",
+  "verified": true,
+  "note": "馬來西亞國家級英文日報（1971 年創刊於檳城，總部蒲種，上市報社 Star Media Group），中文慣稱《星報》。同名警示：南非約翰尼斯堡另有《The Star》、多倫多《Toronto Star》網域為 thestar.com；站上引用泰國皇家火葬大典的那筆未附連結，依引用脈絡（亞洲區）判定為馬來西亞星報"
+ },
+ "The Sterling Herald": {
+  "zh": null,
+  "aliases": [
+   "The Sterling Herald",
+   "Sterling Herald",
+   "thesterlingherald.com",
+   "Sterling Herald 彙整"
+  ],
+  "type": "aggregator",
+  "place": "柬埔寨",
+  "verified": false,
+  "note": "關於頁自述為金邊的世界新聞比較式摘要站，2026 年 12 月才上線（全站僅 54 篇摘要、234 個外部連結）；名稱像英美報紙但並非報紙，站上以「彙整」身分引用是恰當的，不宜單獨作為事實來源"
+ },
+ "Tunisie Numerique": {
+  "zh": null,
+  "aliases": [
+   "Tunisie Numerique",
+   "Tunisie Numérique",
+   "tunisienumerique.com"
+  ],
+  "type": "portal",
+  "place": "突尼西亞",
+  "verified": true,
+  "note": "突尼西亞的法、英、阿三語入口網站，以轉載與編譯為主、廣告業務與法國關連密切；屬地方入口站，無公認中文名"
+ },
+ "UNITED24 Media": {
+  "zh": null,
+  "aliases": [
+   "UNITED24 Media",
+   "UNITED24",
+   "U24",
+   "u24.gov.ua"
+  ],
+  "type": "portal",
+  "place": "烏克蘭",
+  "verified": true,
+  "note": "烏克蘭總統辦公室推動的官方 UNITED24 募款平台自設的新聞站 united24media.com；站上「UNITED24」與「UNITED24 Media」兩筆實為同一體系，內容屬親政府觀點"
+ },
+ "Ukrainska Pravda": {
+  "zh": "烏克蘭真理報",
+  "aliases": [
+   "Ukrainska Pravda",
+   "Pravda.com.ua",
+   "Українська правда"
+  ],
+  "type": "portal",
+  "place": "烏克蘭",
+  "verified": true,
+  "note": "2000 年由記者 Gongadze 創辦，烏克蘭指標性新聞網站，官網自列歐洲真理報、經濟真理報等姊妹版；戰況與官方談話常被國際媒體轉引"
+ },
+ "Ukrinform": {
+  "zh": "烏克蘭國家通訊社",
+  "aliases": [
+   "Ukrinform",
+   "Ukrinform News Agency",
+   "Укрінформ"
+  ],
+  "type": "wire",
+  "place": "烏克蘭",
+  "verified": true,
+  "note": "1918 年成立的烏克蘭官方通訊社，官網自稱 Ukrainian National News Agency，以多語 24 小時發稿"
+ },
+ "WFP": {
+  "zh": "世界糧食計畫署",
+  "aliases": [
+   "WFP",
+   "World Food Programme",
+   "聯合國世界糧食計畫署",
+   "UN WFP"
+  ],
+  "type": "gov",
+  "place": "國際組織（總部羅馬）",
+  "verified": true,
+  "note": "聯合國體系下最大的糧食援助機構，發布糧食安全數據與援助計畫安排；屬機關新聞稿來源"
+ },
+ "Wall Street Journal": {
+  "zh": "華爾街日報",
+  "aliases": [
+   "Wall Street Journal",
+   "WSJ",
+   "WSJ.com"
+  ],
+  "type": "paper",
+  "place": "美國",
+  "verified": true,
+  "note": "道瓊斯旗下（News Corp 系統）的美國財經日報；站上「WSJ」與「Wall Street Journal」是同一份報紙的兩種寫法"
+ },
+ "Weekend in Europe": {
+  "zh": null,
+  "aliases": [
+   "Weekend in Europe",
+   "weekendineurope.net"
+  ],
+  "type": "aggregator",
+  "place": "不明",
+  "verified": false,
+  "note": "以歐洲城市週末旅遊導覽（48 小時路線、市集、美食）為主的內容網站，另設新聞區，未揭露經營者與編制；站上以它引述義大利鐵路罷工，宜改引鐵路公司或民航局公告"
+ },
+ "Windhoek Observer": {
+  "zh": null,
+  "aliases": [
+   "Windhoek Observer",
+   "Observer24",
+   "observer24.com.na"
+  ],
+  "type": "paper",
+  "place": "納米比亞",
+  "verified": true,
+  "note": "納米比亞老牌英文週報《Windhoek Observer》，現以 observer24.com.na 為線上域名（網址與報名不同，查證時已確認頁面署名 Windhoek Observer）；屬地方獨立媒體，無公認中文名"
+ },
+ "Woolworths": {
+  "zh": null,
+  "aliases": [
+   "Woolworths",
+   "Woolworths Group",
+   "Woolworths Australia"
+  ],
+  "type": "corporate",
+  "place": "澳洲",
+  "verified": true,
+  "note": "澳洲超市集團 Woolworths Group（雪梨）的對外說明，屬事件當事企業；站上引用的網路攻擊與線上購物停擺是這家公司"
+ },
+ "World Vision": {
+  "zh": "世界宣明會",
+  "aliases": [
+   "World Vision",
+   "World Vision International",
+   "WVI"
+  ],
+  "type": "ngo",
+  "place": "國際組織",
+  "verified": true,
+  "note": "基督教背景的國際援助與發展組織，總部在美國，發布人道需求與災區現場報告；屬當事援助機構的自述內容"
+ },
+ "Xinhua": {
+  "zh": "新華社",
+  "aliases": [
+   "Xinhua",
+   "Xinhua News Agency",
+   "新華社",
+   "新華通訊社"
+  ],
+  "type": "wire",
+  "place": "中國",
+  "verified": true,
+  "note": "中華人民共和國官營通訊社（國務院層級），英文稿站 english.news.cn 已實連確認；引用其表述時宜註明屬中國官方口徑"
+ },
+ "Ynet": {
+  "zh": "以色列新消息報新聞網（Ynet）",
+  "aliases": [
+   "Ynet",
+   "Ynetnews",
+   "ynetglobal"
+  ],
+  "type": "paper",
+  "place": "以色列",
+  "verified": true,
+  "note": "以色列發行量最大的日報《Yedioth Ahronoth（新消息報）》的數位平台，其英文版 ynetnews.com 自報為以色列最全面的每日英文新聞來源；屬主流商業媒體，並非官方發言管道"
+ },
+ "Yonhap": {
+  "zh": "韓聯社",
+  "aliases": [
+   "Yonhap",
+   "Yonhap News Agency",
+   "韓聯社"
+  ],
+  "type": "wire",
+  "place": "南韓",
+  "verified": true,
+  "note": "南韓具代表性的通訊社，總部首爾，英文站 en.yna.co.kr 已實連確認；南韓官方法律定位為代表性通訊社，台灣慣稱韓聯社"
+ },
+ "ZEW Mannheim": {
+  "zh": "德國歐洲經濟研究中心",
+  "aliases": [
+   "ZEW Mannheim",
+   "ZEW",
+   "Leibniz-Zentrum für Europäische Wirtschaftsforschung",
+   "Leibniz Centre for European Economic Research"
+  ],
+  "type": "research",
+  "place": "德國",
+  "verified": true,
+  "note": "曼漢姆的萊布尼茲學會屬下經濟智庫，每月發布投資人景氣調查（ZEW 指數）；站上引用的是其統計發布，不是記者採寫"
+ },
+ "Zambia Monitor": {
+  "zh": null,
+  "aliases": [
+   "Zambia Monitor",
+   "ZambiaMonitor",
+   "zambiamonitor.com"
+  ],
+  "type": "portal",
+  "place": "尚比亞",
+  "verified": true,
+  "note": "尚比亞網路媒體，以政治、經濟與能源（電力、礦業）報導為主；屬當地網路新聞站，無公認中文名"
+ },
+ "iPolitics": {
+  "zh": null,
+  "aliases": [
+   "iPolitics",
+   "ipolitics.ca"
+  ],
+  "type": "portal",
+  "place": "加拿大",
+  "verified": true,
+  "note": "聚焦渥太華國會與聯邦政策的加拿大網路媒體，每日兩期政治快訊；屬小型專責編輯部，無公認中文名"
+ }
+}

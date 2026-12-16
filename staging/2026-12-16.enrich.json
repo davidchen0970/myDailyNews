@@ -1,0 +1,386 @@
+{
+  "_說明": "補強層：連結、雙語標題、跨源報導與全文。與 staging 的 Markdown 依 id 對應，可反覆重跑。連結一律來自實際搜尋結果，並經 tools/validate_links.py 驗證；驗證失敗者連結會被剔除並標示。",
+  "day": "2026-12-16",
+  "stories": {
+    "A-01": {
+      "headline_zh": "李在明籲中國為半島和平發揮「建設性作用」",
+      "headline_en": "Lee seeks China's 'constructive' role in Korean Peninsula peace in talks with Xi",
+      "deck_zh": "G20 場邊 16 分鐘會晤；習近平承諾以善意推動區域和平",
+      "deck_en": "16-minute meeting on the summit's fringes; Xi pledges goodwill efforts for regional peace",
+      "coverage": [
+        "Yonhap",
+        "Kyodo",
+        "Arirang",
+        "ASIATODAY"
+      ],
+      "links": [
+        {
+          "outlet": "ASIATODAY",
+          "url": "https://en.asiatoday.co.kr/view.php?key=20261216000938338",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/94716",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216000952315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Arirang",
+          "url": "https://www.arirang.com/news/view?id=304318",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-02": {
+      "headline_zh": "川習第 4 度會晤，談半島、半導體與台灣",
+      "headline_en": "Xinhua: US, China Leaders Discuss Korean Peninsula, Semiconductor Exports, and Taiwan Issue",
+      "deck_zh": "年內第 4 次會面並共進晚餐；中方稱川普表明願對華出口更多半導體",
+      "deck_en": "Fourth meeting this year with a working dinner; Xinhua says Trump offered more chip exports",
+      "coverage": [
+        "Xinhua",
+        "SBS"
+      ],
+      "links": [
+        {
+          "outlet": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008895737",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-03": {
+      "headline_zh": "高市早苗與川普重申日美同盟「不動搖」",
+      "headline_en": "Takaichi, Trump Reaffirm Unwavering Japan-U.S. Alliance",
+      "deck_zh": "35 分鐘會晤；高市告知日本將數日內公布新版國家安全戰略",
+      "deck_en": "35-minute talks; Takaichi says Japan will unveil a new National Security Strategy within days",
+      "coverage": [
+        "Jiji",
+        "Kyodo"
+      ],
+      "links": [
+        {
+          "outlet": "Jiji Press",
+          "url": "https://jen.jiji.com/japan/politics/2026121600566/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-04": {
+      "headline_zh": "北韓稱將重置核武態勢，點名美韓日威脅",
+      "headline_en": "North Korea vows to enact new measures for nuke buildup at upcoming plenum",
+      "deck_zh": "官媒稱金正恩 14 日視導主要核武基地；兵器工業高層同時點名美國、南韓與日本",
+      "deck_en": "Kim Jong Un reportedly visited nuclear weapons site Monday, as top weapons official calls out U.S., ROK and Japan",
+      "coverage": [
+        "NK News",
+        "Yonhap",
+        "AP",
+        "France 24"
+      ],
+      "links": [
+        {
+          "outlet": "NK News",
+          "url": "https://nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261215000700315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/north-korea-nuclear-forces-us-south-ee4e1f570dafdd946c17921ca610a438",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "據官媒報導，北韓領導人金正恩於週一走訪一處未指明的「重要核武基地」，討論因美國、南韓與日本的動作而擴大生產的規劃。朝中社週二上午發布兵器工業高層談話，稱金正恩聽取「國家機密視察組對核武領域 2026 年調查」的報告，並全面視察核戰力量的各系統化組件。（原文其後進入付費牆，此處僅取可公開段落）",
+      "body_en": "North Korean leader Kim Jong Un visited an unspecified \"major nuclear weapons base\" on Monday to discuss plans to increase production in response to actions by the U.S., South Korea and Japan, according to state media. KCNA released a statement by senior munitions industry official Kim Jong Sik on Tuesday morning, which claimed Kim Jong Un reviewed a \"state secret inspection group's survey of the nuclear field for 2026\" during his visit to the base. The leader reportedly \"made a comprehensive inspection of every systematic component of the nuclear combat forces.\" (Remainder of the article is behind NK News' paywall.)",
+      "body_status": "付費牆，僅取得開頭段落",
+      "byline": "Colin Zwirko, NK News",
+      "published": "2026-12-15"
+    },
+    "A-05": {
+      "headline_zh": "日本 11 月貿易逆差擴大至 1.22 兆日圓",
+      "headline_en": "Japan's Trade Deficit Swells on Higher Oil Imports in Nov.",
+      "deck_zh": "連續第 7 個月逆差；原油進口年增 84%，進出口同創 1979 年有統計以來同期新高",
+      "deck_en": "Seventh straight monthly deficit; crude imports up 84% as both sides hit November records",
+      "coverage": [
+        "Jiji",
+        "Kyodo"
+      ],
+      "links": [
+        {
+          "outlet": "Jiji Press",
+          "url": "https://jen.jiji.com/business/economy/2026121600687/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-06": {
+      "headline_zh": "日本資安辦公室與 OpenAI 簽署合作備忘錄",
+      "headline_en": "Japan Signs Memorandum on Cybersecurity with OpenAI",
+      "deck_zh": "聚焦未揭露系統弱點之資訊共享，並由 OpenAI 訓練日本政府人員",
+      "deck_en": "Focus on sharing undisclosed vulnerability information and training government officials",
+      "coverage": [
+        "Jiji"
+      ],
+      "links": [
+        {
+          "outlet": "Jiji Press",
+          "url": "https://jen.jiji.com/japan/politics/2026121600526/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-07": {
+      "headline_zh": "印度煤礦爆炸逾 50 人受困，死亡升至 8 人",
+      "headline_en": "India coal mine blast death toll rises to 8; army joins rescue effort",
+      "deck_zh": "西孟加拉州 Chinakuri 3 號坑甲烷爆炸；有毒氣體與通風毀損阻礙救援，陸軍與澳洲專家加入",
+      "deck_en": "Methane blast at Chinakuri No. 3 near Asansol; toxic gas and damaged ventilation hamper rescue",
+      "coverage": [
+        "Reuters",
+        "Kathmandu Post",
+        "Sterling Herald"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/india-asansol-chinakuri-coal-mine-blast-miners-trapped/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "原搜得的 Kathmandu Post 連結實測已 404，已剔除"
+    },
+    "A-08": {
+      "headline_zh": "泰國為詩麗吉王太后舉行為期 5 日皇家火葬大典",
+      "headline_en": "Royalties and Dignitaries from 15 Countries to Attend the Royal Cremation Ceremony",
+      "deck_zh": "官方時程為 16 日 16:30 行功德儀式、17:30 進行火葬，為 15 至 19 日 5 日大典核心",
+      "deck_en": "Per the official schedule the merit rite is at 16.30 and the cremation at 17.30 on Dec 16",
+      "coverage": [
+        "泰國外交部",
+        "The Nation",
+        "Thai PBS",
+        "Bangkok Post"
+      ],
+      "links": [
+        {
+          "outlet": "泰國外交部（官方）",
+          "url": "https://www.queensirikit.th/en/news/1373",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "THAILAND.GO.TH",
+          "url": "https://www.thailand.go.th/issue-focus-detail/royal-family-members-and-dignitaries-from-15-nations-to-attend-queen-mothers-royal-cremation",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Nation",
+          "url": "https://www.nationthailand.com/news/40074639",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Thai PBS World",
+          "url": "https://www.thaipbsworld.com/world/574332",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-09": {
+      "headline_zh": "泰國核准外國旅客 450 泰銖入境費",
+      "headline_en": "Thailand Approves a 450-Baht Entry Fee for Foreign Visitors as Tourist Arrivals Slip",
+      "deck_zh": "涵蓋 30 日內多次入境與旅平險，預估年營收 149 億泰銖，公告後 180 日上路",
+      "deck_en": "Flat fee covers multiple entries within 30 days and insurance; collection starts 180 days after gazette",
+      "coverage": [
+        "Bangkok Post",
+        "CNA",
+        "The Nation",
+        "Khaosod English"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/thailand-approves-450-baht-entry-fee-foreign-visitors/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Bangkok Post",
+          "url": "https://bangkokpost.com/thailand/general/3372920/cabinet-approves-b450-tourist-arrival-fee-for-foreigners",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-10": {
+      "headline_zh": "印尼央行意外加息 25 碼至 6.25%，守護歷史低點盧比",
+      "headline_en": "Indonesia central bank hikes rates again to defend rupiah",
+      "deck_zh": "存款便利利率升至 5.50%、貸款便利利率 7.00%；5 月以來累計緊縮 150 基礎點，逾 6 成受訪經濟學家原預期按兵不動",
+      "deck_en": "The BI-Rate rose to 6.25% with deposit and lending facilities at 5.50% and 7.00%; over 60% of Reuters poll economists expected a hold",
+      "coverage": [
+        "Reuters",
+        "Bloomberg",
+        "Nikkei Asia",
+        "Bank Indonesia",
+        "The Edge Malaysia"
+      ],
+      "links": [
+        {
+          "outlet": "Reuters（The Edge Malaysia 轉載）",
+          "url": "https://theedgemalaysia.com/node/829962",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "LSN News（引央行新聞稿）",
+          "url": "https://lsn.news/article/bank-indonesia-unexpectedly-raises-benchmark-rate-to-6-25-to-defend-record-low-r-235515-7-en",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "印尼央行 16 日宣布基準利率上調 25 基礎點至 6.25%，為連續第 2 個月加息；存款便利利率與貸款便利利率也同步上調至 5.50% 與 7.00%。自 5 月以來累計緊縮 150 基礎點。央行表示，此舉旨在強化盧比匯率穩定，並作為防堵 2027 年輸入性通膨的預警性作為，使通膨維持在 2.5±1% 目標區間。盧比 15 日曾觸及 1 美元兌 18,440 的歷史低點，為亞洲今年表現最差貨幣，年初至今貶值約 10%；消息公布後盧比上漲約 0.19%。央行並宣布將加強離岸 DNDF 與現匯市場干預，並規劃讓合資格出口商得免附背景文件購買外匯，目標 2027 年 2 月上路。",
+      "body_status": "綜合路透、彭博、日經與央行新聞稿",
+      "published": "2026-12-16",
+      "link_note": ""
+    },
+    "A-11": {
+      "headline_zh": "巴基斯坦俾路支沿海公路襲擊，10 名平民與 1 名士兵喪生",
+      "headline_en": "Security forces kill six terrorists as 10 civilians martyred in Gwadar",
+      "deck_zh": "帕斯尼清剿行動中擊斃 6 名武裝人員；武裝分子轉而對平民隨機開火",
+      "deck_en": "Six militants killed in a clearance operation in Pasni; attackers then fired indiscriminately at civilians",
+      "coverage": [
+        "ISPR",
+        "Daily Pakistan",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "outlet": "Daily Pakistan",
+          "url": "https://en.dailypakistan.com.pk/16-Dec-2026/security-forces-kill-six-indian-sponsored-terrorists-as-10-civilians-martyred-in-gwadar",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-12": {
+      "headline_zh": "伊朗安全高層稱「破解美國海上封鎖」作為已啟動",
+      "headline_en": "Iran calls for immediate end to US naval blockade at UN maritime meeting",
+      "deck_zh": "最高國家安全委員會秘書稱軍方已接獲命令；同時在國際海事組織要求追究美方責任",
+      "deck_en": "SNSC secretary says armed forces have received orders; Tehran also pressed the IMO in London",
+      "coverage": [
+        "Press TV",
+        "Iran International",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Press TV",
+          "url": "https://www.presstv.co.uk/Detail/2026-12-16/783296/press-tvs-news-headlines",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.news/en/202612163657",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-13": {
+      "headline_zh": "胡塞武裝稱攻擊沙烏地境內 6 處目標",
+      "headline_en": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities",
+      "deck_zh": "聲稱命中利雅得法薩利亞塔與吉達港；聯軍稱 16 日另攔截 1 枚飛往利雅得的巡弋飛彈",
+      "deck_en": "Claims direct hits on Al Faisaliah Tower and Jeddah port; coalition says a further cruise missile was intercepted",
+      "coverage": [
+        "Xinhua",
+        "Iran International",
+        "Al-Masirah"
+      ],
+      "links": [
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.com/en/202612161678",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-14": {
+      "headline_zh": "伊拉克解散真主黨旅相關 3 個旅級單位",
+      "headline_en": "Iraq moves to dissolve three brigades linked to Iran-backed Kataib Hezbollah",
+      "deck_zh": "人民動員部隊第 45、46、47 旅與半島行動指揮部遭解編；因未按期限撤出朱夫勒薩赫爾",
+      "deck_en": "45th, 46th, 47th brigades and Al-Jazeera Operations Command folded into other PMF formations",
+      "coverage": [
+        "Iran International",
+        "INA",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Iran International",
+          "url": "https://iranintl.news/en/202612169992",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "A-15": {
+      "headline_zh": "以色列新總理首次安全內閣會議聚焦伊朗",
+      "headline_en": "Eisenkot receives Iran intelligence briefings at first security cabinet meeting",
+      "deck_zh": "會期約 2 小時，另談加薩、黎巴嫩與敘利亞；訪美會川普前舉行",
+      "deck_en": "Two-hour session also covered Gaza, Lebanon and Syria ahead of a Mar-a-Lago trip",
+      "coverage": [
+        "Ynet",
+        "Iran International"
+      ],
+      "links": [
+        {
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.news/en/202612169713",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    }
+  }
+}

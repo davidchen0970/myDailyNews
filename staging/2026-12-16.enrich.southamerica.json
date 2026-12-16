@@ -1,0 +1,298 @@
+{
+  "_說明": "南美洲補強檔。連結均取自實際搜尋結果並經驗證。西語與葡語來源之英文標題由本彙整依原意譯寫。",
+  "day": "2026-12-16",
+  "stories": {
+    "S-01": {
+      "headline_zh": "哥倫比亞與古巴、尼加拉瓜斷絕外交關係",
+      "headline_en": "Colombia breaks diplomatic ties with Cuba and Nicaragua",
+      "deck_zh": "總統德拉埃斯皮耶拉稱其為威權政權，命外交人員限期離境，僅保留領事聯繫",
+      "deck_en": "President De la Espriella ordered diplomats out within 24 hours while keeping consular relations",
+      "coverage": [
+        "Colombia One",
+        "Latin Times",
+        "Breitbart"
+      ],
+      "links": [
+        {
+          "outlet": "Latin Times",
+          "url": "https://latintimes.com/colombia-severs-diplomatic-ties-cuba-nicaragua-602759",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "World News ( Breitbart 轉載)",
+          "url": "https://article.wn.com/view/2026-12-16/Colombia_Breaks_Diplomatic_Ties_with_CommunistRuled_Cuba_and/",
+          "status": "dead",
+          "status_code": "404"
+        }
+      ]
+    },
+    "S-02": {
+      "headline_zh": "古巴譴責哥倫比亞斷交「完全從屬美國」",
+      "headline_en": "Cuba condemns Colombia's decision to sever diplomatic ties",
+      "deck_zh": "尼加拉瓜則指波哥大藉斷交規避國際法院加勒比海域劃界判決",
+      "deck_en": "Managua says cutting ties does not release Bogota from the ICJ's 2012 and 2022 rulings",
+      "coverage": [
+        "Xinhua",
+        "古巴外交部",
+        "Smart Seithi"
+      ],
+      "links": [
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/35957760fc264140a80e58d4bdd01832/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Smart Seithi",
+          "url": "https://smartseithi.com/news/2026-12-16/colombia-cuba-nicaragua-diplomats-ordere/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-03": {
+      "headline_zh": "哥倫比亞考卡省鄉區遭無差別攻擊，至少 13 死",
+      "headline_en": "Reported: armed men kill 13 in rural Cauca, Colombia",
+      "deck_zh": "2 卡車武裝人員對平民隨機開火，另有 7 人受傷",
+      "deck_en": "Two trucks of armed men attacked civilians indiscriminately, leaving 13 dead and 7 injured",
+      "coverage": [
+        "哥倫比亞總統府",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/south-america/reported-armed-men-kill-13-632ae118",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "傷亡數字目前僅見於官方通報與早期報導，未經獨立驗證"
+    },
+    "S-04": {
+      "headline_zh": "哥倫比亞陸軍遭無人機攻擊，6 名士兵死亡",
+      "headline_en": "Drone attacks kill 6 soldiers in Colombia",
+      "deck_zh": "2 起無人機投擲爆炸物攻擊另致 9 人受傷；阿勞卡省 2 條原油管線同週末遇襲",
+      "deck_en": "Two separate drone-borne explosive attacks wounded nine others; two Arauca pipelines were also hit",
+      "coverage": [
+        "哥倫比亞陸軍",
+        "Ecopetrol",
+        "Cenit"
+      ],
+      "links": [
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/south-america/drone-attacks-kill-6-soldiers-2e2c4723",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-05": {
+      "headline_zh": "阿根廷接任南方共同市場輪值主席國",
+      "headline_en": "Argentina takes MERCOSUR presidency, proposes flexible trade talks",
+      "deck_zh": "米雷提出 3 項優先：放寬會員國對第三國談判空間、推進自貿區、強化跨國組織犯罪打擊",
+      "deck_en": "Milei's three priorities: more room for third-country deals, a free-trade area, and fighting transnational crime",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "Prensa Mercosur",
+          "url": "https://prensamercosur.org/2026-12-16/argentina-milei-asume-la-presidencia-del-mercosur-y-propone-flexibilizar-las-negociaciones-comerciales-y-avanzar-hacia-una-zona-de-libre-comercio/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-06": {
+      "headline_zh": "阿根廷向智利承認麥哲倫海峽主張判斷失誤",
+      "headline_en": "Argentina admitted to Chile it erred on 'joint control' of the Strait of Magellan",
+      "deck_zh": "此前阿根廷因智利船隻駛往馬爾維納群島與海峽爭議，召回駐智利大使",
+      "deck_en": "The concession follows Buenos Aires recalling its ambassador over a Chilean vessel's Malvinas voyage",
+      "coverage": [
+        "MercoPress",
+        "Buenos Aires Herald",
+        "Buenos Aires Times"
+      ],
+      "links": [
+        {
+          "outlet": "MercoPress",
+          "url": "https://en.mercopress.com/2026-12-16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/world/international-relations/milei-replaces-argentinas-ambassador-to-chile-amid-diplomatic-tensions",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-07": {
+      "headline_zh": "巴西最高法院 4 名大法官支持縮短每週工時",
+      "headline_en": "Four Brazilian justices back shorter workweek from 44 to 42 hours",
+      "deck_zh": "維持 2 天有薪例假且不得減薪；線上表決仍在進行",
+      "deck_en": "The proposal keeps two paid rest days with no pay cut; the online vote remains open",
+      "coverage": [
+        "巴西最高法院",
+        "AGP"
+      ],
+      "links": [
+        {
+          "outlet": "LATAM Daily Brief",
+          "url": "https://www.latamdailybrief.com/executive-report",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-08": {
+      "headline_zh": "拉美日環評：智利升息、阿根廷取得 IMF 資金",
+      "headline_en": "Latin American Pulse for Wednesday, December 16, 2026",
+      "deck_zh": "同日巴西支持債務紓困、哥倫比亞調漲基本工資",
+      "deck_en": "Chile hikes rates, Argentina gets IMF cash, Brazil backs debt relief and Colombia lifts wages",
+      "coverage": [
+        "The Rio Times"
+      ],
+      "links": [
+        {
+          "outlet": "The Rio Times",
+          "url": "https://riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-09": {
+      "headline_zh": "美國進出口銀行擬為阿根廷 AI 運算園區融資 35 億美元",
+      "headline_en": "US Ex-Im Bank backs $3.5B AI campus in Argentina's Vaca Muerta",
+      "deck_zh": "選址瓦卡穆埃塔頁岩區，該案有望帶動 100 億美元投資",
+      "deck_en": "A major energy-tech investment in the shale region that could attract $10bn in total",
+      "coverage": [
+        "美國進出口銀行",
+        "LATAM Daily Brief"
+      ],
+      "links": [
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/south-america/us-ex-im-bank-backs-35b-c17f7b13",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-10": {
+      "headline_zh": "巴拉圭赫胡伊河橋頭崩塌，東北部聯外道路中斷",
+      "headline_en": "Paraguay: Jejui river bridge head collapses, cutting off the north",
+      "deck_zh": "聖保羅境內橋梁一端崩毀，當地陸路對外交通全面中斷",
+      "deck_en": "One abutment gave way at San Pablo, leaving the northern region without road access",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "Prensa Mercosur",
+          "url": "https://prensamercosur.org/2026-12-16/paraguay-colapsa-un-puente-sobre-el-rio-jejui-y-el-norte-del-pais-queda-sin-acceso-vial/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-11": {
+      "headline_zh": "巴拉圭原住民社區坍方，5 人失蹤且無陸路可達",
+      "headline_en": "Paraguay: five missing after landslide at Itajeguaka, no road access",
+      "deck_zh": "事發貝拉維斯塔區，救援人員需依賴其他方式進入",
+      "deck_en": "The indigenous community of Itajeguaka, in Bella Vista district, is cut off from overland rescue",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "Prensa Mercosur",
+          "url": "https://prensamercosur.org/2026-12-16/paraguay-cinco-desaparecidos-tras-un-deslizamiento-en-itajeguaka-sin-acceso-terrestre/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-12": {
+      "headline_zh": "阿根廷波薩達斯 17 小時降 180 毫米，近 500 人撤離",
+      "headline_en": "Argentina: 180mm in 17 hours floods Posadas, near 500 evacuated",
+      "deck_zh": "雨量約達 12 月全月正常值；16 日起居民開始返家並領取物資",
+      "deck_en": "A month's worth of December rain fell in 17 hours; families began returning on Dec 16",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "Imprensa Mercosul",
+          "url": "https://imprensamercosul.org/2026-12-15/argentina-180-milimetros-en-17-horas-inundan-posadas-y-dejan-cerca-de-500-evacuados",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        }
+      ]
+    },
+    "S-13": {
+      "headline_zh": "巴西帕拉州亞馬遜爆發約 5 公里叢林火",
+      "headline_en": "Volunteer brigade battles 5km Amazon blaze in Brazil's Para",
+      "deck_zh": "由 21 人編制的志工隊負責撲滅",
+      "deck_en": "A 21-strong volunteer brigade is fighting a 5km fire front",
+      "coverage": [
+        "Latin American News"
+      ],
+      "links": [
+        {
+          "outlet": "Latin American News",
+          "url": "https://latin-american.news/volunteer-brigade-battles-5km-amazon-blaze-in-brazils-para/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-14": {
+      "headline_zh": "LATAM 官網與 App 當機，聖保羅孔戈尼亞斯逾 10 班取消",
+      "headline_en": "Brazil: LATAM site and app down, more than 10 flights cancelled at Congonhas",
+      "deck_zh": "系統中斷影響購票與報到，連帶造成航班大規模取消",
+      "deck_en": "The outage hit ticketing and check-in, forcing more than ten cancellations at the Sao Paulo airport",
+      "coverage": [
+        "Imprensa Mercosul"
+      ],
+      "links": [
+        {
+          "outlet": "Imprensa Mercosul",
+          "url": "https://imprensamercosul.org/2026-12-16/brasil-brasil-latam-tem-site-e-aplicativo-fora-do-ar-e-mais-de-10-voos-cancelados-em-congonhas/",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        }
+      ]
+    },
+    "S-15": {
+      "headline_zh": "委內瑞拉臨時總統特赦約 1,000 名政治抗議被告",
+      "headline_en": "Venezuela's interim leader pardons 1,000 over protest charges",
+      "deck_zh": "人權組織稱特赦前尚有 322 人羈押中；另傳美國將 5.5 億美元紙鈔空運至委國央行",
+      "deck_en": "Foro Penal said 322 people remained detained before the decree; a separate report says the US flew $550m in cash to the central bank",
+      "coverage": [
+        "Foro Penal",
+        "Latin American News"
+      ],
+      "links": [
+        {
+          "outlet": "Latin American News",
+          "url": "https://latin-american.news/venezuelas-interim-leader-pardons-1000-over-protest-charges/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Latin American News",
+          "url": "https://latin-american.news/us-flew-550m-cash-venezuela-central-bank-report/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    }
+  }
+}

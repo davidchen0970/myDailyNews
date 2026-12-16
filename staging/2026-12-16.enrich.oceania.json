@@ -1,0 +1,341 @@
+{
+  "_說明": "大洋洲補強檔。連結均取自實際搜尋結果並經驗證。部分澳洲本地報導原始媒體不可直接存取，改標轉述來源並維持 C 級。",
+  "day": "2026-12-16",
+  "stories": {
+    "O-01": {
+      "headline_zh": "Woolworths 遭駭貨架空置，網購要到 2027 年才恢復",
+      "headline_en": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "deck_zh": "攻擊暴露客戶資料並癱瘓物流，新一波攻擊於本週再襲逾 20 家澳洲企業與州屬機構",
+      "deck_en": "A week after attacks exposed customer data and wrecked logistics, online services will not resume until the new year",
+      "coverage": [
+        "AP",
+        "Woolworths",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "World News (AP 稿轉載)",
+          "url": "https://article.wn.com/view/2026-12-16/Cyberattack_leaves_shelves_empty_and_halts_online_shopping_a_u/",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/oceania/woolworths-delays-online-shopping-restart-d201dab3",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-02": {
+      "headline_zh": "澳洲總理召開緊急內閣，調查連鎖網路攻擊",
+      "headline_en": "Albanese Calls Emergency National Cabinet Meeting as Cyberattacks Hit Over 20 Australian Companies",
+      "deck_zh": "下週邀集州與聯邦領袖會議，並呼籲建立 AI 相關防護規範",
+      "deck_en": "The prime minister says criminal groups are under investigation and urges safeguards on AI use",
+      "coverage": [
+        "澳洲總理府",
+        "Newz Fast"
+      ],
+      "links": [
+        {
+          "outlet": "Newz Fast",
+          "url": "https://newzfast.co.in/en-au/australia-cyberattack-wave-national-cabinet-meeting-ai-risks/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "僅取得轉述站，未見澳洲總理府原始媒體稿，引用前請覆核"
+    },
+    "O-03": {
+      "headline_zh": "紐西蘭發布史上首次網駭防範建議，籲儲備 3 天物資",
+      "headline_en": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "deck_zh": "央行同時建議民眾維持第 2 個銀行帳戶，以降低服務中斷風險",
+      "deck_en": "The central bank also suggests keeping a second bank account as attacks on businesses surge",
+      "coverage": [
+        "紐西蘭政府通信安全局",
+        "South China Morning Post"
+      ],
+      "links": [
+        {
+          "outlet": "World News (SCMP 稿轉載)",
+          "url": "https://article.wn.com/view/2026-12-16/Food_toilet_paper_and_cash_New_Zealanders_advised_to_stockpi_9/",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/oceania/new-zealand-issues-first-ever-cyberattack-e5bd09fd",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-04": {
+      "headline_zh": "紐西蘭就皮克河礦災提出 29 項過失殺人指控",
+      "headline_en": "New Zealand lays manslaughter charges over Pike River mine disaster",
+      "deck_zh": "起訴書 9 月 3 日已在基督城地方法院提交，因姓名禁制令延至嫌犯落網後才公布；警方證實嫌犯並非前執行長 Peter Whittall",
+      "deck_en": "Charges were filed in Christchurch on Sep 3 but suppressed until the arrest; police say the accused is not ex-CEO Peter Whittall",
+      "coverage": [
+        "紐西蘭警方",
+        "The Guardian",
+        "Stuff",
+        "1News",
+        "Bloomberg",
+        "The Independent"
+      ],
+      "links": [
+        {
+          "outlet": "紐西蘭警方（官方）",
+          "url": "https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Stuff",
+          "url": "https://www.stuff.co.nz/nz-news/361071727/arrest-made-overseas-police-lay-29-manslaughter-charges-heres-what-we-know",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "1News",
+          "url": "https://www.1news.co.nz/2026-12-16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "紐西蘭警方 16 日證實，針對 2010 年 11 月 19 日皮克河煤礦爆炸造成 29 人死亡乙案，已對 1 名人士提出 29 項過失殺人指控。警政署長 Chambers 表示，嫌犯於 15 日在海外遭逮捕，目前羈押中，遣返程序正在進行；法院已下令暫禁披露其姓名，直至首次出庭。起訴書其實早於 9 月 3 日在基督城地方法院提交並核發拘票，但受限於禁制令，警方至嫌犯落網後始能對外說明。Chambers 指出，本案立基於 2018 年重新進入礦坑後取得的新事證，「知道爆炸原因是證明過失殺人的必要環節」；相關指控依《刑法》第 156、160(2)(b)、171 與 177 條提出。警方並證實嫌犯並非時任皮克河煤業執行長 Peter Whittall。這起調查歷時 16 年，自 2010 年起共花費 4,950 萬紐元，其中 3,560 萬為 2018 年重啟之後。",
+      "body_en": "New Zealand Police confirmed on 16 December that manslaughter charges have been laid over the deaths of 29 men at the Pike River mine on 19 November 2010. Commissioner Richard Chambers said extradition proceedings are under way for a man arrested by overseas authorities the previous day, who has been remanded in custody. Charges were filed at Christchurch District Court on 3 September with an arrest warrant issued, but interim name suppression meant police could not announce them until after the arrest. Police said the case rests on new evidence obtained after the mine drift was re-entered following the 2018 reopening of the investigation, and confirmed the accused is not former Pike River Coal chief executive Peter Whittall. The investigation has cost NZ$49.5 million since 2010, NZ$35.6 million of it after 2018.",
+      "body_status": "取自紐西蘭警方官方聲明與 Stuff、衛報報導",
+      "byline": "New Zealand Police 官方聲明",
+      "published": "2026-12-16"
+    },
+    "O-05": {
+      "headline_zh": "澳洲稱澳歐自貿協定預計 2027 年 3 月底前簽署",
+      "headline_en": "Albanese Says Australia-EU Trade Deal Expected to Be Signed in Brussels by End of March 2027",
+      "deck_zh": "談判 2018 年啟動、今年 3 月結束；仍需兩邊議會批准",
+      "deck_en": "Talks began in 2018 and concluded in March; ratification by both parliaments is still required",
+      "coverage": [
+        "澳洲總理府",
+        "Newz Fast"
+      ],
+      "links": [
+        {
+          "outlet": "Newz Fast",
+          "url": "https://newzfast.co.in/en-au/albanese-confirms-march-2027-deadline-australia-eu-trade-deal",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "僅取得轉述站，引用前請覆核原始受訪記錄"
+    },
+    "O-06": {
+      "headline_zh": "研究：澳洲對美防務依賴已超出可承受範圍",
+      "headline_en": "Lowy Institute Report Warns Australia Is Too Dependent on US for Its Own Defence",
+      "deck_zh": "缺乏燃料、飛彈存量與自主指揮能力，無法獨立保衛領土與關鍵航線",
+      "deck_en": "Jennifer Parker says shortfalls in fuel, missile stocks and sovereign command leave Australia unable to defend alone",
+      "coverage": [
+        "Lowy Institute",
+        "Newz Fast"
+      ],
+      "links": [
+        {
+          "outlet": "Newz Fast",
+          "url": "https://newzfast.co.in/en-au/australia-warned-too-reliant-us-defence",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-07": {
+      "headline_zh": "斐濟逾 200 個社群擬因氣候變遷遷移，民眾抗拒",
+      "headline_en": "Fiji communities resist relocation as climate threats put 40 at high risk",
+      "deck_zh": "其中 40 個列為高風險需緊急處理；目前僅 6 個完成遷移、2 個進行中",
+      "deck_en": "For Pacific people, losing land means losing part of who we are, says the social workers' association president",
+      "coverage": [
+        "PINA",
+        "斐濟社會工作人員協會"
+      ],
+      "links": [
+        {
+          "outlet": "PINA",
+          "url": "https://pina.com.fj/2026-12-16/fiji-communities-resist-relocation-as-climate-threats-put-40-at-high-risk/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-08": {
+      "headline_zh": "巴新在聯合國抨擊裁撤非殖民化委員會主張",
+      "headline_en": "PNG challenges UN members over efforts to end decolonisation committee",
+      "deck_zh": "強調 17 個非自治領土中太平洋佔 6 個，終止 C24 授權將削弱自決努力",
+      "deck_en": "Ambassador Fred Sarufa says ending the C24 mandate would undermine 17 remaining non-self-governing territories",
+      "coverage": [
+        "PINA",
+        "Radio New Zealand"
+      ],
+      "links": [
+        {
+          "outlet": "PINA",
+          "url": "https://pina.com.fj/2026-12-16/png-challenges-un-members-over-efforts-to-end-decolonisation-committee/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Scoop (RNZ 稿)",
+          "url": "https://www.scoop.co.nz/stories/WO2612/S00142/png-criticises-countries-who-oppose-decolonisation-at-the-un.htm",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-09": {
+      "headline_zh": "萬那德氣候變遷部長：不能忽視氣候科學",
+      "headline_en": "Vanuatu cannot afford to ignore climate science: Regenvanu",
+      "deck_zh": "同日東帝汶與法屬玻里尼西亞分別表態聲援萬那德處理馬修與杭特島爭議",
+      "deck_en": "The climate change minister argues the country cannot keep relying on imported fossil fuels",
+      "coverage": [
+        "PINA"
+      ],
+      "links": [
+        {
+          "outlet": "PINA",
+          "url": "https://pina.com.fj/2026-12-16/vanuatu-cannot-afford-to-ignore-climate-science-regenvanu/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "PINA",
+          "url": "https://pina.com.fj/2026-12-16/timor-leste-backs-vanuatu-to-resolve-matthew-and-hunter-dispute/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-10": {
+      "headline_zh": "澳洲依納卡馬爾協議對萬那德提供 500 萬澳元預算支援",
+      "headline_en": "Vanuatu receives VT411 million in Australian budget support under Nakamal Agreement",
+      "deck_zh": "款項為首批直接預算支援，直通萬那德政府財政系統",
+      "deck_en": "The first instalment of general budget support is channelled directly through government systems",
+      "coverage": [
+        "PACNEWS",
+        "澳洲駐萬那德高專公署"
+      ],
+      "links": [
+        {
+          "outlet": "IslandsBusiness (PACNEWS)",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-11": {
+      "headline_zh": "世界糧食計畫署為 5 個太平洋國家買下熱帶氣旋保險",
+      "headline_en": "WFP buys first tropical cyclone cover for five Pacific nations amid El Nino",
+      "deck_zh": "3 年期安排、年度給付上限 390 萬美元、保費 200 萬美元，觸發後數日內撥付",
+      "deck_en": "The three-year arrangement with PCRIC pays out within days when triggers are met",
+      "coverage": [
+        "WFP",
+        "PCRIC"
+      ],
+      "links": [
+        {
+          "outlet": "IslandsBusiness (PACNEWS)",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-12": {
+      "headline_zh": "聖嬰衝擊南太平洋，東加嚴重乾旱宣布緊急狀態",
+      "headline_en": "Severe drought grips Tonga as El Nino takes toll on South Pacific island nations",
+      "deck_zh": "東加、斐濟宣布國家緊急狀態，索羅門群島與巴布亞紐幾內亞亦宣布乾旱；機構警告明年兒童營養不良將惡化",
+      "deck_en": "Fiji, Tonga, Solomon Islands and PNG have declared emergencies as pastures turn brown and rivers dry",
+      "coverage": [
+        "PINA",
+        "RNZ Pacific",
+        "World Vision"
+      ],
+      "links": [
+        {
+          "outlet": "PINA",
+          "url": "https://pina.com.fj/2026-12-14/severe-drought-grips-tonga-as-el-nino-takes-toll-on-south-pacific-island-nations/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-13": {
+      "headline_zh": "紐西蘭空軍啟用空戰與太空戰中心",
+      "headline_en": "RNZAF opens Air and Space Warfare Centre as New Zealand expands its military focus",
+      "deck_zh": "中心設於奧基亞基地，象徵紐國軍方擴大太空領域投入",
+      "deck_en": "The centre at RNZAF Base Ohakea marks a step in New Zealand's growing focus on the space domain",
+      "coverage": [
+        "Oceania Aviation Insider"
+      ],
+      "links": [
+        {
+          "outlet": "Oceania Aviation Insider",
+          "url": "https://oceaniaaviationinsider.com/articles/rnzaf-opens-air-and-space-warfare-centre-as-new-zealand-expands-its-military-focus",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-14": {
+      "headline_zh": "紐卡斯爾男子就恐襲未遂罪認罪",
+      "headline_en": "Man Pleads Guilty to Terror Plot Targeting NSW Labor MP",
+      "deck_zh": "案情為 2024 年持鎚與刀闖入新南威爾斯州工黨議員辦公室",
+      "deck_en": "Jordan Patten admitted attempting to engage in a terrorist act after entering an MP's office with a hammer and knife",
+      "coverage": [
+        "紐省警方",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/oceania/man-pleads-guilty-to-terror-193d66ff",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "O-15": {
+      "headline_zh": "新南威爾斯雪嶺林火過燃近 400 公頃，富林德斯島火勢控制",
+      "headline_en": "Firefighter Injured, Home Lost in Snowy Mountains Blaze",
+      "deck_zh": "圖馬特以東火場燒毀 1 棟民宅與多座附屬建物、1 名消防員受傷；富林德斯島林火近 1 個月後已控制",
+      "deck_en": "Nearly 400 hectares have burned east of Tumut, while the Flinders Island fire is now contained after 25 structures were lost",
+      "coverage": [
+        "新南威爾斯鄉郊消防局",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/oceania/firefighter-injured-home-lost-in-1514f96a",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Monitor the Situation",
+          "url": "https://monitor-the-situation.com/oceania/flinders-island-bushfire-under-control-07991140",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+# 版控清單
+#
+# 這個倉庫就是一個能發布新聞的網頁，只保留三類東西：
+#   1. 網頁本體   index.html、assets/、data/
+#   2. 內容來源   staging/（每日寫的新聞記錄與補強檔）
+#   3. 產生資料   tools/build_data.py 與它依賴的 tools/tz_resolve.py
+#
+# 以下是本地用的輔助工具與產出，留在磁碟但不進版控——
+# 它們是我整理資料時的工作方法，不屬於這個網頁。
+auto_run
+auto_run.conf
+.opencode/
+prompts/
+docs/
+runs/
+tools/gates.py
+tools/test_gates.py
+tools/merge_sources.py
+tools/apply_suggestions.py
+tools/validate_links.py
+tools/smoke_test.js
+tools/check_css.js
+tools/check_language.py
+tools/test_tz.py
+tools/pre-commit
+tools/install_hooks.sh
+
+# 查證過程的中間產出；站上讀的是合併後的 data/sources-zh.json
+data/_audit_suggestions.json
+data/_source_fixups.json
+data/_name_rulings.json
+data/sources-zh.part-*.json
+
+# 一般雜項
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+.venv/
+.venv-t2/
+node_modules/
+.idea/
+.vscode/
+vendor/
+results/

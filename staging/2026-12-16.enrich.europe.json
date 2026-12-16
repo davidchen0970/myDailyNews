@@ -1,0 +1,423 @@
+{
+  "_說明": "歐洲補強檔。連結均取自實際搜尋結果，並經 tools/validate_links.py 驗證。headline_en 若為外媒原始標題則原樣收錄；無英文原始標題者（如義語、西語來源）由本彙整依原意譯寫。",
+  "day": "2026-12-16",
+  "stories": {
+    "E-01": {
+      "headline_zh": "俄烏完成最大戰俘交換首階段，各返 500 人",
+      "headline_en": "Russia and Ukraine carry out prisoner exchange agreed last week",
+      "deck_zh": "總計 1,702 對 1,702、共 3,404 人，為這場戰爭最大規模；16 日於白俄羅斯續行剩餘名單",
+      "deck_en": "The 1,702-for-1,702 swap, described by both sides as the war's largest, continues on Dec 16",
+      "coverage": [
+        "Anadolu",
+        "Xinhua",
+        "Reuters",
+        "Overmorrow"
+      ],
+      "links": [
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-16-2026/4160772",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Overmorrow",
+          "url": "https://overmorrownews.com/edition/2026-12-16/print/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Cupure",
+          "url": "https://cupure.com/en/news/world/russia-ukraine-prisoner-exchange-set-for-belarus-on-dec-15-16-1eeyGIhNcWJ",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ]
+    },
+    "E-02": {
+      "headline_zh": "俄軍飛彈襲基輔，7 死 20 傷含 4 名兒童",
+      "headline_en": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+      "deck_zh": "第聶伯羅另有 1 死；熱力管線受損影響兩區供熱，烏方稱防空攔截 116 架無人機",
+      "deck_en": "Ballistic missiles and 140 drones hit Kyiv and Dnipro as a heating pipeline was damaged",
+      "coverage": [
+        "Ukrinform",
+        "RBC-Ukraine",
+        "Reuters",
+        "Anadolu",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/news/russian-strike-on-kyiv-leaves-20-injured-1797404669.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.anews.com.tr/world/2026-12-16/ukraine-says-8-killed-in-russian-strikes-on-kyiv-dnipro",
+          "status": "dead",
+          "status_code": "404"
+        }
+      ]
+    },
+    "E-03": {
+      "headline_zh": "克宮稱歐洲領導人 G20 抨擊普丁「在預期之內」",
+      "headline_en": "Kremlin calls European leaders' G20 criticism of Putin 'expected'",
+      "deck_zh": "佩斯科夫指歐方「全面否定俄羅斯」並沿虛無主義路徑加壓；又稱普丁講完後續聽半小時，並非立即離線",
+      "deck_en": "Dmitry Peskov said Europeans adhered to a stance of 'total rejection' of Russia, and disputed claims Putin left the summit call early",
+      "coverage": [
+        "塔斯社",
+        "interfax",
+        "The Straits Times",
+        "POLITICO"
+      ],
+      "links": [
+        {
+          "outlet": "塔斯社（原文）",
+          "url": "https://tass.com/politics/2235267",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社（原文）",
+          "url": "https://tass.com/politics/2235313",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "interfax（原文）",
+          "url": "https://www.interfax.ru/russia/1135705",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/kremlin-says-european-g20-criticism-of-putin-reflects-refusal-to-narrow-positions-on-ukraine",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_status": "以塔斯社與 interfax 原文為主，英文以星報報導交叉核對",
+      "published": "2026-12-15",
+      "link_note": ""
+    },
+    "E-04": {
+      "headline_zh": "歐洲議會表決放寬 2035 年汽車排放目標",
+      "headline_en": "European Parliament votes to weaken car emission targets",
+      "deck_zh": "363 票對 189 票，以減排 87.5% 取代燃油車禁令，門檻低於執委會提議的 90%",
+      "deck_en": "MEPs replaced the 2035 ban with an 87.5% cut from 2021 levels, below the Commission's 90% proposal",
+      "coverage": [
+        "歐洲議會",
+        "Polidato",
+        "Cupure"
+      ],
+      "links": [
+        {
+          "outlet": "Polidato",
+          "url": "https://polidato.com/briefs/2026-12-15-european-parliament-votes-to-weaken-car-emission-targets",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Cupure",
+          "url": "https://cupure.com/en/news/politics/european-parliament-backs-post-2035-combustion-cars-gQZhCkPAc1B",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ]
+    },
+    "E-05": {
+      "headline_zh": "歐洲議會今日表決印尼貿易協定並辯論退場俄羅斯原油",
+      "headline_en": "European Parliament to vote on two Indonesia trade deals and debate phasing out Russian oil on 16 December",
+      "deck_zh": "俄油佔比已由 2022 年初 27% 降至 2%，僅剩 2 個會員國仍在進口",
+      "deck_en": "EU oil imports from Russia have fallen from 27% in early 2022 to 2%, with two member states still buying",
+      "coverage": [
+        "歐洲議會新聞室",
+        "Cyprus Inform"
+      ],
+      "links": [
+        {
+          "outlet": "Cyprus Mail",
+          "url": "https://www.kiprinform.com/en/news/european-parliament-to-vote-on-two-indonesia-trade-deals-and-debate-phasing-out-russian-oil-on-16-december/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-06": {
+      "headline_zh": "歐盟領導人今日晚間召開烏克蘭專題峰會",
+      "headline_en": "EU leaders to hold short summit on 16 December with Ukraine as sole agenda item",
+      "deck_zh": "結論草稿呼籲俄方先同意能源停火與黑海民用船隻安全通行；澤倫斯基 17 日赴布魯塞爾",
+      "deck_en": "Draft conclusions urge an energy ceasefire and safe passage for civilian vessels in the Black Sea",
+      "coverage": [
+        "European Pravda",
+        "Agence Europe"
+      ],
+      "links": [
+        {
+          "outlet": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026-12-14/8067712",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14004/22/once-again-european-council-expected-to-reiterate-support-for-ukraine",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-07": {
+      "headline_zh": "歐央行管理委員會今日開會，明日宣布利率決定",
+      "headline_en": "Morning note: the agenda for Wednesday 16 December",
+      "deck_zh": "為期 2 日會議；同時處理下任總裁接任程序與執行董事會人事",
+      "deck_en": "Two-day Governing Council meeting opens in Frankfurt; rate decision due tomorrow",
+      "coverage": [
+        "Il Sole 24 Ore",
+        "Overmorrow"
+      ],
+      "links": [
+        {
+          "outlet": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/morning-note-the-agenda-for-wednesday-16-december-AJFaRdnC",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-08": {
+      "headline_zh": "英國實質薪資年減 0.2%，1 月電價上限再漲 26%",
+      "headline_en": "Average weekly earnings in Great Britain: December 2026",
+      "deck_zh": "經通膨調整後實質薪資年減 0.2%；ONS 同時警示稅務海關資料串存在問題，可能低估 2026 年薪資成長約 0.2 百分點",
+      "deck_en": "Real regular pay fell 0.2% on the year; ONS separately warned an HMRC data-feed issue may understate 2026 AWE growth by about 0.2 percentage points",
+      "coverage": [
+        "英國國家統計局",
+        "下議院圖書館"
+      ],
+      "links": [
+        {
+          "outlet": "英國國家統計局（官方）",
+          "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/december2026",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ONS 網誌（資料品質聲明）",
+          "url": "https://blog.ons.gov.uk/2026-12-15/joint-ons-and-hmrc-statement-on-issue-with-data-feed-into-idbr/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "下議院圖書館",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/sn02795/",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "_連結備註": "此為轉載站，原始數據出自英國國家統計局，引用前應覆核官方發布",
+      "body_status": "ONS 官方統計發布，屬一手資料",
+      "published": "2026-12-15"
+    },
+    "E-09": {
+      "headline_zh": "傳多國因彈藥過少取消演習，塞國炸藥廠爆炸加劇缺口",
+      "headline_en": "Ammo shortages force European countries to cancel military drills",
+      "deck_zh": "英國取消多場 2026 年演習；法國默茲省部隊僅獲去年 30% 配額，每兵每年不足 40 發；比利時部長坦承演習時士兵曾因無彈藥而口頭模擬開火",
+      "deck_en": "Britain scrapped several 2026 exercises; units in France's Meuse received 30% of last year's allocation — under 40 rounds a soldier — and a Belgian minister said troops had to shout 'bang-bang' for lack of ammunition",
+      "coverage": [
+        "Financial Times",
+        "Sky News",
+        "RBC-Ukraine",
+        "UNITED24"
+      ],
+      "links": [
+        {
+          "outlet": "Financial Times（原文）",
+          "url": "https://ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "RBC-Ukraine（英文）",
+          "url": "https://newsukraine.rbc.ua/news/ammo-shortages-force-european-countries-to-1797346635.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "UNITED24 Media",
+          "url": "https://united24media.com/world/british-tank-drills-canceled-french-soldiers-short-of-bullets-as-europe-faces-ammunition-crunch-25241",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "英國金融時報指出，俄烏戰爭與歐洲重整軍備同時推升需求，多地彈藥庫存已低到影響正課訓練。英國今（2026）年取消多場演習，9 月並取消數場坦克與實彈演練，攻擊直升機飛行員與預備軍人訓練亦縮減。法國因彈藥不足修改射擊訓練課程，國會議員表示默茲省部隊僅拿到去年 30% 的配額，相當於每人每年不到 40 發。比利時國防部長 12 月 10 日在議會透露，早年演習時士兵因無彈藥只能喊「bang-bang」模擬開火，該國 9 月已核准 2,200 萬歐元彈藥採購。愛爾蘭因武器供應中斷與 1,200 萬歐元刪減，暫緩多項軍購。12 月 12 日塞爾維亞巴里奇的 Prva Iskra 工廠爆炸，至少 14 死、逾 1,700 人受傷；該廠是歐洲兩大生產梯恩梯與黑索金等炸藥的設施之一，用於砲彈、水雷與攻擊型無人機。歐盟 27 國 2025 年防務支出約 4,180 億歐元，2026 年預估增至 4,540 億歐元，但預算成長未解消產能與庫存的物理限制。",
+      "body_status": "以金融時報原文為主，經 RBC-Ukraine 與 UNITED24 英文報導交叉核對",
+      "published": "2026-12-15",
+      "link_note": ""
+    },
+    "E-10": {
+      "headline_zh": "捷克眾議院批准 2027 至 2028 年海外派兵計畫",
+      "headline_en": "Czech lower house approves foreign troop deployments for 2027-28",
+      "deck_zh": "續約原定年底到期的多項任務授權，避免部隊失去法源",
+      "deck_en": "Renews mandates that would otherwise have expired at the end of the year",
+      "coverage": [
+        "捷克眾議院",
+        "Overmorrow"
+      ],
+      "links": [
+        {
+          "outlet": "The Overmorrow",
+          "url": "https://overmorrownews.com/edition/2026-12-16/print/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-11": {
+      "headline_zh": "德國 12 月 ZEW 經濟情緒 34.6 點，維持近 10 個月高檔",
+      "headline_en": "German investor sentiment holds near ten-month high",
+      "deck_zh": "自前值 35.6 微降；ZEW 稱復甦仍主要靠政府支出支撐",
+      "deck_en": "The Mannheim-based institute put the index at 34.6 points, little changed near its February high",
+      "coverage": [
+        "ZEW Mannheim",
+        "Overmorrow"
+      ],
+      "links": [
+        {
+          "outlet": "The Overmorrow",
+          "url": "https://overmorrownews.com/edition/2026-12-16/print/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-12": {
+      "headline_zh": "愛爾納斯航空工會啟動罷免投票，公司擬裁 500 人",
+      "headline_en": "Aer Lingus union opens ballot as airline plans 500 job cuts",
+      "deck_zh": "總部 290 人、空服員 140 人、機師 70 人，並縮減 6% 運能；因自願離法人數不足威脅強制裁員",
+      "deck_en": "Fórsa calls a ballot after management warned of compulsory redundancy when too few accepted voluntary exit",
+      "coverage": [
+        "Fórsa",
+        "Overmorrow"
+      ],
+      "links": [
+        {
+          "outlet": "The Overmorrow",
+          "url": "https://overmorrownews.com/edition/2026-12-16/print/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-13": {
+      "headline_zh": "義大利私鐵 Italo 今日發動 23 小時罷工",
+      "headline_en": "Italo Strike 16 December 2026 and Italy's Christmas Truce",
+      "deck_zh": "16 日 03:00 至 17 日 02:00，影響 14 個大區高速鐵路；18 日起進入耶誕罷工保護期",
+      "deck_en": "A 23-hour stoppage across 14 regions, just before the year-end protected period",
+      "coverage": [
+        "義大利鐵路網 RFI",
+        "ENAC"
+      ],
+      "links": [
+        {
+          "outlet": "Weekend in Europe",
+          "url": "https://weekendineurope.net/news-italy-italo-strike-16-december-christmas-strike-truce-2026",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "E-14": {
+      "headline_zh": "義大利率會 3 年內提 84 項軍備計畫，承諾逾 450 億歐元",
+      "headline_en": "Italy's military procurement requests pass 80 under Meloni",
+      "deck_zh": "較前一國會期的 378 億歐元增加近 20%；F-35 更新案追加 73 億為最大單項，僅 2027 年就要再增 30 億歐元",
+      "deck_en": "Up nearly 20% on the €37.8bn of the previous legislature; the F-35 Block 4 update adds €7.3bn, and 2027 alone carries €3bn more",
+      "coverage": [
+        "Milex",
+        "Reuters",
+        "L'Espresso",
+        "Defence Matters"
+      ],
+      "links": [
+        {
+          "outlet": "Milex 軍費觀察站（官方原文）",
+          "url": "https://www.milex.org/2026-12-15/da-inizio-legislatura-approvati-84-programmi-di-riarmo-per-45-miliardi-di-costo/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/military-procurement-requests-rise-italy-under-meloni-watchdog-says",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "L'Espresso",
+          "url": "https://lespresso.it/c/politica/2026-12-15/armamenti-difesa-governo-meloni-spesa-armi-decreti-difesa-caccia-f35-droni/66450",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Defence Matters",
+          "url": "https://defencematters.eu/italy-meloni-military-procurement-45-billion/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_status": "Milex 官方統計原文，經路透與 L'Espresso 交叉核對；Milex 由反戰團體支持，其匯總方式為自行認定",
+      "published": "2026-12-15",
+      "link_note": ""
+    },
+    "E-15": {
+      "headline_zh": "丹麥推全禁俄客簽證碰壁，義方以「有罪推定」反對",
+      "headline_en": "Denmark and Italy clash over visa ban for Russian tourists",
+      "deck_zh": "第 22 輪制裁未納入全禁案；芬、瑞典、愛、拉、立、波、荷 7 國支持丹麥，法國承諾 2027 年簽發量較 2025 減半",
+      "deck_en": "The dispute shows the EU has not settled its approach to Russian visitor visas",
+      "coverage": [
+        "Euronews"
+      ],
+      "links": [
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026-12-14/denmark-and-italy-butt-heads-over-visa-ban-for-russian-tourists",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Il Foglio（英文）",
+          "url": "https://www.ilfoglio.it/en/world/2026-12-14/news/il-no-dellitalia-al-divieto-dei-visti-turistici-russi-puo-rovinare-i-buoni-rapporti-con-la-danimarca--416669",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "EUobserver",
+          "url": "https://euobserver.com/259391/eu-ski-resorts-remain-open-to-russian-tourists-as-denmark-pushes-for-travel-ban-before-summer-season",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Meduza",
+          "url": "https://meduza.io/en/news/2026-12-16/european-commission-to-consider-issuing-russian-tourists-schengen-visas-valid-only-in-limited-territory",
+          "status": "dead",
+          "status_code": "404"
+        }
+      ],
+      "body_status": "以 Euronews 與 POLITICO 外長會報導為主，Il Foglio 披露內部否決風險，Meduza 補執委會後續態度",
+      "published": "2026-12-14",
+      "link_note": ""
+    }
+  }
+}
