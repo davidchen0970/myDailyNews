@@ -1,0 +1,9 @@
+local/
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
+.venv/
+node_modules/
+.idea/
+.vscode/
