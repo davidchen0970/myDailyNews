@@ -1,0 +1,618 @@
+{
+  "_說明": "非洲補強檔。連結均取自實際搜尋結果並經驗證。",
+  "day": "2026-12-16",
+  "stories": {
+    "F-01": {
+      "headline_zh": "蘇丹軍方無人機空襲達爾富爾 RSF 營區，傳逾 160 人死亡",
+      "headline_en": "Sudan's Army Drone Strikes on an RSF Camp in Darfur Kill at Least 160 Fighters, Officials Say",
+      "deck_zh": "尼阿拉郊外訓練營遭擊，為這場戰爭單次傷亡最嚴重的攻擊之一；據稱該批人員正準備開往科爾多凡",
+      "deck_en": "Drones hit a Rapid Support Forces training camp outside Nyala; officials on both sides speak anonymously",
+      "coverage": [
+        "Al Jazeera",
+        "Sterling Herald"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/sudan-army-drone-strikes-rsf-camp-nyala-160-killed/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026-12-15/sudans-army-bombs-rsf-military-headquarters-in-nyala",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "Associated Press",
+          "url": "https://apnews.com/article/c1a1013a6eb0f48e6e70d7c9fe85d3e2",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "The Daily Pioneer（美聯社稿）",
+          "url": "https://dailypioneer.com/world/sudan-drone-strike-on-darfur-camp-kills-160",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "傷亡數字來自雙方無名官員，尚無獨立驗證",
+      "body_zh": "蘇丹一名軍方高階人士與一名立場接近快速支援部隊（RSF）的官員向美聯社表示，軍方無人機在週末襲擊南達爾富爾邦首府尼阿拉郊外的一處 RSF 訓練營，至少 160 名武裝人員死亡、約 200 人受傷，是這場自 2023 年 4 月爆發的戰爭中單次傷亡最嚴重的攻擊之一。\n\n兩家媒體取得的說法在時間與標的上並不一致。半島電視台引述一名軍方消息人士稱，攻擊發生在 12 月 14 日深夜，目標是 RSF 在尼阿拉的軍事總部，至少 150 人死亡，該處人員正在受訓、計畫開往科爾多凡與青尼羅州；美聯社則報導為週末對城外訓練營的攻擊，並引述軍方將領稱襲擊當下武裝人員正在營內廣場集合點名，可解釋傷亡為何集中。\n\n那名與 RSF 友好的官員說，傷者被送往尼阿拉一家醫院，營區附近也有平民喪生，但平民人數不明。兩名談話者皆因未獲授權對外說明而匿名，有關數字無法獨立查證，RSF 至 12 月 15 日未公開回應。\n\n尼阿拉自 2023 年 10 月起由 RSF 控制，是其練兵、儲武與設立平行行政機構的重鎮；軍方 12 月 6 日稱摧毀尼阿拉機場一架運載軍備的貨機。半島電視台記者指出，軍方正加壓切斷 RSF 通往科爾多凡與青尼羅州的補給線。\n\n美聯社統計這場戰爭已造成近 6 萬人死亡、約 1,300 萬人流離失所；人道團體認為實際死亡數遠高於此。",
+      "body_en": "Unnamed Sudanese officials told the Associated Press that army drones struck a Rapid Support Forces training camp outside Nyala, capital of South Darfur, over the weekend, killing at least 160 fighters and wounding about 200 in one of the deadliest single attacks of a war that began in April 2023.\n\nThe two accounts differ on timing and target. A senior army source told Al Jazeera the strike hit RSF headquarters in Nyala late on 14 December, killing at least 150 fighters who were being trained for deployment to Kordofan and Blue Nile. AP described weekend strikes on a camp outside the city, with a military commander saying the fighters had been assembling in a courtyard for roll call, which may explain the concentration of casualties.\n\nAn RSF-allied official said the wounded were taken to a hospital in Nyala and that some civilians near the camp also died; the civilian toll is unknown. Both officials spoke anonymously because they were not authorised to brief the media, the figures could not be independently verified, and the RSF had not commented publicly as of 15 December.\n\nNyala has been held by the RSF since October 2023 and is used to train recruits, store weapons and house a parallel administration. On 6 December the army said it destroyed a cargo plane at the city's airport.\n\nAP counts nearly 60,000 deaths and about 13 million displaced, though aid groups say the true toll is far higher.",
+      "body_status": "以美聯社原稿與半島電視台訪稿為主；兩者對時間與死亡數（至少 150 或 160）說法不同，已並列。傷亡皆出自匿名官員、無獨立驗證。原連結為自我標榜「非原創報導、僅彙整」的轉載站，未以其為事實依據。"
+    },
+    "F-02": {
+      "headline_zh": "蘇丹指控衣索比亞支持快速支援部隊邊境集結",
+      "headline_en": "Sudan accuses Ethiopia of backing RSF build-up on border",
+      "deck_zh": "蘇丹外交部 12-14 聲明指控衣索比亞提供軍援與領土；12-15 埃及、沙烏地等 8 國外長聯署表達「嚴重關注」，但聲明未點名任何國家，集結說法亦無獨立查證",
+      "deck_en": "Sudan named Ethiopia on 14 December; the eight-foreign-minister communiqué of 15 December expresses grave concern but names no party to the build-ups",
+      "coverage": [
+        "Daily Zone Report"
+      ],
+      "links": [
+        {
+          "outlet": "卡達外交部",
+          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-and-seven-countries-voice-concern-over-military-escalation-in-sudan",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Radio Tamazuj（蘇丹外交部聲明）",
+          "url": "https://radiotamazuj.org/en/news/article/sudan-warns-of-rsf-military-build-up-along-eastern-border",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Dabanga",
+          "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "蘇丹外交部 12 月 14 日發表聲明，指控衣索比亞向快速支援部隊（RSF）提供軍事與後勤支援，包括協助其人員移動、允許衣索比亞領土被用來對蘇丹境內發動軍事行動，並把蘇丹與衣索比亞邊境、尤其是靠近格達雷夫州一帶的兵力集結形容為「極度危險的升級」。聲明呼籲非洲聯盟、聯合國及其他區域與國際組織促請衣索比亞停止相關作為，並稱蘇丹先前已就「衣國對其領土的攻擊」向非盟和平安全理事會與聯合國安理會提出申訴。\n\n12 月 15 日，埃及、沙烏地阿拉伯、卡達、科威特、阿曼、巴基斯坦、索馬利亞與土耳其 8 國外交部長發表聯合聲明，對蘇丹近期軍事升級、特別是青尼羅州情勢，以及「蘇丹東部邊境集結的報導」表達嚴重關注，警告進一步升級可能對區域和平與安全造成嚴重衝擊，呼籲各方展現最大限度克制，並重申堅定承諾蘇丹的主權、統一、獨立與領土完整。這份由巴基斯坦外交部以 374/2026 號新聞稿發布、卡達與沙烏地外交部同步公布的聲明，並未點名任何國家。\n\n衣索比亞否認涉入。總理的一名顧問稱與蘇丹爆發邊境戰爭是戰略錯誤，並反指埃及在升高緊張；衣方另指控蘇丹軍方支援越境襲擊衣國境內的武裝團體。相關集結說法同樣尚無獨立查證。\n\n人道方面，國際移民組織統計 1 月 11 日至 11 月 25 日間青尼羅州有 257,020 人逃離家園，是 10 月 15 日統計數 119,782 人的兩倍以上。開羅此前在 12 月 8 日召開緊急外交會議，邀請聯合國安理會會員國駐埃及使節討論青尼羅與東部邊境的軍事動態。",
+      "body_en": "Sudan's foreign ministry said in a statement on 14 December that it was monitoring what it called Ethiopian military and logistical support for the Rapid Support Forces, including facilitation of fighter movements and the use of Ethiopian territory for operations against Sudan, and described a build-up along the eastern border near Gedaref state as \"an extremely dangerous escalation\". It asked the African Union, the United Nations and other regional and international bodies to press Addis Ababa to halt it, saying Khartoum had already complained to the AU Peace and Security Council and the UN Security Council.\n\nA day later the foreign ministers of Egypt, Saudi Arabia, Qatar, Kuwait, Oman, Pakistan, Somalia and Türkiye issued a joint statement expressing \"grave concern\" over the escalation, \"particularly in the Blue Nile Region, as well as reports of military build-ups along Sudan's Eastern borders\". Numbered 374/2026 and published by Pakistan's foreign ministry, with Qatari and Saudi versions released the same day, it warns of \"serious implications\" for regional peace, calls for \"the utmost restraint\" and reaffirms commitment to Sudan's sovereignty, unity, independence and territorial integrity. It names no country.\n\nEthiopia has dismissed the claims as baseless. An adviser to the prime minister called a border war with Sudan a strategic mistake and accused Egypt of fuelling tensions, while Addis Ababa accuses Sudan's army of backing armed groups that stage incursions into Ethiopian territory. The build-up claims have not been independently verified.\n\nThe International Organization for Migration recorded 257,020 people displaced across Blue Nile state between 11 January and 25 November, more than double the 119,782 counted through 15 October. Egypt convened an emergency diplomatic meeting on 8 December on the same developments.",
+      "body_status": "以蘇丹外交部聲明（Radio Tamazuj 取得全文）、巴基斯坦外交部 374/2026 號聯合聲明與卡達外交部聲明為主，Dabanga 與埃及金字塔報報導交叉核對。原連結為黑名單彙整站，其「開羅劃下紅線」的框架未採為事實依據；八國聲明並未點名衣索比亞。"
+    },
+    "F-03": {
+      "headline_zh": "剛果（金）伊波拉疫情致死率升至 50%",
+      "headline_en": "Ebola outbreak death rate reaches 50% in DR Congo",
+      "deck_zh": "累計 13,278 例確診、6,635 例死亡；延遲確診、治療量能不足與安全局勢妨礙防疫",
+      "deck_en": "13,278 confirmed cases and 6,635 deaths as delayed diagnosis and insecurity hamper containment",
+      "coverage": [
+        "CGTN Africa",
+        "剛果衛生部"
+      ],
+      "links": [
+        {
+          "outlet": "CGTN Africa",
+          "url": "https://newsaf.cgtn.com/news/2026-12-16/Ebola-outbreak-death-rate-reaches-50-in-DR-Congo-1STSFWc5XPy/p.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "WHO 疫情快訊 2026-DON632",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "南非國家傳染病研究所疫情匯表",
+          "url": "https://www.nicd.ac.za/bundibugyo-virus-disease-updates/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "剛果民主共和國衛生部 12 月 15 日發布疫情通報，截至 12 月 13 日累計 13,278 例確診、6,635 例死亡，致死率達 50%。疫情波及 8 個省的 69 個衛生區，東部的伊圖里與北基伍兩省佔確診案的 94.3%。\n\n本波病原為 Bundibugyo 病毒。世界衛生組織指出，同一病毒物種過去兩次疫情的致死率，分別是 2007 年烏干達的 30% 與 2012 年剛果（金）的 50%。與扎伊爾型不同，Bundibugyo 型目前沒有核准疫苗與特定治療藥物，候選疫苗與藥物試驗正在剛果（金）進行。\n\n延遲確診是致死率偏高的主因。WHO 在 11 月的風險評估中表示，約 64% 的通報死亡發生在確診之前，並說「這些人當中許多在死前有就醫，卻沒有被轉介到伊波拉的照護路徑」；WHO 並警告，隨著更多死亡個案完成調查與結果確認，公布的致死率可能再上升。\n\n通報也提到醫療物資與設備短缺、治療量能不足、醫事人員罷工，以及北基伍前線人員遭受安全威脅。WHO 總幹事譚德塞 12 月上旬向安理會報告，自 5 月宣布疫情以來已查證 119 起攻擊醫療設施事件，呼籲各方達成至少 6 個月的停火，以保障醫療與人道人員往來。\n\n這起 5 月 15 日宣布的第 17 波伊波拉疫情，已是剛果（金）史上規模最大、全球史上第二大的伊波拉疫情，並仍屬國際關注公共衛生緊急事件；肯亞、奈及利亞、烏干達與法國出現的境外移入案例多已控制。",
+      "body_en": "DRC's health ministry reported on 15 December that as of 13 December the outbreak had produced 13,278 confirmed cases and 6,635 deaths, a case fatality rate of 50 per cent. The epidemic spans 69 health zones across eight provinces, with Ituri and North Kivu accounting for 94.3 per cent of confirmed infections.\n\nThe outbreak is caused by Bundibugyo virus. The WHO notes that previous outbreaks of the same species killed 30 per cent of confirmed patients in Uganda in 2007 and 50 per cent in the DRC in 2012. Unlike Zaire ebolavirus, there is no licensed vaccine or specific therapeutic for Bundibugyo virus disease, although candidate vaccine and treatment trials are under way in the DRC.\n\nLate detection drives the high toll. In a November risk assessment the WHO said about 64 per cent of reported deaths occurred before Ebola was detected, adding that \"many of these individuals sought care before death but were not referred to the Ebola care path\". The agency warned the rate could rise further as pending deaths are investigated and outcomes established.\n\nThe situation report also cites shortages of supplies and equipment, limited treatment capacity, health worker strikes and security threats against frontline staff in North Kivu. WHO chief Tedros Adhanom Ghebreyesus told the Security Council that 119 attacks on health care had been verified since May, and called for truces of at least six months to guarantee sustained access.\n\nDeclared on 15 May as the country's 17th Ebola outbreak, it is the largest ever recorded in the DRC and the second largest in history, and remains a public health emergency of international concern.",
+      "body_status": "以剛果（金）衛生部 12-15 疫情通報（經新華社與 CGTN 刊出）數字為主，致死率 50% 由該國通報數計算所得；攻擊醫療設施 119 起與停火呼籲出自 WHO 總幹事 12-11 安理會發言，另經 WHO 疫情快訊 2026-DON632 與南非國家傳染病研究所 12-14 匯表交叉核對。"
+    },
+    "F-04": {
+      "headline_zh": "南非憲法法院裁定性侵法「同意」認定標準違憲",
+      "headline_en": "South Africa's Top Court Rules Rape Law Fails Survivors and Gives Parliament Two Years to Fix It",
+      "deck_zh": "法院僅確認第 3、4 條（強姦與強制強姦）讀第 1(2) 條時違憲，未確認其他性犯罪條款、也未推翻「同意」的定義；限期國會 24 個月修法，期間法院未訂補充條文",
+      "deck_en": "Only sections 3 and 4 fall — the consent definition and the other sexual offences stand; 24 months for Parliament, with no reading-in in the interim",
+      "coverage": [
+        "BBC",
+        "AP",
+        "News24",
+        "Daily Maverick",
+        "SABC"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/south-africa-constitutional-court-rape-law-consent-unconstitutional/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Daily Maverick",
+          "url": "https://dailymaverick.co.za/article/2026-12-15-concourt-rules-parts-of-sexual-offences-act-unconstitutional-in-landmark-rape-laws-case/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "GroundUp",
+          "url": "https://groundup.org.za/article/concourt-declares-rape-law-loophole-unconstitutional/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/south-africa/2026-12-15-concourt-finds-gaps-in-sexual-offences-law-unconstitutional/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "南非憲法法院 12 月 15 日就 The Embrace Project NPC 及其他人訴司法部部長案（案件編號 CCT 314/24、CCT 315/24）宣判，確認比勒陀利亞高等法院 2024 年 9 月裁定的部分內容：2007 年《刑法（性犯罪及相關事項）修正法》第 3 條與第 4 條，併同第 1(2) 條讀，未把行為人錯誤且不合理地相信對方同意時的非合意性侵入行為入罪，與憲法抵觸而無效。\n\n法院並未確認同法第 5、6、7、8、9 與 11A 條（含性侵害等其他性犯罪）違憲，也未推翻第 1(2) 條對「同意」的定義。宣告無效自裁定日起停止執行 24 個月，交由國會修法；其間法院未如高等法院那樣訂定補充條文，也未指定替代的認定標準，修法方式留給國會決定。\n\n主筆判決的 Theron 大法官說，現行法「使一群被害人失去重要的保護與救濟途徑，只因為行為人的信念不合理」，並指出因該法訂有嚴苛的強制最低刑期、修法後可能適用更多被告，如何設計由國會裁量；Kollapen 大法官提出部分不同意見，認為「未經同意」的定義本身也應修正。\n\n本案由反性別暴力組織 Embrace Project 與性侵倖存者 Inge Holzträger 於 2022 年 11 月提起。在她先前的案件中，法院認定她並未同意，但檢方未能證明被告當時知悉此點，被告因此獲判無罪。Embrace Project 共同創辦人 Lee-Anne Germanos 在裁定公布後說，她和律師團隊「淚流滿面、不斷傳紙巾」。\n\n南非警方統計 2026 年第二季通報性侵案 9,908 件，較去年同期下降 2.4%。",
+      "body_en": "On 15 December 2026 the Constitutional Court handed down judgment in The Embrace Project NPC and Others v Minister of Justice and Correctional Services (CCT 314/24 and CCT 315/24), confirming in part a September 2024 order of the Gauteng Division, Pretoria. Sections 3 and 4 of the Criminal Law (Sexual Offences and Related Matters) Amendment Act 32 of 2007, read with section 1(2), are invalid to the extent that they fail to criminalise non-consensual sexual penetration where the perpetrator wrongly and unreasonably believed the complainant was consenting.\n\nThe court did not confirm invalidity for sections 5, 6, 7, 8, 9 and 11A, and left the statutory definition of consent intact. The declaration is suspended for 24 months so that Parliament can remedy the defect; unlike the High Court, the majority ordered no reading-in for the interim period and did not prescribe how the new provisions should be framed.\n\nJustice Leona Theron said the law \"deprives a crucial avenue of protection and redress from one group of survivors based solely on the unreasonable belief of the perpetrators\", and that severe statutory minimum sentences made the choice of remedy a parliamentary one. Justice Jody Kollapen partly dissented, arguing that the \"without consent\" definition should also have been amended.\n\nThe challenge was lodged in November 2022 by the Embrace Project and survivor Inge Holzträger, whose attacker was acquitted because the state failed to prove he knew she had not consented. Embrace co-director Lee-Anne Germanos said the legal team \"burst into tears\" as the judgment was read.\n\nSAPS recorded 9,908 rape cases in the second quarter of 2026, 2.4 per cent fewer than a year earlier.",
+      "body_status": "以憲法法院新聞摘要（CCT 314/24、CCT 315/24）、GroundUp 與 TimesLIVE 的判決報導為主，Daily Maverick 補當事人引語與案件歷程，警方統計出自南非警方第二季數據；三家報導對「未確認的條款」範圍說法一致。原連結的轉載站未採為事實依據。"
+    },
+    "F-05": {
+      "headline_zh": "卡加梅反彈歐盟制裁盧安達新任礦務部長",
+      "headline_en": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
+      "deck_zh": "卡加梅是在 12-15 烏瓦絲的宣誓典禮上發言，稱這是「蔑視」、懲罰的是盧安達而非她本人，並指其掩蓋鄰國與歐洲國家之間的問題",
+      "deck_en": "He spoke at her swearing-in on 15 December, four days after the EU listing took effect; the listing is a restrictive measure, not a criminal conviction",
+      "coverage": [
+        "BBC News Africa",
+        "NewsKenya"
+      ],
+      "links": [
+        {
+          "outlet": "NewsKenya",
+          "url": "https://www.newskenya.net/news/12771016-kagame-hits-back-at-eu-over-sanctions-on-rwanda-s-new-mining-minister",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "BBC News",
+          "url": "http://www.bbc.co.uk/news/articles/cqvg2jeklk7do",
+          "status": "timeout",
+          "status_code": "no response"
+        },
+        {
+          "outlet": "歐盟理事會新聞稿",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026-12-11/democratic-republic-of-the-congo-council-updates-and-renews-the-eu-autonomous-restrictive-measures-regime",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "The Straits Times（路透社稿）",
+          "url": "https://www.straitstimes.com/world/rwandas-president-says-mining-minister-sanctioned-by-eu-did-nothing-wrong",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "盧安達總統卡加梅 12 月 15 日在基加力主持 Alice Uwase 的宣誓就職儀式，公開抨擊歐盟對她的制裁，稱這是「蔑視」，並說「不是 Alice 本人做了什麼錯事，他們懲罰的是盧安達」，又指此舉掩蓋「我們鄰國的問題，或鄰國與那些歐洲國家之間的問題」。\n\n歐盟理事會 12 月 10 日作出決定、12 月 11 日公布於歐盟公報並生效，將時任盧安達礦業石油天然氣管理局（RMB）執行長的 Uwase 列入制裁名單。理事會在理由書中稱，她負責監管盧安達礦業與礦物溯源，而自剛果（金）境內由 M23 控制區開採的礦產被非法運入盧安達、與本地礦產混合後以盧安達礦產名義出口。措施包括資產凍結、禁止任何人向其提供資金，以及禁止入境或過境歐盟會員國。\n\n在同一輪檢視中，理事會把這套因剛果（金）情勢而設的自主制裁框架延長至 2027 年 12 月 12 日，新增 1 人、移除 5 人、更新 9 筆，名單計有 23 名個人與 1 個實體；另有 61 筆聯合國列名案被轉置進歐盟法。\n\nUwase 於 2025 年 7 月出任 RMB 執行長，12 月 14 日被任命為新設礦業部部長、15 日宣誓；她對制裁未公開回應。卡加梅說：「這次的挑戰不會是最後一次，明天、後天還會有；它們到來時，讓我們已經準備好面對。」\n\n此為列名式限制措施，並非刑事定罪。盧安達否認支持 M23；美國財政部 11 月亦曾以類似指控對盧安達軍方與國防部實施措施。路透社報導，Uwase 未回應記者的置評請求。",
+      "body_en": "Speaking at Alice Uwase's swearing-in in Kigali on 15 December, President Paul Kagame called European Union sanctions against his new minerals minister an act of \"contempt\", saying: \"It is not that Alice herself committed any wrongdoing; they are punishing Rwanda.\" He added that the move served \"to cover up the problems of our neighbours, or the problems between our neighbours and those European countries\".\n\nThe Council of the EU adopted the listing on 10 December; it took effect on 11 December on publication in the Official Journal. The Council stated that Uwase, then chief executive of the Rwanda Mines, Petroleum and Gas Board, was responsible for oversight of Rwanda's mining sector and mineral traceability, and that minerals from M23-held areas of the DRC are smuggled into Rwanda, mixed with local output and exported as Rwandan. The measures impose an asset freeze, a prohibition on making funds available to her, and an entry and transit ban.\n\nIn the same review the Council extended the autonomous regime to 12 December 2027, adding one person, removing five and amending nine, leaving 23 individuals and one entity listed alongside 61 UN listings transposed into EU law.\n\nUwase, appointed RMB chief executive in July 2025 and named to the newly created ministry on 14 December, did not comment publicly; Reuters reported she did not respond to requests for comment. Kagame said: \"This latest challenge will not be the last. Others will come, tomorrow and the day after.\"\n\nA listing is a restrictive measure, not a criminal conviction. Rwanda denies supporting M23, and the US Treasury sanctioned Rwanda's defence ministry in November over the same allegation.",
+      "body_status": "引語以英國廣播公司與路透社原文為準，制裁依據為歐盟理事會 12-11 新聞稿與歐盟公報法律行為（2026/2729、2026/2730、2026/2731），並與盧安達境內媒體報導交叉核對。原連結為 BBC 稿的轉載站，未以其為獨立依據。"
+    },
+    "F-06": {
+      "headline_zh": "剛果金總統敦促完整執行東部和平協議",
+      "headline_en": "Tshisekedi Urges Full Implementation Of Peace Agreements In State Of The Nation Address",
+      "deck_zh": "強調對話不得犧牲主權、領土完整與受害者司法正義；並承諾推動 2027 至 2030 軍事建軍法案",
+      "deck_en": "Felix Tshisekedi told parliament dialogue must not compromise sovereignty, territorial integrity or victims' justice",
+      "coverage": [
+        "QNC News",
+        "剛果國會"
+      ],
+      "links": [
+        {
+          "outlet": "QNC News",
+          "url": "https://qncnews.com/2026-12-16/tshisekedi-urges-full-implementation-of-peace-agreements-in-state-of-the-nation-address",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "剛果（金）總統府",
+          "url": "https://presidence.cd/actualites-une",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "剛果（金）總統府國情咨文全文",
+          "url": "https://presidence.cd/uploads/files/DISCOURS%20sur%20l%E2%80%99ETAT%20DE%20LA%20NATION.pdf",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "TV5Monde",
+          "url": "https://information.tv5monde.com/afrique/rd-congo-ce-quil-faut-retenir-du-discours-sur-letat-de-la-nation-de-felix-tshisekedi-2848976",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "剛果（金）總統齊賽凱迪 12 月 14 日依憲法第 77 條，在人民宮向國會兩院合組的國會大會發表年度國情咨文，要求完整執行東部和平協議，並為對話設下明確界線：「我們對對話的意願，不得損害我們的主權、領土完整，或被害人獲得正義的權利。」\n\n他點名盧安達「仍未自我國領土撤軍」，儘管雙方已於 2025 年 6 月 27 日簽署、同年 12 月 4 日在華盛頓確認和平協議，並重申應完整履行聯合國安理會第 2773 號決議。他表示，在華府協議聯合監督機制辨識出的 6 處 FDLR 存在區域中，有 5 處處於盧安達或其盟友控制之下，僅北基伍瓦利卡萊一區對剛果軍開放且仍遭攻擊；他說不能要求本國在「由要求解除武裝者所控制的地區」解除武裝。\n\n他援引官方數字指，自 2025 年 12 月以來至少有 806 人被遣返盧安達，包括 218 名 FDLR 戰鬥人員、153 名其他武裝團體成員與 435 名隨行人員；11 月 10 日並已核定一項解除武裝、復員與集中安置的作業計畫。國防改革方面，他說 2027 至 2030 年軍事規劃法將加速軍隊職業化與裝備現代化，警察部門另設 5 年招募並訓練 9 萬名警察的規劃。\n\n在多哈進程方面，他列舉通過路線圖、首次停火查核任務、在紅十字國際委員會主導下移交被拘留者，以及簽署人道准入議定書，但稱這些進展「仍因敵對行動、佔領與針對平民的暴力而脆弱」。他也重啟全國對話邀請，強調要「扎根於 26 省的現實」、著重鞏固國家而非分配權力，並說「權力經由投票箱取得、依憲法與法律所定方式競爭」。\n\n他同時宣布，第二次人口與住宅普查的編制作業預定 2027 年 7 月進行、年內公布結果，並將把免費教育延伸至小學後段。",
+      "body_en": "President Félix Tshisekedi addressed a joint session of parliament at the Palais du Peuple on 14 December under article 77 of the constitution, demanding full implementation of the peace agreements on the east while setting explicit limits: \"Our readiness for dialogue must not compromise our sovereignty, our territorial integrity or the victims' right to justice.\"\n\nHe said Rwanda \"has still not withdrawn its troops\" from Congolese territory despite the agreement signed on 27 June 2025 and endorsed at Washington on 4 December 2025, and reiterated the demand for full application of UN Security Council resolution 2773. Of six FDLR presence zones identified under the Washington accord's joint monitoring mechanism, he said five are under Rwandan control or that of allied forces, and that only Walikale, in North Kivu, remains accessible to Congolese forces and is still attacked.\n\nHe reported at least 806 people repatriated to Rwanda since December 2025 — 218 FDLR combatants, 153 fighters from other armed groups and 435 dependants — and said an operational disarmament, demobilisation and cantonment plan was validated on 10 November. He pointed to a 2027–2030 military programming law to professionalise the army and modernise equipment, alongside a police plan to recruit and train 90,000 officers in five years.\n\nOn the Doha process he listed the adopted roadmap, the first ceasefire verification missions, detainee transfers under the ICRC and a humanitarian access protocol, but said these gains \"remain undermined by continuing hostilities, occupation and violence against civilians\".\n\nHe also revived his national dialogue invitation, insisting it should consolidate the state rather than share power, and said the general enumeration of the second population and housing census is scheduled for July 2027.",
+      "body_status": "以剛果（金）總統府官網新聞稿與國情咨文全文 PDF 為主，Actualite.cd、TV5Monde、路透社與非洲電台報導交叉核對；引語均出自 12-14 演說文本。原連結 QNC News 所稱建軍法「已由兩院通過」與總統府文本的表述不完全一致，正文改用總統府原始措辭。"
+    },
+    "F-07": {
+      "headline_zh": "尚比亞將把 14.3 億美元 IMF 額度一半用於預算",
+      "headline_en": "Zambia to channel half of $1.43bn IMF facility towards budget support",
+      "deck_zh": "每筆撥款半數由央行轉貸政府、支應醫療、教育與道路；其餘留在央行重建外匯準備，以支應燃油與藥品進口並緩衝外部衝擊",
+      "deck_en": "Half of each tranche is on-lent to the budget for health, education and roads; the rest stays with the central bank to rebuild reserves",
+      "coverage": [
+        "Zambia Monitor",
+        "IMF"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Zambia Monitor",
+          "url": "https://zambiamonitor.com/zambia-to-channel-half-of-1-43-billion-imf-facility-towards-budget-support/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IMF 新聞稿 PR 26/411",
+          "url": "https://www.imf.org/en/news/articles/2026-12-14/pr-26411-imf-executive-board-approves-a-new-36-month-ecf-arrangement-with-zambia",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "The Zambian Observer（財政部聲明）",
+          "url": "https://zambianobserver.com/imf-executive-board-has-approved-a-us1-43-billion-extended-credit-facility-arrangement-for-zambia/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "國際貨幣基金執行董會 12 月 14 日批准尚比亞新的 36 個月延長信用額度（ECF）安排，金額 10.7602 億 SDR（約 14.3 億美元，相當於份額的 110%），可立即提取 1.537171 億 SDR（約 2.05 億美元）。IMF 在新聞稿中說明，每筆撥款的 50% 由央行轉貸政府以支應預算，其餘用於重建國際準備；後續資金每 6 個月視方案審查結果發放。\n\n總統希奇萊馬 12 月 15 日透過發言人 Clayson Hamsaka 發布聲明回應，將此定位為「從經濟穩定轉向加速且包容的成長」的關鍵轉折。他說預算那半將支應醫療、教育與道路等國家優先事項，並減少對高成本借貸的依賴；準備那半交由尚比亞央行，以穩定幣值、支付燃油與藥品等必需進口，並緩衝銅價下跌與乾旱等外部衝擊。\n\nIMF 的展望為 2026 年成長 5.6%、2027 年因聖嬰現象衝擊農業與發電而趨緩至 4.9%；2026 年底通膨 7%、2027 年平均 7.5%；2026 年經常帳逆差佔 GDP 1.9%，年底準備規模 59 億美元、約 3.7 個月進口。方案的目標是把基本餘額（不含債息）在 2029 年提高到佔 GDP 3%。\n\nIMF 也點出 2026 年的財政失誤：稅收不如預期、暫時的燃油稅減收，以及糧食儲備局支出大幅超出預算。副總裁兼會議主席 Nigel Clarke 說，「在 2026 年的脫軌之後恢復財政整頓，對維護債務永續與緩解融資壓力至關重要」，並要求讓該局回到戰略儲備的職掌、在核准預算內運作並強化安全機制。\n\n方案核准前有 3 項先決動作：提交含量化稅收措施與修正後欠款清償策略的 2027 年國家預算、向國會提出反貪腐法案、重啟 TAZAMA 石油管線開放准入的競爭性招標。前一階 17 億美元方案已於 2026 年 1 月結案；尚比亞 2020 年成為疫情期間非洲第一個主權違約的國家，目前外部債務重組協議約涵蓋 96% 的債務範圍。",
+      "body_en": "The IMF's Executive Board approved a new 36-month Extended Credit Facility arrangement for Zambia on 14 December worth SDR 1,076.02 million — about US$1.43 billion, or 110 per cent of quota — with SDR 153.7171 million, roughly US$205 million, available immediately. The Fund said 50 per cent of each disbursement will be on-lent by the central bank to help finance the budget while the remainder rebuilds reserves, with later instalments subject to reviews every six months.\n\nPresident Hakainde Hichilema said on 15 December, in a statement issued by spokesman Clayson Hamsaka, that the budget share would fund healthcare, education and roads while reducing reliance on expensive borrowing, and that the allocation to the Bank of Zambia would support the currency, pay for essential imports such as fuel and medicine, and cushion shocks including falling copper prices and drought. He called it \"a decisive shift from economic stabilisation to accelerated, inclusive growth\".\n\nThe Fund projects growth of 5.6 per cent in 2026 moderating to 4.9 per cent in 2027 amid El Niño disruptions, end-2026 inflation of 7 per cent, a current account deficit of 1.9 per cent of GDP, and reserves of US$5.9 billion, equivalent to 3.7 months of prospective imports. The programme targets a primary surplus of 3 per cent of GDP by 2029.\n\nIMF officials attribute 2026 fiscal slippage to weaker revenue, temporary fuel-tax relief and spending by the Food Reserve Agency well above budget. Deputy Managing Director Nigel Clarke said restoring consolidation \"after the 2026 slippages is critical to safeguarding debt sustainability and easing financing pressures\".\n\nApproval followed three prior actions: the 2027 budget with quantified revenue measures, an Anti-Corruption Bill sent to parliament, and resumed competitive open-access tenders on the TAZAMA pipeline. It succeeds a US$1.7 billion programme that ended in January 2026.",
+      "body_status": "以 IMF 新聞稿 PR 26/411（SDR 金額、50% 轉貸設計與經濟預測）為主，希奇萊馬引語取自其發言人聲明（Zambia Monitor 刊出），財政部長回應與 3 項先決動作經新華社與 Zambian Observer 交叉核對。原連結的 AI 彙整站僅供索引。"
+    },
+    "F-08": {
+      "headline_zh": "IMF 完成盧安達延長信用額度方案首次審查",
+      "headline_en": "IMF approves about $35.7 million for Rwanda after first ECF review",
+      "deck_zh": "執行董會同時舉行政策諮詢條款下的磋商",
+      "deck_en": "About $35.7m becomes available with completion of the first review",
+      "coverage": [
+        "IMF",
+        "盧安達新聞社"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Rwanda News Agency",
+          "url": "https://rnanews.com/imf-approves-us35-7-million-for-rwanda/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IMF 新聞稿 PR 26/409",
+          "url": "https://www.imf.org/en/news/articles/2026-12-14/pr26409-imf-exec-board-concludes-the-first-review-under-extended-credit-facility-arrangement-rwanda",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "盧安達財政與經濟規劃部",
+          "url": "https://www.minecofin.gov.rw/news-detail/imf-executive-board-completes-first-review-of-rwandas-ecf-supported-program-releases-us357-million",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "KT Press",
+          "url": "https://www.ktpress.rw/2026/12/imf-disburses-over-rwf-50-billion-for-rwanda",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "國際貨幣基金執行董會 12 月 14 日完成盧安達在延長信用額度（ECF）方案下的第 1 次審查，同時依方案的貨幣政策諮詢條款舉行政策磋商；完成審查使約 3,570 萬美元（2,643.30 萬 SDR）可立即動用。該 ECF 於 2026 年 6 月 8 日核准，總額度 1.85031 億 SDR（約 2.5 億美元，相當於份額 115.5%）、期限 38 個月。\n\nIMF 指出，截至 6 月底的所有量化績效標準、持續性績效標準與參考指標均已達成，結構改革在國內歲收徵集、國營事業透明度與監督、本地市場發展及外匯市場運作等方面有進展。但因通膨在 6 月底超出方案設定的諮詢區間，觸發本次與執行董會的磋商。\n\n經濟基本面方面，2026 上半年實質 GDP 年增 9.7%，由營建、貿易、資訊通訊與運輸帶動，全年成長預估 7.8%；財政整頓與名目 GDP 成長改善了債務路徑。物價則是弱點：IMF 預估 2026 年平均通膨 13.1%，遠高於 2025 年的 7.0%，並認為風險偏向下行。\n\n代理主席暨副總裁 Min Liao 表示，「盧安達經濟在多重衝擊下展現韌性，反映強烈的決策與改革承諾」，但「通膨仍明顯偏高，財政與外部緩衝承壓」；他說「進一步以數據為據的貨幣緊縮仍有必要」，以抑制供給衝擊的第二輪效應、讓通膨回到中期目標，並呼籲提高匯率彈性、在對外借款時優先爭取優惠性融資。\n\n盧安達財政與經濟規劃部同日發聲明接受評估，承認通膨因國際油價、肥料價格與國內物價壓力而上升，承諾以數據導向的貨幣緊縮讓通膨回到中期目標，並維持可信的中期財政整頓路徑。IMF 並說金融體系穩定、資本充足，但信貸快速成長與集中度風險需持續監控，以備下一輪金融部門評估方案。",
+      "body_en": "The IMF Executive Board on 14 December completed the first review of Rwanda's programme under the Extended Credit Facility and held a consultation under the arrangement's monetary policy consultation clause, making about US$35.7 million (SDR 26.4330 million) available for immediate disbursement. The ECF was approved on 8 June 2026 with access of SDR 185.031 million — about US$250 million, or 115.5 per cent of quota — over 38 months.\n\nThe Board found programme performance satisfactory, with all end-June quantitative performance criteria, the standard continuous performance criteria and indicative targets met, and progress on domestic revenue mobilisation, state-owned enterprise transparency and oversight, domestic market development and foreign exchange market functioning. Inflation exceeding the programme's consultation band at end-June is what triggered the parallel consultation.\n\nReal GDP grew 9.7 per cent year on year in the first half of 2026 on construction, trade, ICT services and transport, and growth is projected at 7.8 per cent for the year, while fiscal consolidation and strong nominal GDP improved the debt path. Average inflation, however, is projected at 13.1 per cent in 2026, up from 7.0 per cent in 2025, with risks tilted to the downside.\n\nActing Chair and Deputy Managing Director Min Liao said \"Rwanda's economy has demonstrated resilience in the face of multiple shocks\", while warning that inflation is \"significantly elevated\" and fiscal and external buffers remain under pressure. He said \"further data-driven monetary policy tightening remains necessary\" and called for greater exchange rate flexibility and priority for concessional external borrowing.\n\nRwanda's finance ministry issued its own statement the same day accepting the assessment and reiterating its commitment to return inflation to its medium-term target. The Fund said the financial sector remains stable and well capitalised but requires continued vigilance ahead of the next Financial Sector Assessment Program.",
+      "body_status": "以 IMF 新聞稿 PR 26/409 全文與盧安達財政與經濟規劃部 12-14 官方聲明為主，Min Liao 引語逐句核對原文；額度與時序另經盧安達新聞社與 KT Press 報導交叉核對。原連結的 AI 彙整站僅供索引。"
+    },
+    "F-09": {
+      "headline_zh": "仲裁裁決查德賠償薩瓦納能源 1.87 億美元",
+      "headline_en": "Chad ordered to pay Savannah Energy $187 million over 2023 nationalisation",
+      "deck_zh": "兩份裁決合計淨額 1.873 億美元；查德政府另行公布約 1.38 億美元的算法，差異在利息、訴訟費用與對埃克森美孚的反請求如何折抵",
+      "deck_en": "The two awards net US$187.3m on Savannah's calculation and about US$138m on Chad's; neither communiqué identifies who must actually pay",
+      "coverage": [
+        "國際商會 ICC",
+        "Camer.be",
+        "237 Online"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Camer.be",
+          "url": "https://camer.be/actualites/economie/le-tchad-condamne-a-payer-187-millions-de-dollars-a-savannah-le-cameroun-implique",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "薩瓦納能源證交所公告",
+          "url": "https://www.savannah-energy.com/application/files/9817/9732/9185/2026_12_15_Arbitration_Awards_final.pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Tchadinfos（查德部長聲明全文）",
+          "url": "https://tchadinfos.com/2026-12-15/le-ministere-des-mines-se-felicite-des-sentences-rendues-contre-savannah-energy-et-reste-ouvert-aux-investissements-internationaux/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Business in Cameroon",
+          "url": "https://www.businessincameroon.com/public-management/1512-17403-savannah-energy-wins-cfa-140-2-billion-award-over-loss-of-chad-cameroon-pipeline-stake",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "英國薩瓦納能源（Savannah Energy）12 月 15 日在證交所公告，國際商會（ICC）仲裁庭就其子公司 Savannah Chad Inc.、Savannah Midstream Investment Limited 與查德共和國及其關聯機構間，針對被國有化資產的爭端作出兩份裁決，合計現值淨額約 1.873 億美元。\n\n第一份裁決針對 SMIL 被排除於 COTCo 股東之外（該公司擁有並經營查德—喀麥隆輸出管線的喀麥隆段），裁給本金 1.834 億美元，加上自 2023 年 7 月 24 日起算、估計約 4,440 萬美元的利息，以及約 380 萬美元的淨訴訟費用，共 2.316 億美元。第二份就其失去 TOTCo 權益裁給 490 萬美元、利息約 130 萬美元，同時准許查德對 Savannah Chad Inc. 的反請求約 5,050 萬美元。執行長 Andrew Knott 說：「仲裁庭承認薩瓦納有權就國有化資產的價值獲得賠償，證實了我們的法律立場。」\n\n查德政府早一天、12 月 14 日由礦業、石油與地質部長 Fatima Haram Acyl 簽署聲明，稱裁決「確立 Doba 資產國有化的正當性」，並說薩瓦納在兩案中求償超過 10 億美元、僅獲裁給 1.88 億美元，另有約 5,000 萬美元（主要涉及油井未拆除）應由薩瓦納與埃克森美孚付給查德國，因此淨額約為 1.38 億美元。總統德比同日在官方專頁稱這是查德「正當的勝利」。\n\n兩組數字的差異來自計算基礎：薩瓦納計入利息與訴訟費用，查德則把對埃克森美孚的反請求一併折抵。兩份裁決目前都未公開，雙方各自的敘述均無法以裁決本文驗證；兩份聲明也沒有指明由誰實際付款，查德聲明並強調「仲裁庭未對 COTCo 作出任何判賠」。\n\n案情方面，薩瓦納 2022 年 12 月以 4.07 億美元買下埃克森美孚在查德與喀麥隆的資產，取得 COTCo 間接 41.06% 的權益；查德反對該交易，於 2023 年 3 月 23 日以總統命令國有化，同月 31 日以法律確認並及於 TOTCo 約 40% 的持股。薩瓦納另在公告中指出，收購資金來自埃克森美孚集團內一家公司的債務額度，至 2026 年 6 月 30 日餘額約 1.59 億美元，其中約 3,700 萬美元對母公司有追索權。",
+      "body_en": "Savannah Energy said in a 15 December stock exchange announcement that an ICC arbitral tribunal had issued two awards in the disputes between its subsidiaries Savannah Chad Inc. and Savannah Midstream Investment Limited and the Republic of Chad over nationalised assets, with a combined current net amount of about US$187.3 million.\n\nThe first award, for SMIL's removal as a shareholder of COTCo — which owns and operates the Cameroonian section of the Chad–Cameroon export pipeline — grants US$183.4 million in principal plus about US$44.4 million in interest accruing from 24 July 2023 and about US$3.8 million in net costs, totalling US$231.6 million. The second awards US$4.9 million plus about US$1.3 million of interest for the loss of its TOTCo interest, and upholds counterclaims in Chad's favour of about US$50.5 million. Chief executive Andrew Knott said the tribunal \"recognised the right of Savannah to be compensated for the value of the assets nationalised\".\n\nChad's government gave its own account a day earlier. In a 14 December communiqué signed by Mines, Petroleum and Geology Minister Fatima Haram Acyl, it said the tribunal found the nationalisation of the Doba assets justified, that Savannah had claimed more than US$1 billion and received US$188 million, and that Chad is owed about US$50 million by Savannah and ExxonMobil, largely for wells that were not decommissioned — a net of about US$138 million. President Mahamat Idriss Déby Itno called it a \"legitimate victory\".\n\nThe gap between the totals is methodological: Savannah counts interest and costs, Chad nets out the counterclaim. Neither award has been published, so neither account can be checked against the text, and neither communiqué identifies who must actually pay. Chad's statement stresses that \"no award was made against COTCO\".\n\nSavannah bought ExxonMobil's Chad and Cameroon assets for US$407 million in December 2022; Chad nationalised them by decree on 23 March 2023, confirmed by law on 31 March.",
+      "body_status": "以薩瓦納能源 12-15 證交所公告原文（兩份裁決的金額、利息起算日與反請求）與查德礦業石油地質部 12-14 聲明全文為主，Business in Cameroon、World Oil 與 Upstream 交叉核對；雙方淨額差異已註明為算法不同，裁決本文未公開、付款義務人不詳。"
+    },
+    "F-10": {
+      "headline_zh": "莫三比克國會通過礦業稅制與國營事業兩案",
+      "headline_en": "Mozambique parliament approves revised mining tax regime and state business law",
+      "deck_zh": "目的在於增加稅收、強化監督並鼓勵礦產品在地加工；國營事業法改組國家持股機構 IGEPE",
+      "deck_en": "The aim is to raise state revenue, improve oversight and encourage local mineral processing",
+      "coverage": [
+        "莫三比克國會",
+        "Club of Mozambique"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/business-in-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Club of Mozambique",
+          "url": "https://clubofmozambique.com/news/just-in-mozambique-parliament-unanimously-approves-revised-mining-tax-regime/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Jornal Domingo",
+          "url": "https://jornaldomingo.co.mz/economia/aprovadas-novas-regras-de-tributacao-mineira/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Moz24h（Lusa 通訊社稿）",
+          "url": "https://moz24h.co.mz/parlamento-mocambicano-da-luz-verde-a-reforma-do-see/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "莫三比克政府入口網站（第 35 次閣會公報）",
+          "url": "https://portaldogoverno.gov.mz/governo-aprova-alteracoes-aos-regimes-de-tributacao-e-beneficios-fiscais-do-petroleo-e-gas",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "莫三比克共和國議會 12 月 15 日一致通過修正「礦業活動特別稅租與優惠制度」的法案。該制度由 2014 年 9 月 23 日第 28/2014 號法律訂定、2017 年第 15/2017 號法律修正並重新公布；此次修正目的是配合今年 6 月通過的新《礦業法》，增加國家歲收、強化產業監督，並獎勵礦產品在地加工。\n\n新法定出分級礦產生產稅率：鑽石、稀土與重砂精礦為 8%；貴金屬、寶石與半寶石、鈦鐵礦、鋯石、金紅石與獨居石為 6%。凡在境內完成加工並創造附加價值者可折減 0.5 個百分點，條件是必須證明加工確實進行；稅基並擴大到礦石經處理、選煉與精選後的產品，以強化對申報產量與銷量的管控。法案同時限制不同法規間的優惠累加、原則上不得展期（除非符合《礦業法》所定不可抗力），大型開發案則保留自取得礦權至商業量產後 10 年的稅制穩定條款。\n\n財政部長 Carla Loveira 在提案時表示，修正要在提高對國家預算的貢獻與維持投資可預期性、競爭力之間取得平衡。\n\n國會另一項法案是 12 月 14 日經一致並終審通過的《國家企業部門法》，把現行國家持股管理機構 IGEPE 改制為「國家投資與持股管理實體」，賦予其募資、設立公司、取得與增資（含再資本化）、推動公司重組，以及為國家認定之戰略專案招商的權限；新法另設「戰略指導委員會」審定計畫與投資優先序，並擴大國企部門範圍，含括國家透過其他公營事業間接持股的公司。Loveira 指出，現行體制下 IGEPE 僅負協調、追蹤與財務監督之責，缺乏自有資本與自主財源，無法真正作為公共投資組合的管理者。\n\n同場議會另通過刑法與刑事訴訟法的局部修正案。閣揆發言人 Inocêncio Impissa 並宣布，政府已把稻米、糖與水泥等產品的臨時性數量進口限制延長 12 個月。",
+      "body_en": "Mozambique's Assembly of the Republic unanimously approved on 15 December a bill amending the Specific Taxation and Tax Benefits Regime for Mining Activities, established by law 28/2014 of 23 September 2014 and republished after law 15/2017, aligning it with the new Mining Law approved in June.\n\nThe bill sets the mining production tax at 8 per cent for diamonds, rare earths and heavy-sand concentrates and 6 per cent for precious metals, precious and semi-precious stones, ilmenite, zircon, rutile and monazite. It grants a 0.5 percentage point reduction for minerals processed nationally once effective transformation and local value added are proven, extends the tax base to products of ore treatment, processing and beneficiation, caps the stacking of incentives drawn from different statutes, makes benefits non-extendable except in force majeure cases, and keeps a fiscal stability window running from grant of the mining title until ten years after commercial production begins.\n\nFinance Minister Carla Loveira said the revision should raise the sector's contribution to the state budget without compromising predictability and the country's competitiveness in attracting investment.\n\nOn 14 December parliament definitively approved, also by consensus, the State Business Sector Law, which converts the State Holdings Management Institute, IGEPE, into a State Investment and Holdings Management Entity empowered to mobilise financing, establish companies, acquire holdings, carry out capitalisations and recapitalisations, restructure companies and attract investment for projects the state deems strategic. A High Council for Strategic Guidance would approve strategic plans and set investment priorities, and the definition of the state business sector is widened to include indirect state shareholdings. Loveira said IGEPE currently only coordinates, monitors and exercises financial oversight, without its own statutory capital or autonomous financing.\n\nParliament also approved partial revisions to the penal code and criminal procedure code. Government spokesman Inocêncio Impissa said temporary quantitative import restrictions on rice, sugar and cement had been extended for twelve months.",
+      "body_status": "以 Jornal Domingo 與 notícias.co.mz 刊出的議會決議內容、Lusa 通訊社稿（經 Moz24h 與 Club of Mozambique 刊出）的部長提案說明為主，稅率與穩定條款逐項與法語新聞社社 FAAPA 報導核對；兩案的通過日期（12-15 與 12-14）以各該原文為準，三處來源一致。"
+    },
+    "F-11": {
+      "headline_zh": "歐盟將納米比亞 Uis 鋰礦列為戰略專案",
+      "headline_en": "EU grants strategic project status to Andrada's Uis lithium project in Namibia",
+      "deck_zh": "依關鍵原物料法認定，強化納米比亞在歐洲關鍵礦產供應鏈的角色",
+      "deck_en": "The designation under the Critical Raw Materials Act strengthens Namibia's role in EU supply chains",
+      "coverage": [
+        "歐盟執委會",
+        "Windhoek Observer"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/europe-and-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Windhoek Observer",
+          "url": "https://observer24.com.na/eu-grants-strategic-project-status-to-andradas-uis-lithium-project/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟駐納米比亞代表團",
+          "url": "https://www.eeas.europa.eu/delegations/namibia/eu-grants-strategic-project-status-andradas-uis-lithium-project_en",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟執委會新聞稿 IP/26/2712",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2712",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Namibian",
+          "url": "https://www.namibian.com.na/andradas-uis-lithium-expansion-gets-eu-backing",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐盟執委會 12 月 8 日以執行決定 C(2026) 9950 將安卓達礦業（Andrada Mining）在納米比亞埃龍戈區 Uis 礦的鋰礦擴產計畫，列為《關鍵原物料法》（Regulation (EU) 2024/1252）第 7 條下的「戰略專案」，屬本輪在歐盟境外選出的 19 個專案之一。執委會新聞稿說明，19 案係自 68 件完整申請中選出，全部取得宿主國政府的明確同意。\n\n這是納米比亞本輪唯一入選的專案，也是非洲唯一的鋰礦專案；全球獲選的 4 個鋰專案中，其餘位於加拿大與阿根廷。非洲在本輪只有 3 案入選，另兩件為南非的錳加工專案與坦尚尼亞的石墨專案。納米比亞另一件 Okanjande 石墨專案已在 2025 年 3 月獲列名。\n\nUis 是一座位於納米比亞西部、仍在產的錫礦，由安卓達全資子公司 Uis Tin Mining Company 營運。擴產構想是從既有錫選廠丟棄的物料中回收鋰，初步目標為年產鋰精礦 5 萬噸；安卓達並表示長期希望在納米比亞境內把含鋰礦物煉到電池製造商所需的品質，讓納米比亞留住更多價值。\n\n執委會駐納米比亞代表團指出，列名不等於承諾出資，也不保證未來銷售；它所帶來的是執委會、會員國與金融機構的協調支持，主要用於協助取得融資與對接潛在買家。歐洲投資銀行已於 2026 年同意提供最高 3,800 萬納元、以歐盟資金計約 200 萬歐元的技術援助，把可行性研究推進到可融資階段；歐盟另於今年 5 月宣布 7,800 萬納元支持 ProLith 專案（安卓達與芬蘭地質調查局及 Metso 合作，處理把透鋰石轉為電池級鋰化合物的課題）。\n\n安卓達執行長 Anthony Viljoen 說，此列名「把全球門戶倡議下的納米比亞—歐盟路線圖付諸實踐，推進在地礦產加值」。公司先前的研究僅達初步可行性等級，公告未提供資本支出、買家與開工日期；5 萬噸年產量仍是目標，須待後續研究才能作出開發決定。",
+      "body_en": "The European Commission's implementing decision C(2026) 9950 of 8 December recognised Andrada Mining's Uis Mine Lithium Expansion Project in Namibia's Erongo region as a Strategic Project under the Critical Raw Materials Act, regulation (EU) 2024/1252. It is one of 19 projects in third countries in the Commission's second non-EU round, selected from 68 complete applications, all of which had \"the explicit approval of their host countries\".\n\nIt is the only Namibian project and the only lithium project in Africa on the list, and one of four lithium projects worldwide alongside sites in Canada and Argentina. Only three African projects were selected, the others being a manganese processing project in South Africa and a graphite project in Tanzania; Namibia's Okanjande graphite project was designated in March 2025.\n\nUis is an operating tin mine run by Andrada's wholly owned subsidiary Uis Tin Mining Company. The expansion would recover lithium from material discarded by the existing tin plant, with an initial target of 50,000 tonnes of concentrate a year, and the company says it ultimately wants to upgrade the lithium-bearing mineral in Namibia to battery-manufacturer quality.\n\nThe designation is neither a funding commitment nor a sales guarantee. It provides facilitated access to financing and support in identifying potential buyers. The European Investment Bank agreed in 2026 to provide up to N$38 million of EU-funded technical assistance for the feasibility study, and the EU announced N$78 million in May for ProLith, a project with the Geological Survey of Finland and Metso.\n\nAndrada chief executive Anthony Viljoen said the listing \"puts the Namibia-EU roadmap under the Global Gateway initiative into practice by advancing local beneficiation\". Earlier studies reached only prefeasibility level and the announcement gives no capital cost, buyer or start date; the 50,000-tonne figure remains a target.",
+      "body_status": "以歐盟執委會執行決定 C(2026) 9950 及附件、執委會新聞稿 IP/26/2712、歐盟駐納米比亞代表團 12-15 新聞稿，以及安卓達 12-10 證交所公告為主，The Namibian 與 Namibian Sun 補執行長引語。「列名即等同出資」的誤解已依官方文本排除；決定日期為 12-08，非 12-16。"
+    },
+    "F-12": {
+      "headline_zh": "查德與法國恢復陸空聯合演習",
+      "headline_en": "France and Chad resume joint air-ground drills",
+      "deck_zh": "演習於 12-14 在恩賈梅納至阿貝歇間實施，為 2024 年終止防務協議後罕見接觸",
+      "deck_en": "Nearly two years after the two countries ended their defence agreement, troops trained between N'Djamena and Abeche",
+      "coverage": [
+        "Le Pays",
+        "Tunisie Numerique"
+      ],
+      "links": [
+        {
+          "outlet": "AfrikaKompas",
+          "url": "https://afrikakompas.com/news/europe-and-africa-today-2026-12-16/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Le Pays",
+          "url": "https://lepaystchad.com/tchad-france-retour-aux-exercices-militaires/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Alwihda Info",
+          "url": "https://www.alwihdainfo.com/tchad-arrivee-dune-cinquantaine-de-soldats-francais/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Le Pays（查德）",
+          "url": "https://www.lepaystchad.com/exercice-aeroterrestre-conjoint-franco-tchadien-dans-le-cadre-du-partenariat-militaire-operationnel/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Africa Monitoring",
+          "url": "https://africamonitoring.com/news/africa/1352",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "法國參謀本部 12 月 14 日在社群平台宣布，法國武裝力量與查德國軍當天進行一場陸空聯合演習，由法國空天軍兵力主導，範圍從恩賈梅納延伸至東部瓦達伊區阿貝歇一帶；聲明稱該演習屬於兩國「作戰軍事夥伴關係」的一環，可「強化防禦夥伴關係，並加深兩軍的相互認識與信任」。\n\n路透社報導、並經非洲電台與 Alwihda Info 轉述，約 50 名法國軍人 12 月 12 日清晨抵達恩賈梅納，進駐 2025 年 1 月已由法國交還查德政府的中士長阿吉科賽空軍基地。社群網路流傳的畫面顯示 3 架 A400M 運輸機飛越阿貝歇。法國參謀本部未說明參與兵力總數與動用裝備，也未回應媒體對部署原因的提問；駐恩賈梅納的法國大使館拒絕就軍人抵達一事評論，查德當局也未回應路透社的詢問。\n\n這距離兩國終止防務協定不到兩年。查德當局 2024 年 11 月宣布終止雙方的防務合作協定，約 1,000 名法國駐軍隨之撤出、2025 年 1 月完成。轉折發生在今年 10 月 13 日，德比與馬克宏在巴黎會晤，兩國防長並簽署合作意向聲明，內容涵蓋訓練、專業知識與防務產業及技術交流；11 月 19 日兩架幻影 2000 戰機與一架運輸機曾在恩賈梅納短暫停留，法方當時稱是短期技術停留並包含訓練活動，查德方面則稱是一場反恐聯合演習。\n\n查德一名接近政府的消息人士向非洲電台表示，「一定還會舉行類似的演習」，都在 10 月巴黎簽署的合作意向聲明範圍之內。未來夥伴關係的法律基礎仍是空白：舊協定已不存在，巴黎稱新合作以訓練、輔導與交流為主並尊重查德主權。\n\n需要留意的是，本次兵力規模與停留時間均無公開資訊，舊協定是否恢復也未見任何一方聲明；「法軍已低調返回」這類說法，目前僅能證實到兵力已進駐並完成一次演習為止。",
+      "body_en": "France's Joint Staff announced on 14 December that French and Chadian forces had carried out a joint air-land exercise the same day, led by French Air and Space Force assets and running from N'Djamena to the Abeché area in the eastern Ouaddaï region. The staff said the drill formed part of the two countries' \"operational military partnership\" and \"strengthens the defence partnership and enhances mutual knowledge and trust between our armies\".\n\nReuters reported, and RFI and Alwihda Info relayed, that about 50 French soldiers arrived in N'Djamena on the morning of 12 December and were accommodated at the Sergeant-Chef Adji Kossei air base, which France handed back to Chadian authorities in January 2025. Videos on social media showed three A400M transport aircraft over Abeché. The French staff did not give the number of troops or the equipment committed and did not answer questions about the deployment, while the French embassy in N'Djamena declined to comment and Chadian authorities did not respond to Reuters.\n\nThe exercise comes less than two years after Chad's authorities ended the bilateral defence cooperation agreement in November 2024, a decision that led to the withdrawal of about 1,000 French troops, completed in January 2025. Presidents Mahamat Idriss Déby Itno and Emmanuel Macron met in Paris on 13 October 2026 and their defence ministers signed a declaration of intent covering training, expertise and defence industry and technology cooperation. Two Mirage 2000 jets and a transport aircraft made a short stopover in N'Djamena on 19 November, described by Paris as a brief technical pause including training activities.\n\nA Chadian government source told RFI that \"there will certainly be other similar exercises\" under that declaration. The legal basis of any future partnership remains undefined because the old agreement no longer exists, and no public information exists on the eventual troop ceiling or the duration of the current presence.",
+      "body_status": "以法國參謀本部 12-14 官方貼文、查德地方媒體 Alwihda Info 與 Le Pays 報導為主；兵力抵達人數與基地名稱以路透社（經 RFI、Alwihda 轉述）為準。Le Monde 原文為訂閱制、RFI 直接抓取遭阻擋，故凡「低調返回」等推測性說法一律標注為僅能間接證實。"
+    },
+    "F-13": {
+      "headline_zh": "統計：奈及利亞一年衝突死亡逾 15,400 人",
+      "headline_en": "Nigeria's conflict deaths top 15,400 in a year ahead of January 2027 election",
+      "deck_zh": "12 個月內 15,402 人死亡、7,637 起事件；整體衝突指數居 156 國第 2（僅次緬甸），致命性第 2（僅次烏克蘭）；大選訂 2027 年 1 月 16 日",
+      "deck_en": "ACLED counts 15,402 deaths and 7,637 incidents — second of 156 overall behind Myanmar, second on deadliness behind Ukraine",
+      "coverage": [
+        "ACLED",
+        "Daily Zone Report"
+      ],
+      "links": [
+        {
+          "outlet": "ACLED 衝突指數方法說明",
+          "url": "https://acleddata.com/general-guide/about-conflict-index",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/crvg2yvdxqx8o",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "BusinessPost Nigeria",
+          "url": "https://businesspost.ng/general/nigeria-ranks-second-most-deadly-conflict-country-globally-records-42-deaths-daily-acled",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "衝突資料專案組織（ACLED）12 月 14 日發布 2026 年衝突指數，統計期間為 2025 年 12 月 1 日至 2026 年 11 月 30 日。該組織在這 12 個月內在奈及利亞記錄 15,402 件衝突相關死亡與 7,637 起暴力事件；事件數較前一年增加 10.6%，通報死亡數反而下降 3.2%，平均每日約 42 人死亡、21 起事件。\n\n在全球排名上，奈及利亞在 156 個國家與地區中居整體第 2，僅次於緬甸、領先葉門；在「致命性」這單一指標上排第 2，僅次於烏克蘭；對平民的危險度第 5、武裝團體分歧度第 5、地理擴散度第 18。整體排名由這 4 項指標合成，與只比死亡數的致命性排名不同，早期部分報導曾把兩者混在一起。\n\n地域高度集中：博爾諾州 1,085 起事件、4,746 人死亡，約佔全國死亡數 31%；其後依序為贊法拉 878 起、2,041 人，卡齊納 853 起、1,353 人，高原州 639 起、943 人，索科托 637 起、976 人。ACLED 另統計出 16 個各自參與至少 20 起暴力事件的非國家武裝團體，其中社區民兵合計涉及 3,917 起、伊斯蘭國西非省 778 起。\n\nACLED 非洲分析師 Ariane Dinalli Francisco 說：「隨著 2027 年大選到來，政府面臨的挑戰是在控管多重且地域不同的衝突之餘，仍要維持公眾對其維安能力的信心。」她並指出武裝搶匪、勒贖綁架、社區暴力，以及土地與自然資源的競逐，持續驅動不安。該組織估計約 1.08 億人、約佔人口 45% 住在距離暴力事件現場 5 公里以內。\n\n總統顧問 Olusegun Dada 對外表示，統計把恐怖組織成員一併計入，且奈及利亞人口龐大、個人受害風險低於較小國家；ACLED 的致命性排名確以通報死亡絕對數排序，未除以人口。另需注意，ACLED 於 2026 年 8 月大幅更新其奈及利亞歷史資料並納入地方通訊網絡的資訊，跨年度比較須考慮涵蓋範圍的變化。大選訂於 2027 年 1 月 16 日舉行。",
+      "body_en": "The Armed Conflict Location & Event Data project (ACLED) released its 2026 Conflict Index on 14 December, covering 1 December 2025 to 30 November 2026. It recorded 15,402 conflict-related deaths and 7,637 violent incidents in Nigeria over those twelve months — incidents up 10.6 per cent on the previous year, while reported fatalities fell 3.2 per cent, averaging about 42 deaths and 21 incidents a day.\n\nNigeria ranked second of 156 countries and territories on the overall index, behind Myanmar and ahead of Yemen, and second on the single deadliness indicator behind Ukraine. It ranked fifth on danger to civilians, fifth on armed group fragmentation and 18th on geographic diffusion; the overall ranking combines all four, which is why the two tables differ — a distinction that confused some early reporting.\n\nThe violence is concentrated. Borno state recorded 1,085 incidents and 4,746 deaths, roughly 31 per cent of the national toll, followed by Zamfara (878 incidents, 2,041 deaths), Katsina (853, 1,353), Plateau (639, 943) and Sokoto (637, 976). ACLED identified 16 non-state armed groups each involved in at least 20 violent events, with communal militias linked to 3,917 events and Islamic State West Africa Province to 778.\n\n\"As the country approaches its 2027 elections, the government faces the challenge of containing multiple, geographically distinct conflicts while maintaining public confidence in its ability to provide security,\" said Ariane Dinalli Francisco, ACLED's analyst for Africa. The group also estimates that about 108 million people, roughly 45 per cent of the population, live within five kilometres of a recorded violent incident.\n\nA presidential adviser, Olusegun Dada, argued the toll includes members of terrorist organisations and that Nigeria's large population means individual risk is lower than in smaller countries; ACLED's deadliness ranking does count reported deaths rather than rates. ACLED also substantially revised its Nigerian back-data in August 2026, which affects year-on-year comparisons. Nigeria votes on 16 January 2027.",
+      "body_status": "以 ACLED 2026 衝突指數公布的數字與其排名匯表為主，經英國廣播公司、德國之聲、Punch 與 BusinessPost 交叉核對；非國家武裝團體數目在轉述來源有 16 與 14 之別，本文採多數報導所引 ACLED 報告的 16，並保留其 8 月回溯更新資料一事。原連結為黑名單彙整站，未採為依據。"
+    },
+    "F-14": {
+      "headline_zh": "肯亞與奈及利亞客席出席 G20，南非未獲邀",
+      "headline_en": "Kenya and Nigeria attend Miami G20 as South Africa is left outside",
+      "deck_zh": "南非為創始會員且是非洲唯一個別會員；肯、尼兩人以客席身分與非洲聯盟同席",
+      "deck_en": "South Africa, a founding member and Africa's only individual member, was not invited to the Miami summit",
+      "coverage": [
+        "Southern African Times"
+      ],
+      "links": [
+        {
+          "outlet": "Southern African Times",
+          "url": "https://southernafricantimes.com/kenya-and-nigeria-attend-miami-g20-as-south-africa-is-left-outside/",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        },
+        {
+          "outlet": "eNCA（AFP 報導）",
+          "url": "https://www.enca.com/news-top-stories/african-union-regrets-south-africa-g20-absence-miami",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IOL",
+          "url": "https://iol.co.za/business/economy/2026-12-15-miami-g20-proceeds-without-south-africa-as-trade-deals-are-signed-and-tensions-linger",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RFI English",
+          "url": "https://www.rfi.fr/en/international/20261214-what-is-at-stake-for-africa-at-trump-s-controversial-g20-summit",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "二十國集團（G20）領袖峰會 12 月 14 日至 15 日在佛羅里達的川普國家杜哈爾度假村舉行，創始會員、且為非洲唯一個別會員國的南非未獲邀；肯亞總統 Ruto 與奈及利亞總統 Tinubu 以賓客國身分出席，與為 G20 常任會員的非洲聯盟同席。美國於 12 月 1 日接任輪值主席國，這是自 2009 年以來首次在美國境內舉行的 G20 領袖峰會。\n\n川普抵達會場被問及是否為排除南非感到遺憾時回答：「不，一點也不。非洲聯盟在這裡，你們知道，那是一塊大得多的領土。」美方另邀請多名非會員國領袖與會，名單上的非洲國家只有肯亞與奈及利亞；波蘭以提升地位與會。美國總統府官員此前證實，國際貨幣基金與世界銀行的負責人不在邀請之列。\n\n非洲聯盟輪值主席、布隆迪總統 Ndayishimiye 15 日在會上表示：「非洲聯盟對南非缺席 G20 感到遺憾」，並說南非對此論壇的有效性是關鍵。巴西總統盧拉則說，「一個平衡的 G20 不能接受像南非這樣的創始會員國缺席」。奈及利亞總統發言人 Sunday Dare 說，Tinubu 將利用此平台爭取美方擴大對抗 Boko Haram 等團體的安全援助，並展示經濟改革成果；這是奈及利亞連續第 4 年以賓客身分受邀。\n\n南非方面，國際關係與合作部長 Lamola 此前質疑，在創始會員缺席的情況下，該集會「能否依其成立文件適法組成」，並敦促與會國提起此議題，但同時稱美國仍是「戰略夥伴」。總統拉瑪福沙先前稱此決定「令人遺憾」。比勒陀利亞主張其會員資格並未改變，期待 2027 年英國接任主席國後恢復正常參與。\n\n峰會本身也未盡順遂。多方報導指出，談判代表在美方起草的貿易條文上遭遇中國、巴西等國反對，外界憂心這可能成為 2008 年以來第一屆未能通過共識公報的峰會；美方議程則聚焦降低監管負擔、能源供應鏈與新興技術，並將工作組由 16 個精簡為 4 個。\n\n至於記錄層另載「肯亞總統與馬克宏同意加速落實既有雙邊承諾」一節，本次查證僅見於 AI 彙整站的條目摘錄，未取得可讀取的原始報導，故未寫入正文。",
+      "body_en": "The G20 leaders' summit met on 14 and 15 December at the Trump National Doral resort near Miami without South Africa, a founding member and the only African country with individual membership. Kenya's William Ruto and Nigeria's Bola Tinubu attended as guest leaders alongside the African Union, a permanent member. The United States took over the rotating presidency on 1 December, and it is the first G20 summit held on US soil since 2009.\n\nAsked on arrival whether he regretted the exclusion, Donald Trump replied: \"No, not at all. Well, the African Union is here, as you know. It's a much bigger territory.\" Kenya and Nigeria were the only African countries among the non-member leaders invited, while Poland attended with elevated participant status; a White House official said heads of international organisations such as the IMF and World Bank were not invited.\n\nThe African Union chair, Burundi's Évariste Ndayishimiye, told the summit on 15 December: \"The African Union regrets the absence of South Africa in the G20,\" calling the country key to the forum's effectiveness. Brazil's Luiz Inácio Lula da Silva said \"a balanced G20 cannot accept the absence of a founding country like South Africa\".\n\nSouth Africa's minister Ronald Lamola has asked whether a gathering without a founding member can be \"properly constituted in terms of its founding documents as a G20\", while still calling the United States a strategic partner; President Cyril Ramaphosa earlier called the decision \"regrettable\". Pretoria says its membership is unchanged and expects full participation under the United Kingdom's 2027 presidency.\n\nNigeria's spokesman Sunday Dare said Tinubu would seek expanded US security assistance against Boko Haram; it is Nigeria's fourth consecutive invitation. Negotiators struggled over US-drafted trade language opposed by China and Brazil, raising the prospect of the first summit since 2008 to close without a consensus communiqué.",
+      "body_status": "以 eNCA 刊出的 AFP 報導（含非盟主席發言原文）、IOL 的峰會報導、Al Jazeera 與 Radarr Africa 的與會名單整理為主，賓客名單以美方主席國官網為據。原連結 Southern African Times 連線失敗，未採為依據；記錄層的 Ruto—馬克宏一條僅見於 AI 彙整站、查無原始報導，已不寫入正文。"
+    },
+    "F-15": {
+      "headline_zh": "西非衛生部長會議在迦納舉行，聚焦區域衛生安全",
+      "headline_en": "Ghana hosts West African health ministers for regional security talks",
+      "deck_zh": "此會是由迦納政府與 Africa CDC 西非區域協調中心共同主辦的第 2 屆區域部長指導委員會（ReSCO），並非西非經濟共同體部長會議；另據約貝州政府統計，12,998 名遭尼日驅逐的馬哈米德遊牧民已入境",
+      "deck_en": "An Africa CDC ReSCO ministerial meeting co-hosted by Ghana, not an ECOWAS council; Yobe state's own count is 12,998 Mahamid arrivals expelled from Niger",
+      "coverage": [
+        "CGTN Africa",
+        "RFI"
+      ],
+      "links": [
+        {
+          "outlet": "CGTN Africa",
+          "url": "https://newsaf.cgtn.com/news/2026-12-16/Ghana-hosts-West-African-health-ministers-for-regional-security-talks-1SUc2uqOGmQ/p.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RFI",
+          "url": "https://rfi.fr/fr/afrique/2026-12-15-au-nigeria-l'arriv%C3%A9e-de-nomades-arabes-mahamid-expuls%C3%A9s-du-niger-suscite-des-inqui%C3%A9tudes",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "迦納新聞社（GNA）",
+          "url": "https://gna.org.gh/2026/12/ghana-pledges-1m-to-strengthen-west-african-health-security-centre/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Graphic Online",
+          "url": "https://www.graphic.com.gh/news/general-news/health-officials-must-communicate-promptly-across-borders-akandoh.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "路透社",
+          "url": "https://reuters.com/world/africa/nigeria-says-13000-nomads-expelled-niger-seek-refuge-2026-12-15/",
+          "status": "restricted",
+          "status_code": "401"
+        },
+        {
+          "outlet": "Frontline Africa",
+          "url": "https://frontlineafrica.tv/yobe-seeks-federal-help-13000-mahamid-arrivals-niger/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "第 2 屆區域部長指導委員會會議（ReSCO）12 月 15 日至 16 日在阿克拉舉行，由迦納政府與非洲疾病管制中心（Africa CDC）透過其西非區域協調中心共同主辦，主題為「推進衛生主權、改善人群健康結果」；該中心支援 15 個會員國。必須說明的是，此會是 Africa CDC 的區域治理機制，並非西非經濟共同體（ECOWAS）的部長會議，兩者會員國範圍重疊但不相同。\n\n迦納總統馬哈馬在開幕宣布捐出 100 萬美元，紓解該中心的經費缺口，並呼籲會員國提出經估價的 3 年財務策略。他說：「這些重要機構的經費，實質上必須由我們自己承擔。」他也點名尚待處理的宿主國義務，特別是為中心在奈及利亞提供永久辦公處所，並要求完成尚未簽署的資料共享協議。\n\n馬哈馬並稱政治分歧不應阻斷防疫合作：「ECOWAS 與薩赫勒國家聯盟之間的不一致，不會影響伊波拉或任何其他想要侵害我們的疾病；即使政治立場已經改變，我們仍必須在整個次區域維持監測。」迦納衛生部長 Kwabena Mintah Akandoh 則說，各國衛生官員「必須能與跨境同儕即時且有效地溝通」，並援引奈及利亞 10 月的一例境外移入個案已於 12 月 7 日獲宣告解除疫情，作為早期偵測與接觸者追蹤的案例。\n\n與會者將就伊波拉病毒病形成共同的部長立場，其他議題包括強化國內衛生融資、擴大全民健康保險覆蓋、加速醫療產品在地製造、強化疾病監測與緊急應變。Africa CDC 總幹事 Jean Kaseya 強調，非洲必須走出依賴外部供應商的狀態，建立自身的衛生物資生產與採購能力。\n\n另有另一起跨國人流。約貝州政府 12 月 15 日在達馬圖魯召開緊急安全會議後公布，遭尼日驅逐的馬哈米德阿拉伯遊牧民已有 12,998 人、共 1,878 戶分布於該州 6 個地方政府區，其中馬基納 4,815 人、蓋達姆 4,784 人最多；奈及利亞移民署同期僅登記 3,345 人，兩者統計基礎不同（一為抵達數、一為已登記數）。州安全顧問說，尚無任何政府單位正式指定安置地點。尼日迪法區省長 Mahamadou Bagadoma 稱驅逐出於治安理由，包括武器販運等指控；這些指控尚未獲獨立證實，社區代表亦予以否認。",
+      "body_en": "The second Regional Ministerial Steering Committee (ReSCO) meeting convened in Accra on 15 and 16 December, co-hosted by the Government of Ghana and the Africa Centres for Disease Control and Prevention through its Western Africa Regional Coordinating Centre, which supports 15 member states. The theme is \"Advancing Health Sovereignty and Improving Population Outcomes\". The forum is an Africa CDC governance mechanism rather than an ECOWAS council of ministers.\n\nPresident John Dramani Mahama announced a US$1 million Ghanaian contribution to ease the centre's funding shortfall and asked ministers for a costed three-year financing strategy. \"Substantially, the financing for these important institutions must come from ourselves,\" he said. He also flagged unresolved host-country obligations, in particular permanent office accommodation for the centre in Nigeria, and completion of outstanding data-sharing agreements.\n\nHe warned that political divisions must not block surveillance, citing friction between ECOWAS and the Alliance of Sahel States: \"The misalignments of ECOWAS and AES do not affect Ebola or any other illness that wants to affect us.\" Health minister Kwabena Mintah Akandoh said officials \"must be able to communicate promptly and effectively with their counterparts across borders\", pointing to Nigeria's single imported case in October and its declaration of freedom from Bundibugyo virus disease on 7 December.\n\nMinisters are to agree a collective ministerial position on Ebola virus disease, alongside domestic health financing, insurance coverage, local manufacture of medical products and stronger surveillance. Africa CDC director general Jean Kaseya urged the continent to build capacity to produce and procure its own health commodities.\n\nSeparately, Yobe state authorities said after an emergency security meeting in Damaturu on 15 December that 12,998 Mahamid Arabs expelled from Niger, in 1,878 households, had settled across six local government areas, with 4,815 in Machina and 4,784 in Geidam. The Nigeria Immigration Service had documented 3,345 people, reflecting a different counting basis. The state security adviser said no authority had formally allocated settlement sites. Niger's Diffa regional governor cited allegations including arms trafficking; those claims are unverified and disputed by community representatives.",
+      "body_status": "以迦納新聞社對馬哈馬致詞的報導、迦納衛生部新聞稿與 Graphic Online 對衛生部長的報導為主；約貝州部分以州政府緊急會議公布的戶數與人口數、奈及利亞移民署聲明與路透社報導交叉核對，兩個數字的統計基礎差異已註明。原 RFI 連結遭 403 阻擋、無法直接讀取，故改用可讀取的官方與通訊社來源。"
+    }
+  }
+}

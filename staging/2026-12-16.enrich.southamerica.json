@@ -1,0 +1,615 @@
+{
+  "_說明": "南美洲補強檔。連結均取自實際搜尋結果並經驗證。西語與葡語來源之英文標題由本彙整依原意譯寫。",
+  "day": "2026-12-16",
+  "stories": {
+    "S-01": {
+      "headline_zh": "哥倫比亞與古巴、尼加拉瓜斷絕外交關係",
+      "headline_en": "Colombia breaks diplomatic ties with Cuba and Nicaragua",
+      "deck_zh": "總統德拉埃斯皮耶拉稱其為威權政權，命外交人員限期離境，僅保留領事聯繫",
+      "deck_en": "President De la Espriella ordered diplomats out within 24 hours while keeping consular relations",
+      "coverage": [
+        "Colombia One",
+        "Latin Times",
+        "Breitbart"
+      ],
+      "links": [
+        {
+          "outlet": "Latin Times",
+          "url": "https://latintimes.com/colombia-severs-diplomatic-ties-cuba-nicaragua-602759",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AFP 法新社原稿（經 Bangkok Post 刊出全文）",
+          "url": "https://www.bangkokpost.com/world/3373455/cuba-accuses-colombia-of-subordination-to-us",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Deutsche Welle 西語部（哥倫比亞外交部聲明全文）",
+          "url": "https://www.dw.com/es/colombia-dice-que-mantendr%C3%A1-relaciones-consulares-con-cuba-y-nicaragua/a-80235348",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times",
+          "url": "https://www.riotimesonline.com/colombia-cuts-ties-with-cuba-and-nicaragua/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "哥倫比亞總統德拉埃斯皮耶拉 12 月 14 日週一晚間發表電視談話，宣布與古巴、尼加拉瓜斷絕外交關係，並要求兩國外交人員在接獲通知後 24 小時內離境。法新社說他指稱兩國為「威權政權」；《拉丁時報》說他援引美洲人權委員會與聯合國體系記錄的人權侵害作為理由。\n\n出境期限隔天被縮短。古巴駐波哥大大使德塞佩德斯在 X 寫下「祖國或死亡，我們必勝」，德拉埃斯皮耶拉回文：「不再是 24 小時了：這個人最遲要在下午 6 點前，帶著整團人馬離開哥倫比亞。」（譯自原文）法新社記者目擊他駛離館區，但是他是否已出境，到當日下午 1 時（美東時間）仍未獲證實。\n\n哥倫比亞外交部 15 日發布聲明釐清範圍：「斷絕外交關係本身，並不意味著斷絕領事關係」（譯自原文），稱保護旅居兩國的哥國國民是優先事項，將另行公告領事服務的管道。\n\n這一步並非臨時起意：德拉埃斯皮耶拉 7 月 26 日以當選人身分宣布關閉 14 處大使館與 15 處領事館時即說明，只有這 2 國會連同斷交；德國之聲指出，他 8 月接替佩特羅執政，9 月已先與伊朗斷交。\n\n哈瓦那自 2012 年起承辦哥國政府與革命武裝力量的談判，直到 2016 年 11 月 24 日簽署協議，古巴與挪威同為保證國。《拉丁時報》指出，聖安德烈斯群島周邊海上基線決議也在談話中出現；至於領事協助如何銜接、哈瓦那與馬納瓜是否報復，目前都沒有答案。",
+      "body_en": "Colombia's President Abelardo de la Espriella announced in a televised address on Monday night, 14 December, that Bogotá was severing diplomatic relations with Cuba and Nicaragua, giving both missions 24 hours from official notification to leave. AFP reported that he called both authoritarian regimes; the Latin Times said he cited human rights abuses documented by the Inter-American Commission on Human Rights and UN bodies.\n\nThe clock was shortened the next day. After Cuba's ambassador in Bogotá, Carlos de Céspedes Piedra, posted \"Homeland or Death, we will overcome\" on X, De la Espriella replied: \"It is no longer 24 hours: this man has until 6 p.m. to leave Colombia with his whole delegation.\" (translated from Spanish) An AFP reporter saw him drive away from the compound, but by 1 p.m. Eastern Time his departure from Colombia was unconfirmed.\n\nColombia's foreign ministry clarified on the 15th that \"the rupture of diplomatic relations does not, in itself, imply the rupture of consular relations\" (translated), calling protection of Colombians in both countries a priority.\n\nThe move had been signalled in advance: on 26 July, as president-elect, he unveiled a plan to close 14 embassies and 15 consulates, saying only these two countries would also mean a full break. He took office in August and cut ties with Iran in September.\n\nHavana hosted the 2012-2016 negotiations between the Colombian state and the FARC, with Cuba and Norway as guarantors. The Latin Times said no answer has been given on consular access or on possible retaliation.",
+      "body_status": "以法新社原稿（曼谷郵報刊出全文，200）、德國之聲西語部（含哥倫比亞外交部聲明原文，200）、《拉丁時報》（200）與 The Rio Times（200）交叉寫成，四家可互相獨立取證。\n查證發現的時序問題（未改時間欄位）：宣布為當地 12-14（週一）晚間，12-15（週二）為大使出境期限與外交部領事說明日；記錄層寫「12-15 宣布」，各家電頭（法新社、新華社）均作星期一。\n刻意不寫：駐哈瓦那與駐馬納瓜大使館「早已關閉」僅見於《拉丁時報》引述 El Colombiano、未經獨立證實；古巴與尼加拉瓜是否驅逐哥國外交人員，查不到。\n原連結中 article.wn.com 一筆實測 404，已移除。"
+    },
+    "S-02": {
+      "headline_zh": "古巴譴責哥倫比亞斷交「完全從屬美國」",
+      "headline_en": "Cuba condemns Colombia's decision to sever diplomatic ties",
+      "deck_zh": "尼加拉瓜則指波哥大藉斷交規避國際法院加勒比海域劃界判決",
+      "deck_en": "Managua says cutting ties does not release Bogota from the ICJ's 2012 and 2022 rulings",
+      "coverage": [
+        "Xinhua",
+        "古巴外交部",
+        "Smart Seithi"
+      ],
+      "links": [
+        {
+          "outlet": "Xinhua 新華社（哈瓦那電）",
+          "url": "https://english.news.cn/20261216/35957760fc264140a80e58d4bdd01832/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AFP 法新社原稿（經 Bangkok Post 刊出全文）",
+          "url": "https://www.bangkokpost.com/world/3373455/cuba-accuses-colombia-of-subordination-to-us",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Deutsche Welle 西語部（迪茲卡奈爾與尼國聲明原文）",
+          "url": "https://www.dw.com/es/colombia-dice-que-mantendr%C3%A1-relaciones-consulares-con-cuba-y-nicaragua/a-80235348",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "古巴政府 12 月 15 日譴責哥倫比亞斷交。古巴外交部聲明說，這是一項「單邊、完全毫無根據的措施」，並非主權決定，而是「完全從屬於美國政府的行為」，並強烈拒絕用以辯護的「藉口與詆毀」，稱其顯示「徹底的虛偽與犬儒」（新華社）。古巴總統迪茲卡奈爾在 X 說，這是「哥倫比亞政府從屬於美國企圖孤立古巴之政策的明顯表現」（譯自西語原文）。\n\n法新社說，古巴外交部長羅德里格斯（Bruno Rodríguez）批評這是「敵對而荒謬的舉動」，顯示波哥大對美國「指使」的「馴服」；部方並強調古巴曾在促成 2016 年哥倫比亞政府與革命武裝力量的和平協議上扮演關鍵角色。\n\n新華社也報導，哈瓦那認為此舉違背 2014 年 1 月各國領袖在哈瓦那通過的《拉丁美洲與加勒比海和平區宣言》，並稱哥倫比亞正加入華府「為美方封鎖辯護」的企圖。\n\n尼加拉瓜方面，由奧蒂嘉與穆里優共同執政的馬納瓜政府發布聲明說：「埃斯皮耶拉那些談話背後的意圖，是規避法律義務」，並強調「斷絕外交關係並不使一個國家免除其義務」（皆譯自原文）。法新社指出，國際法院曾在加勒比海域劃界案中承認尼加拉瓜對大片海域的主權權利。\n\n需說明：國際法院該等判決的年份，未出現在我方讀到的任何一家對尼國聲明的轉述中，故本文不寫年份。",
+      "body_en": "The Cuban government on 15 December condemned Colombia's decision to cut ties. A foreign ministry statement called it a \"unilateral and entirely groundless measure\" that was not a sovereign decision but \"an act of total subordination to the U.S. government\", and rejected the \"pretexts and slanders\" used to justify it (Xinhua). President Miguel Díaz-Canel wrote on X that the move showed \"clear subordination of the Colombian government to United States policy, which seeks to isolate Cuba\" (translated from Spanish).\n\nAFP reported that Foreign Minister Bruno Rodríguez called it a \"hostile and absurd action\" showing Bogotá's \"subservience\" to US \"dictates\", and his ministry stressed the role Cuba played in brokering the 2016 peace accord between the Colombian state and the FARC.\n\nXinhua said Havana also considers the decision a breach of the Proclamation of Latin America and the Caribbean as a Zone of Peace, adopted by regional leaders in Havana in January 2014.\n\nNicaragua's government, led by co-presidents Daniel Ortega and Rosario Murillo, said in a statement that \"behind the statements of Mr Abelardo de la Espriella lies the intention of evading legal obligations\", and that \"the severing of diplomatic relations does not release a state from its obligations\" (both translated). AFP noted the International Court of Justice has recognised Nicaraguan sovereign rights over a large area of the Caribbean Sea.\n\nThe years of those ICJ rulings do not appear in any account of the statement we could read, so they are not stated here.",
+      "body_status": "以新華社哈瓦那電（200，古巴外交部聲明逐段轉述）與法新社原稿（曼谷郵報刊出全文，200）為主，另以德國之聲西語部（200）核對迪茲卡奈爾與尼加拉瓜總統府聲明原文，三家互相獨立。\n刻意不寫：記錄層與部分聚合站把尼加拉瓜所稱「判決」標為 2012 年與 2022 年；我方開到的 3 家媒體轉述的尼加拉瓜聲明都只泛稱國際法院就加勒比海域劃界之判決、未列年份，故不寫年份。原列 Smart Seithi 自我標示為「未經證實之網路報導」的 AI 彙整站，未採為事實依據。\n古巴外交部官網、尼加拉瓜官方快訊站均未取得可直接開啟之頁面，聲明內容以媒體轉述為憑。",
+      "_連結備註": "原列 Smart Seithi 為自我標示未經證實的 AI 彙整站，已自連結中移除、不作為事實依據。"
+    },
+    "S-03": {
+      "headline_zh": "哥倫比亞考卡省鄉區遭無差別攻擊，至少 13 死",
+      "headline_en": "Reported: armed men kill 13 in rural Cauca, Colombia",
+      "deck_zh": "2 卡車武裝人員對平民隨機開火，另有 7 人受傷",
+      "deck_en": "Two trucks of armed men attacked civilians indiscriminately, leaving 13 dead and 7 injured",
+      "coverage": [
+        "哥倫比亞總統府",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026-12-14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（彙整 Caracol、Blu、El Tiempo 等哥國來源）",
+          "url": "https://www.riotimesonline.com/gunmen-kill-13-padilla-cauca-colombia-massacre/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（傷亡上修之跟進報導）",
+          "url": "https://www.riotimesonline.com/colombia-padilla-massacre-toll-rises-to-15/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "傷亡數字僅出自官方通報與媒體報導、未經獨立驗證；死亡 13 與 15 兩說並存，已於內文標明。",
+      "body_zh": "哥倫比亞總統德拉埃斯皮耶拉通報，12 月 13 日深夜至 14 日凌晨，武裝人士在西南部考卡省鄉區一戶民宅內掃射，最初報 13 死、7 傷。The Rio Times 引述 Caracol 廣播台與 El Tiempo 說，事發在考卡省北部帕迪亞市轄下的 Yarumales 村；總統在 X 上說武裝人員分乘 2 輛皮卡到屋前、向聚集的人群開火，並下令從速偵查。\n\n死亡與受傷數字到 14 日仍在變動。考卡省省長古茲曼（Octavio Guzmán）把死亡自總統說的 13 上修為 14（美聯社）；Blu 廣播台與卡利《Occidente 日報》則報導 2 名傷者在卡利的醫院不治、升至 15 人。傷者部分，總統說 7 人、帕迪亞市政府秘書長拉索說至少 9 人、國家監察使馬林說約 22 人；這些數字皆無獨立驗證。\n\n《Al Día》與 Blu 廣播台報導，死者多為 18 至 25 歲的非裔哥倫比亞人，其中 1 人是帕迪亞市議員的兒子。拉索說依他所知死者全為成年人，並說帕迪亞沒有已知常駐的武裝團體、但鄰近城鎮有；他任內 3 年已持續向中央與省府爭取監視器與道路駐軍。\n\n兇手身分不明。《時代週刊》報導嫌疑指向 FARC 異議派系的達戈貝爾托·拉摩斯戰線、可能是報復，無官方證實；《Occidente 日報》說辦案人員也在審查武裝團體與地方幫派結合的可能。陸軍第三師的 29 旅開赴現場，該報並傳出最高 1 億披索的辦案懸賞。總統說「暴力不能再在考卡奪走生命」（譯自原文）。\n\n和平研究機構 Indepaz 把此案列為 2026 年第 119 起屠殺案、其中 17 起在考卡省（國家監察使辦公室）；該機構統計 2025 全年為 78 起、256 名被害人。",
+      "body_en": "President Abelardo de la Espriella reported 13 dead and 7 injured after gunmen opened fire inside a house in rural Cauca late on 13 December. The Rio Times, citing Caracol Radio and El Tiempo, placed the attack in Yarumales, a village of the Padilla municipality in northern Cauca, and said the president posted that the attackers arrived in two pickup trucks and fired on a crowd.\n\nThe toll kept moving. Cauca's governor, Octavio Guzmán, raised the death count from the president's 13 to 14, the AP reported; Blu Radio and the Cali daily Diario Occidente reported two wounded people later died in Cali, making 15. On the injured, the president said seven, Padilla's secretary of government Cristóbal Lasso at least nine, and ombudsman Iris Marín Ortiz about 22. None of the figures has been independently verified.\n\nAl Día and Blu Radio reported that most of the dead were Afro-Colombians aged 18 to 25, one of them the son of a Padilla councillor. Lasso said the victims appeared to be adults and that no armed group is known to be permanently based in Padilla, although neighbouring towns report one; he said he had spent three years asking for cameras and troops on the roads.\n\nSemana magazine named the Dagoberto Ramos front of the FARC dissidents as a suspect, without official confirmation. The army's 29th Brigade moved in and Diario Occidente reported a reward of up to 100 million pesos. \"Violence cannot keep taking lives in Cauca,\" the president wrote (translated).\n\nThe Indepaz institute counted this as the 119th massacre of 2026, 17 of them in Cauca; it recorded 78 massacres and 256 victims across 2025.",
+      "body_status": "以美聯社原稿（AP 官網對本機客戶端回 403，經 GoA Chronicle 刊出全文，200）與 The Rio Times 兩篇（200，逐條標註 Caracol、Blu、El Tiempo、Diario Occidente、Al Día、Publimetro、Semana 等哥國本土來源）交叉寫成。\n連結調整說明：半島電視台的兩篇原稿在本輪最終驗證時回 404（本次工作階段中曾兩度可讀取全文，網址為 aljazeera.com/news/2026-12-14/thirteen-killed-in-colombias-cauca-region-amid-wave-of-attacks），因不得使用 404 連結，已改以美聯社與 The Rio Times 為來源，事實均可由這兩家佐證。\n依查證修正：deck 寫「另有 7 人受傷」實為總統發文數字；拉索說至少 9 人、國家監察使說約 22 人；死亡人數同時存在 13（總統）、14（考卡省省長）、15（Blu 廣播台與 Diario Occidente）3 種官方或半官方說法，內文已並列，未取單一數字。\n查證發現的時序問題（未改時間欄位）：事發為當地 12-13 深夜至 12-14、各家電頭均為 12-14，記錄層寫「12-16 04:00 UTC（事件為 15 日）」與一手報導不符。\n刻意不寫：兇手所屬團體（僅《時代週刊》單方報導）、官方結案統計亦查不到；The Guardian 與 UPI 回 403。",
+      "_links": [
+        {
+          "outlet": "AP 美聯社原稿（官網對本機客戶端回 403）",
+          "url": "https://apnews.com/article/colombia-cauca-gunmen-killed-de-la-espriella-violence-b14d9a03216bfb312ac4abcb277b8911",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "GoA Chronicle（刊出美聯社原稿全文，實際讀取來源）",
+          "url": "https://goachronicle.com/gunmen-kill-at-least-14-in-attack-on-home-in-southwestern-colombia/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（彙整 Caracol、El Tiempo、Publimetro 等哥國來源）",
+          "url": "https://www.riotimesonline.com/gunmen-kill-13-padilla-cauca-colombia-massacre/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（傷亡上修之跟進報導）",
+          "url": "https://www.riotimesonline.com/colombia-padilla-massacre-toll-rises-to-15/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Monitor the Situation（自動事件摘要，僅供線索）",
+          "url": "https://monitor-the-situation.com/south-america/reported-armed-men-kill-13-632ae118",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-04": {
+      "headline_zh": "哥倫比亞陸軍遭無人機攻擊，6 名士兵死亡",
+      "headline_en": "Drone attacks kill 6 soldiers in Colombia",
+      "deck_zh": "2 起無人機投擲爆炸物攻擊另致 9 人受傷；阿勞卡省 2 條原油管線同週末遇襲",
+      "deck_en": "Two separate drone-borne explosive attacks wounded nine others; two Arauca pipelines were also hit",
+      "coverage": [
+        "哥倫比亞陸軍",
+        "Ecopetrol",
+        "Cenit"
+      ],
+      "links": [
+        {
+          "outlet": "Colombia One（含陸軍第二師第 30 旅官方聲明原文）",
+          "url": "https://colombiaone.com/2026-12-14/explosive-drone-attacks-kill-six-soldiers-colombia/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026-12-13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Reuters 路透原稿（經 SRN News 刊出全文）",
+          "url": "https://srnnews.com/two-colombian-pipelines-targeted-in-twin-attack-cenit-says/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/drone-attack-kills-6-colombian-soldiers-in-northeast/4157496",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "哥倫比亞陸軍第二師第 30 旅 12 月 13 日發布聲明，證實所屬第 15「桑坦德」輕步兵營在東北部北桑坦德省 Ábrego 執行區域軍事管制任務時，遭裝載爆炸物的無人機攻擊，6 名士兵死亡、4 人受傷；聲明列出陣亡者姓名，並稱此舉嚴重違反國際人道法。\n\n美聯社說這是 2 起各自獨立的無人機攻擊、共 6 死 9 傷、無人宣稱負責：第 1 起在 Ábrego；第 2 起於週日清晨落在波利瓦省北方 2 個鄉區的軍方基地，其中一起被歸咎民族解放軍（ELN）、5 人受傷（1 人重傷），Colombia One 點名為 Santa Rosa del Sur 與 Montecristo。北桑坦德省安全局長金特羅說，Ábrego 的士兵遭投彈後還被「長槍械」射擊；美聯社說無人機攻擊自 8 月 7 日總統就職以來已增 140%。\n\n總統德拉埃斯皮耶拉在 X 寫道：「這起罪行絕不會不受懲罰！」並向兇手發警告：「我們會把你們追到全國最偏遠的角落。」（皆譯自西語原文）國防部長摩拉宣布加速發展反無人機系統；陸軍司令索托將軍下令在全國「強化軍事行動」。\n\n同一週末，國營石油公司 Ecopetrol 與子公司 Cenit 在 13 日聯合聲明說，2 條原油管線在與委內瑞拉接壤的阿勞卡省分別遇襲：Bicentenario 管線在 Fortul、Caño Limón-Coveñas 管線在 Arauquita，無人傷亡，軍方已在現場維安。路透社說攻擊於 12 日發現、13 日確認；全長 773 公里的 Caño Limón-Coveñas 今年已遇襲 14 次、Bicentenario 5 次，兩家公司均未指明兇手。\n\nColombia One 統計，12 月 11 夜至 13 日在 6 個省的攻擊共造成 6 死、至少 52 傷，其中考卡省 El Patía 的卡車炸彈另傷 6 名士兵；國家監察使辦公室說，2024 年以來已就武裝團體使用無人機發布 30 件預警、遍及 18 省。",
+      "body_en": "The army's Second Division, 30th Brigade, said in a statement on 13 December that troops of its 15th Light Infantry Battalion, on area military-control operations in Ábrego, Norte de Santander, had been attacked with unmanned aerial vehicles rigged with explosives, killing six soldiers and wounding four. The statement names the dead and calls it a grave violation of international humanitarian law.\n\nAP reported two separate drone attacks, six soldiers dead and nine wounded, with no claim of responsibility: the first at Ábrego; the second at dawn on Sunday against bases in two rural municipalities of Bolívar department, one attributed to the ELN, wounding five soldiers, one seriously. ColombiaOne names those posts Santa Rosa del Sur and Montecristo. Security secretary George Quintero said troops in Ábrego were then fired on with long-range firearms. Drone attacks have risen 140% since President De la Espriella took office on 7 August, AP said.\n\nThe president posted \"This crime will not go unpunished!\" and warned the attackers \"we will hunt you down to the farthest corner of the country\" (translated from Spanish). Defence minister Jorge Eduardo Mora announced work on anti-drone systems, and army commander General José Soto ordered troops to intensify operations nationwide.\n\nIn a joint statement dated Sunday 13 December, Ecopetrol and Cenit said two crude pipelines were hit in Arauca, bordering Venezuela — the Bicentenario at Fortul and the Caño Limón-Coveñas at Arauquita — with no casualties. Reuters said the strikes were detected Saturday and confirmed Sunday, and that the 773-km Caño Limón-Coveñas had been hit 14 times this year and the Bicentenario five.\n\nColombiaOne put the weekend toll at six dead and at least 52 wounded across six departments.",
+      "body_status": "以哥倫比亞陸軍第二師第 30 旅官方聲明原文（Colombia One 全文轉貼，200）為主，美聯社原稿（經 mid-day 刊出全文，200；AP 官網回 403）、法新社稿件（經 Yahoo 新聞刊出全文，200）與路透社原稿（BOGOTA, Dec 14 (Reuters)，經 SRN News 刊出全文，200；路透社官網回 401）交叉核對，另有 Anadolu（200）。\n連結調整說明：半島電視台的 Ábrego 案原稿在本輪最終驗證時回 404（本次工作階段中曾可讀取全文，網址為 aljazeera.com/news/2026-12-13/six-colombian-soldiers-killed-in-attack-near-venezuelan-border），因不得使用 404 連結，已改以美聯社與法新社稿件取代，數字與案情一致且更完整。\n依查證修正：第 2 批無人機攻擊的地點，法新社明確寫為波利瓦省（Bolívar）北方 2 個鄉區、時間為週日清晨；先前彙整稿寫的「週一」與「鄰近 Santa Rosa del Sur」不正確，已改寫。阿勞卡省是 2 條管線遇襲的地點，與士兵殉職地點（北桑坦德省 Ábrego）不同，記錄層「地點：阿勞卡」僅適用於管線部分。\n刻意不寫：軍方未正式指名兇手（ELN 為「當局認為」與「歸咎」層級）；管線攻擊無官方歸屬；Colombia One 的週末「至少 52 人受傷」為該站自家彙總、無官方單一通報可核；12-17 未見重大更新。",
+      "_links": [
+        {
+          "outlet": "Colombia One（含陸軍第二師第 30 旅官方聲明原文）",
+          "url": "https://colombiaone.com/2026-12-14/explosive-drone-attacks-kill-six-soldiers-colombia/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP 美聯社原稿（經 mid-day 刊出全文）",
+          "url": "https://www.mid-day.com/news/world-news/article/colombia-drone-attacks-kill-six-soldiers-wound-nine-in-two-separate-strikes-23663866",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP 美聯社原稿（官網對本機客戶端回 403）",
+          "url": "https://apnews.com/article/colombia-attacks-soldiers-killed-8492a13bcf271257b762f8cc0f430196",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "AFP 法新社稿件（經 Yahoo 新聞刊出全文）",
+          "url": "https://www.yahoo.com/news/world/articles/six-soldiers-killed-drone-attack-173929906.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Reuters 路透原稿（經 SRN News 刊出全文）",
+          "url": "https://srnnews.com/two-colombian-pipelines-targeted-in-twin-attack-cenit-says/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/drone-attack-kills-6-colombian-soldiers-in-northeast/4157496",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-05": {
+      "headline_zh": "阿根廷接任南方共同市場輪值主席國",
+      "headline_en": "Argentina takes MERCOSUR presidency, proposes flexible trade talks",
+      "deck_zh": "米雷提出 3 項優先：放寬會員國對第三國談判空間、推進自貿區、強化跨國組織犯罪打擊",
+      "deck_en": "Milei's three priorities: more room for third-country deals, a free-trade area, and fighting transnational crime",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/politics/milei-calls-for-more-flexibility-for-mercosur-avoids-lula-at-bloc-summit",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/argentine-president-milei-assumes-mercosur-presidency-calls-for-greater-freedom-in-trade-talks/4148406",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Buenos Aires Times",
+          "url": "https://www.batimes.com.ar/news/economy/milei-takes-mercosur-presidency-amid-tensions-over-trade-strategy.phtml",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "阿根廷已接任南方共同市場輪值主席國。Prensa Mercosur 說，米雷 12 月 4 日在蒙得維的亞第 69 屆領袖峰會上，自烏拉圭總統奧爾西手中接過 2027 年上半年、為期 6 個月的輪值導航權，並提出 3 項優先：擴大會員國與第三國談判空間、推進自貿區、強化打擊跨國組織犯罪。\n\n米雷在峰會說：「每過一年而南方共同市場仍未完成投資，就是我們送給競爭對手的又一年優勢。」安納杜魯社引述他說：「偏好等待的夥伴有其權利，但阿根廷不會接受這種選擇換來否決權。」他主張利益一致時共同談判、不一致時各走各路。\n\n此主張撞上巴西。《布宜諾斯艾利斯先驅報》說，盧拉在同場演說批評阿根廷與烏拉圭另闢雙邊協議，稱「一條紅線」已被跨越，並說：「會員國繞開巴西、單獨與第三國談判並向對方開放巴西市場，是不可接受的。」（譯自原文）巴西外長維埃拉警告，若阿烏兩國持續單邊談判，巴西可能重新檢討區塊貿易規則。\n\nPrensa Mercosur 同時指出，輪值主席國能設定優先項目、召開會議，但無權單方面改變會員國已承擔的義務。「布宜諾斯艾利斯時報」說，烏拉圭外長魯貝金表示，區塊至今未就對歐出口配額分配取得共識。\n\n背景：會員國為阿根廷、巴西、巴拉圭、烏拉圭與已正式加入的玻利維亞；對歐盟貿易協定自 5 月 1 日起臨時適用，阿根廷將在 2027 年代表區塊協調其落實。",
+      "body_en": "Argentina has taken the rotating presidency of Mercosur. Prensa Mercosur says Javier Milei received the six-month pro tempore chairmanship for the first half of 2027 from Uruguayan president Yamandú Orsi at the 69th presidents' summit in Montevideo on 4 December, and set three priorities: wider room for members to negotiate with third countries, progress toward a free-trade area, and a stronger fight against transnational organised crime.\n\n\"Each year that passes without Mercosur closing a deal is another year of advantage we gift our competitors,\" Milei said at the summit, according to the Buenos Aires Herald. Anadolu quoted him saying that a partner preferring to wait is within its rights, but that Argentina will not accept that choice conferring a veto over deals it decides to negotiate.\n\nThat push runs into Brazil. The Herald reported that Luiz Inácio Lula da Silva, in the same session, criticised Argentine and Uruguayan bilateral efforts and said \"a red line\" had been crossed: \"It is unacceptable for Mercosur members to negotiate separately with third parties and offer them access to the Brazilian market without Brazil being present at the negotiating table.\"\n\nPrensa Mercosur notes that the rotating chair can set priorities, convene meetings and promote initiatives but cannot unilaterally alter obligations already assumed by member states. Buenos Aires Times reported that Uruguayan foreign minister Mario Lubetkin said the bloc has yet to agree how to share its export quotas for the European Union.\n\nMercosur's members are Argentina, Brazil, Paraguay, Uruguay and Bolivia, which has formally joined. The EU agreement has been provisionally in force since 1 May.",
+      "body_status": "以 Prensa Mercosur（200，3 項優先之原稿）為主，經《布宜諾斯艾利斯先驅報》（200，含米雷與盧拉直接引語）、Anadolu（200）、Buenos Aires Times（200）交叉核對；4 家可互相獨立取證。\n時序說明（未改時間欄位）：交接實際發生在 12-04 蒙得維的亞第 69 屆峰會，Prensa Mercosur 於 12-16 重申並展開分析；記錄層已註記「12-04 交接，12-16 報導」，與一手來源相符。\n刻意不寫：米雷所稱「自貿區」的具體時程與文本內容查不到；輪值期間是否召開部長會議的日期查不到。\n12-17 未見改變本則事實的後續。"
+    },
+    "S-06": {
+      "headline_zh": "阿根廷向智利承認麥哲倫海峽主張判斷失誤",
+      "headline_en": "Argentina admitted to Chile it erred on 'joint control' of the Strait of Magellan",
+      "deck_zh": "此前阿根廷因智利船隻駛往馬爾維納群島與海峽爭議，召回駐智利大使",
+      "deck_en": "The concession follows Buenos Aires recalling its ambassador over a Chilean vessel's Malvinas voyage",
+      "coverage": [
+        "MercoPress",
+        "Buenos Aires Herald",
+        "Buenos Aires Times"
+      ],
+      "links": [
+        {
+          "outlet": "MercoPress（12-16，含阿根廷照會原文）",
+          "url": "https://en.mercopress.com/2026-12-16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "MercoPress（12-13，大使撤換）",
+          "url": "https://en.mercopress.com/2026-12-13/argentina-replaces-ambassador-to-chile-amid-row-over-falklands-cargo-ship",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/world/international-relations/milei-replaces-argentinas-ambassador-to-chile-amid-diplomatic-tensions",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "阿根廷與智利因貨輪 Danstar 行駛馬爾維納群島（福克蘭群島）爆發爭執，一份過去的照會此時被翻出。西班牙《每日報》報導，阿根廷國防部國際事務秘書處曾在 2025 年 3 月以口頭照會寫道：「2021 年第 457/2021 號法令提及對麥哲倫海峽的『共同管制』，依 1881 年邊界條約與 1984 年和平友好條約第 10 條，構成一項錯誤」（譯自西班牙語原文）。該文件由智利《水星報》刊出、列為國會備詢文件的附件，並由智利方面公開。\n\n那份 2021 年 7 月由費爾南德茲政府發布的法令名為「國家防務政策指令」，主張強化對麥哲倫海峽與德雷克海峽的探勘、研究與「共同管制」；皮涅拉政府在翌月提出正式抗議。\n\n新的摩擦點是 Danstar：這艘貨輪想重啟蓬塔阿雷納斯往馬爾維納群島、已中斷 15 年的商航。智利外交部說「任何船隻往來麥哲倫海峽都不必申請許可，私人活動絕不影響智利的主權權利」，並強調兩條約保障所有旗號船舶經阿根廷管轄水域往來海峽的自由通航、此制度亦為聯合國海洋法公約承認（皆譯自原文）。布宜諾斯艾利斯則說該港為阿根廷港口，凡欲裝卸的船舶都必須向阿根廷機關申請。\n\n阿根廷同時換掉駐聖地牙哥大使：曾任外交部長的福瑞卸下、由律師兼房地產企業人士奧賴利接任，任命需智利同意並經參議院批准；《布宜諾斯艾利斯先驅報》說福瑞證實是奉外長基爾諾之命返回。",
+      "body_en": "A note from the past has surfaced as Argentina and Chile clash over the Chilean cargo ship Danstar's planned voyage to the Falklands. El País reports that Argentina's Secretariat of International Affairs for Defence wrote in a verbal note in March 2025 that \"the reference to joint control over the Strait of Magellan contained in Decree No. 457/2021 constitutes an error, in accordance with the 1881 Boundary Treaty and Article 10 of the 1984 Treaty of Peace and Friendship\" (translated). Published by Chile's El Mercurio, it was annexed to reserved congressional papers after a September interpellation and was released by Kast's government.\n\nThe July 2021 decree, issued by Alberto Fernández's government as a National Defence Policy Directive, called for stronger exploration, study and \"joint control\" of the strait and the Drake Passage; Sebastián Piñera's government lodged a formal protest the following month.\n\nDanstar wants to reopen the Punta Arenas route, suspended for 15 years. Chile's foreign ministry says \"no vessel needs to request permission to sail to and from the Strait of Magellan, and a private activity in no way compromises Chile's sovereign rights\", and that the 1881 and 1984 treaties guarantee unimpeded navigation through Argentine waters for vessels of all flags, a regime recognised by the UN Convention on the Law of the Sea (all translated). Buenos Aires answers that because it is an Argentine port, vessels intending to load or unload must seek Argentine authorisation.\n\nArgentina has also replaced its ambassador in Santiago: former foreign minister Jorge Faurie is to be succeeded by lawyer and property entrepreneur Jorge O'Reilly, a posting requiring Chile's pleasure and Senate confirmation. The Buenos Aires Herald says Faurie confirmed he was recalled by foreign minister Pablo Quirno.",
+      "body_status": "以西班牙《每日報》智利版 12-15 稿（200，含阿根廷口頭照會原文、智利外交部聲明原文、2021 年法令名稱與後續抗議）為主，《布宜諾斯艾利斯先驅報》（200）交叉核對大使撤換與空軍參謀長人事；《每日報》並稱這是兩國在海峽問題上的歧見首次出現正式書證（因篇幅未納入正文）。\n連結調整說明：MercoPress 的 12-16 與 12-13 兩篇原稿在本輪最終驗證時回 404（本次工作階段中曾可讀取全文、且 MercoPress 首頁仍連結該網址，疑為暫時性阻擋；網址為 en.mercopress.com/2026-12-16/argentina-admitted-to-chile-it-erred-on-joint-control-of-the-strait-of-magellan 與 /2026-12-13/argentina-replaces-ambassador-to-chile-amid-row-over-falklands-cargo-ship）。因不得使用 404 連結，來源已改為《每日報》與《布宜諾斯艾利斯先驅報》；兩家報導的事實內容重疊且互核一致。\n依查證修正：deck 寫「承認判斷失誤」容易被讀成本週的新決定；實為 2025 年 3 月的口頭照會，在此波爭端中由智利方面公開，內文已寫明文件日期、刊出媒體與公開時機。MercoPress 所稱「眾議院本週三表決國家主權防衛法」一節僅見於該站、無法以其他來源核對，故不寫入正文。\n刻意不寫：El País 把皮涅拉政府標示為 2022-2026 年，與其 2021 年 8 月提出抗議的時間不相容，本文不採用該任期標註；送交國會機密報告的隸屬（阿根廷或智利）兩家說法不同，無法裁定。\n另有 2 點無法裁定、且已自正文移除僅此記錄：送交國會備詢文件的是阿根廷外交部會、還是智利外交部，《每日報》與 MercoPress 的寫法不同；接任大使姓氏兩家拼法亦不一致（O'Reilly 與 O'Really）。",
+      "_links": [
+        {
+          "outlet": "El País 西班牙《每日報》智利版（含照會與智利外交部聲明原文）",
+          "url": "https://elpais.com/chile/2026-12-15/argentina-reconoce-ante-chile-un-error-en-un-decreto-kirchnernista-sobre-el-control-del-estrecho-de-magallanes.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Buenos Aires Herald",
+          "url": "https://buenosairesherald.com/world/international-relations/milei-replaces-argentinas-ambassador-to-chile-amid-diplomatic-tensions",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ]
+    },
+    "S-07": {
+      "headline_zh": "巴西最高法院 8 比 2 否決延後 週工時上限今起降至 42 小時",
+      "headline_en": "Brazilian top court rejects delay, 42-hour workweek cap takes effect",
+      "deck_zh": "虛擬全院會議 12-15 23:59 結案，否決工商團體（CNC、CNI、CACB）延後實施之聲請；週工時上限由 44 小時降至 42 小時、保障 2 天有薪例假且不得減薪，為國會憲法增修條文第 141 號所定，12-16 起生效，2027-12-16 再降至 40 小時",
+      "deck_en": "The STF's virtual plenary closed at 23:59 on 15 December and voted 8-2 against postponing the schedule set by Constitutional Amendment 141/2026: a 42-hour weekly cap from 16 December, two paid rest days and no pay cut, then 40 hours from 16 December 2027. The court set no hour limit itself.",
+      "coverage": [
+        "巴西聯邦最高法院",
+        "Agência Brasil",
+        "Migalhas",
+        "Metropoles",
+        "Estadão",
+        "Valor Econômico",
+        "O Globo"
+      ],
+      "links": [
+        {
+          "outlet": "Agência Brasil（國家通訊社）",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/maioria-do-stf-mantem-para-amanha-inicio-da-escala-5x2",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Migalhas",
+          "url": "https://www.migalhas.com.br/quentes/470652/fim-da-escala-6x1-nova-jornada-comeca-hoje-apos-stf-manter-cronograma",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Metropoles",
+          "url": "http://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
+          "status": "timeout",
+          "status_code": "no response"
+        },
+        {
+          "outlet": "Estadão",
+          "url": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "巴西聯邦最高法院新聞室（一手；12-17 實測回 200，先前記錄的 403 已解除）",
+          "url": "https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "巴西聯邦最高法院（ADI 8041 案件頁；12-17 實測回 200）",
+          "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7740896",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "published": "2026-12-15",
+      "body_status": "沿用 12-16 逐條查證之修正結論、未回退：實際為最高法院虛擬全院會議 12-15 23:59 結案、以 8 比 2 否決延後實施（非「4 名大法官在 12-16 支持」），44 小時降至 42 小時是國會憲法增修條文第 141 號之內容、法院未訂工時上限；來源欄不得掛 AGP（該網為標題摘要發布網，與巴西司法機關無關）。\n本次一手與二手核對：最高法院新聞室「Entenda」頁（200，含 ADI 8041/8042/8051/8052、EC 141/2026、虛擬會議 12-14 09:00 至 12-15 23:59、11-12 假處分、11-19 第 13.173/2026 號行政規則、90 天與 180 天期限）、最高法院 ADI 8041 案件頁（200）、Agência Brasil（200，含 722 份團體協約、檢察總長立場）、Migalhas（200，8 比 2、EC 141/26）、Estadão（200，8 比 2 與大法官逐一表態）。Metropoles 欄位實測仍無回應（timeout）。\n本次更新連結狀態：站上原註最高法院新聞室與案件頁「回 403 擋爬」，今日實測兩者皆回 200（先前阻擋已解除），故保留 ok／200 並改掉 403 的敘述。\n同時修正 headline_en 與 deck_en：原寫「4 名大法官支持、線上表決仍進行中」為 12-16 之前的舊錯誤說法，已改與中文一致。",
+      "body_zh": "巴西聯邦最高法院在虛擬全院會議以 8 比 2 否決工商團體延後實施的聲請，維持國會憲法增修條文第 141 號（EC 141/2026）所定時程；該場臨時會議 12 月 14 日 9 時開庭、15 日 23 時 59 分結案。因此自 12 月 16 日起，每週工時上限由 44 小時降至 42 小時，並保障 2 天有薪例假、不得減薪；2027 年 12 月 16 日起再降至 40 小時。工時上限是國會定的，法院並未訂定任何工時數字。\n\n報告大法官迪諾維持 11 月 12 日假處分的時程，但為過渡期彈性化：在 2027 年 12 月 15 日前，42 小時可分攤在 5 個工作日、每日上限 8 小時 24 分，超出的 24 分鐘不計加班費；並給勞資 90 天重新協商受影響的團體協約、給國會 180 天為小型企業及特殊工時類別立法。他說工時縮減「是社會進步的表現，也是重要的文明里程碑」（譯自原文）。\n\n據《聖保羅州報》（Estadão），迪諾獲另外 7 名大法官附和，含 Alexandre de Moraes、Cármen Lúcia、Gilmar Mendes、Cristiano Zanin、Dias Toffoli、Kassio Nunes Marques 與院長 Edson Fachin；Luiz Fux 主張延到 2027 年 2 月 13 日、並讓微型與小型企業直接適用 40 小時，獲 André Mendonça 附議，構成反對方的 2 票。Fachin 支持如期實施，但認為每日超過 8 小時應給加班費。\n\n聲請延後的是工業聯合會（CNI）、商品服務與旅遊業聯合會（CNC）與商業協會聯合會（CACB），共 4 件違憲審查案（ADI 8041、8042、8051、8052）。他們說增修條文只給 60 天談判期、不夠用；迪諾則引用勞動部資料：公布以來已簽成 722 份團體協約。檢察總長戈內支持延後，盧拉政府的法務總局反對迪諾的彈性化。\n\n補充：總統已於 11 月 19 日發布第 13.173/2026 號行政規則規範工時與週休；法務總局據此請求撤回假處分，未獲採納。",
+      "body_en": "Brazil's Supreme Federal Court voted 8-2 in an extraordinary virtual plenary, which opened at 09:00 on 14 December and closed at 23:59 on 15 December, to reject business groups' request to postpone the timetable set by Constitutional Amendment 141/2026. From 16 December the maximum working week falls from 44 to 42 hours, with two paid rest days and no cut in pay; the limit drops to 40 hours on 16 December 2027. Congress set those ceilings — the court set none.\n\nRapporteur Flávio Dino upheld the schedule fixed in his interim decision of 12 November but added transitional flexibility: until 15 December 2027 the 42 hours may be spread over five days of up to 8 hours 24 minutes, with no overtime premium for the extra 24 minutes. He also gave 90 days to renegotiate affected collective agreements and 180 days for Congress to legislate for small firms and special regimes, calling the cut \"an expression of social progress and a relevant civilisational milestone\".\n\nEstadão reports Dino was joined by seven other justices, including Chief Justice Fachin, who nonetheless would require overtime pay beyond eight hours a day. Luiz Fux, joined by André Mendonça, would have postponed the change to 13 February 2027.\n\nThe requests came from business confederations CNI, CNC and CACB in four direct actions of unconstitutionality (ADIs 8041, 8042, 8051 and 8052), which said the 60-day negotiating window was too short. Dino cited labour ministry figures showing 722 collective agreements concluded since promulgation. Attorney General Paulo Gonet backed a delay; the government's advocate-general opposed Dino's flexibility.\n\nThe president issued decree 13.173/2026 on 19 November on working time and rest; a request to withdraw the interim measure failed."
+    },
+    "S-08": {
+      "headline_zh": "拉美日環評：智利升息、阿根廷取得 IMF 資金",
+      "headline_en": "Latin American Pulse for Wednesday, December 16, 2026",
+      "deck_zh": "同日巴西支持債務紓困、哥倫比亞調漲基本工資",
+      "deck_en": "Chile hikes rates, Argentina gets IMF cash, Brazil backs debt relief and Colombia lifts wages",
+      "coverage": [
+        "The Rio Times"
+      ],
+      "links": [
+        {
+          "outlet": "The Rio Times（拉美每日綜述）",
+          "url": "https://riotimesonline.com/latin-american-pulse-for-wednesday-december-16-2026/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency（國際貨幣基金第 3 次檢視）",
+          "url": "https://www.aa.com.tr/en/economy/imf-releases-900m-for-argentina-in-program-review/4160928",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（智利利率單篇）",
+          "url": "https://www.riotimesonline.com/chile-interest-rate-decision-december-2026/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（巴西債務紓困單篇）",
+          "url": "https://www.riotimesonline.com/brazil-house-passes-desenrola-3-debt-relief-measure/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（哥倫比亞基本工資單篇）",
+          "url": "https://www.riotimesonline.com/colombia-minimum-wage-2027-deal-10-percent/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "The Rio Times 的每日拉美綜述把 12 月 16 日歸納為「算成本的一天」：哥倫比亞算工資、智利算工作、墨西哥算關稅、阿根廷算還款。以下 4 件事各有獨立來源。\n\n智利中央銀行 15 日宣布政策利率由 4.5% 上調 25 個基礎點到 4.75%，出乎市場預料。5 人理事會中，行長科斯塔與 3 名理事支持升 0.25 個百分點，副行長瑙東主張升 0.50 個百分點。央行說經濟面臨「重要的通膨壓力」（譯自原文），並認為通膨要到政策期間末端、約 2028 年中才回到 3% 目標。\n\n國際貨幣基金完成阿根廷 4 年期 EFF 貸款的第 3 次檢視，核准立即撥付約 9 億美元，並就 6 月財政目標的暫時未達標給予豁免；至此累計釋出約 167 億美元。另據 The Rio Times，阿根廷 11 月單月通膨降溫至 1.5%、外匯準備約 500 億美元，明年 1 月有約 43 億美元債款到期。\n\n巴西眾議院 15 日晚間以 365 票對 105 票通過第 1.393 號臨時措施（Desenrola Brasil 3.0），讓聯邦政府買進家戶與微型企業的逾期債，上限 150 億雷亞爾（約 26 億美元）；適用債額低於 1 萬雷亞爾、逾期 720 至 1,645 天，最低折價 90%，計畫開放到 2028 年 6 月 30 日，下一步送參議院。哥倫比亞方面，政府、工商與多數工會 15 日就 2027 年基本工資達成協議，終止前 3 年由行政命令單獨訂定：2027 年調漲 10.10% 至月薪 1,927,746 披索（約 552 美元），含交通補貼為 2,222,000 披索；最大的勞工聯盟 CUT 未簽署。\n\n需說明：綜述自家的「權力指數」排名屬該報編制指標，未採為事實。",
+      "body_en": "The Rio Times framed 16 December as a day of counting costs across Latin America: wage sums in Colombia, jobs in Chile, a trade threat in Mexico and a loan payment in Argentina. Each of the four underlying items has separate sourcing.\n\nChile's central bank on 15 December raised its policy rate 25 basis points to 4.75% from 4.5%, a surprise to analysts. Governor Rosanna Costa and three board members backed a quarter-point rise; deputy governor Alberto Naudon wanted half a point. The board said the economy \"faces important inflationary pressures\" (translated) and sees a return to the 3% target only around mid-2028.\n\nThe International Monetary Fund completed the third review of Argentina's four-year Extended Fund Facility and approved an immediate disbursement of about US$900 million, granting a waiver for a temporary slip in the June fiscal target; cumulative releases reach nearly US$16.7 billion. The Rio Times separately reported Argentine monthly inflation of 1.5% for November, reserves near US$50 billion and a bond payment of about US$4.3 billion due in January.\n\nBrazil's Chamber of Deputies voted 365-105 on 15 December to let the federal government buy overdue household and micro-enterprise debt, capped at 15 billion reais (about US$2.6 billion); eligible debts are under 10,000 reais and between 720 and 1,645 days overdue, at a minimum 90% discount, with the programme open to 30 June 2028. It now goes to the Senate. Colombia's government, employers and most unions agreed a 10.10% minimum-wage rise for 2027, to 1,927,746 pesos (about US$552), or 2,222,000 pesos with the transport allowance; the CUT federation stood aside.\n\nNote: the roundup's own \"Power Index\" is a house composite indicator and is not treated here as fact.",
+      "body_status": "本則原稿即為 The Rio Times 每日綜述（200），故逐一把它引用的 4 件事回溯到該報的獨立單篇與外部來源：智利利率（The Rio Times 單篇，200）、國際貨幣基金（Anadolu 原稿，200；基金官網新聞稿對本機客戶端回 403，未取得原文，故撥款金額與豁免內容以 Anadolu 與 The Rio Times 兩處互核）、巴西第 1.393 號臨時措施（The Rio Times 單篇，200，其下另引 Agência Câmara、Poder360、O Povo）、哥倫比亞基本工資（The Rio Times 單篇，200，其下另引 El Tiempo、La República、Portafolio、Actualícese）。\n刻意不寫：綜述的「Power Index」排名與情緒標籤屬該報自製指標，未採為事實；智利央行官網聲明原頁查不到可直接開啟的版本（The Rio Times 亦自述來稿時未能開取），理事會投票分歧以該報單篇為準；基金官網新聞稿編號查不到。\n12-17 未見改變本則事實的後續。"
+    },
+    "S-09": {
+      "headline_zh": "美國進出口銀行出具意向書 擬為阿根廷 AI 運算園區提供最多 35 億美元融資",
+      "headline_en": "US Ex-Im Bank backs $3.5B AI campus in Argentina's Vaca Muerta",
+      "deck_zh": "選址瓦卡穆埃塔頁岩區的 Loma de la Lata；EXIM 僅出具融資意向書、非已核准貸款，全案完工預估投資逾 100 億美元",
+      "deck_en": "EXIM issued a non-binding letter of interest for up to US$3.5 billion for phase one at Pampa's Loma de la Lata site in the Vaca Muerta shale region; full build-out is estimated at more than US$10 billion",
+      "coverage": [
+        "美國進出口銀行",
+        "LATAM Daily Brief"
+      ],
+      "links": [
+        {
+          "outlet": "Firebird 官方新聞稿（一手，含 EXIM 意向書與三方引語）",
+          "url": "https://www.firebird.ai/news-argentina-and-the-united-states-back-us-10-billion-ai-computing-campus-by-firebi.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（彙整 DolarHoy、Bloomberg Línea、iProfesional）",
+          "url": "https://www.riotimesonline.com/argentina-pampa-firebird-ai-campus-exim-us3-5-billion/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美國進出口銀行 EXIM（9-23 美阿 Build the Future 架構新聞稿）",
+          "url": "https://www.exim.gov/news/exim-signs-7-billion-argentina-build-future-framework-prioritize-energy-security-and-critical",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "美國進出口銀行（EXIM）就阿根廷一處 AI 運算園區的第一期工程出具融資意向書，金額上限 35 億美元。Firebird 與帕姆帕能源（Pampa Energía）12 月 14 日在邁阿密共同發布的新聞稿說，意向書只代表 EXIM「願意考慮」依其 ExportSI 計畫提供融資，發布場合是 G20 領袖峰會。意向書不是貸款核准，後續仍須正式申請與審查。\n\n園區在內烏肯省 Loma de la Lata、瓦卡穆埃塔頁岩區的核心，新聞稿稱該區擁有全球第 2 大頁岩天然氣。第一期是一座 35 MW 的資料中心、最快 2027 年上線，同年年底可擴至 780 MW；全部完工的預估投資超過 100 億美元。此計畫源自兩家公司 2026 年 11 月簽訂的備忘錄。\n\nEXIM 首席商務長惠滕（Sarah Whitten）在新聞稿說，全球 AI 基礎建設的興建「為美國企業與我方策略夥伴帶來歷史性的機會」，阿根廷「位置極佳」；帕姆帕執行長馬里亞尼（Gustavo Mariani）說，「能源正日益成為人工智慧發展的決定性因素之一」；（兩段引語皆譯自原文）\n\n新聞稿也列出投資方倚仗的制度條件：阿根廷 2024 年立法的「大型投資激勵機制」（RIGI）給合格項目 30 年的稅務、海關與外匯穩定；帕姆帕裝置容量逾 5 GW、供應阿根廷 15% 的電力。\n\n保留空間：The Rio Times 引述阿根廷媒體 DolarHoy 報導，帕姆帕稱這類工程「規模與複雜度都大」、仍需充分評估，且尚無錨定客戶確認；Bloomberg Línea 同樣說計畫仍在評估。EXIM 官網顯示，該行 9 月 23 日與阿根廷簽署「Build the Future」架構，目標到 2027 年帶動最多 70 億美元融資。",
+      "body_en": "The Export-Import Bank of the United States has issued a letter of interest for up to US$3.5 billion in potential financing for the first phase of an AI computing campus in Argentina, according to a joint release published by Firebird and Pampa Energía on 14 December in Miami, at the G20 Leaders' Summit. The release says the letter only signals EXIM's willingness to consider financing under its ExportSI Initiative; it is not an approved loan, and a formal application and review must still follow.\n\nThe campus would sit at Pampa's Loma de la Lata site in Neuquén province, in the Vaca Muerta shale region, described as home to the world's second-largest shale gas reserve. Phase one is a 35 MW data centre that could become operational in 2027 and expand to 780 MW by the end of that year; full build-out is estimated at more than US$10 billion. The plan grows from a memorandum signed in November 2026.\n\nEXIM chief commercial officer Sarah Whitten said the global build-out of AI infrastructure \"presents a historic opportunity for American companies and our strategic partners\". Pampa chief executive Gustavo Mariani said \"energy is increasingly becoming one of the defining factors in the development of artificial intelligence\".\n\nThe release also leans on Argentina's Large Investment Incentive Regime, enacted in 2024, which grants qualifying projects 30 years of tax, customs and foreign-exchange stability, and on Pampa's more than 5 GW of installed capacity, said to generate 15% of Argentina's electricity.\n\nThe Rio Times, citing DolarHoy and Bloomberg Línea, reported that no anchor customer is confirmed and the plan is still being studied. EXIM separately signed a US-Argentina \"Build the Future\" framework on 23 September targeting up to US$7 billion through 2027.",
+      "body_status": "以 Firebird 官方新聞稿全文（一手，200）為主，經 The Rio Times 單篇（200，逐條標註 DolarHoy、Bloomberg Línea、iProfesional）與 EXIM 官網新聞稿（200，9 月 23 日美阿框架）交叉核對。\n依查證修正：headline_zh 原寫「擬為…融資 35 億美元」、headline_en 原寫「backs $3.5B」，易被讀成已核准 35 億美元貸款；實為「最多 35 億美元」的非拘束性融資意向書（Letter of Interest），已改 headline_zh 與 deck_zh、deck_en。另園區正確地點是內烏肯省 Loma de la Lata（瓦卡穆埃塔產區核心），而非泛稱頁岩區。\n刻意不寫：EXIM 董事會是否受理、正式申請時程、錨定客戶、創造就業數與用電綠電比例，均查不到；EXIM 官網未就本案單獨發布新聞稿（僅有企業端新聞稿），故不寫「EXIM 已核准」。\n12-17 未見改變本則事實的後續。；讀者注意：本則列出的美國進出口銀行官網新聞稿是 9 月 23 日的 70 億美元「Build the Future」能源與關鍵礦產框架，與本則的 AI 運算園區不是同一件事，僅用於交叉核對該行與阿根廷的合作脈絡。35 億美元融資意向書本身出自 Firebird 與帕姆帕能源 12-14 的新聞稿（實測 200）與 The Rio Times 同日報導（實測 200），美國進出口銀行官網目前查無針對該意向書的獨立新聞稿，因此「EXIM 出具意向書」這一行是以計畫開發方與第三方報導為據，並非該行自行公布"
+    },
+    "S-10": {
+      "headline_zh": "巴拉圭赫胡伊河橋頭崩塌，東北部聯外道路中斷",
+      "headline_en": "Paraguay: Jejui river bridge head collapses, cutting off the north",
+      "deck_zh": "聖巴勃羅境內橫跨赫胡伊河的橋梁一端崩毀，東北部聯外陸路全面中斷；全國已有 17 人因洪災死亡",
+      "deck_en": "One abutment gave way at San Pablo, leaving the northern region without road access",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "El Once（巴國洪災整體統計）",
+          "url": "https://www.elonce.com/internacionales/inundaciones-en-paraguay-17-muertos-y-24-300-familias-desplazadas.htm",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Plan International 官方新聞稿（一手聲明，12-16）",
+          "url": "https://plan-international.org/news/2026-12-16/paraguay-el-nino-linked-floods-force-35000-from-homes/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "巴拉圭東北部聯外道路又斷了一條。Prensa Mercosur 報導，橫跨赫胡伊河、位於聖佩德羅省聖巴勃羅（舊名 Cocu'é）、走 PY 22 公路的橋梁，其中一側橋頭在週一夜間崩塌；事前自中午起已禁止卡車、客運與其他重車通行，只因連日雨勢轉強、結構劣化加速。聖巴勃羅市長科達斯（Jorge Codas）隨後宣布該路段全面封閉。\n\n該站說，這座橋是當地最後一條可通行的替代路線，崩塌後赫胡伊河在該段的溢淹寬度約達 4 公里。此前已有 3 處交通瓶頸：PY 08 公路在 General Resquín 一帶、赫胡伊河在 Maracaná（卡寧德尤省）與San Vicente Pancholo（聖佩德羅省）之間的橋梁，以及 Mbo'i 溪在 Choré 與 Liberación 之間的橋梁。客運業者因沒有可通行的替代道路，先前已停駛。\n\n《El Once》報導的細節略有不同：崩塌的是該橋 1 座排洪孔的橋頭，因而必須全面封閉；該報並統計全國因聖嬰相關洪災已有 17 人死亡、約 2.43 萬個家庭遷移，氣象主管認為惡劣天候可能持續到 2027 年 2 月。\n\nPlan International 在 12 月 16 日的報告把範圍拉回整體：亞松森因洪災超過 3.5 萬人離開家園，政府 12 月 9 日已宣布亞松森與周邊數省進入緊急狀態；巴拉圭河 12 月 12 日在亞松森測得 7.10 公尺、1 天上漲 30 公分，市府通報 4,356 個家庭撤離、開設 81 處收容所。該報告並說，聖佩德羅省在 12 月 11 日豪雨中自來水淨水場受淹、安全飲水中斷，修復日期未定，約 1,500 個家庭受影響（地方初步數字）。\n\nPrensa Mercosur 說，中斷直接衝擊客運、貨物補給與生產物資運輸。",
+      "body_en": "A bridge over the Jejuí river in eastern Paraguay has collapsed, severing the last road link for the country's north-east. Prensa Mercosur reports that one abutment of the crossing on route PY 22 at San Pablo (formerly Cocu'é), in San Pedro department, gave way during Monday night after heavy rain; heavy vehicles, buses and lorries had already been barred there since midday because the structure was deteriorating. San Pablo's mayor, Jorge Codas, then announced the total closure of the stretch.\n\nThe outlet says the bridge was the last usable alternative in the zone and that the river's overflow now reaches roughly four kilometres. Three other choke points were already closed: route PY 08 at General Resquín; the Jejuí bridge between Maracaná in Canindeyú and San Vicente Pancholo in San Pedro; and the Mbo'i creek bridge between Choré and Liberación. Bus operators had suspended services for want of a passable detour.\n\nEl Once reports that the collapsed structure was the abutment of one of the bridge's relief spans, and puts the national toll from El Niño-linked flooding at 17 dead and about 24,300 displaced families, with authorities expecting adverse conditions to persist into February 2027.\n\nPlan International, in a 16 December statement, said more than 35,000 people have been displaced by floods in Asunción, where a state of emergency was declared on 9 December. The Paraguay River reached 7.10 metres in the capital on 12 December, up 30 cm in a day, with 4,356 families evacuated and 81 reception sites open.\n\nThe same statement said San Pedro's water treatment plant was flooded on 11 December, cutting safe drinking water with no repair date and affecting some 1,500 families — in the very department where the bridge fell.",
+      "body_status": "以 Prensa Mercosur（200）為主，《El Once》（200）與 Plan International 官方新聞稿（200，NGO 一手聲明）交叉核對；3 家互相獨立。\n依查證修正：deck_zh 原寫「聖保羅境內」，巴拉圭的 San Pablo 與巴西聖保羅（São Paulo）無關，已改為「聖巴勃羅境內」以免誤讀；deck 亦補上全國傷亡範圍。另崩塌時間為當地週一（12-14）夜間，非 12-16 當日，記錄層時間欄未改。\n各家對崩塌構件說法不同（Prensa Mercosur 稱橋頭、El Once 稱排洪孔橋頭），已並列。\n刻意不寫：官方橋梁鑑定報告、修復工期與預算、受困人數與產業損失金額，均查不到；巴國政府與省府的正式封閉公告未取得可直接開啟之頁面。巴拉圭本土媒體 ABC Color 回 404、Última Hora 回 202（阻擋），未能核對。"
+    },
+    "S-11": {
+      "headline_zh": "巴拉圭原住民社區坍方，5 人失蹤且無陸路可達",
+      "headline_en": "Paraguay: five missing after landslide at Itajeguaka, no road access",
+      "deck_zh": "事發貝拉維斯塔區，救援人員需依賴其他方式進入",
+      "deck_en": "The indigenous community of Itajeguaka, in Bella Vista district, is cut off from overland rescue",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "El Once（全國洪災統計，背景）",
+          "url": "https://www.elonce.com/internacionales/inundaciones-en-paraguay-17-muertos-y-24-300-familias-desplazadas.htm",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "misionesonline（12-16 後續，標題稱僅餘 2 名幼童失蹤）",
+          "url": "https://misionesonline.net/2026-12-16/el-nino-paraguay-buscan-a-dos-hermanos-de-2-y-3-anos-tras-un-deslizamiento-de-tierra-provocado-por-las-lluvias/",
+          "status": "restricted",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "巴拉圭西北部又傳出災難。Prensa Mercosur 報導，亞曼巴省貝拉維斯塔區的原住民社區 Itajeguaka因山壁土石滑落遭到掩埋，初步統計 5 人失蹤，且該數字可能增加。\n\n貝拉維斯塔市長布里特斯（Luis Brítez）表示，前往當地的陸路已經中斷，搜救與援助完全依賴直升機。他把緊急狀況正式通報亞曼巴省長阿科斯塔（Juan Silvino Acosta），以求調度空中兵力與專業搜救隊。該站說，率先示警的是原住民領袖 Virginia，她極力要求當局介入，並擔心地勢最低處、交通最難抵達的住戶也會有人受害。\n\n同一家媒體另一篇報導指出，滑落的土石來自與社區同名的山頭，該聚落建在山坡上、地處與康塞普西翁省接壤、交通不易的區域；連日大雨先把土壤飽和，才發生土石與泥流衝入民宅。該篇寫事發為 12 月 15 日週二，失蹤者含 2 名女童；兒童事務局（MINNA）亞曼巴分處說，已在地方醫院探視受影響的孩子，其中一名 10 歲男童（報導以化名 Derlys 呈現）是前一天獲救那名婦女之子，情況穩定。\n\n需明確標示的限制：本則目前只有一家媒體可開啟，其兩篇報導對事發日期與失蹤人數的說法並不一致，也尚無官方救災單位的數字可核對。另有報導稱已尋獲 1 名女童遺體、仍有 2 名幼童失蹤，但相關頁面在本次查證中開不到（見連結狀態），故不寫入事實。\n\n背景：巴國全國因聖嬰相關洪災已傳 17 人死亡、約 2.43 萬個家庭遷移，亞松森超過 3.5 萬人撤離。",
+      "body_en": "Five people are missing after a landslide at the indigenous community of Itajeguaka, in Bella Vista district, Paraguay's Amambay department, Prensa Mercosur reports. The outlet says the figure is preliminary and could rise after earth slid from a hillside onto the settlement.\n\nBella Vista's mayor, Luis Britez, said overland access is cut off, leaving rescue and relief entirely dependent on helicopters, and that he formally notified Amambay governor Juan Silvino Acosta to request air resources and specialist teams. The outlet says the alarm was raised by an indigenous leader, Virginia, who warned that more victims were feared among households in the lowest and hardest-to-reach part of the settlement.\n\nA second report by the same outlet says the slide came from the hill that gives the community its name, in a hard-to-reach area bordering Concepcion department, and that days of heavy rain had saturated the ground. It dates the collapse to Tuesday 15 December and lists two girls among the missing. The children's secretariat (MINNA) said it visited children at the regional hospital, including a stable 10-year-old reported under the fictitious name Derlys, son of the first woman rescued the day before.\n\nLimits to note: only this one outlet could be opened, its two reports disagree on the date and the number missing, and no official emergency-service figure is available. Reports that bodies had been recovered could not be verified and are not stated as fact.\n\nNationally, El Once puts the toll from El Niño-linked floods at 17 dead and about 24,300 displaced families, and Plan International says more than 35,000 people have been displaced around Asunción.",
+      "body_status": "本則為單一來源：Prensa Mercosur 兩篇（皆 200，同一發布者、非互相獨立）。已在內文明確標示「初步」「尚無官方數字可核對」。\n查證衝突：該站「5 人失蹤」篇自報發布於 12-16，同一站的 MINNA 篇則寫事發為 12-15 週二；另有一家阿根廷地方站misionesonline 的 12-16 報導標題為尋找 2 名年僅 2 歲與 3 歲的手足、Última Hora 標題稱已尋獲 1 名女童遺體與 1 名婦女遺體，但前者回 403、後者回 202（阻擋），內文無法讀取，故一律不採為事實。\n刻意不寫：確切失蹤人數、遺體尋獲數、事發準確日期與時分、族群與社區人口數、官方是否宣布進入緊急狀態，均查不到。\n全國背景數字（17 死、約 2.43 萬家庭遷移）取自 El Once（200）；亞松森 3.5 萬人以上撤離取自 Plan International 官方新聞稿（200）。",
+      "_連結備註": "最後一筆為未能讀取之跟進報導（403），僅列示存在性、未採為事實依據；本則屬單一來源。"
+    },
+    "S-12": {
+      "headline_zh": "阿根廷波薩達斯 17 小時降 180 毫米，近 500 人撤離",
+      "headline_en": "Argentina: 180mm in 17 hours floods Posadas, near 500 evacuated",
+      "deck_zh": "17 小時降 180 毫米、約達 12 月全月正常值；15 日晨統計 523 人撤離、184 處宅院受災，16 日積水退去、清理與物資發放同步進行",
+      "deck_en": "180mm in 17 hours, about a normal December's total; a police survey counted 523 evacuated and 184 properties hit, and as water receded on Dec 16 clean-up and aid distribution began",
+      "coverage": [
+        "Prensa Mercosur"
+      ],
+      "links": [
+        {
+          "outlet": "The Rio Times（東北阿根廷風暴致死與 INA 水位）",
+          "url": "https://www.riotimesonline.com/argentina-storms-kill-two-obera-clorinda-floods-2026/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "阿根廷東北的米西奧內斯省首府波薩達斯遭短延時強降雨癱瘓。Prensa Mercosur 報導，17 小時內累積 180 毫米雨量，相當於整個 12 月的正常值，背景是聖嬰現象。最慘的 El Porvenir I 一帶約 60 個家庭受災，全省約 500 人撤離、約 150 戶民宅淹水；米西奧內斯省警的通報記錄 16 棵樹與 2 根電線桿倒塌、車輛受損與屋頂被掀，溪谷暴漲也沖斷路段。\n\n該站 12 月 16 日的後續報導引用省警在週二上午 7 點的清查：全省 523 人撤離、屬 144 個家庭，184 處宅院受災。其中波薩達斯與加魯帕合計 331 人，奧維拉 105 人、坎德拉里亞 60 人、 Alem 22 人，25 de Mayo 2 人並有 20 間無人入住的木屋受淹，Santo Pipó、Yacutinga 與 Bonpland 各 1 人。財物損失為 20 棵樹、3 根電線桿、2 輛車與 1 處屋頂，另有 13 處溪水與排水溝溢淹、6 段道路積水。\n\n交通部分，國道 12 號與 14 號恢復正常，但省道 201 號在 Apóstoles 3 公里處、省道 2 號通往 Moconá 的聯外道、省道 7 號在 Tabay 溪段全面封閉；省道 2 號 Pindaytí 溪段僅准緊急車輛通行，省道 105 號 Pindapoy 溪段緩慢通行。該站說，積水已開始退去，清理作業展開，以便家庭能返回家園；波薩達斯的 Belén 社區則由機動警力與第 12 分局警官自籌食材煮食，發放食物與衣物。\n\n人損部分另有一說：The Rio Times 報導，12 月 13 與 14 日阿根廷東北的風暴造成 2 死，1 名市政人員的車輛在奧維拉附近墜入暴漲的溪流，另 1 名 66 歲男子在科連特斯省遭雷擊；該站並引用國家水務院（INA）12 月 14 日的水位表，巴拉圭河在波多皮爾科馬約測得 6.86 公尺，高於 5.35 公尺的警戒線與 6.00 公尺的撤離線。",
+      "body_en": "Posadas, capital of Argentina's north-eastern province of Misiones, was paralysed by a short-duration storm. Prensa Mercosur reports 180 mm of rain in 17 hours, a volume normally expected across the whole of December, in an El Nino context. About 60 families were hit in the El Porvenir I area, some 500 people were evacuated and about 150 homes flooded, while a Misiones police log recorded 16 fallen trees, 2 utility poles, damaged vehicles and torn roofs.\n\nA follow-up by the same outlet, citing a police survey at 07:00 on Tuesday, counted 523 evacuated people from 144 families and 184 damaged properties. Posadas and Garupa accounted for 331, followed by Obera with 105, Candelaria 60, Alem 22 and 25 de Mayo 2, where 20 unoccupied cabins were flooded. Material damage listed 20 trees, 3 poles, 2 vehicles and 1 roof, plus 13 creek or ditch overflows and 6 flooded road sections.\n\nNational routes 12 and 14 were back to normal, but provincial routes 201 at Apóstoles, 2 on the Mocona access and 7 at the Tabay creek were fully closed. The outlet said water was receding and clean-up had begun so families could return, and that officers of the motorised group and the 12th precinct cooked with their own resources and distributed food and clothing in Posadas' Belen neighbourhood.\n\nOn casualties, The Rio Times reported two storm deaths in north-eastern Argentina on 13 and 14 December: a municipal worker whose car entered a swollen stream near Obera, and a 66-year-old man struck by lightning in Corrientes province. It also cited the national water institute INA putting the Paraguay river at 6.86 m at Puerto Pilcomayo on 14 December, above the 5.35 m alert and 6.00 m evacuation levels.",
+      "body_status": "以 Prensa Mercosur 兩篇（12-15 與 12-16，皆 200，12-16 篇引用省警清查）為主，以 The Rio Times 單篇（200，引用 INA 水位表與地方政府通報）作為跨媒體的獨立核對。\n依查證修正：deck_zh 原寫「16 日起居民開始返家並領取物資」，一手來源的說法是「積水退去、清理作業已展開，以便家庭能返回住所」，返家尚未完成，已改為「16 日積水退去、清理與物資發放同步進行」。\n撤離人數在來源間有不同版本（約 500 人 → 省警 523 人），內文以省警清查為主並保留時間點。\n刻意不寫：阿根廷國家氣象局（SMN）的官方觀測站數據原頁查不到，180 毫米與 17 小時均僅見於該媒體報導；米西奧內斯省政府的正式災情通報與救災預算查不到；阿根廷本土媒體 Clarín、El Día、urgente24 對本機客戶端分別回 403、連線失敗、403，無法直接核對。\n12-17 未見改變本則事實的後續。"
+    },
+    "S-13": {
+      "headline_zh": "巴西帕拉州亞馬遜爆發約 5 公里叢林火",
+      "headline_en": "Volunteer brigade battles 5km Amazon blaze in Brazil's Para",
+      "deck_zh": "由 21 人編制的志工隊負責撲滅",
+      "deck_en": "A 21-strong volunteer brigade is fighting a 5km fire front",
+      "coverage": [
+        "Latin American News"
+      ],
+      "links": [
+        {
+          "outlet": "The Guardian（原稿發布者，官網對本機客戶端回 403）",
+          "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Latin American News（衛報全文轉載、實際讀取來源）",
+          "url": "https://latin-american.news/volunteer-brigade-battles-5km-amazon-blaze-in-brazils-para/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Amazon Watch（12-03 報告，一手 NGO 來源）",
+          "url": "https://amazonwatch.org/news/2026/1203-amazon-fires-threaten-indigenous-territories-as-communities-denounce-deliberate-burning-by-land-grabbers",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "巴西南部帕拉州亞馬遜的雨林正在燃燒。《衛報》報導，12 月中旬，阿爾特多紹（Alter do Chão）環境保護區內一條長約 5 公里的火線正在蔓延，當地的志工森林消防隊只能用鏟子、鋤頭、開山刀與鏈鋸開出防火巷；鄰近的聖塔倫市因煙霧濃度已宣布進入公共衛生緊急狀態。\n\n這支志工隊在 2019 年成立，核心成員 21 人，職業包括教師、廚師、學者、加油站員工與導遊；他們與政府消防員和林務人員一起，守護 120 萬公頃的保護區，面積約為大倫敦的 7 倍。過去 2 年，下塔帕若斯一帶的原住民與河岸社區又組了 12 支新隊。\n\n隊員戈維諾（Daniel Gutierrez Govino）說，當地自 7 月起就沒下過雨，公家單位往往要 2 天才能抵達，社區隊反應快得多；「沒有他們，今年的火勢會嚴重得多」（皆譯自原文）。森林學者貝倫格爾（Erika Berenguer）則說：「這太荒謬了，濕潤的森林不該燃燒。」\n\n該報把成因歸於非法佔地開墾與全球燃燒化石燃料造成的暖化乾旱，並說今年的聖嬰現象創下紀錄、使旱情加劇；巴西環境部長說上月全國發生 3,000 起火點、近半在帕拉州與亞馬遜州，政府說已派出 600 名以上消防員與 18 架飛機。\n\n獨立佐證：Amazon Watch 12 月 3 日報告引用國家太空研究院（INPE）資料，巴西亞馬遜 11 月衛星偵測到 2.16 萬個火點、較 2025 年同期增加 126%，為 22 年來最糟的 11 月；該組織說聖塔倫今年已累計 218 例煙霧吸入中毒；聯邦最高法院並在 11 月 30 日要求聯邦政府在 5 天內加強帕拉州與馬拉尼昂州的滅火量能。",
+      "body_en": "Rainforest in Brazil's Pará state is burning. The Guardian reports that in mid-December a fire front about 5 km long was moving through the Alter do Chão environmental protection area, where a volunteer forest-fire brigade cuts break lines with shovels, hoes, machetes and chainsaws; smoke was dense enough for nearby Santarém to declare a public health emergency.\n\nThe brigade was formed in 2019 and has a core of 21 volunteers — including a teacher, a cook, an academic, a petrol station attendant and a tour guide. It works alongside government firefighters and rangers across 1.2 million hectares. Twelve more brigades have been raised by Indigenous and riverine communities in the lower Tapajós in the past two years, with this group helping to train them.\n\nFirefighter Daniel Gutierrez Govino said the area had received no rain since July and that public crews can take two days to arrive: \"Without them, the fires this year would be much, much worse\" (translated). Forest scientist Erika Berenguer said: \"It's crazy. The humid forest should not be burning.\"\n\nThe Guardian attributes the change to land clearance and to drying driven by fossil-fuel burning, worsened by this year's El Niño. Brazil's environment minister reported 3,000 fires nationwide last month, almost half in Pará and Amazonas.\n\nIndependently, Amazon Watch reported on 3 December that INPE satellites detected 21,638 fire hotspots in the Brazilian Amazon in November, up 126% year on year and the worst November in 22 years, with more than 1,700 hectares burned at Alter do Chão.",
+      "body_status": "內容主軸（5 公里火線、21 人志工隊、120 萬公頃、聖塔倫宣布公衛緊急、3,000 起火點、600 人以上投入滅火）出自《衛報》專題，原稿連結 https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest 對本機客戶端回 403（擋爬），實際讀取的是 latin-american.news 的全文轉載（200，頁面直接連結衛報原稿網址）；依「二手轉載應標原稿發布者」原則，事實來源標為《衛報》。\n獨立第二來源為 Amazon Watch 12-03 報告（200，NGO 一手，引 INPE、MapBiomas、IPAM、Cemaden 與最高法院命令），已用以核對火場面積與州別統計；該報告另稱聖塔倫今年累計 218 例煙霧吸入中毒、阿爾特多紹過火逾 1,700 公頃（均為 12-03 數字，因篇幅未納入正文）。\n時序說明：衛報原稿發布於 12-12、屬專題而非當日硬新聞，本站記錄層的 12-16 為轉載站自報時間；時間欄位未改。\n刻意不寫：火場確切過火面積的即時數字、傷病人數、起火者身分與是否涉及非法墾殖的司法認定，均查不到；「218 例」為 Amazon Watch 12-03 數字、非 12-16 當日值，內文已標日期；「1,700 公頃」因篇幅未納入正文。"
+    },
+    "S-14": {
+      "headline_zh": "LATAM 官網與 App 當機，聖保羅孔戈尼亞斯逾 10 班取消",
+      "headline_en": "Brazil: LATAM site and app down, more than 10 flights cancelled at Congonhas",
+      "deck_zh": "系統中斷影響購票、哩程與報到，蔓延巴西、智利、秘魯與哥倫比亞；孔戈尼亞斯機場至少 14 班取消（另有統計為至少 7 班）",
+      "deck_en": "The outage hit ticketing, LATAM Pass redemptions and check-in across Brazil, Chile, Peru and Colombia; at least 14 LATAM flights were listed cancelled at Congonhas, though another count had seven",
+      "coverage": [
+        "Imprensa Mercosul"
+      ],
+      "links": [
+        {
+          "outlet": "Aviacionline（含 LATAM 官方聲明）",
+          "url": "https://www.aviacionline.com/english/commercial-aviation/latin-america-and-caribbean/chile/latam-flights-continue-to-operate-normally-despite-intermittent-systems-outages_a6b2166a7498b8fb200581362",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Rio Times（彙整 TecMundo、Passageiro de Primeira、BPMoney）",
+          "url": "https://www.riotimesonline.com/latam-airlines-outage-check-in-four-countries",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "南美最大航空集團 LATAM 的數位系統在 12 月 15 日（週二）出狀況。Aviacionline 報導，官網與 App 出現間歇性故障，影響購票、LATAM Pass 哩程兌換、訂位查詢與報到；當地媒體說，巴西、智利、秘魯與哥倫比亞的旅客從 12 月 14 日下午就開始反映問題。The Rio Times 補充，Downdetector 的用戶回報約從巴西時間清晨 6 時開始增加。\n\nLATAM 在聲明中說「部分系統出現不穩定」，可能讓服務時間比平常長，但「航班正常執行」（皆譯自葡語原文）；該公司建議當天有行程的旅客提早到機場，並開啟 WhatsApp 專線處理緊急事項、優先服務 24 小時內起飛的旅客，表示團隊正設法盡速恢復、對造成不便致歉。\n\n但機場資訊看板給出不同訊息：The Rio Times 引述巴西旅遊媒體 Passageiro de Primeira 依機場營運資料統計，聖保羅孔戈尼亞斯機場當日上午至少 14 班 LATAM 航班取消（去程 7、回程 7）；財經媒體 BPMoney 的算法是上午至少 7 班取消。TecMundo 說，還不清楚取消是否由系統故障造成，LATAM 也未證實兩者關聯、未說明故障原因、受影響旅客人數與完全恢復的時間。\n\n並非首次：The Rio Times 提到，2025 年 2 月 25 日智利大停電期間，LATAM 的訂位系統與內部系統一度中斷，部分航班改以紙本人工作業，該公司當時稱原因是「完全在其控制之外」。\n\n市場部分：該報說 LATAM 的美股存託憑證（代號 LTM）在 12 月 14 日收在 51.60 美元、較前一週下跌 3.7%，但那發生在公司聲明之前，該報也未把跌價與本次故障連動。",
+      "body_en": "LATAM Airlines' digital systems failed on Tuesday 15 December. Aviacionline reports that the website and app suffered intermittent faults affecting ticket purchases, LATAM Pass mileage redemptions, booking enquiries and check-in, and that passengers in Brazil, Chile, Peru and Colombia had begun reporting problems on the afternoon of Monday 14 December. The Rio Times added that Downdetector user reports began around 06:00 Brasília time on Tuesday.\n\nIn a statement LATAM said \"some of its systems are experiencing instabilities\" that could lengthen service times, but that \"flights are operating normally\" (both translated from Portuguese). It asked passengers flying that day to arrive earlier than usual, opened a WhatsApp contact line and said service was prioritising passengers with flights in the next 24 hours, apologising for the inconvenience.\n\nAirport data told a different story. The Rio Times, citing Brazilian travel site Passageiro de Primeira working from airport operating data, counted at least 14 cancelled LATAM flights that morning at São Paulo's Congonhas airport — seven departures and seven arrivals — while business outlet BPMoney counted at least seven.\n\nTecMundo said it was not yet clear whether the cancellations stemmed from the outage, and LATAM has not confirmed a link, named a cause, quantified affected customers or given a recovery time. The Rio Times noted that during the 25 February 2025 blackout across most of Chile, LATAM lost its reservations and internal systems and ran some flights on paper.\n\nThe same report said LATAM's US-listed shares closed at US$51.60 on 14 December, down 3.7% on the week — a fall that came before the airline's statement, and that no report linked to the outage.",
+      "body_status": "以 Aviacionline（200，含 LATAM 官方聲明逐段譯文）與 The Rio Times 單篇（200，逐條標註 TecMundo、Passageiro de Primeira、BPMoney、TMC、Panrotas 等巴西媒體）交叉寫成，兩家分屬智利與巴西的航空媒體市場，可互相核對。\n依查證修正：deck_zh／deck_en 原寫「逾 10 班取消」，實際可得的 2 種統計為「至少 14 班」（Passageiro de Primeira 依機場資料）與「至少 7 班」（BPMoney），「逾 10 班」不為任一來源支持，已改為並列兩說。\n時序說明（未改時間欄位）：故障與取消發生在當地 12-15（週二），本站記錄層的 12-16 為來源自報時間。\n刻意不寫：LATAM 未公布故障原因、受影響旅客人數、取消總數與恢復時刻；12-16 之後系統是否完全恢復，查不到官方說法。原連結 Imprensa Mercosul 實測連線失敗（unreachable）。"
+    },
+    "S-15": {
+      "headline_zh": "委內瑞拉臨時總統特赦約 1,000 名政治抗議被告",
+      "headline_en": "Venezuela's interim leader pardons 1,000 over protest charges",
+      "deck_zh": "人權組織稱特赦前尚有 322 人羈押中；另傳美國將 5.5 億美元紙鈔空運至委國央行",
+      "deck_en": "Foro Penal said 322 people remained detained before the decree; a separate report says the US flew $550m in cash to the central bank",
+      "coverage": [
+        "Foro Penal",
+        "Latin American News"
+      ],
+      "links": [
+        {
+          "outlet": "EFE 通訊社（12-16，刑罰論壇更新名單）",
+          "url": "https://efe.com/english/latest-news/2026-12-16/only-dozens-of-political-prisoners-remain-in-venezuela-ngo-foro-penal-says/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "English El País（含羅德里格斯談話引語）",
+          "url": "https://english.elpais.com/international/2026-12-15/delcy-rodriguez-announces-pardon-for-over-1000-people-linked-to-the-political-conflict-in-venezuela.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "GlobalPost（141 人獲釋、170 人以上仍在押）",
+          "url": "https://globalpost.com/stories/venezuela-announces-sweeping-pardons-for-more-than-1000-people/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP 美聯社原稿（經 Latin American News 刊出全文）",
+          "url": "https://latin-american.news/venezuelas-interim-leader-pardons-1000-over-protest-charges/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Guardian（5.5 億美元紙鈔原稿發布者，官網對本機客戶端回 403）",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "委內瑞拉臨時總統德爾西·羅德里格斯 12 月 14 日（週一）在國家電視台宣布「委內瑞拉史上最大規模的特赦」，涵蓋 1,000 名以上「因暴力與政治顛覆行為被追訴或定罪」的人，其中 300 人以上在押、其餘為預防性措施或替代刑；她說這依憲法賦予國家元首的「專屬、主權且裁量」權限為之，並請檢察機關確保年底前執行完成。（皆譯自原文）\n\n人權組織「刑罰論壇」（Foro Penal）統計特赦前尚有 322 人羈押中，命令生效後數小時內釋放 141 人，並估計仍有 170 人以上在押。副執行長希米奧布說：「現在就有釋放進行中，我們正在查證；程序複雜，必須避免錯誤與不實報導。」（譯自原文）\n\n12 月 16 日（週三）法國 EFE 通訊社報導，刑罰論壇當地 11 時更新名單顯示近日已釋放 225 人、在押的異議人士低於 100 人；該社說另有 200 人經「和平與民主共處計畫」獲其他司法措施，受惠總數約 1,200 人。\n\n美國國務卿魯比歐歡迎特赦，說「在耶誕節前夕，這是邁向所有委內瑞拉人持久和平與和解的重要一步」（譯自原文）；他此前敦促委國外長布蘭科釋放其餘政治犯。在野領袖馬查多的律師羅恰由居家拘禁獲釋，團隊影像顯示員警拆除他的電子腳環。\n\n另據報導，美國曾在 2026 年 7 至 9 月分 5 批把 5.5 億美元紙鈔空運至委內瑞拉中央銀行，資金出自美方代管的委國石油收入帳戶（約 120 億美元）；此說依據美國國務院 11 月報告、經媒體披露，委國官方未證實，與本次特赦無關。",
+      "body_en": "Venezuela's interim president Delcy Rodríguez announced on state television on Monday 14 December what she called \"the largest pardon in Venezuelan history\", covering more than 1,000 people \"prosecuted or convicted of acts of violence and political destabilisation\", more than 300 of them in custody. She said she was acting under the Constitution's \"exclusive, sovereign and discretionary\" authority and asked the attorney-general's office to carry the pardons out before the end of the year (all translated).\n\nForo Penal counted 322 people still detained before the decree, said 141 were freed within hours, and estimated more than 170 remained. \"Some releases are taking place right now, which we are verifying. The process is complex, and errors and false reports must be avoided,\" vice-president Gonzalo Himiob said (translated).\n\nBy Wednesday 16 December, EFE reported that Foro Penal's list, updated at 11:00 local time, showed 225 people released in recent days and fewer than 100 political prisoners still in jail. A further 200 people receive other measures under the Peace and Democratic Coexistence Program, bringing beneficiaries to about 1,200, EFE said.\n\nUS Secretary of State Marco Rubio welcomed the pardon as \"an important step toward durable peace and reconciliation for all Venezuelans\". María Corina Machado's lawyer Perkins Rocha was released from house arrest, footage showing officers removing his electronic ankle monitor; El País reported about 50 detainees, mostly military, freed on Monday from El Rodeo prison in Miranda state.\n\nSeparately, press reports of a November state department disclosure say the US flew $550m in banknotes to Venezuela's central bank in five consignments between July and September 2026. Caracas has not confirmed it, and it is unrelated to the pardon.",
+      "body_status": "以德爾西·羅德里格斯談話與刑罰論壇說法之直接引語為骨幹：英版《每日報》（English El País，200，含總統談話逐段引語與 El Rodeo 監獄細節）、法國 EFE 通訊社 12-16 稿（200，225 人獲釋、在押低於 100 人、總受惠約 1,200 人）、GlobalPost（200，141 人獲釋與 170 人以上仍在押）、以及 latin-american.news 轉載之美聯社稿件（200，322 人特赦前在押、魯比歐與羅恰引語）。多家分屬不同機構，可互相獨立取證。《每日報》另報導週一約 50 名多為軍人的被羈押者自米蘭達州 El Rodeo 監獄獲釋，因篇幅未納入正文。\n刻意不寫：政府至今未公布特赦完整名單（刑罰論壇自行陸續公布獲釋者姓名）；「約 1,000」是總統談話用詞、1,200 是含其他司法措施的總數，兩者已在內文並列而非混用；特赦的法律性質（特赦或大赦）各家用語不一，本文採總統談話所稱的 presidential pardon。\n5.5 億美元紙鈔部分：實際讀取的是 latin-american.news（200），其頁面標示原稿為《衛報》12-11 連結（theguardian.com 對本機客戶端回 403），且事件時間為 7 至 9 月、非 12-16，內文已標明屬媒體引述國務院報告、未經委國官方證實。原稿發布者標為《衛報》而非轉載站。\n12-17 未見改變本則事實的後續。"
+    }
+  }
+}

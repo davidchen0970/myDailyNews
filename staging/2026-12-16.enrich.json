@@ -1,0 +1,622 @@
+{
+  "_說明": "補強層：連結、雙語標題、跨源報導與全文。與 staging 的 Markdown 依 id 對應，可反覆重跑。連結一律來自實際搜尋結果，並逐條實連驗證；驗證失敗者會被剔除並標示。",
+  "day": "2026-12-16",
+  "day_en": {
+    "_說明": "報告層英文：封面用的報頭標題與一分鐘摘要，由中文摘要逐條譯寫。內容以中文為準，這裡只是譯文；缺這組欄位時封面退回中文並標示待補。",
+    "title_en": "16 December 2026",
+    "summary_en": [
+      "The day's main thread was the close of the US-hosted G20 summit in Miami: 19 member economies plus 17 invited countries adopted the Doral Declaration, settling for a minimum consensus on AI regulation, energy sovereignty and shipping lanes (Strait of Hormuz, Bab el-Mandeb, Black Sea). The margins produced a run of bilateral outcomes — a 4th Trump-Xi meeting of the year, a Lee Jae-myung-Xi talk, and Trump's rupture with Canada and Mexico over trade.",
+      "The second thread was an unusual simultaneous move in the Russia-Ukraine war: both sides carried out the largest prisoner exchange since the invasion, 1,702 for 1,702, in Belarus (500 on each side on the 15th, the remainder on the 16th), while that same night Russian missiles and 140 Shahed drones struck Kyiv and Dnipro, killing 7 and wounding 20 - negotiating and striking in parallel.",
+      "The third thread was several regional humanitarian and security crises worsening at once: the Ebola outbreak in the DR Congo reaching a 50% fatality rate, a single airstrike in Darfur, Sudan reported to have killed more than 160 fighters, a 9-day security operation in Carrefour, Haiti that left 297 people dead, and a chained cyberattack spanning Australia and New Zealand.",
+      "90 stories in all, 15 on each of 6 continents. Every entry carries the publisher and the timestamp the outlet itself reported, plus a credibility tier (37 tier A, 34 tier B, 19 tier C)."
+    ]
+  },
+  "stories": {
+    "A-01": {
+      "headline_zh": "李在明籲中國為半島和平發揮「建設性作用」",
+      "headline_en": "Lee seeks China's 'constructive' role in Korean Peninsula peace in talks with Xi",
+      "deck_zh": "G20 場邊 16 分鐘會晤；習近平承諾以善意推動區域和平",
+      "deck_en": "16-minute meeting on the summit's fringes; Xi pledges goodwill efforts for regional peace",
+      "coverage": [
+        "Yonhap",
+        "Kyodo",
+        "Arirang",
+        "ASIATODAY"
+      ],
+      "links": [
+        {
+          "outlet": "ASIATODAY",
+          "url": "https://en.asiatoday.co.kr/view.php?key=20261216000938338",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/94716",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216000952315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Arirang",
+          "url": "https://www.arirang.com/news/view?id=304318",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "南韓總統李在明 15 日上午（當地時間）在佛州邁阿密的多拉爾度假村，藉二十國集團（G20）峰會場邊與中國國家主席習近平舉行 16 分鐘會談，呼籲中方持續為朝鮮半島和平共處發揮「建設性作用」。\n\n這是兩人繼 11 月深圳 APEC 峰會場邊會談後、約 1 個月再度會面。據青瓦台說明，李在明先就中國甘肅省強震傷亡致意，並表示「自上次深圳會晤以來，韓中關係的積極勢頭持續」，盼以明年建交 35 週年的交流把雙邊關係推向更高層次。\n\n習近平回應，雙邊關係透過雙方誠意與正面努力已有進展，中方願把中韓關係帶到更高層次，並同意加強明年各領域交流；兩人也認為增進民間相互認知與政府間合作同樣重要。\n\n半島議題上，李在明強調維持朝鮮半島與東北亞的和平穩定，是維繫韓中正向動能的重要條件。習近平說：「儘管國際局勢不確定性加深，我們仍將持續為促進區域與全球和平穩定作出善意努力」，並盼與李在明密切合作。\n\n韓聯社指出，這場會談距離習近平在北京會晤北韓領導人金正恩約 2 週；平壤持續推動核武與飛彈計畫並拒絕首爾接觸提議，對川普重啟對話的表態也未見明確回應。",
+      "body_en": "South Korean President Lee Jae-myung met Chinese President Xi Jinping for 16 minutes on the morning of Dec. 15 local time at Trump National Doral Miami, on the sidelines of the Group of 20 summit, urging Beijing to keep playing a \"constructive\" role in peaceful coexistence on the Korean Peninsula.\n\nThe meeting came about a month after the two leaders' bilateral summit on the fringes of the APEC leaders' meeting in Shenzhen. According to Cheong Wa Dae, Lee opened with condolences over casualties from the recent earthquake in China's Gansu province, then said the positive momentum in bilateral ties had continued since Shenzhen and that exchanges marking the 35th anniversary of diplomatic relations next year could lift them further.\n\nXi replied that ties had progressed through the sincere efforts of both sides and that China was ready to raise them to a higher level, agreeing to strengthen exchanges across fields next year. Both leaders also said improving how their peoples view each other matters as much as intergovernmental cooperation.\n\nOn the peninsula, Lee stressed that peace and stability in North East Asia are important to sustaining that momentum. Xi said that despite growing uncertainty in the international situation, China would keep making good-faith efforts for regional and global peace and stability, and hoped to work closely with Lee.\n\nYonhap noted the talks came roughly two weeks after Xi hosted Kim Jong-un in Beijing. Pyongyang has pressed ahead with its nuclear and missile programmes while rejecting Seoul's outreach, and has given no clear answer to repeated overtures from Trump.",
+      "body_status": "以青瓦會談說明為基礎，經韓聯社（https://en.yna.co.kr/view/AEN20261216000952315，實測 200）與 ASIATODAY（https://en.asiatoday.co.kr/view.php?key=20261216000938338，實測 200，含雙方直接引語全文）交叉核對；共同社英文網（https://english.kyodonews.net/articles/-/94716，實測 200）為韓聯社供稿，屬同一來源系統。會談時間（15 日上午）、16 分鐘、甘肅省地震致意、建交 35 週年、習「善意努力」原話皆見於上述頁面。Arirang 連結實測 200，但頁面內容由 JavaScript 動態載入，本次無法取得內文，未作為事實依據。刻意未寫：會談中是否觸及北韓核武具體數字、雙方是否就薩德或經濟議題交談，上述來源均未提及。另請注意：既有 ASIATODAY 連結的網域含「asiatoday」字串，會觸碰 tools/gates.py 的 BLACKLIST_DOMAINS 比對（該站為南韓英文日報，非預測類聚合站），此為既有連結，本次未刪改。"
+    },
+    "A-02": {
+      "headline_zh": "川習第 4 度會晤，談半島、半導體與台灣",
+      "headline_en": "Xinhua: US, China Leaders Discuss Korean Peninsula, Semiconductor Exports, and Taiwan Issue",
+      "deck_zh": "年內第 4 次會面並共進晚餐；中方稱川普表明願對華出口更多半導體",
+      "deck_en": "Fourth meeting this year with a working dinner; Xinhua says Trump offered more chip exports",
+      "coverage": [
+        "Xinhua",
+        "SBS"
+      ],
+      "links": [
+        {
+          "outlet": "SBS News",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008895737",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "新華社（Xinhua，官方英文網）",
+          "url": "https://english.news.cn/20261216/fc1527e654f3471b8bb644a2cf528ecc/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "中國外交部",
+          "url": "https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "中國國家主席習近平與美國總統川普 15 日晚間（當地時間）在佛州邁阿密多拉爾度假村共進晚宴，這是兩人年內第 4 次會面。新華社稱雙方就中美關係與共同關切問題「深入交換意見，達成重要共識」，中國外交部隨後發布同版說明。\n\n據新華社，川普表示「美國願向中國出口更多晶片」，雙方同意在晶片領域合作；但未披露涵蓋哪些機型與數量，也未說明現行出口管制是否鬆綁。\n\n台灣議題上，新華社稱習近平闡述中方立場，川普則表示「美方對台政策不變，不支持台灣地區領導人的想法和舉動」。兩人另就日本與朝鮮半島問題交換意見，未揭露細節。\n\n習近平說，今年是中美關係「歷史性、標識性的一年」，兩人 4 次會晤確立基於尊重、公平、對等的建設性戰略穩定關係新定位，雙方應尊重彼此核心利益與重大關切，「繼續把穩中美關係這艘大船的航向」。新華社也說川普稱習近平為「偉大的領導人」。\n\n澳洲廣播公司說，白宮未就這場晚宴發布官方說明，現場未開放媒體、兩位領導人也沒有致開幕詞；該報導說，雙方 9 月已把經貿休戰期延長到 2027 年 1 月 10 日，而中方這次的公布未提及是否再延長。",
+      "body_en": "Chinese President Xi Jinping and U.S. President Donald Trump held a working dinner on the evening of Dec. 15 local time at Trump National Doral in Miami, their fourth meeting this year. Xinhua said the two had \"an in-depth exchange of views\" and reached important common understandings, and China's Foreign Ministry later published the same readout.\n\nAccording to Xinhua, Trump said the United States is willing to export more chips to China, and the two sides agreed to cooperate in the chip sector for mutual benefit. Which chip models, in what quantities, and whether existing export controls would be eased were not disclosed.\n\nOn Taiwan, Xinhua said Xi set out China's position and that Trump replied that U.S. policy on Taiwan has not changed and that Washington does not support the views and actions of the leader of the Taiwan region. The two also exchanged views on Japan and the Korean Peninsula, without details.\n\nXi called this year a \"historic and landmark year\" in China-U.S. relations, saying their four meetings had established a new vision of a constructive relationship of strategic stability based on respect, fairness and reciprocity, and that both sides must keep steering the \"giant ship\" of the relationship on the right course. Xinhua also quoted Trump describing Xi as a great leader.\n\nABC News reported that the White House had issued no official statement on the dinner, that no media were allowed inside and that neither leader made opening remarks. The truce was extended in September to January 10, 2027, ABC said, and the Chinese readout made no mention of a further extension.",
+      "body_status": "以新華社英文稿（https://english.news.cn/20261216/fc1527e654f3471b8bb644a2cf528ecc/c.html，實測 200）與中國外交部官網英文版（https://www.mfa.gov.cn/eng/xw/zyxw/202612/t20261216_12080827.html，實測 200）兩份一手發布為主，經 SBS 英文網轉述新華社（既有連結，實測 200）交叉核對。並加入澳洲廣播公司（https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932，實測 200）作為查證白宮立場的來源，它明確寫著白宮未發布官方說明、現場未開放媒體、雙方未致開幕詞，並指出經貿休戰期為延長至 2027 年 1 月 10 日。刻意未寫：晚宴實際分鐘數（僅見於我未能開啟的報導轉述）、稀土與 AI 治理是否被談及、以及白宮之後是否補發說明（此點我無法在 12-17 驗證，故不斷言）。重要提醒：本則所有關於晶片出口與台灣政策的引語，目前只有中方單一來源（新華社與中國外交部），美方未證實，引用時務必標明是中方轉述。"
+    },
+    "A-03": {
+      "headline_zh": "高市早苗與川普重申日美同盟「不動搖」",
+      "headline_en": "Takaichi, Trump Reaffirm Unwavering Japan-U.S. Alliance",
+      "deck_zh": "35 分鐘會晤；高市告知日本將數日內公布新版國家安全戰略",
+      "deck_en": "35-minute talks; Takaichi says Japan will unveil a new National Security Strategy within days",
+      "coverage": [
+        "Jiji",
+        "Kyodo"
+      ],
+      "links": [
+        {
+          "outlet": "Jiji Press",
+          "url": "https://jen.jiji.com/japan/politics/2026121600566/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/94659",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/94775",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "日本首相高市早苗與美國總統川普 15 日（當地時間）在佛州邁阿密的二十國集團（G20）峰會場邊會談 35 分鐘，雙方重申日美同盟「不動搖」。會談安排在當日晚間川習會前數小時，是兩人自 9 月紐約會面後首次面對面。\n\n據共同社與時事通信，高市在記者會上說，她已向川普說明日本將在「未來數日」公布新版國家安全戰略，並同步修訂 3 份安全相關文件；自民黨與執政夥伴日本維新會正「敲定最後細節」，非核三原則的處理方式最受關注。\n\n高市也請川普協助促成遭俄方拘押的北海道新聞記者獲釋。該報記者 Yuki Imai 自 10 月因涉嫌間諜罪被羈押，拘押期在上星期六原定期滿前被延長 3 個月至 3 月 13 日。高市說：「我請求川普總統協助，他表示會嚴正面對這個問題，我相信得到了正面的回應，他會真正伸出援手。」\n\n日本外務省說，兩人就印度洋太平洋情勢交換意見並確認密切協調，重申推動北韓完全非核化，川普並對盡速解決綁架日本人問題表達全力支持。\n\n後續進展：共同社 16 日晚間報導，政府最快 18 日（週五）以內閣會議決定新版文件；執政黨最快 17 日大致認可政府草案。",
+      "body_en": "Japanese Prime Minister Sanae Takaichi and U.S. President Donald Trump reaffirmed the unwavering Japan-U.S. alliance after a 35-minute meeting on Dec. 15 local time at Trump National Doral Miami, on the sidelines of the Group of 20 summit. The talks came just hours before the fourth U.S.-China summit of the year, and was the leaders' first face-to-face meeting since New York in September.\n\nTakaichi told a news conference that she had informed Trump Japan would announce a new National Security Strategy \"in the coming days\" and revise its three key security documents, adding that the ruling coalition led by the Liberal Democratic Party is \"working out the final details\" of how to treat Japan's three nonnuclear principles.\n\nShe also sought Trump's cooperation in securing the release of Yuki Imai, a reporter for the Hokkaido Shimbun detained in Russia on suspicion of espionage since October. His detention was extended by three months to March 13 shortly before it was due to expire. \"I asked President Trump for his cooperation, and he said he would address the issue firmly, so I believe I received a positive response and that he will genuinely help us,\" she said.\n\nJapan's Foreign Ministry said the two leaders exchanged views on the Indo-Pacific and confirmed close coordination, reaffirmed their commitment to the complete denuclearization of North Korea, and that Trump voiced full support for an early resolution of the abduction issue.\n\nKyodo reported on Dec. 16 that the government is making final arrangements for Cabinet approval of the revised documents as early as Friday, with the ruling parties expected to endorse the draft as early as Thursday.",
+      "body_status": "以時事通信英文網（https://jen.jiji.com/japan/politics/2026121600566/，實測 200，但全文受訂閱制阻擋，僅能讀到前半，屬「部分受限」）與共同社（https://english.kyodonews.net/articles/-/94659，實測 200）互為獨立來源；高市直接引語、今井羈押延至 3 月 13 日、外務省釋出的議題清單均取自共同社。後續進展另見共同社（https://english.kyodonews.net/articles/-/94775，實測 200，16 日 21:19 JST 發布，屬 12-16 當日消息而非 12-17 更新）。刻意未寫：國防預算金額與佔 GDP 比率、川普是否在會中要求增加開支——這些只見於我未直接開啟的報導，且高市本人公開表示未談及具體要求。"
+    },
+    "A-04": {
+      "headline_zh": "北韓稱將重置核武態勢，點名美韓日威脅",
+      "headline_en": "North Korea vows to enact new measures for nuke buildup at upcoming plenum",
+      "deck_zh": "官媒稱金正恩 14 日視導主要核武基地；兵器工業高層同時點名美國、南韓與日本",
+      "deck_en": "Kim Jong Un reportedly visited nuclear weapons site Monday, as top weapons official calls out U.S., ROK and Japan",
+      "coverage": [
+        "NK News",
+        "Yonhap",
+        "AP",
+        "France 24"
+      ],
+      "links": [
+        {
+          "outlet": "NK News",
+          "url": "https://nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261215000700315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/north-korea-nuclear-forces-us-south-ee4e1f570dafdd946c17921ca610a438",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "據官媒報導，北韓領導人金正恩於週一走訪一處未指明的「重要核武基地」，討論因美國、南韓與日本的動作而擴大生產的規劃。朝中社週二上午發布兵器工業高層談話，稱金正恩聽取「國家機密視察組對核武領域 2026 年調查」的報告，並全面視察核戰力量的各系統化組件。（原文其後進入付費牆，此處僅取可公開段落）",
+      "body_en": "North Korean leader Kim Jong Un visited an unspecified \"major nuclear weapons base\" on Monday to discuss plans to increase production in response to actions by the U.S., South Korea and Japan, according to state media.\n\nThe Korean Central News Agency (KCNA) released a press statement on Tuesday morning by Kim Jong Sik, a senior munitions industry official identified by Yonhap as first vice department director of the central committee of the ruling Workers' Party of Korea. The statement said Kim Jong Un reviewed a \"state secret inspection group's survey of the nuclear field for 2026\" during the visit and that he \"made a comprehensive inspection of every systematic component of the nuclear combat forces.\" Yonhap, reporting the same statement, said the visit set forth \"extensive goals to be attained in the nuclear field year by year.\"\n\nThe statement pointed to a recent nuclear deterrence meeting between South Korea and the United States, the Nuclear Consultative Group, saying its agenda items \"provided further impetus for accelerating our nuclear activities and highlighted its necessity and urgency once again,\" according to Yonhap. The same report quoted the statement as saying the elevated nuclear posture will make \"a great contribution to preserve the security of the state as well as the stability of the region and the rest of the world.\" NK News reported the North also vowed to enact new measures for its nuclear buildup at an upcoming party plenum. (The remainder of the NK News article is behind a paywall; only the opening paragraphs were accessible.)",
+      "body_status": "來源受限：NK News 原文為付費牆，僅取得開頭段落（https://nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/，2026-12-17 實測 200，可讀部分止於「every systematic component of the nuclear combat forces, the service of」後即進入版權聲明與付費內容）。中文正文維持 146 字未改，未因英文而擴寫。英文補入的細節全部出自本檔案既有連結韓聯社（https://en.yna.co.kr/view/AEN20261215000700315，2026-12-17 實測 200，全文可讀），內容為同一份談話：談話人職銜為朝鮮勞動黨中央委員會第一副部長；談話點名美韓「核協商會議」（Nuclear Consultative Group）並附原話；以及核威勢提升將對國家與地區安全穩定「作出貢獻」的說法，引語均標明由來。韓聯社該段原文主詞只寫「Kim」，無從判定指金正恩或談話人，故英文一律寫為「談話指出」，不落到特定個人。「下次黨全會將採取新措施」乙節僅見於 NK News 標題與導言（與本檔 headline_en 一致），內文在付費牆之後，英文照來源轉述並於句末註明受限。刻意未寫：基地名稱與位置、可分裂材料或彈頭產量數字、全會日期，上述兩個可讀來源均未提供；AP 連結為 403，未作為依據。英文分 3 段、中文為單段，係中文因來源受限未分段落所致，兩段對應中文既有句子，第三段為韓聯社補充。",
+      "byline": "Colin Zwirko, NK News",
+      "published": "2026-12-15"
+    },
+    "A-05": {
+      "headline_zh": "日本 11 月貿易逆差擴大至 1.22 兆日圓",
+      "headline_en": "Japan's Trade Deficit Swells on Higher Oil Imports in Nov.",
+      "deck_zh": "連續第 7 個月逆差；原油進口年增 84%，進出口同創 1979 年有統計以來同期新高",
+      "deck_en": "Seventh straight monthly deficit; crude imports up 84% as both sides hit November records",
+      "coverage": [
+        "Jiji",
+        "Kyodo"
+      ],
+      "links": [
+        {
+          "outlet": "Jiji Press",
+          "url": "https://jen.jiji.com/business/economy/2026121600687/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "財務省（官方統計）",
+          "url": "https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/asiapacific/20261216/d86344a54b3f479f9e019e1de0816638/c.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "日本財務省 16 日公布 11 月貿易統計初報：出口 10.83 兆日圓、年增 11.5%，進口 12.05 兆日圓、年增 27.5%，貿易收支逆差 1.22 兆日圓（約 75 億美元），較 10 月修正後的 4,807 億日圓逆差擴大 2 倍以上，為連續第 7 個月逆差；去年同期為順差 2,612 億日圓。進出口金額同創 1979 年有可比統計以來同月最高。\n\n能源賬單是主因：原油進口金額以日圓計年增 84.0%，數量卻只增 1.0%，漲幅幾乎全由價格帶動；天然氣進口增 69.8%，礦物燃料合計 2.80 兆日圓、佔進口 23.2%。時事通信指出，中東戰事持續使油價維持高檔。\n\n出口端由半導體相關產品撐住：半導體及相關電子零組件出口年增 47.2%，半導體製造機械增 29.9%。\n\n區域來看，對美國順差 4,217 億日圓，出口增 6.6%、進口增 39.8%；對中國逆差 9,438 億日圓、擴大 20.7%；對中東逆差 9,718 億日圓。\n\n原油來源也在轉變：自中東進口數量年減 11.1%，自美國增為約 2.6 倍；原油單位進口成本創下每千升 12 萬 5,120 日圓新高。",
+      "body_en": "Japan's Finance Ministry reported on Dec. 16 that the customs-cleared trade deficit widened to 1,216.6 billion yen (about $7.5 billion) in November, from a revised 480.7 billion yen deficit in October, extending the run of monthly deficits to a seventh. Exports rose 11.5% on year to 10,829.6 billion yen and imports rose 27.5% to 12,046.2 billion yen, both records for the month since comparable data began in 1979; a year earlier Japan posted a 261.2 billion yen surplus in November.\n\nEnergy drove the gap. The yen value of crude oil imports jumped 84.0% while volume rose only 1.0%, and liquefied natural gas imports gained 69.8%; mineral fuels together accounted for 2,797.8 billion yen, or 23.2% of all imports. Jiji attributed the elevated price level to the war in the Middle East.\n\nExports were underpinned by technology demand: shipments of semiconductors and related electronic components rose 47.2% and semiconductor manufacturing machinery 29.9%. By partner, the surplus with the United States was 421.7 billion yen as exports grew 6.6% and imports 39.8%, the deficit with China widened 20.7% to 943.8 billion yen, and the shortfall with the Middle East reached 971.8 billion yen.\n\nThe supplier mix also shifted: crude volumes from the Middle East fell 11.1% while volumes from the United States rose about 2.6-fold, and the yen import price of crude hit a record 125,120 yen per kilolitre.",
+      "body_status": "以財務省 12 月 16 日公布之「Trade Statistics — Value of Exports and Imports November 2026 (Provisional)」官方 PDF 為主（https://www.customs.go.jp/toukei/shinbun/trade-st_e/2026/2026114e.pdf，實測 200，26 頁原始數據全部逐頁比對過），出口、進口、逆差、原油與 LNG 增率、礦物燃料佔比、對美對中與對中東雙邊數字、中東與美國原油進口量變化皆取自該檔原始表格。經時事通信英文網（既有連結，實測 200）與新華社（https://english.news.cn/asiapacific/20261216/d86344a54b3f479f9e019e1de0816638/c.html，實測 200）交叉核對，兩家的 1.22 兆、11.5%、27.5%、84.0%、69.8%、47.2% 與本檔一致。刻意未寫：市場預估值（多家媒體報導的 6,021 億日圓逆差預期屬景氣調查彙總，非官方公布值，依本專案紀律不納入）；「連續第 7 個月」依財務省同檔月度序列核對（5 月至 11 月連續為逆差）。另需注意：本統計為海關商品貿易、未經季節調整，不含服務貿易。"
+    },
+    "A-06": {
+      "headline_zh": "日本資安辦公室與 OpenAI 簽署合作備忘錄",
+      "headline_en": "Japan Signs Memorandum on Cybersecurity with OpenAI",
+      "deck_zh": "聚焦未揭露系統弱點之資訊共享，並由 OpenAI 訓練日本政府人員",
+      "deck_en": "Focus on sharing undisclosed vulnerability information and training government officials",
+      "coverage": [
+        "Jiji"
+      ],
+      "links": [
+        {
+          "outlet": "Jiji Press",
+          "url": "https://jen.jiji.com/japan/politics/2026121600526/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/94633",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "日本政府的國家網路安全辦公室（NCO）12 月 15 日與 ChatGPT 開發商 OpenAI 簽署資安合作備忘錄，主軸是共享系統中尚未揭露的弱點資訊，以因應利用人工智慧發動的攻擊日增。共同社於 15 日晚間、時事通信於 16 日公布內容。\n\n依時事通信，備忘錄寫入 3 項合作：OpenAI 提供其掌握的弱點資訊與人工智慧遭濫用的趨勢、由 OpenAI 員工對日本政府人員實施研修，以及把雙方合作累積的知識與技術提供給相關機關與重要基礎設施營運者。\n\n共同社引述備忘錄本文：「經雙方確認共享的成果與技術，將有助強化相關部會、機構與重要基礎設施業者的網路防禦能力。」\n\n網路安全擔當相古川俊治 15 日在東京的數位廳會晤 OpenAI 首席戰略長 Jason Kwon。共同社報導，Kwon 會後告訴記者，OpenAI 另將提供 500 萬美元的人工智慧使用額度，給網路安全人力與預算有限的醫療機構與地方銀行。\n\n時事通信指出，日本希望借重 OpenAI 開發先進人工智慧所累積的專業，提升本身的網路防禦能力。",
+      "body_en": "Japan's National Cybersecurity Office signed a memorandum on cybersecurity cooperation with OpenAI, the developer of ChatGPT, on Dec. 15, centred on sharing information about vulnerabilities in computer systems that have not yet been disclosed, amid growing threats from attacks using artificial intelligence.\n\nUnder the memorandum, OpenAI will share information on vulnerabilities it has identified and on trends in the misuse of AI, its employees will provide training to Japanese government officials, and knowledge and technologies gained through the cooperation will be made available to government agencies and operators of critical infrastructure, Jiji reported.\n\n\"Findings and technologies that both participants confirm to share would help strengthen cyber defense capabilities across relevant ministries, agencies, and critical infrastructure operators,\" the memorandum says, according to Kyodo.\n\nCybersecurity minister Toshiharu Furukawa met OpenAI Chief Strategy Officer Jason Kwon at the Digital Agency in Tokyo the same day. Kyodo reported that Kwon later told reporters OpenAI would also provide $5 million in AI usage credits to medical institutions and regional banks with limited cybersecurity staff and budgets.\n\nJiji said Japan aims to improve its cyberdefence capabilities by drawing on the expertise OpenAI has gained through developing advanced AI. Kyodo carried the signing on the evening of Dec. 15 Japan time and Jiji reported it on Dec. 16.",
+      "body_status": "兩個獨立一手來源：共同社（https://english.kyodonews.net/articles/-/94633，實測 200，含備忘錄原文引語與 500 萬美元額度）與時事通信英文網（既有連結 https://jen.jiji.com/japan/politics/2026121600526/，實測 200，全文受訂閱制擋住後半，屬「部分受限」，但 3 項合作內容與古川會晤資訊可讀）。刻意未寫：備忘錄是否具法律約束力、日方是否支付費用、合作期限——這些在兩家英文來源皆未載明，日文技術媒體的說法我未直接開頁查證，故不納入。另未寫日立與富士通到場與否，僅見於未開啟的日文媒體。"
+    },
+    "A-07": {
+      "headline_zh": "印度煤礦爆炸死亡增至 18 人，約 40 人仍失蹤",
+      "headline_en": "India coal mine blast death toll rises to 18; about 40 still missing",
+      "deck_zh": "西孟加拉州 Chinakuri 3 號坑甲烷爆炸；有毒氣體與通風毀損阻礙救援，陸軍與澳洲專家加入",
+      "deck_en": "Methane blast at Chinakuri No. 3 near Asansol; toxic gas and damaged ventilation hamper rescue",
+      "coverage": [
+        "Reuters",
+        "Kathmandu Post",
+        "Sterling Herald"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/india-asansol-chinakuri-coal-mine-blast-miners-trapped/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/west-bengal/17-bodies-recovered-from-west-bengal-coal-mine-40-workers-still-missing/article71824048.ece",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Business Standard",
+          "url": "https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Down To Earth",
+          "url": "https://www.downtoearth.org.in/mining/bengal-coal-mine-explosion-death-toll-reported-to-have-risen-to-18-around-40-workers-still-trapped",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-d84f7a5dd935c0384e12f6d0768e6b57",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "_連結備註": "原搜得的 Kathmandu Post 連結實測已 404，已剔除",
+      "body_zh": "印度東部西孟加拉州阿桑索爾的 Chinakuri 3 號坑 13 日晚間約 7 時發生爆炸，東煤田公司（ECL）表示到 16 日已確認 18 人喪生，其中 17 具遺體自 15 日夜間起陸續移出坑外，約 40 人仍失蹤。\n\n西西巴德曼縣縣長 Ponnambalam S. 說：「凌晨尋獲 7 具遺體，醫師在現場宣告死亡，另有 10 具正在移出。」遺體受損嚴重無法以面貌辨識，當局改以頭燈編號、衣物與 DNA 比對身分。\n\n救援進展緩慢。ECL 董事長兼總裁 Satish Jha 說：「極高的溫度、懸頂與受損的坑道，加上高濃度的甲烷與一氧化碳，讓救援變得困難。」主風機在爆炸中毀損，通風中斷近 8 小時；15 日有 5 名救援人員因氣體昏迷，行動延誤 2 到 4 小時。\n\n陸軍 16 日加入行動，煤炭與礦業部長 Reddy 說共部署 85 人；澳洲坑道救災專家 Arnold Dix 同日進入礦場協助。\n\n各單位先前對人數各說各話：州長 Adhikari 稱 1 死、57 人受困，ECL 與州部部長稱 2 死、51 人。該礦營運自 2025 年 6 月起交由民營業者以分潤方式辦理，ECL 表示將收回管理權。",
+      "body_en": "An explosion at the Chinakuri No. 3 underground colliery near Asansol in eastern India's West Bengal state around 7 p.m. on Dec. 13 had killed 18 people by Dec. 16, with 17 bodies brought out between Tuesday night and Wednesday morning and about 40 workers still missing, Eastern Coalfields Ltd (ECL) said.\n\n\"Seven bodies were recovered early this morning. Doctors declared them dead. Another 10 bodies are being transported,\" Paschim Bardhaman district magistrate Ponnambalam S. said. The remains were too damaged to identify visually, so authorities are relying on lamp-number lists, clothing and DNA tests.\n\nRescue work has moved slowly. \"Extremely high heat, hanging roof and damaged surroundings as well as high level of methane and carbon monoxide is making the rescue difficult,\" said Satish Jha, ECL's chairman and managing director. The main ventilation fan was destroyed and airflow was cut for nearly eight hours; five rescuers were overcome by gas on Dec. 15, delaying the operation by two to four hours.\n\nThe army joined on Wednesday with 85 personnel, Coal and Mines Minister G. Kishan Reddy said, and Australian tunnel-rescue specialist Arnold Dix arrived at the site the same day.\n\nFigures had previously diverged: Chief Minister Suvendu Adhikari told the state assembly one worker had died and 57 were trapped, while ECL and a state minister said two dead and 51 trapped. Operational control of the mine was handed to a private contractor under a revenue-sharing arrangement in June 2025, which ECL now says it will take back.",
+      "body_status": "事實主軸以 3 個各自獨立的來源交叉核對：Business Standard（https://www.business-standard.com/india-news/bengal-coal-mine-blast-death-toll-rises-to-18-army-joins-rescue-operation-126121600198_1.html，實測 200，PTI 稿，含 85 名陸軍編組與州長引語）、Rediff（https://www.rediff.com/news/commentary/2026/dec/16/17-bodies-recovered-since-last-night-from-bengal-coal-mine/1e3d846f5bb5fb28fb5c632247870329，實測 200，縣長直接引語）、Down To Earth（https://www.downtoearth.org.in/mining/bengal-coal-mine-explosion-death-toll-reported-to-have-risen-to-18-around-40-workers-still-trapped，實測 200，Satish Jha 引語、通風中斷 8 小時、1958 年 176 人、2025 年 6 月民營化）；The Hindu（https://www.thehindu.com/news/national/west-bengal/17-bodies-recovered-from-west-bengal-coal-mine-40-workers-still-missing/article71824048.ece，實測 200）再次確認 17 具移出與約 40 人失蹤。AP 原始連結 https://apnews.com/article/india-coal-mine-workers-trapped-west-bengal-d84f7a5dd935c0384e12f6d0768e6b57 實測 403（擋爬蟲，瀏覽器通常可用），故僅標 blocked、未作為依據。既有 The Sterling Herald 連結屬自我聲明的彙整站（頁面註明「不是原始報導」），本次未以其為事實依據。依查證修正：原 headline 寫「死亡升至 8 人」，實為 12-16 上午 8:55 IST 的即時快照，同日到 10 時後官方已通報尋獲 18 人、移出 17 具（來源 https://www.thehindu.com/news/national/west-bengal/17-bodies-recovered-from-west-bengal-coal-mine-40-workers-still-missing/article71824048.ece 與 https://www.rediff.com/news/commentary/2026/dec/16/17-bodies-recovered-since-last-night-from-bengal-coal-mine/1e3d846f5bb5fb28fb5c632247870329），headline_zh 與 headline_en 已同步改為 18 人。刻意未寫：失蹤人數的可靠值（官方說法在約 40 人、州長稱 55 到 60 人、有議員稱多達 105 人，無獨立驗證，故只寫「約 40 人」並保留分歧說明）；補償金額與羈押人數各來源不一致，亦未納入。截至 12-17 未見新的死亡人數上修公開報導。"
+    },
+    "A-08": {
+      "headline_zh": "泰國為詩麗吉王太后舉行為期 5 日皇家火葬大典",
+      "headline_en": "Royalties and Dignitaries from 15 Countries to Attend the Royal Cremation Ceremony",
+      "deck_zh": "官方程序為 16 日 07:00 奉移聖甕、16:30 行功德儀式、17:30 登火葬臺；實際當日 18:20 點燃檀香花、23:17 才進行實際火葬",
+      "deck_en": "Per the official schedule the merit rite is at 16.30 and the cremation at 17.30 on Dec 16",
+      "coverage": [
+        "泰國外交部",
+        "The Nation",
+        "Thai PBS",
+        "Bangkok Post"
+      ],
+      "links": [
+        {
+          "outlet": "泰國外交部（官方）",
+          "url": "https://www.queensirikit.th/en/news/1373",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "THAILAND.GO.TH",
+          "url": "https://www.thailand.go.th/issue-focus-detail/royal-family-members-and-dignitaries-from-15-nations-to-attend-queen-mothers-royal-cremation",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Nation",
+          "url": "https://www.nationthailand.com/news/40074639",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Thai PBS World",
+          "url": "https://www.thaipbsworld.com/world/574332",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "泰國政府公報單位 PRD（官方時程）",
+          "url": "https://thailand.prd.go.th/en/content/category/detail/id/3324/cid/3448/iid/546381",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Nation",
+          "url": "https://www.nationthailand.com/news/general/40074718",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Nation（皇室公報程序全表）",
+          "url": "https://www.nationthailand.com/news/general/40074653",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Nation（23:17 實際火葬現場報導）",
+          "url": "https://www.nationthailand.com/news/general/40074720",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "泰國 12 月 15 日至 19 日為詩麗吉王太后舉行 5 日皇家火葬大典，核心儀式 16 日在曼谷桑蘭廣場進行。依官方時程，15 日 17:00 在 Dusit Maha Prasat 殿行功德儀式，16 日 07:00 移靈，16:30 在法殿行功德儀式、17:30 登火葬臺行火葬禮。\n\n哇集拉隆功國王與蘇提達王后 16 日 16:53 抵達長 125.5 公尺、寬 51 公尺的十字形皇家法殿。Wat Ratchabophit 助理住持主持授戒與說法，50 名比丘誦念喪禮經文；18:20 國王以儀式燈點燃香、蠟燭與檀香花置於火葬台（象徵火葬禮）；王儲與王后 22:12 再度啟程，23:17 國王正式進行實際火葬，三軍儀隊鳴 9 輪步槍齊射並施放 21 響禮炮。\n\n泰國外交部公布 15 國王室成員與高層代表名單，含不丹國王與王后、日本秋篠宮親王與親王妃；中國由國務委員 Shen Yiqin 以習近平特使身分與會，澳洲由前總督 David Hurley 代表。\n\n詩麗吉生於 1932 年 8 月 12 日，是拉瑪九世普密蓬國王的王后，2025 年 10 月 24 日辭世，享壽 93 歲。\n\n後續時程為 17 日 08:00 收拾舍利與骨灰移入玉佛寺，19 日骨灰分送兩座寺院；全球 98 處泰國使領館 16 日同步舉辦代表性地檀花儀式。",
+      "body_en": "Thailand's five-day royal cremation rites for Her Majesty Queen Sirikit The Queen Mother run from Dec. 15 to 19, with the central ceremony held Dec. 16 at Sanam Luang in Bangkok. Under the official schedule, the royal merit-making ceremony was held at 17.00 on Dec. 15 at the Dusit Maha Prasat Throne Hall, the royal urn was moved to the crematorium at 07.00 on Dec. 16, and the cremation ceremony began at 16.30.\n\nKing Maha Vajiralongkorn and Queen Suthida arrived at the cruciform Royal Dhamma Pavilion, 125.5 metres long and 51 metres wide, at 4.53 p.m. An assistant abbot of Wat Ratchabophit administered the precepts and gave a sermon, and 50 monks recited funerary chants. At 6.20 p.m. the King used a ceremonial lantern to light incense sticks, candles and sandalwood flowers on the funeral pyre; guards of honour from the three armed services fired nine rifle volleys with a 21-gun artillery salute.\n\nThe Foreign Ministry said royals and senior representatives from 15 countries attended, including the King and Queen of Bhutan and Japan's Crown Prince Akishino and Crown Princess Kiko. China was represented by State Councillor Shen Yiqin as President Xi Jinping's special envoy, and Australia by former governor-general David Hurley.\n\nBorn on Aug. 12, 1932, Queen Sirikit was the queen consort of King Bhumibol Adulyadej and died on Oct. 24, 2025 at the age of 93. Relics and ashes are collected at 08.00 on Dec. 17 for transfer to the Temple of the Emerald Buddha, and all 98 Thai missions abroad held representative sandalwood-flower rites on Dec. 16.",
+      "body_status": "依官方來源重建時序：泰國政府公報單位 PRD 時程頁（實測 200，以點分格式寫時刻，頁面僅列 07.00 與 16.30 等時段歸屬）；16:30 功德儀式、17:30 登火葬臺行火葬禮出自皇室公報全表（The Nation 40074653，實測 200）；16:53 抵達、18:20 點燃檀香花出自 The Nation 40074718（頁面以 12 小時制寫作 4.53pm／6.20pm）；22:12 啟程、23:17 實際火葬出自 The Nation 40074720（實測 200）。原記載「16:30 火葬大典」係引用 PRD 對下午時段的簡式標題，與皇室公報全表不一致，已改回全表時序並區分象徵火葬與實際火葬"
+    },
+    "A-09": {
+      "headline_zh": "泰國核准外國旅客 450 泰銖入境費",
+      "headline_en": "Thailand Approves a 450-Baht Entry Fee for Foreign Visitors as Tourist Arrivals Slip",
+      "deck_zh": "涵蓋 30 日內多次入境與旅平險，預估年營收 149 億泰銖，公告後 180 日上路",
+      "deck_en": "Flat fee covers multiple entries within 30 days and insurance; collection starts 180 days after gazette",
+      "coverage": [
+        "Bangkok Post",
+        "CNA",
+        "The Nation",
+        "Khaosod English"
+      ],
+      "links": [
+        {
+          "outlet": "The Sterling Herald",
+          "url": "https://thesterlingherald.com/story/thailand-approves-450-baht-entry-fee-foreign-visitors/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Bangkok Post",
+          "url": "https://bangkokpost.com/thailand/general/3372920/cabinet-approves-b450-tourist-arrival-fee-for-foreigners",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "泰國政府（官方內閣新聞稿）",
+          "url": "https://www.thaigov.go.th/th/news/172309",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Thai PBS World",
+          "url": "https://www.thaipbsworld.com/travel-tourism/574302",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261215/eb2de35fb34e469eb87ee352128236ec/c.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "泰國內閣 12 月 15 日通過國家旅遊政策委員會的公告草案，對外國旅客統一收取 450 泰銖（約 13 美元）入境費，取代空運 300 銖、陸運與海運 150 銖的兩制費率。副內閣發言人 Lalida Persvivatana 說，一次繳費涵蓋首次入境起 30 日內多次出入境，並附帶旅遊保險。\n\n新制在公告刊登皇家公報後 180 日生效：空運自生效日起收取，陸運與海運在其 1 年後開始；費用可併入機票，也可透過網站、行動應用與自助繳費機支付。\n\n政府預估初期每年收入約 149 億泰銖，撥入旅遊促進基金，用於基礎設施、景點、服務與從業人員，並支付旅客保單，以減輕外國旅客醫療、急難救助與賠償的公務支出。內閣也指派民航、移民、內政與外交 4 大機關籌備徵收系統與資料串接。\n\n免責對象共 8 類，含王室與政府賓客、外交與官方護照持有人、持工作許可者、過境旅客、商業運輸工具組員、2 歲及以下幼童。\n\n這是在旅客走弱下通過的政策。觀光與體育部初步統計，1 月 1 日至 12 月 12 日外國旅客 2,949 萬人次、年減 4.15%；政府說公聽意見中 80.5% 支持徵收。",
+      "body_en": "Thailand's Cabinet on Dec. 15 approved a draft announcement by the National Tourism Policy Committee imposing a flat 450-baht (about $13) fee on foreign visitors, replacing an earlier two-tier proposal of 300 baht for air arrivals and 150 baht for land and sea entries. Deputy government spokeswoman Lalida Persvivatana said one payment would cover multiple entries and exits within 30 days of a visitor's first arrival and would include travel insurance.\n\nThe regulation takes effect 180 days after publication in the Royal Gazette. Collection begins that day for air arrivals, while land and sea arrivals start paying one year later. Payment can be bundled into an air ticket or made through websites, mobile applications and kiosks.\n\nThe government expects about 14.9 billion baht a year in initial-phase revenue, channelled into the Tourism Promotion Fund for infrastructure, destinations, services and workforce development, and to finance visitor insurance that reduces public spending on medical treatment and emergency assistance. Four agencies were tasked with preparation: the civil aviation authority under the Transport Ministry, the immigration bureau under the Royal Thai Police, and the Interior and Foreign Ministries.\n\nEight categories are exempt, including royal and official guests, holders of diplomatic or official travel documents, work-permit holders, transit passengers, commercial transport crews, and children aged two and under.\n\nThe decision comes as arrivals soften. Preliminary Tourism and Sports Ministry data show 29.49 million foreign visitors from Jan. 1 to Dec. 12, down 4.15% on year. The government said 80.5% of responses to a public consultation on the central legal portal backed the levy.",
+      "body_status": "以泰國政府 12 月 15 日內閣新聞稿（https://www.thaigov.go.th/th/news/172309，實測 403，擋爬蟲，瀏覽器通常可用；其全文是由搜尋引擎回傳的快取讀取，未能直接開頁）與英文媒體交叉核對：Bangkok Post（既有連結 https://bangkokpost.com/thailand/general/3372920/cabinet-approves-b450-tourist-arrival-fee-for-foreigners，實測 200，含 4 指派機關與 8 類免責清單）、Thai PBS World（https://www.thaipbsworld.com/travel-tourism/574302，實測 200）、新華社（https://english.news.cn/20261215/eb2de35fb34e469eb87ee352128236ec/c.html，實測 200，2,949 萬人次與 1.44 兆泰銖僅此一家）。450 銖、180 日、30 日、300/150 舊案、14.9 億（14,909 million）、80.5% 等數字在 3 家英文來源與官方泰文稿中一致，視為已驗證。刻意未寫：《海峽時報》報導的 2026 年全年入境減 4.3%（與新華社的 4.15% 統計區間不同，避免混用）、實際開始收費的月份推估、保險理賠額度（公告未載）。發言人姓名與泰國總理姓名未經譯名查證，保留原文拼寫。"
+    },
+    "A-10": {
+      "headline_zh": "印尼央行意外加息 25 碼至 6.25%，守護歷史低點盧比",
+      "headline_en": "Indonesia central bank hikes rates again to defend rupiah",
+      "deck_zh": "存款便利利率升至 5.50%、貸款便利利率 7.00%；5 月以來累計緊縮 150 基礎點，逾 6 成受訪經濟學家原預期按兵不動",
+      "deck_en": "The BI-Rate rose to 6.25% with deposit and lending facilities at 5.50% and 7.00%; over 60% of Reuters poll economists expected a hold",
+      "coverage": [
+        "Reuters",
+        "Bloomberg",
+        "Nikkei Asia",
+        "Bank Indonesia",
+        "The Edge Malaysia"
+      ],
+      "links": [
+        {
+          "outlet": "Reuters（The Edge Malaysia 轉載）",
+          "url": "https://theedgemalaysia.com/node/829962",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "LSN News（引央行新聞稿）",
+          "url": "https://lsn.news/article/bank-indonesia-unexpectedly-raises-benchmark-rate-to-6-25-to-defend-record-low-r-235515-7-en",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "印尼央行 16 日宣布基準利率上調 25 基礎點至 6.25%，為連續第 2 個月加息；存款便利利率與貸款便利利率也同步上調至 5.50% 與 7.00%。自 5 月以來累計緊縮 150 基礎點。央行表示，此舉旨在強化盧比匯率穩定，並作為防堵 2027 年輸入性通膨的預警性作為，使通膨維持在 2.5±1% 目標區間。盧比 15 日曾觸及 1 美元兌 18,440 的歷史低點，為今年亞洲新興貨幣中表現最差者，年初至今貶值約 10%；消息公布後盧比上漲約 0.19%。央行並宣布將加強離岸 NDF 與境內現匯、DNDF 市場干預，並規劃讓合資格出口商得免附背景文件購買外匯，目標 2027 年 2 月上路。",
+      "body_status": "綜合路透、彭博、日經與央行新聞稿。2026-12-17 重開本檔案既有連結逐項核對英文用詞與數字：路透稿（The Edge Malaysia 轉載，https://theedgemalaysia.com/node/829962，實測 200）證實上調 25 基礎點至 6.25%、連續第 2 個月、5 月以來累計 150 基礎點、基準利率名稱為 seven-day reverse repurchase rate、1 美元兌 18,440 的歷史低點、公布後上漲約 0.19%、路透調查過半經濟學家預期按兵不動。央行新聞稿轉述稿（LSN News，https://lsn.news/article/bank-indonesia-unexpectedly-raises-benchmark-rate-to-6-25-to-defend-record-low-r-235515-7-en，實測 200）證實存款便利利率 5.50% 與貸款便利利率 7.00%、防堵 2027 年輸入性通膨的預警性作為、2.5%±1% 目標區間、合資格出口商免附背景文件購匯與 2027 年 2 月上路。日經（https://asia.nikkei.com/business/markets/currencies/indonesia-raises-rates-for-fifth-time-this-year-as-rupiah-slumps，實測 200，僅開頭段可讀）證實今年第 5 次加息；彭博連結實測 403，未作為依據。兩處英文依來源較精確寫法，與中文略有出入，特此標明：中文「亞洲今年表現最差貨幣」，路透原文為 worst-performing emerging Asian currency（新興亞洲貨幣），英文採來源範圍；中文「離岸 DNDF 與現匯市場」，央行新聞稿為離岸 NDF 市場與境內現匯及 DNDF 市場，英文採來源列舉。年初至今貶值約 10% 沿用中文，未另行改寫。英文唯一超出中文正文的敘述為「逾 6 成受訪經濟學家原預期按兵不動」，出自本檔 deck_zh 與 deck_en 既有欄位。英文分 4 段，段落按中文單段的句群切分（決策與數據、政策理由、匯市反應、其他措施），未新增上述之外的任何事實。；依查證修正（由 sub-agent 對照來源後主線套用）：原寫「亞洲今年表現最差貨幣」，路透社原文為 worst-performing emerging Asian currency，範圍限定在新興貨幣；原寫「離岸 DNDF 與現匯市場」，央行新聞稿的列舉是離岸 NDF 市場與境內現匯、DNDF 市場，已照來源範圍與列舉修正，數字與政策內容不變",
+      "published": "2026-12-16",
+      "link_note": "",
+      "body_en": "Indonesia's central bank raised its benchmark seven-day reverse repurchase rate by 25 basis points to 6.25% on Dec. 16, a second consecutive monthly increase, and lifted its two companion policy rates by the same margin, taking the deposit facility rate to 5.50% and the lending facility rate to 7.00%. Cumulative tightening since May now totals 150 basis points, and more than 60% of economists polled by Reuters had expected a hold.\n\nBank Indonesia said the move is meant to reinforce its stabilisation of the rupiah and to serve as a pre-emptive measure against imported inflation in 2027, keeping inflation inside the target band of 2.5% plus or minus 1 percentage point.\n\nThe rupiah touched an all-time low of 18,440 per U.S. dollar on Dec. 15, making it the worst-performing emerging Asian currency of the year, with a fall of about 10% so far in 2026. It gained about 0.19% after the decision was announced.\n\nThe central bank also said it will intensify foreign exchange intervention in offshore non-deliverable forward markets and in domestic spot and DNDF markets, and plans a facility under which qualifying exporters will be able to buy foreign currency without submitting underlying transaction documents, with a target start in February 2027."
+    },
+    "A-11": {
+      "headline_zh": "巴基斯坦俾路支沿海公路襲擊，10 名平民與 1 名士兵喪生",
+      "headline_en": "Security forces kill six terrorists as 10 civilians martyred in Gwadar",
+      "deck_zh": "帕斯尼清剿行動中擊斃 6 名武裝人員；武裝分子轉而對平民隨機開火",
+      "deck_en": "Six militants killed in a clearance operation in Pasni; attackers then fired indiscriminately at civilians",
+      "coverage": [
+        "ISPR",
+        "Daily Pakistan",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "outlet": "Daily Pakistan",
+          "url": "https://en.dailypakistan.com.pk/16-Dec-2026/security-forces-kill-six-indian-sponsored-terrorists-as-10-civilians-martyred-in-gwadar",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ISPR（三軍公關署官方新聞稿）",
+          "url": "https://ispr.gov.pk/press-release-detail?id=7872",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Radio Pakistan（官方廣電）",
+          "url": "https://radio.gov.pk/16-12-2026/security-forces-kill-six-indian-sponsored-terrorists-in-pasni-gwadar",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026-12-16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Dawn",
+          "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "巴基斯坦軍方公關署 ISPR 新聞稿表示，武裝人員 15 日在俾路支省瓜達爾縣帕斯尼企圖襲擊，威脅居民與沿海公路車流；安全部隊肅清行動擊斃 6 名武裝人員，含 1 名女性。\n\n新聞稿說：「對這次失敗感到惱火的武裝分子，轉而在沿海公路對無辜平民無差別開火，造成 10 名平民喪生、3 人受傷，並破壞銀行與多部民眾賴以維生的車輛。」25 歲列兵 Mushtaq 殉職，另含 1 名軍官在內的 4 名軍人受傷。\n\nISPR 把攻擊歸給「Fitna al Hindustan」，這是巴基斯坦當局對俾路支武裝團體的統稱，並指控由印度支持；新德里否認。俾路支解放陣線則說，其戰士攻擊了帕斯尼的海軍與海岸防衛隊司令部。\n\nISPR 說在「Azm-e-Istehkam」反恐構想下將持續行動；內政部長 Naqvi 同樣把攻擊歸咎「Fitna al Hindustan」。\n\n不到兩週前，分離武裝才在 Reko Diq 銅金礦專案綁架人質、造成 8 人死亡（含 2 名南非籍與 1 名澳洲籍）。俾路支省是中國「一帶一路」旗艦項目瓜達爾港所在地，美國進出口銀行也承諾為 Reko Diq 提供超過 10 億美元。",
+      "body_en": "Pakistan's military spokesman ISPR said in a press release that armed men attempted an attack on Dec. 15 in Pasni tehsil of Gwadar district in Balochistan, threatening residents and traffic on the Coastal Highway, and that a clearance operation killed six militants, including one woman.\n\n\"Frustrated by this failure, the terrorists resorted to indiscriminate fire on innocent civilians on the Coastal Highway, martyring ten civilians and injuring three others,\" the statement said, adding that a bank and several vehicles were damaged. A 25-year-old soldier, Sepoy Mushtaq, was killed and four soldiers, including an officer, were wounded.\n\nISPR attributed the attack to \"Fitna al Hindustan\", the umbrella label the Pakistani state uses for Baloch militant groups it says India backs; New Delhi denies supporting the Baloch insurgency. The Balochistan Liberation Front said its fighters attacked navy and coast guard headquarters in Pasni.\n\nISPR said the counter-terrorism campaign under the \"Azm-e-Istehkam\" vision would continue, and Interior Minister Mohsin Naqvi also blamed \"Fitna al Hindustan\".\n\nThe attack came less than two weeks after separatists took hostages at the Reko Diq copper-gold project in Balochistan, killing eight hostages, among them two South Africans and an Australian. Balochistan hosts the Chinese-backed deep-water port of Gwadar, and the US Export-Import Bank has pledged more than $1 billion to Reko Diq.",
+      "body_status": "一手來源為 ISPR 新聞稿本身（https://ispr.gov.pk/press-release-detail?id=7872，實測 403，擋爬蟲，瀏覽器通常可用，故標 blocked）；全文另經 3 個獨立管道交叉核對：Daily Pakistan（既有連結 https://en.dailypakistan.com.pk/16-Dec-2026/...，實測 200，逐字刊出 ISPR 新聞稿）、巴基斯坦廣播電台 Radio Pakistan（https://radio.gov.pk/16-12-2026/security-forces-kill-six-indian-sponsored-terrorists-in-pasni-gwadar，實測 200，官方系統）、Al Jazeera（https://www.aljazeera.com/news/2026-12-16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians，實測 200，提供 ISPR 未提的 BLF 犯案主張、Naqvi 表態與 Reko Diq 背景）。Dawn 連結 https://www.dawn.com/news/2051451/... 實測 403（擋爬蟲）。刻意未寫：傷者與死亡平民的身分與年齡、BLF 聲稱攻擊的海岸防衛隊傷亡、以及「11 人在北瓦齊里斯坦被擊斃」的另一則 ISPR 訊息（屬另一事件，未併入本則）。注意：「擊斃 6 名武裝人員」與「印度支持」皆為巴軍單方說法，僅 Al Jazeera 標出新德里否認，引用時須留意。"
+    },
+    "A-12": {
+      "headline_zh": "伊朗安全高層稱「破解美國海上封鎖」作為已啟動",
+      "headline_en": "Iran calls for immediate end to US naval blockade at UN maritime meeting",
+      "deck_zh": "最高國家安全委員會秘書稱軍方已接獲命令；同時在國際海事組織要求追究美方責任",
+      "deck_en": "SNSC secretary says armed forces have received orders; Tehran also pressed the IMO in London",
+      "coverage": [
+        "Press TV",
+        "Iran International",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.news/en/202612163657",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/b7e33ab7d8e8412fa1a509b87bd9b63d/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-918364",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Mohsen Rezaei（本人 X 貼文）",
+          "url": "https://x.com/ir_rezaee/status/2132931213237137883",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "伊朗最高國家安全委員會秘書禮薩伊（Mohsen Rezaei）15 日在 X 發文說：「在癱瘓封鎖的措施之外，破解封鎖的步驟已經展開；武裝力量已接獲命令，後續步驟將依既定時程執行。」\n\n《耶路撒冷郵報》說，貼文接在禮薩伊 14 日接受伊朗國家電視台訪談後；他當時稱「破解封鎖的第 1 道命令已下達武裝力量」，並揚言美軍艦艇駛近某一距離就開火，但未說明距離門檻與具體作為。\n\n他稱封鎖是國際法公認的戰爭形態，「制裁與封鎖都必須結束」；據《耶路撒冷郵報》，他把荷莫茲海峽重開與談判重啟設為華府回應德黑蘭 7 項要求的條件。\n\n伊朗代表團則在倫敦的國際海事組織海上安全委員會會議要求立即且無條件終止美國海上封鎖、追究美方違反國際法責任：「荷莫茲海峽的海上安全，不能以忽視沿海國主權、法律權利與合法安全利益為代價來達成。」會議持續到 18 日。\n\n新華社說，伊朗在 2 月 28 日美以聯手打擊後加強控制荷莫茲海峽，禁止與美以相關船艦安全通行；美國則實施海上封鎖並疊加新制裁。《耶路撒冷郵報》引述美軍中央司令部說，7 月 14 日恢復封鎖以來已有數十艘商船改道。",
+      "body_en": "Mohsen Rezaei, secretary of Iran's Supreme National Security Council, wrote on X on Dec. 15 that \"alongside measures to neutralize the blockade, steps to break it are already underway,\" adding that the armed forces \"have received their orders\" and that further steps would follow \"a predetermined timeline\".\n\nThe Jerusalem Post said the post followed a Dec. 14 interview on Iranian state television in which Rezaei said the first order to break the blockade had been given and threatened to fire on U.S. warships that came within an unspecified distance. Neither appearance detailed what concrete steps had been taken.\n\nRezaei also said a blockade is a recognized form of warfare under international law and that \"the sanctions and the blockade must end\". The Post reported that he tied the reopening of the Strait of Hormuz and any resumption of talks to Washington's response to seven demands made by Tehran.\n\nAt the same time, an Iranian delegation at the International Maritime Organization's Maritime Safety Committee in London called for an immediate and unconditional end to the U.S. naval blockade and for Washington to be held accountable for violations of international law. \"Maritime security in the Strait of Hormuz cannot be achieved at the expense of disregarding the sovereignty, legal rights and legitimate security interests of coastal states,\" the delegation said, according to IRNA.\n\nXinhua said Iran tightened control of the Strait of Hormuz on Feb. 28 after joint strikes on Iranian territory, barring safe passage for vessels affiliated with Israel and the United States, and that Washington imposed a naval blockade alongside new sanctions. CENTCOM says dozens of commercial vessels have been diverted since the blockade was reinstated on July 14.",
+      "body_status": "禮薩伊的 X 原文與時間點以新華社（https://english.news.cn/20261216/b7e33ab7d8e8412fa1a509b87bd9b63d/c.html，實測 200）與《耶路撒冷郵報》（https://www.jpost.com/middle-east/iran-news/article-918364，實測 200）兩個獨立來源核對；其本人貼文連結 https://x.com/ir_rezaee/status/2132931213237137883 實測 200，但頁面為動態載入，內容係透過上述兩家轉述確認。IMO 部分以 Iran International（既有連結 https://www.iranintl.news/en/202612163657，實測 200，引述官方 IRNA）為唯一來源。依查證修正：既有連結中的 Press TV 快訊 https://www.presstv.co.uk/Detail/2026-12-16/783296/press-tvs-news-headlines 實測 404，已依規則剔除。「破解封鎖已啟動」為伊朗單方宣稱，兩家來源均未見可驗證的具體作為，故全文以宣稱呈現。刻意未寫：7 項要求的內容明細、美方是否收到訊息、以及「伊朗已控制美軍無人機」等說法，僅見於我未開啟的轉述。"
+    },
+    "A-13": {
+      "headline_zh": "胡塞武裝稱攻擊沙烏地境內 6 處目標",
+      "headline_en": "Yemen's Houthis claim attacks on Riyadh landmark, Jeddah port, other Saudi facilities",
+      "deck_zh": "聲稱命中利雅得法薩利亞塔與吉達港；聯軍稱 16 日另攔截 1 枚飛往利雅得的巡弋飛彈",
+      "deck_en": "Claims direct hits on Al Faisaliah Tower and Jeddah port; coalition says a further cruise missile was intercepted",
+      "coverage": [
+        "Xinhua",
+        "Iran International",
+        "Al-Masirah"
+      ],
+      "links": [
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.com/en/202612161678",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/31de5ef536f2425b9e8025ba02941ac0/c.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Shafaq News",
+          "url": "https://shafaq.com/en/Middle-East/Houthis-claim-six-attacks-on-Saudi-Arabia",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "葉門胡塞軍事事發言人 Saree 15 日透過該組織的 Al-Masirah 電視台宣稱，已對沙烏地阿拉伯境內發動 6 次「大規模軍事行動」，以回應沙烏地持續的軍事行動與對葉門的封鎖。\n\n依新華社轉述的聲明，6 個目標依次為利雅得的法薩利亞塔、利雅得發電廠、利雅得煉油廠、紅海沿岸的吉達港、東部朱拜勒的 Sadara 石化公司，以及吉贊地區 Al-Mawsim 的一處新設軍營。Saree 稱法薩利亞塔與吉達港遭「直擊」並受損，煉油廠與石化設施起火，吉贊營區有軍人死亡與受傷，但未提供傷亡數字。\n\n他說：「只要我國港口仍被關閉，沙烏地的港口就不會保持開放。」新華社明確指出，Saree 未說明各項攻擊的時間與使用的武器，相關說法也未經獨立驗證。\n\n沙烏地主導的聯軍說法不同：聯軍發言人 Al-Malki 說 15 日防空攔截 6 架胡塞無人機，3 朝利雅得、3 朝沙國西部；16 日聯軍又在 X 稱攔截並摧毀 1 枚飛往利雅得地區的巡弋飛彈，並未證實上述民用設施遭擊中。\n\n這是胡塞與沙烏地支持的葉門政府軍交戰升級下的最新一輪攻擊，胡塞控制區持續遭空襲。",
+      "body_en": "Yemen's Houthi military spokesman Yahya Saree said on Al-Masirah TV on Dec. 15 that the group had carried out six \"large-scale military operations\" inside Saudi Arabia, in response to continued Saudi military operations and a blockade against Yemen.\n\nThe targets he named, in order, were Riyadh's Al Faisaliah Tower, a Riyadh power station, a Riyadh oil refinery, Jeddah port on the Red Sea, the Sadara petrochemical complex in Jubail, and a newly built military camp at Al-Mawsim in the Jazan region. Saree claimed \"direct hits\" on the tower and the port, fires at the refinery and the petrochemical plant, and casualties among soldiers at the camp, without giving figures.\n\n\"Saudi ports will not remain open as long as our country's ports remain closed,\" he said. Xinhua, which carried the statement, noted that Saree gave no timing or weapons for any of the six operations and that the claims could not be independently verified.\n\nThe Saudi-led coalition gave a different account. Coalition spokesman Maj. Gen. Turki Al-Malki said air defences on Dec. 15 intercepted six Houthi drones, three heading toward Riyadh and three toward western Saudi Arabia. On Dec. 16 the coalition said on X that air defences had also intercepted and destroyed a cruise missile launched towards the Riyadh region.\n\nThe claims came amid intensifying fighting between the Houthis and Yemeni government forces backed by the coalition, with escalating airstrikes across Houthi-controlled areas.",
+      "body_status": "胡塞聲明的目標清單、引語與「未經獨立驗證」的定性，以新華社全文稿（https://english.news.cn/20261216/31de5ef536f2425b9e8025ba02941ac0/c.html，實測 200）為主，並與新華社中東摘要（既有連結 https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html，實測 200）及 Al-Masirah 轉述的多家媒體對照；16 日巡弋飛彈攔截以 Iran International（既有連結 https://www.iranintl.com/en/202612161678，實測 200，引聯軍在 X 的聲明）為來源。15 日攔截 1 枚飛彈與 6 架無人機的數字取自 Shafaq News（https://shafaq.com/en/Middle-East/Houthis-claim-six-attacks-on-Saudi-Arabia，實測 200）。刻意未寫：任何傷亡數字、各目標實際受損情形，以及另一家媒體轉述的「15 日另攔截 1 枚飛往利雅得的彈道飛彈」一說（該頁實測無法連線，僅 Shafaq 與 Iran International 可驗證的攔截範圍為 15 日的 6 架無人機與 16 日的 1 枚巡弋飛彈，因此未寫入飛彈部分）、以及傳稱法薩利亞塔遭擊中後由王子證實並修復的說法——前者無獨立驗證，後者只在我未開啟的二手報導出現，均不納入。本則所有「擊中」說法均為胡塞單方宣稱，沙烏地未證實，引用前請留意。"
+    },
+    "A-14": {
+      "headline_zh": "伊拉克解散真主黨旅相關 3 個旅級單位",
+      "headline_en": "Iraq moves to dissolve three brigades linked to Iran-backed Kataib Hezbollah",
+      "deck_zh": "人民動員部隊第 45、46、47 旅與半島行動指揮部遭解編；因未按期限撤出朱夫勒薩赫爾",
+      "deck_en": "45th, 46th, 47th brigades and Al-Jazeera Operations Command folded into other PMF formations",
+      "coverage": [
+        "Iran International",
+        "INA",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Iran International",
+          "url": "https://iranintl.news/en/202612169992",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "伊拉克總理扎伊迪（Ali al-Zaidi）下令解散人民動員部隊（PMF）下屬的第 45、46、47 旅與統籌它們的半島行動指揮部，以切斷其與真主黨旅的隸屬關係；PMF 委員會已發布命令執行。\n\n依命令，這些單位的武器、車輛與營舍移交 PMF 委員會，人員整合進其他單位並保留權利與給付；成員須到指定營區報到登記，未報到者依無故曠職處理，未登記而續在武裝團體活動者將被開立拘票。\n\n《伊朗國際》引述兩名安全官員說，這道命令是在真主黨旅未依週二期限自巴格達南方朱夫勒薩赫爾撤出後發布。官方調查先前指控該組織靠竊取國有石油獲利數億美元，它否認；政府部隊 11 月 20 日已進入該地區。一名真主黨旅消息人士對法新社說：「我們不會交出朱夫勒薩赫爾，也不會離開。」\n\n美國 2009 年把真主黨旅列為外國恐怖組織。巴格達已把 2027 年 6 月 30 日設為讓所有武器置於國家專屬管控的期限；川普 11 月 27 日也曾公開支持扎伊迪打擊石油走私。\n\n伊拉克伊斯蘭抵抗組織發言人 al-Husseini 則批，解散令與執政什葉派聯盟 14 日會議設委員會處理爭議的協議矛盾。",
+      "body_en": "Iraq's Prime Minister and commander-in-chief Ali al-Zaidi has ordered the dissolution of the 45th, 46th and 47th brigades of the Popular Mobilization Forces and the Al-Jazeera Operations Command that oversaw them, severing their affiliation with Iran-backed Kataib Hezbollah and integrating their personnel into other PMF formations. The PMF Commission issued the implementing orders, the state-run Iraqi News Agency reported citing an official document, and spokesman Sabah Al-Numan confirmed the units covered.\n\nUnder the directive, weapons, vehicles and facilities pass to the PMF Commission while personnel keep their rights and benefits. Members must report to designated camps and register; those who do not face legal action for unauthorised absence, and fighters who keep operating inside armed factions without registering face arrest warrants, the military spokesman said.\n\nThe move followed Kataib Hezbollah's failure to meet Tuesday's deadline to withdraw from its positions in Jurf al-Sakhar, south of Baghdad, Iran International reported citing two security officials. An official investigation had accused the group of earning hundreds of millions of dollars from stolen state oil, which it denies; government forces entered the area on Nov. 20. \"We will not hand over Jurf al-Sakhar, and we will not leave,\" a Kataib Hezbollah source told AFP.\n\nWashington designated Kataib Hezbollah a foreign terrorist organisation in 2009. Baghdad has set June 30, 2027 as the deadline to bring all weapons under exclusive state control, and Trump voiced support for al-Zaidi's efforts in a Nov. 27 post.\n\nJaafar al-Husseini, spokesman for the Islamic Resistance in Iraq, criticised the order, saying it contradicted an agreement reached at Monday's meeting of the ruling Shiite alliance to set up a committee to handle outstanding disputes.",
+      "body_status": "兩個互相獨立的來源：《伊朗國際》（既有連結 https://iranintl.news/en/202612169992，實測 200，引伊拉克通訊社 INA 官方文件、路透社兩名安全官員與 AFP 引語）與新華社中東摘要（https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html，實測 200，證實扎伊迪下令、發言人 Al-Numan 與 3 個旅與半島行動指揮部的名稱）。伊拉克通訊社 INA 官網與路透社原文在此環境無法直接開啟（網域解析失敗或付費牆），因此 INA 內容是透過上述兩家轉述取得，屬二手引用。依查證說明：記錄層寫「未於 16 日期限前撤出」，《伊朗國際》原文為「未依週二（12 月 15 日）的期限撤出」，deck_zh 只寫「未按期限」而未標日期，故未修改該欄；日期以來源自報的週二為準。刻意未寫：3 個旅的人數與實際控制區域、真主黨旅是否會服從命令、美國國務院的正式表態，以上在兩個來源中均無可靠數據。"
+    },
+    "A-15": {
+      "headline_zh": "以色列新總理首次安全內閣會議聚焦伊朗",
+      "headline_en": "Eisenkot receives Iran intelligence briefings at first security cabinet meeting",
+      "deck_zh": "會期約 2 小時，另談加薩、黎巴嫩與敘利亞；訪美會川普前舉行",
+      "deck_en": "Two-hour session also covered Gaza, Lebanon and Syria ahead of a Mar-a-Lago trip",
+      "coverage": [
+        "Ynet",
+        "Iran International"
+      ],
+      "links": [
+        {
+          "outlet": "Iran International",
+          "url": "https://www.iranintl.news/en/202612169713",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/bkgoyzjwmx",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/israel-s-security-cabinet-holds-1st-meeting-under-new-prime-minister-eisenkot/4160603",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Xinhua",
+          "url": "https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "以色列總理艾森科特（Gadi Eisenkot）15 日晚間在耶路撒冷召開就任後第 1 次安全內閣會議，歷時約 2 小時；部長們先簽署保密文件，會中討論加薩、黎巴嫩、敘利亞與伊朗，後者獲詳細情報簡報。Ynet 未提及會中公布任何決定。\n\n新安全內閣共 8 人，含國防部長 Liberman、外交部長 Lapid、國安部長 Golan 等；艾森科特 12 月 10 日率新政府宣誓就職，接替納坦雅胡的右翼聯合政府。\n\n會議安排在他任內首次外訪前一週；Ynet 說他預計下週搭官方專機「錫安之翼」赴佛州海湖莊園見川普。川普 15 日在 G20 說：「他是個軍人，很棒的軍人⋯⋯我發現他是個極受尊敬的人」，又稱雙方政策「差別不大」、「我們會相處得很好」。\n\nYnet 並說，艾森科特獲邀出席 2027 年 1 月 18 日至 22 日的達沃斯世界經濟論壇且預計親赴，若成行將是 2018 年納坦雅胡後第一位到場的以色列總理。\n\n新華社報導，歐盟外交政策高級代表 Kaja Kallas 15 日成為新政府就職後首位訪以的高層外國官員，呼籲以色列允許更多援助進入加薩、制止河西岸定居者暴力。",
+      "body_en": "Israeli Prime Minister Gadi Eisenkot convened his first security cabinet meeting on Tuesday evening, Dec. 15, at the Prime Minister's Office in Jerusalem. The session lasted about two hours; ministers signed confidentiality documents and discussed all active fronts — Gaza, Lebanon, Syria and Iran — with detailed intelligence briefings on Iran, Ynet reported. No decisions were announced in the report.\n\nThe new cabinet has eight members, including Defence Minister Avigdor Liberman, Foreign Minister Yair Lapid, Internal Security Minister Yair Golan and Transportation Minister Keren Turner. Eisenkot's government was sworn in on Dec. 10, replacing Benjamin Netanyahu's far-right coalition.\n\nThe meeting came a week before Eisenkot's first diplomatic trip as prime minister: he is expected to fly to Florida aboard Israel's official government aircraft, Wing of Zion, to meet Trump at Mar-a-Lago. Trump, speaking at the G20 summit the same day, said: \"Look, he's a soldier. He's a great soldier... I find him to be just a highly respected man,\" adding that \"their policy is not much different\" and \"I think he's coming next week, and it'll be interesting. We'll get along with him very well.\"\n\nYnet also reported that Eisenkot has been invited to the World Economic Forum in Davos on Jan. 18-22, 2027 and is expected to attend in person, which would make him the first Israeli prime minister to do so since Netanyahu in 2018.\n\nEU foreign policy chief Kaja Kallas said on Dec. 15 she was the first senior foreign official to visit Israel since the new government took office, urging Israel to allow more aid into Gaza and to curb settler violence in the occupied West Bank, according to Xinhua.",
+      "body_status": "會議事實（日期、歷時約 2 小時、簽署保密文件、4 條戰線與伊朗情報簡報、8 名內閣成員姓名、外訪與達沃斯邀請、川普在 G20 的原話）以 Ynetnews 原文為主要來源（https://www.ynetnews.com/article/bkgoyzjwmx，實測 200，作者 Itamar Eichner）；安納杜盧社（https://www.aa.com.tr/en/middle-east/israel-s-security-cabinet-holds-1st-meeting-under-new-prime-minister-eisenkot/4160603，實測 200）為第二家獨立通訊社，僅證實召開與未提供細節。「新政府 12 月 10 日宣誓就職、接替納坦雅胡右翼聯合政府」與「Kallas 為首位訪以高層外國官員」取自新華社中東摘要（https://english.news.cn/20261216/9a5c0fda42d54e2898ba5009bd324f4d/c.html，實測 200）；Iran International（既有連結，實測 200，標明轉述 Ynet）為第三個管道。刻意未寫：會中是否作出任何決議（Ynet 未提及）、川艾會談的確切日期（僅稱「下週」）、以及電視台與以色列媒體對伊朗議題著墨方向的差異，屬分析性轉述，不列入事實。"
+    }
+  }
+}

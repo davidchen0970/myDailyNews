@@ -1,0 +1,559 @@
+{
+  "_說明": "北美洲（含墨西哥、中美洲與加勒比海）補強檔。連結均取自實際搜尋結果並經驗證。",
+  "day": "2026-12-16",
+  "stories": {
+    "N-01": {
+      "headline_zh": "G20 通過「多拉爾宣言」，確認各國能源與 AI 政策主權",
+      "headline_en": "G20 members, guest nations back national sovereignty on energy, AI policies in Doral Declaration",
+      "deck_zh": "獲 19 個會員與 17 個受邀國支持；並強調荷莫茲、巴布爾曼德與黑海航運安全",
+      "deck_en": "Endorsed by 19 members and 17 guest nations; also flags safe maritime passage in Hormuz, Bab al-Mandab and the Black Sea",
+      "coverage": [
+        "Anadolu",
+        "白宮",
+        "Kyodo",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "白宮（宣言全文）",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/economy/g20-declaration-backs-national-energy-choices-sovereignty-over-emerging-technologies/4160462",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency（12-16 晨間簡報）",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-16-2026/4160772",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "G20 領導人峰會 12 月 15 日在佛羅里達州邁阿密落幕，主辦方白宮同日公布「多拉爾宣言」。依白宮公布的連署名單，簽署者為 19 個成員（含歐洲聯盟與非洲聯盟），另有亞美尼亞、埃及、哈薩克、荷蘭、波蘭、卡塔爾、西班牙、阿拉伯聯合大公國與越南等 17 個受邀國同署；名單未包括巴西與南非。\n\n能源是文本的主軸。各國寫下「每個 G20 成員都有選擇最能滿足本國人民需求的能源組合的主權」，並把能源、糧食、化肥與關鍵礦產供應鏈列為增長前提；宣言對荷莫茲海峽、巴布爾曼德海峽與黑海的「自由、安全且可預期的航運」表達關切，呼籲各國避免不必要的出口限制。\n\n在新興科技治理上，各國承諾「各自制訂政策，並保留新興科技治理上的國家主權」，國際合作僅以自願分享實務與能力建置為限。文本通稱人工智慧為「超級智慧」（Super Intelligence），並註明此舉係尊重輪值主席國的稱法；各國亦被鼓勵採用「卡羅萊納新興科技原則」。\n\n宣言譴責將糧食貿易「武器化」，認為強迫勞動「不容存在於全球供應鏈」，並歡迎美國主席國任內為因應剛果（金）伊波拉疫情所作 25 億美元以上的援助承諾。未來 4 年主席國依序為英國、南韓、墨西哥與沙烏地阿拉伯。\n\n安那杜報導指出，宣言未就氣候或化石燃料退場作出具體承諾，核能僅寫「部分國家」肯定其進展。",
+      "body_en": "The G20 Leaders' Summit closed in Miami on 15 December, and the White House released the Doral Declaration the same day. The endorsement line lists 19 members, including the European Union and the African Union, plus 17 invited countries such as Egypt, Kazakhstan, the Netherlands, Poland, Qatar, Spain, the United Arab Emirates and Vietnam. Brazil and South Africa do not appear.\n\nEnergy dominates the text. Leaders reaffirm that “each G20 member has a sovereign right to select an energy mix that best serves the needs of its citizens”, tie durable growth to the smooth functioning of energy, food, fertiliser and critical-mineral value chains, and call for “free, safe, and predictable navigation” including through the Strait of Hormuz, the Bab al-Mandab Strait and the Black Sea.\n\nOn technology, the declaration says members “will each develop our own policies and preserve national sovereignty in the governance of emerging technologies”, with international cooperation limited to voluntary sharing of practices and capacity building. It refers to artificial intelligence as “Super Intelligence”, footnoted as a concession to the presidency, and points countries to the Carolina Principles for Emerging Technologies.\n\nThe text condemns food weaponisation, states that forced labour has no place in global supply chains, and welcomes more than $2.5 billion in Ebola-related pledges made during the US presidency. Britain, South Korea, Mexico and Saudi Arabia will host from 2027 to 2030.\n\nAnadolu notes that the declaration carries no explicit commitments on climate change or fossil-fuel phase-out, and treats civil nuclear power only as an option acknowledged by some countries.",
+      "body_status": "以白宮 12-15 公布的「多拉爾宣言」全文為主要依據（whitehouse.gov，實測 200），連署數字與「無氣候承諾」等觀察經安那杜通訊社報導交叉核對（aa.com.tr，實測 200）。依查證修正：原 headline_zh 寫「多哈宣言」，實為「多拉爾宣言」（Doral Declaration，峰會於佛州 Doral 舉行；白宮頁面標題與安那杜報導均作 Doral）；記錄層的分洲彙整表原本同列「多哈」，已由主線一併改正為「多拉爾宣言（Doral）」。「名單未包括巴西與南非」係逐項核對白宮文本簽署段所得（該段列名 19 個成員，含歐盟與非盟），與安那杜「21 個成員中的 19 個」一致；受邀國 17 個為白宮文本逐項點名。12-17 未查得推翻上述內容的後續進展。"
+    },
+    "N-02": {
+      "headline_zh": "川普稱美國「不需要加拿大或墨西哥的任何東西」",
+      "headline_en": "US needs nothing from Canada, Mexico, says Trump",
+      "deck_zh": "在 G20 閉幕記者會稱可能需要達成貿易協議，但未給條件與時程",
+      "deck_en": "Says a deal is possible with both neighbours, without terms or a timeline",
+      "coverage": [
+        "IANS",
+        "CTV News",
+        "CP24"
+      ],
+      "links": [
+        {
+          "outlet": "IANS（經 MorungExpress 刊出）",
+          "url": "https://www.morungexpress.com/us-needs-nothing-from-canada-mexico-says-trump",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/trump-signals-deal-with-canada-is-likely-says-itll-be-a-fair-deal/4160712",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Global News",
+          "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "川普 12 月 15 日在邁阿密（當地時間）為 G20 峰會舉行的閉幕記者會表示，美國不需要鄰國加拿大與墨西哥的任何東西，但很可能與兩者達成貿易協議。「我們不必這麼做，因為我們不需要這兩個國家的任何東西。我們不需要墨西哥的東西，也不需要加拿大的東西，向來都是鉅額逆差。」他說。\n\n他隨後的說法把協議與逆差連在一起：「我們很可能會達成協議，把逆差壓到很低的數字，甚至可能變成順差」「但會是一項公平的協議」。川普未說明協議條件，也沒有給出談判時程。\n\n被問到是否對加拿大過於苛刻，川普回答：「我愛加拿大人民，我有很多朋友——格雷茨基就是我的朋友。」但他也說：「為什麼我們要因為加拿大一年損失 900 億美元？為什麼要這樣做？他們不是一個州。」並稱「我們不需要他們的汽車、不需要他們的石油、不需要他們的木材」。他說與加國總理卡尼、墨西哥總統謝恩包姆「關係很好」，同時指歷屆加國政府（含前總理杜道）長期佔美國便宜。\n\nIANS 報導稱，這些談話出現在川普回應「是否惹惱這 3 國」的提問之後；巴西、加拿大與墨西哥同日宣布涵蓋貿易、關鍵礦產、糧食安全與組織犯罪的三邊合作架構。\n\n背景是華府威脅 1 月 1 日起把對加製汽車的關稅由 25% 提高到 50%；卡尼同日表示談判自 11 月以來毫無進展（見 N-03）。",
+      "body_en": "Speaking at his closing news conference of the G20 summit in Miami on 15 December, Donald Trump said the United States needed nothing from Canada or Mexico, while predicting that a deal was likely. “We don't have to, because we don't need anything from either country. We don't need anything from Mexico, from Canada, and we've always had tremendous deficits,” he told reporters.\n\n“We'll probably make a deal, and we'll get the deficit down to a very low number, maybe even get it to be a surplus,” Trump said, adding that any agreement “will be a fair deal”. He offered no terms and no timeline.\n\nAsked whether he was treating Canada harshly, he said: “I love the people of Canada. I have many friends — Wayne Gretzky is a friend of mine.” Yet he also asked: “Why should we lose $90 billion a year on Canada? They're not a state,” and insisted “we don't need their cars, we don't need their oil, we don't need their lumber”. He said he had a very good relationship with Prime Minister Mark Carney and Mexican President Claudia Sheinbaum, while accusing past Canadian governments, including Justin Trudeau's, of taking advantage of the US.\n\nIANS reported the remarks came as Trump was asked whether he had antagonised the three countries after Brazil, Canada and Mexico launched a trilateral framework the same day.\n\nThe comments landed as Washington threatens to raise tariffs on Canadian cars from 25% to 50% on 1 January, and hours after Carney said negotiations had not moved since November.",
+      "body_status": "引語經 3 家可開取來源交叉核對：IANS（經 MorungExpress 刊出，實測 200）、安那杜（aa.com.tr，實測 200）、Global News（實測 200），三家引述的核心句一致。「一年損失 900 億美元」是川普本人的說法，正文以引語呈現、未當成統計事實。MorungExpress 另援引美國貿易代表署、人口普查局與能源資訊署數據（2025 年美加商品逆差 483 億美元、2026 年前 10 月對加逆差 438 億美元、對墨 2,144 億美元、加國為 2025 年美國最大原油供應國），為單一家轉述、未能以第二來源核對，故未寫入正文。原列 CP24 連結實測 404（已移除）。閉幕記者會為 12-15 當地時間，記錄層標 12-16 01:23 係刊出時間，未修改時間欄位。",
+      "_連結備註": "原列 CP24 連結實測 404，已移除並改列同主題且可開取的 Global News 報導。"
+    },
+    "N-03": {
+      "headline_zh": "加拿大總理：對美談判與 1 個月前位置相同",
+      "headline_en": "Carney: U.S. trade discussions in 'same position' as one month ago",
+      "deck_zh": "稱有「著陸區」，但不會為避免 1 月汽車關稅而簽壞協議",
+      "deck_en": "Says there is a landing zone but Canada will not sign a bad deal to avoid January tariffs",
+      "coverage": [
+        "Canadian Press",
+        "BNN Bloomberg",
+        "iPolitics",
+        "National Observer"
+      ],
+      "links": [
+        {
+          "outlet": "美聯社稿（經 ABC News 刊出）",
+          "url": "https://abcnews.com/Business/wireStory/carney-rules-bad-trade-deal-trump-warns-ai-138949327",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Global News",
+          "url": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CBC News",
+          "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "加拿大總理卡尼 12 月 15 日在佛州多拉爾的 G20 場邊表示，與美國的臨時貿易談判毫無進展。「我會總結為：既未前進也未後退，大致就是從深圳出來時的位置」，他指的是 11 月在中國深圳 APEC 峰會場邊與川普的會晤，並說還要「再幾輪」談判才能定案。\n\n被問到美國可能 1 月 1 日起把加製汽車關稅由 25% 提高到 50%，卡尼說：「我注意到葛瑞爾大使對此的說法，就是『我們來看看』。」他並重申：「我們不會為了避免美國汽車產業出現更糟的結果，去簽一個壞協議。」\n\n美國貿易代表葛瑞爾 12 月 13 日對 ABC 表示，北美汽車、鋼鐵與鋁的處理方式仍有未解議題，但協議「可能很快成形」。加美貿易部長勒布朗與首席談判代表查瑞特隨卡尼到會，15 日與葛瑞爾會面。\n\n談判難度來自結構：美聯社報導，9 月美國買走加拿大約 70% 的貨品出口；卡尼則說加拿大已簽訂 50 多項貿易協定，享有涵蓋 35 億消費者、四分之三全球 GDP 的自由貿易准入。\n\n貿易戰已衝擊加國汽車業。美聯社報導，Stellantis 於 12 月 11 日取消出售多倫多郊區停工的布蘭普頓組裝廠，該案涉及最高 4.77 億加元（3.33 億美元）的政府補助；卡尼說相關安排保住布蘭普頓與溫莎兩廠超過 7,000 個職位。他同日宣布，因南方共同市場談判過慢，將啟動與巴西的雙邊自由貿易談判。",
+      "body_en": "Prime Minister Mark Carney told reporters in Doral, Florida on 15 December that talks with Washington on an interim trade deal had gone nowhere. “I would summarise it's neither move forward nor move back. It's basically in the same position as it was coming out of Shenzhen,” he said, referring to their APEC meeting in China in November, adding that a deal will take “a few more rounds”.\n\nAsked about a US threat to raise tariffs on Canadian vehicles from 25% to 50% on 1 January, Carney said: “I take note of Ambassador Greer's line on that, which is, ‘We'll see about that.’” He added: “We're not going to sign a bad deal to avoid a worse outcome for the American auto industry.”\n\nTrade Representative Jamieson Greer said on 13 December that outstanding issues remain on how North American trade in autos, steel and aluminium is treated, though a deal “could come together quickly”. Canada-US Trade Minister Dominic LeBlanc and chief negotiator Janice Charette met him on the summit's final day.\n\nThe arithmetic is lopsided: the United States bought about 70% of Canada's goods exports in September, according to the Associated Press, while Carney says Canada has struck more than 50 trade agreements giving preferential access to 3.5 billion consumers and three-quarters of global GDP.\n\nThe strain is already visible. AP reported that Stellantis on Friday called off the sale of its idled Brampton assembly plant, a deal tied as much as C$477 million (US$333 million) in government funding, and Carney said the arrangement preserves more than 7,000 jobs at Brampton and Windsor. He also said Canada would open free-trade talks with Brazil because Mercosur negotiations were too slow.",
+      "body_status": "以美聯社稿（由 ABC News 以 AP 電頭刊出，abcnews.com，實測 200）為主，關鍵引語經 Global News（實測 200）交叉核對；「50 項貿易協定、35 億消費者、四分之三全球 GDP」另經 CBC News（實測 200）核對。原列 iPolitics 連結實測 403、BNN Bloomberg 實測 404、National Observer 實測 403，故改由可開取來源重建內容。deck_zh 的「著陸區」（landing zone）一詞僅見於上述無法開取的頁面，本次未能以可開取來源證實，正文未使用，引用前請覆核。APEC 場邊會晤的確實日期（11 月 18 日）僅見於實測 404 的頁面，正文因此只寫「11 月」。",
+      "_連結備註": "原列 iPolitics（403）、BNN Bloomberg（404）、National Observer（403）3 條皆無法開取，改列美聯社稿（ABC 刊出）、Global News 與 CBC。"
+    },
+    "N-04": {
+      "headline_zh": "巴西、加拿大、墨西哥宣布建立新合作架構",
+      "headline_en": "Brazil, Canada and Mexico agree to deepen trade ties and fight organized crime",
+      "deck_zh": "涵蓋貿易多元化、關鍵礦產、糧食安全、氣候與打擊跨國組織犯罪，2027 年下次會面前完成工作計畫",
+      "deck_en": "A new framework spanning trade, critical minerals, food security, climate and transnational crime",
+      "coverage": [
+        "AP",
+        "Manila Times",
+        "WSJ"
+      ],
+      "links": [
+        {
+          "outlet": "墨西哥外交部（三國聯合聲明全文）",
+          "url": "https://www.gob.mx/sre/prensa/joint-statement-by-the-leaders-of-mexico-brazil-and-canada",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CBC News",
+          "url": "https://www.cbc.ca/news/politics/carney-canada-brazil-mexico-g20-9.7462546",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "巴西、加拿大與墨西哥 3 國領導人 12 月 15 日在邁阿密的 G20 場邊舉行三邊會議，宣布啟動「巴西—加拿大—墨西哥合作新架構」。依墨西哥外交部公布的聯合聲明，合作涵蓋多邊貿易體系、關鍵礦產、糧食安全、環境與氣候、跨國組織犯罪、民主與人權 6 大面向，並指示各部會擬訂工作計畫，在 2027 年下次領袖會面前完成。\n\n貿易面向重申以世界貿易組織為核心的規則式多邊貿易體制，承諾探索擴大並多元化 3 國彼此間的貿易與投資，並推動「全面、必要且有意義」的 WTO 改革，包括恢復「完整且運作良好、對所有成員開放」的爭端解決機制。\n\n關鍵礦產部分承認產礦國「在本地增加附加價值」的正當目標，並尊重各國對礦產儲量取得、開採與利用的主權；氣候面向包括野火互助（共享衛星資料、派遣消防員與水上轟炸機）與「熱帶森林永久基金」，後者由巴西與加拿大共同擴大國際支持，墨西哥則繼續評估參與。\n\n治安合作強調「沒有國家能單獨應對跨國組織犯罪」，並在國際法、人權與國家主權架構下推動文官主導的合作，承諾查緝槍支非法製造與販運、分享新興精神活性物質資訊。\n\n卡尼稱此行是本次峰會的「亮點」，並宣布啟動與巴西的雙邊自貿談判；盧拉則批評川普關稅「以非常暴力的方式」顛覆全球貿易，且部分建立在「謊言與缺乏事實」之上。",
+      "body_en": "Brazil, Canada and Mexico launched a new trilateral framework after a leaders' meeting on the sidelines of the G20 summit in Miami on 15 December. The joint statement published by Mexico's foreign ministry covers six areas — the multilateral trading system, critical minerals, food security, environment and climate, transnational organised crime, and democracy and human rights — and directs ministers and senior officials to develop a work plan ahead of another leaders' meeting in 2027.\n\nOn trade, the three reaffirm a rules-based multilateral system with the WTO at its core, promise to explore ways to expand and diversify mutual trade and investment, and back a “meaningful, necessary and comprehensive” reform of the organisation, including restoring a “fully and well-functioning dispute settlement system accessible to all Members”.\n\nThe minerals section recognises the “legitimate goal of producing countries to add value locally” and each state's sovereignty over its reserves. On climate the three agree on wildfire mutual assistance, including shared satellite data, firefighters and water bombers, and on cooperation for the Tropical Forest Forever Facility, which Brazil and Canada will promote while Mexico considers engagement.\n\nOn security they state that no country can counter transnational organised crime alone and commit to civilian-led cooperation, including action against illicit firearm trafficking and information sharing on new psychoactive substances and precursor chemicals.\n\nCarney called the encounter the “highlight” of the summit and announced the start of Canada-Brazil free-trade talks. Lula said Trump's tariffs had upended the trading system “in a very violent way”, based on “lies and a lack of facts”.",
+      "body_status": "以墨西哥外交部公布的三國聯合聲明原文為主（gob.mx，實測 200）；現場引語（卡尼「亮點」、盧拉「非常暴力」「謊言」）與「對巴西啟動自貿談判」經 CBC News（實測 200）核對。加拿大總理府 pm.gc.ca 的同份聲明實測 404，故以墨西哥版本為權威文本。原列 Manila Times 連結實測 404（已移除）、WSJ 為 401 付費牆。三邊會議與聲明日期為 12-15（當地），記錄層標 12-16 係 AP 稿刊出日，未修改時間欄位。「6 大面向」依聯合聲明的小節標題逐項核計。12-17 未查得 3 國公布工作計畫內容。",
+      "_連結備註": "原列 Manila Times 連結實測 404（已移除）、WSJ 為 401 付費牆；改以墨西哥外交部公布的聯合聲明原文為主。"
+    },
+    "N-05": {
+      "headline_zh": "美印在 G20 場邊宣布完成中期貿易協議第一階段",
+      "headline_en": "US, India sign trade deal Trump says is worth $500 bln",
+      "deck_zh": "14 日由 Goyal 與 Greer 簽署聯合聲明；符合資格貨品適用 17% 稅率，低於越南與中國的 20%",
+      "deck_en": "Eligible Indian goods face a 17% US tariff, below the 20% applied to Vietnam and China; targets $500bn trade by 2030",
+      "coverage": [
+        "AP",
+        "Reuters",
+        "AFP",
+        "美國駐印度大使館"
+      ],
+      "links": [
+        {
+          "outlet": "美國貿易代表署（葛瑞爾聲明）",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ambassador-greer-issues-statement-us-india-bilateral-trade-agreement",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美印中期貿易協議聯合聲明（PDF）",
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/JS%20on%20Interim%20BTA%2012.14.2026.pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Business Standard",
+          "url": "https://www.business-standard.com/economy/news/india-us-announce-substantial-conclusion-interim-trade-deal-17-per-cent-tariff-126121500206_1.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美國駐印度大使館",
+          "url": "https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations",
+          "status": "blocked",
+          "status_code": "405"
+        }
+      ],
+      "_連結備註": "美國駐印度大使館頁面實測 405（伺服端拒絕此客戶端取回），內容改以 USTR 新聞稿與聯合聲明原文核對。",
+      "body_zh": "美國與印度 12 月 14 日在佛州多拉爾的 G20 場邊宣布，中期雙邊貿易協議（Interim BTA）談判已「實質完成」。依美國貿易代表署公布的聯合聲明，川普與莫迪於 14 日確認談判達此階段，該協議是更廣泛美印貿易談判的「第一部分」，雙方將啟動各自內部程序，準備協議的簽署與生效；這輪談判始於 2025 年 2 月 13 日，歷時 21 個月。\n\n美國貿易代表葛瑞爾表示，印度承諾取消或調降所有美國工業產品，以及廣泛食品與農產品的關稅，並承諾在未來 5 年採購 5,000 億美元的美國能源產品、飛機與零組件、科技產品與煤，稱這為美國農民、勞工與製造商打開「超過 14 億消費者」的市場。\n\n外界最關注的稅率並未寫進聯合聲明。印度商業部說明，符合資格的印度貨品適用 17% 的美國關稅，低於孟加拉與印尼的 18%、以及越南與中國的 20%。該稅率源自美國依貿易法第 301 條對 16 個經濟體的調查，原先提議課到 25%，並保留在達成協議時下調的空間。\n\n印度商業部長高爾說，紡織成衣、皮革鞋類、珠寶等勞力密集產業合計約 300 億美元出口，將獲得較優惠待遇；雙邊貿易目標則設在 2030 年達到 5,000 億美元。官方統計，2025 年美印商品貿易額 1,490 億美元，含服務接近 2,500 億美元。\n\n必須注意的是，協議本身尚未簽署，也尚未生效，美方說法是印度「承諾」採購，但條文義務範圍仍有待正式文本確認。",
+      "body_en": "The United States and India announced on 14 December, on the sidelines of the G20 summit in Doral, Florida, that negotiations on an Interim Bilateral Trade Agreement have reached \"substantial conclusion\". The joint statement from the Office of the US Trade Representative says Presidents Trump and Modi confirmed the step and that the interim deal is \"the first component\" of the broader BTA talks, with both governments now beginning internal processes to prepare it for signature and entry into force. The talks had run since 13 February 2025.\n\nTrade Representative Jamieson Greer said India committed to eliminate or reduce tariffs on all US industrial goods and a wide range of food and agricultural products, and to buy $500 billion of US energy products, aircraft and parts, technology products and coal over five years, opening a market of more than 1.4 billion consumers.\n\nThe tariff rate is not in the joint statement. India's commerce ministry says eligible Indian goods will face 17%, below the 18% applied to Bangladesh and Indonesia and the 20% applied to Vietnam and China. That rate comes from a Section 301 investigation covering 16 economies, where the USTR proposed 25% and flagged a possible cut to 17% if a deal addressed the probe's concerns.\n\nCommerce Minister Piyush Goyal said labour-intensive sectors representing about $30 billion of exports — textiles and apparel, leather and footwear, gems and jewellery — receive advantageous treatment, and both sides target $500 billion of bilateral trade by 2030. Bilateral merchandise trade was $149 billion in 2025, and close to $250 billion including services.\n\nThe agreement has not yet been signed or put into force, and the scope of India's purchase commitment awaits the final text.",
+      "body_status": "以美國貿易代表署新聞稿（ustr.gov，實測 200）與同名聯合聲明 PDF（ustr.gov，實測 200，已解析出開頭主文）為一手依據，17% 稅率、21 個月、稅率比較與 2030 年目標等細節經 Business Standard（business-standard.com，實測 200）核對。關鍵事實：17% 未寫在聯合聲明中，而是印度商業部的說明，正文已明確標示。美國駐印度大使館頁面實測 405（不支援此客戶端取回），未作為依據。原列 AP（403）、路透社縮址（401）、AFP（403）均無法開取，已改列可核對來源。Goyal 稱 5,000 億美元僅屬「意向」、不具法律拘束力的說法，僅見於本次未能開取的頁面，正文未採用，改寫為「義務範圍待正式文本確認」。"
+    },
+    "N-06": {
+      "headline_zh": "美參院 82 對 14 通過臨時撥款，政府停擺危機解除",
+      "headline_en": "Senate Passes Stopgap Funding Bill, Averting US Government Shutdown",
+      "deck_zh": "聯邦政府運作維持至 2027 年 3 月 19 日；對伊朗戰爭預算限制條款被擱置",
+      "deck_en": "The measure keeps the government open through March 19, 2027 and defers the Iran spending fight",
+      "coverage": [
+        "NPR",
+        "CNBC"
+      ],
+      "links": [
+        {
+          "outlet": "白宮（H.R. 1520 簽署成法公告）",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-senate-house",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Government Executive",
+          "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "美國參議院 12 月 11 日晚間以 82 票對 14 票通過臨時撥款法案，距午夜撥款到期約 3 小時；眾議院已於 12 月 9 日以 344 票對 74 票通過同一版本。白宮 12 月 12 日公布，川普已簽署 H.R. 1520，全稱「Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027」，政府停擺危機解除。\n\n依白宮公告，該法為立法院、軍事營造與退伍軍人事務部提供 2027 財政年度全年度撥款，其餘聯邦機構則以持續決議維持現有水位至 2027 年 3 月 19 日，並延長多項到期計畫與授權。\n\n川普 12 月 12 日在白宮前告訴記者：「有很多事情正在發生，都是好事，但不會有停擺。明年我們再來談這件事。」並稱共和黨與民主黨之間「看起來關係很好」。\n\n這份陽春版並非原定計畫。Government Executive 報導，參議院共和黨領導層原本想把年度國防授權法、5 年期農業法與Foreign Intelligence Surveillance Act 第 702 條捆在同一案，但參院自家版本 12 月 9 日未過程序門檻，最後只能通過眾議院版本。\n\n民主黨要求的預算限制沒有進入最終版本：達克沃斯（伊利諾州民主）與凱恩（維吉尼亞州民主）提出的修正案旨在停止資助對伊朗戰爭的攻勢行動，未獲採納。達克沃斯說：「這場戰爭即將進入第 10 個月，因此縱使民主黨 1 月將接掌國會，我們也等不起另一個月、另一個星期、甚至另一天。」",
+      "body_en": "The US Senate passed a stopgap funding bill 82-14 on the evening of 11 December, about three hours before funding was due to lapse; the House had approved the same measure 344-74 on 9 December. The White House announced on 12 December that President Trump had signed H.R. 1520, the \"Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027\", averting a shutdown.\n\nUnder the law, the legislative branch, military construction and the Department of Veterans Affairs receive full fiscal 2027 appropriations, while other agencies continue at current levels through 19 March 2027, with various expiring programmes extended.\n\n\"Lots of things are happening, lots of good things, but there will be no shutdown,\" Trump told reporters outside the White House on 12 December. \"We'll be talking about it next year.\" He said relations between Republicans and Democrats looked good.\n\nThe bare-bones text was not the original plan. Government Executive reported that Senate Republicans had tried to bundle the annual defence authorisation bill, a five-year farm bill and Section 702 of the Foreign Intelligence Surveillance Act into their own package, which failed a procedural vote on 9 December, leaving the House bill as the only route.\n\nDemocratic demands did not survive. An amendment led by Sens. Tammy Duckworth, D-Ill., and Tim Kaine, D-Va., to defund offensive operations in the Iran war was not included. \"We're about to hit month 10 of this war, so while Democrats take control of Congress in January, we cannot afford to wait another month, another week, even another day to take action,\" Duckworth said.",
+      "body_status": "法案名稱、編號與生效事實以白宮 12-12 公告為主（whitehouse.gov，實測 200），表決票數與時間經 CBS News（cbsnews.com，實測 200）核對；參院原版本失敗、達克沃斯與凱恩伊朗戰爭預算限制修正案未納入，以及達克沃斯引語，經 Government Executive（govexec.com，實測 200）核對。依查證補正：事件核心（參院表決）發生在 12-11，且 12-12 已由川普簽署成法；本站記錄層標 12-16 01:00 GMT 係彙整刊出時間，未修改時間欄位，正文已把「解除危機」寫成既成事實並附簽署日期。原列 NewsLantern 為照登 NPR 全文的聚合站，未作為事實依據。",
+      "_連結備註": "原列 NewsLantern 為聚合站（照登 NPR 全文），依規定不作為事實依據，改列白宮公告、CBS News 與 Government Executive。"
+    },
+    "N-07": {
+      "headline_zh": "美聯邦最高法院審理 AR-15 攻擊性步槍禁令案，判決未定",
+      "headline_en": "Supreme Court to Hear Challenge to AR-15 Assault Weapon Bans",
+      "deck_zh": "6 月 30 日受理、12 月 2 日已完成口辯，為 2022 年 Bruen 案以來最重要的持槍權案件；庭期內尚無判決",
+      "deck_en": "Cert granted 30 June, argued 2 December; the most significant Second Amendment case since Bruen, with no ruling yet",
+      "coverage": [
+        "CNN Politics"
+      ],
+      "links": [
+        {
+          "outlet": "美國聯邦最高法院（案號 25-238 正式訴訟紀錄）",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/11/court-to-hear-major-gun-rights-case-on-whether-ar-15s-and-similar-semiautomatic-rifles-can-be-ba/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "「庫克縣是否能禁止 AR-15？」這個問題已經進入美國聯邦最高法院的庭審階段。官方訴訟紀錄顯示，大法官 12 月 2 日就 Khaya v. Cook County（案號 25-238，原為 Viramontes v. Cook County）與合併審理的 Grant v. Higgins（25-566）進行口辯，截至 12 月 16 日尚未作出判決。\n\n爭議核心只有一句話：「憲法第二與第十四修正案是否保障持有 AR-15 平台及類似半自動步槍的權利。」法院 6 月 30 日裁定受理兩案、合計保留 1 小時辯論時間；兩案分別來自第七與第二巡迴上訴法院，下級法院都維持了禁令。\n\n庭審紀錄載明出庭人選：聲請人一方由 Peter A. Patterson 辯論，美國 Solicitor General D. John Sauer 以法庭之友身分分段發言；被聲請人一方由 Elizabeth B. Prelogar 出庭。白宮政府立場支持挑戰禁令。\n\n程序上另有一個變數：主要原告 Cutberto Viramontes 已於 11 月 23 日依規則 46.2 退出案，庫克縣主張案件已無實益、請求駁回，法院 11 月 24 日裁定延後至口辯後處理；因康州案同時在案，通常被解讀為不致影響法院進入實體問題。\n\nSCOTUSblog 指出，案源是庫克縣 1993 年的攻擊性武器禁令，以及康乃狄克州在 2012 年桑迪·胡克小學槍擊案後制定的法律；雙方各自援引 2008 年 Heller 案與 2022 年 Bruen 案，爭點在於「廣泛使用」是否足以使某類槍枝不得被禁止。本案被視為 Bruen 案以來最重要的第二修正案案件。",
+      "body_en": "The question of whether Illinois' Cook County may ban AR-15 style rifles has already reached the argument stage at the US Supreme Court. The court's official docket shows that Khaya v. Cook County (No. 25-238, formerly Viramontes) and the consolidated Grant v. Higgins (No. 25-566) were argued on 2 December 2026, and no decision had issued as of 16 December.\n\nThe question presented is whether \"the Second and Fourteenth Amendments guarantee the right to possess AR-15 platform and similar semiautomatic rifles\". The justices granted review and consolidated the cases on 30 June 2026, allotting one hour of argument. Both lower courts — the Seventh and Second Circuits — had upheld the bans.\n\nThe argument entry lists Peter A. Patterson for the petitioners, Solicitor General D. John Sauer arguing separately for the United States as amicus curiae, and Elizabeth B. Prelogar for the respondents.\n\nThere is also a procedural complication. Lead plaintiff Cutberto Viramontes was dismissed from the case under Rule 46.2 on 23 November, and Cook County's request to dismiss as moot was deferred pending oral argument on 24 November. Because the Connecticut challenge is before the court as well, the mootness question is widely read as unlikely to prevent a merits ruling.\n\nSCOTUSblog reports that the Cook County ban dates to 1993 and that Connecticut's law followed the 2012 Sandy Hook shooting, with both sides invoking Heller and Bruen on whether weapons \"in common use\" may be categorically prohibited. It is described as the most important gun-rights case since the 2022 Bruen decision.",
+      "body_status": "以美國聯邦最高法院官方訴訟紀錄（supremecourt.gov 案號 25-238，實測 200）為一手依據：受理日 6 月 30 日、合併審理與 1 小時辯論時間、11 月 23 日 Viramontes 退出、11 月 24 日將無實益駁回請求延後處理、12 月 2 日口辯與出庭人名，均逐條見於該紀錄；案源背景與「Bruen 以來最重要」的定性經 SCOTUSblog（scotusblog.com，實測 200）核對。依查證修正：原 headline_zh 寫最高法院「同意審理」，實為 6 月 30 日已裁定受理、12 月 2 日已完成口辯；原 deck_zh「判決預計在本庭期作出」在一手紀錄中無對應記載，已改為「庭期內尚無判決」。原列 NewsLantern 連結僅為聚合站摘要（該站自述未取到 CNN 全文），未作為事實依據。",
+      "_連結備註": "原列 NewsLantern 為照登 CNN Politics 摘要的聚合站（且原文未取到全文），改列聯邦最高法院正式訴訟紀錄與 SCOTUSblog。"
+    },
+    "N-08": {
+      "headline_zh": "美 FDA 核准 Galleri 多重癌症血液篩檢，限 50 歲以上成人",
+      "headline_en": "FDA approves Galleri blood test for multiple cancers",
+      "deck_zh": "用於 50 歲以上成人的多癌種篩檢",
+      "deck_en": "Grail's test is cleared to screen adults aged 50 and older",
+      "coverage": [
+        "FDA",
+        "Cupure"
+      ],
+      "links": [
+        {
+          "outlet": "美國食品藥物管理局（新聞稿）",
+          "url": "https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "GRAIL 公司新聞稿",
+          "url": "https://grail.com/press-releases/fda-approves-grails-galleri-as-the-first-and-only-approved-multi-cancer-detection-test/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "紐約時報稿（經 Business Standard 刊出）",
+          "url": "https://www.business-standard.com/health/us-fda-approves-galleri-blood-test-for-detecting-multiple-types-of-cancer-126121600005_1.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "美國食品藥物管理局 12 月 15 日核准 Galleri，一款以單次抽血篩檢多種癌症的處方血液檢測，適用 50 歲以上、目前並未因疑似罹癌而接受評估的成人。FDA 指出，這是第一個取得核准的多癌種檢測，核准核發給加州森尼維爾的 GRAIL 公司，審查走的是醫療器材中最嚴謹的上市前審查（PMA）路徑。\n\n器材與輻射健康中心主任塔弗（Michelle Tarver）說：「今天的核准是癌症篩檢的里程碑時刻，病人與醫師第一次有了能涵蓋數十種癌症訊號的核准選項，其中許多癌症沒有建議的篩檢工具。」\n\n核准根據兩項大型研究：PATHFINDER 2 在美加招募約 3.5 萬名成人，12 個月內正確找出 35% 的癌症，未罹癌者 99.85% 正確回報陰性，陽性結果約 77% 後續確診為癌症，偽陽性率 0.15%；英國 NHS-Galleri 招募逾 14 萬人，找出 31.6% 的癌症，偽陽性率 0.26%。FDA 也提醒，敏感度會隨癌症期別升高，也就是晚期較易測出。\n\nFDA 同時點名主要風險是偽陽性與偽陰性：前者可能帶來不必要焦慮與侵入性追蹤檢查，後者可能造成錯誤安心而延誤診斷；「未偵測到癌症訊號」不等於沒有癌症，仍應遵照醫師建議做常規篩檢。\n\nGRAIL 同日宣布自付價格由 949 美元降為 799 美元，並稱該檢測可偵測約 100 種癌症類型與亞型。紐約時報報導則指出，Grail 自 2021 年起依允許未經審查販售的監管漏洞銷售此檢測、累計約 65 萬劑，且許多腫瘤專家警告，尚無研究證明該檢測能降低癌症死亡率。",
+      "body_en": "The US Food and Drug Administration on 15 December approved Galleri, a prescription blood test that uses a single draw to screen for multiple cancer types in adults aged 50 and older who are not already being evaluated for suspected cancer. The agency says it is the first multi-cancer detection test it has approved, granting premarket approval — its most rigorous device pathway — to GRAIL, Inc. of Sunnyvale, California, which previously held Breakthrough Device designation.\n\n\"Today's approval is a landmark moment for cancer screening,\" said Michelle Tarver, director of the FDA's Center for Devices and Radiological Health.\n\nApproval rests on two large studies. In PATHFINDER 2, which enrolled about 35,000 adults in the United States and Canada, Galleri correctly identified 35% of cancers over 12 months, returned a correct negative result in 99.85% of participants without cancer, and about 77% of positives were confirmed as cancer, a false-positive rate of 0.15%. In the UK NHS-Galleri trial of more than 140,000 adults it detected 31.6% of cancers with a 0.26% false-positive rate. FDA notes sensitivity rose with stage.\n\nThe agency lists false positives and false negatives as the main risks: anxiety and invasive follow-up in the first case, false reassurance and delayed diagnosis in the second. A \"No Cancer Signal Detected\" result does not rule out cancer.\n\nGRAIL cut the self-pay price to $799 from $949 the same day and says the test covers about 100 cancer types and subtypes. The New York Times reports Grail had sold roughly 650,000 tests since 2021 under a loophole allowing sales without review, and that specialists warn no study has shown it reduces cancer deaths.",
+      "body_status": "以 FDA 新聞稿（fda.gov，實測 200）為一手依據，核准日期、適用年齡、PMA 路徑、兩項研究名稱與所有效能數字、偽陽性與偽陰性風險、塔弗引語均出自原文；價格調整與「約 100 種癌症類型與亞型」、以及 PATHFINDER 2 中 49% 屬第 1、2 期等來自業者新聞稿（grail.com，實測 200）；監管漏洞、累計約 65 萬劑與專家質疑來自紐約時報稿（由 Business Standard 以紐約時報署名刊出，實測 200；NYT 本站對直接取回為付費牆）。原列 Cupure 連結實測 403（擋爬），已移除。FDA 核准發布日為 12-15（當地），本站記錄層標 12-16 係快訊彙整時間，未修改時間欄位。",
+      "_連結備註": "原列 Cupure 連結實測 403（擋爬），已改列 FDA 新聞稿與業者聲明。"
+    },
+    "N-09": {
+      "headline_zh": "甘迺迪國際機場兩機相撞，3 人輕傷",
+      "headline_en": "JFK Airport collision injures three people",
+      "deck_zh": "兩架飛機在機場地面相撞，3 人輕傷",
+      "deck_en": "Three people were slightly injured when two aircraft collided at JFK",
+      "coverage": [
+        "紐約與紐澤西港務局",
+        "Cupure"
+      ],
+      "links": [
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/US/2-planes-collide-jfk-tarmac-resulting-3-injuries/story?id=138933105",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "法新社稿（經 Gulf News 刊出）",
+          "url": "https://gulfnews.com/business/aviation/3-injured-in-plane-collision-on-jfk-airport-taxiway-1.500784640",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Fox News",
+          "url": "https://www.foxnews.com/us/two-aircraft-collide-taxiway-jfk-airport-three-injuries-reported",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "法新社稿（經 Punch 刊出）",
+          "url": "https://punchng.com/three-injured-in-plane-collision-on-jfk-airport-taxiway",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "紐約與紐澤西港務局表示，12 月 15 日星期二約 12 時 11 分，甘迺迪國際機場停機坪上兩架飛機的機尾互相碰觸，造成 3 人受傷，傷勢不危及生命；港務局說，兩機旅客均已下機並由巴士送返航廈，機場運作正常。\n\n聯邦航空總局的說明是：以色列航空（El Al）編號 LY008、機型 787 夢想客機，約 12 時 30 分在拖車拖曳下從登機口推出時，撞上達美旗下區域航空公司恩德沃（Endeavor Air）編號 5264、機型 CRJ 900 的機尾；FAA 說地點在「非行動區」，也就是不受航管指揮的區域，將展開調查。\n\n兩家航空公司各自說明：以色列航空表示飛往特拉維夫的 LY008 已取消，機上 260 人，強調「乘客與機組人員的安全自始至終未受影響」，並指推出作業由當地一家不隸屬該公司的廠商執行；達美說 5264 號航班是飛往水牛城，機上 56 人，旅客已改籤其他航班，並稱初步判斷事故發生在滑行推出階段、另一架飛機正被拖曳時，將全力配合調查。\n\n紐約市消防局在約 12 時 45 分派員到場，表示 3 人為輕傷且拒絕就醫。目擊乘客 Moshiel Biton 說：「我們感覺到一個震動，然後電就停了。」\n\n這是美國機場近期第 3 起受關注的地面事故；法新社報導提到，今年 3 月一架加拿大航空客機在拉瓜迪亞機場與消防車相撞，造成 2 名駕駛身亡、數十人受傷。",
+      "body_en": "The Port Authority of New York and New Jersey said two aircraft tails made contact on the terminal ramp at John F. Kennedy International Airport at about 12:11 a.m. on Tuesday, 15 December, injuring three people in ways that were not life-threatening. Passengers on both aircraft were disembarked and bussed back to the terminal, and \"the airport is operating normally\", the authority said.\n\nThe Federal Aviation Administration said Israel Airlines flight LY008, a Boeing 787 Dreamliner, was being pushed back from its gate under tow at about 12:30 a.m. when it struck the tail of Endeavor Air flight 5264, a CRJ 900 operated for Delta. The FAA said the contact occurred in a non-movement area, where aircraft are not under air traffic control, and that it will investigate.\n\nEl Al said the Tel Aviv flight was cancelled and that 260 people were on board, adding that \"at no point was the safety of passengers or crew compromised\", and that pushback is performed by a local unaffiliated contractor. Delta said flight 5264 to Buffalo had 56 passengers, who were rebooked, and that its initial indication was that the incident happened during taxi-out while another aircraft was being towed.\n\nFire Department units responded at about 12:45 a.m. and reported three minor injuries among passengers; all three declined medical treatment. \"We felt a bump and the electricity went off,\" said passenger Moshiel Biton.\n\nAFP notes the incident is the latest in a string of US airport collisions, including the March crash between an Air Canada jet and a fire truck at LaGuardia that killed two pilots and injured dozens.",
+      "body_status": "事件事實以港務局聲明原文（經 CBS News 與 Fox News 刊出，兩站實測 200）為主；FAA 說法、兩家航空公司聲明與乘客傷情經 ABC News（實測 200）與 CBS News 核對；「46 個單位、141 名人員」與拉瓜迪亞事故背景來自法新社稿（經 Gulf News 刊出，實測 200）。乘客總數有不一致：ABC 與法新社稱兩機共 310 人，CBS 引述目擊者稱 320 人，而兩家航空公司各自公布的 260 人與 56 人合計 316 人，正文改用航空公司分項數字、未採用任何合計值。撞擊時間港務局為 12 時 11 分、FAA 為約 12 時 30 分，兩說並陳。事故發生於 12-15 當地時間，記錄層標 12-16 係彙整時間，未修改時間欄位。12-17 未查得 FAA 調查結論。",
+      "_連結備註": "原列 Cupure 連結實測 403（擋爬），已移除，改列 CBS、ABC 與法新社稿。"
+    },
+    "N-10": {
+      "headline_zh": "傳中國軍方在美出口管制下仍大量採購 Nvidia 晶片",
+      "headline_en": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
+      "deck_zh": "新研究顯示訂單流向美製硬體，用於機器人控制、目標追蹤與模型訓練",
+      "deck_en": "Orders pour in for US hardware to control robots, track targets and train models despite export controls",
+      "coverage": [
+        "Wall Street Journal"
+      ],
+      "links": [
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "華爾街日報稿（經 To Vima 授權刊出）",
+          "url": "https://www.tovima.com/wsj/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Wall Street Journal",
+          "url": "https://wsj.com/world/china/china-military-nvidia-chips-80cb1c1d",
+          "status": "restricted",
+          "status_code": "401"
+        }
+      ],
+      "body_zh": "兩家美國智庫整理中國解放軍採購文件後得到同一結論：美國出口管制之下，中國軍方對輝達硬體的請求並未減少。華爾街日報報導，喬治城大學安全與新興科技中心（CSET）檢視中國未列管的軍方採購平台，發現 2023 年年中以來軍方單位至少 79 次要求取得受管制的資料中心 AI 晶片；該資料庫未含列管平台招標，需求應更高。\n\n這些招標通常只買幾顆晶片、用於現場系統，顯示解放軍側重測試現有 AI 模型的軍事用途，而非自行訓練最先進模型。CSET 研究員 Bresnick 說：「解放軍不在乎出口管制，他們只說：我們需要這顆晶片，想辦法弄到。」另一名分析師 Hatfield 說，招標用途包括追蹤水下目標、訓練戰機飛行員與無人機協同、經營網戰測試場域。\n\nCBS News 取得風險資訊公司 Strider 的報告，統計 2023 年 6 月到 2026 年 9 月間中國軍方及相關機構在 304 件採購中尋求輝達硬體，其中 64 件要求的是已受美國出口管制的型號。一例是 2025 年要求兩張 A100 80G 顯示卡的案子，該型自 2022 年 8 月起禁止對華出口；另一例是 2024 年 11 月、37.4 萬美元的影像定位系統，要求至少 8 張 A100 與 8 張 RTX 4090。\n\n華爾街日報另引述 Jamestown 基金會當時尚未發布的研究，指中國防務產業仍依賴輝達 Jetson 模組作為機器人與無人機的「機載大腦」；但招標不等於實際取得晶片。\n\n輝達發言人對 CBS 說：「我們反對任何敵對軍隊使用我們的產品，也支持防止走私與濫用的作為。」",
+      "body_en": "Two separate analyses of Chinese procurement records reach the same conclusion: demand for Nvidia hardware inside China's military has not withered under US export controls. The Wall Street Journal reports that Georgetown's Center for Security and Emerging Technology, reviewing tenders posted to China's unclassified military procurement platforms, found at least 79 requests for data-centre AI chips covered by export controls since mid-2023. The dataset excludes classified platforms, so demand is probably higher.\n\nThe tenders usually seek small numbers of chips for on-site systems, suggesting the PLA is testing existing models rather than training frontier ones. \"The PLA doesn't care about export controls,\" said CSET fellow Sam Bresnick. \"They say, 'We need this chip. Get us this chip.'\" CSET analyst Max Hatfield said stated uses include tracking underwater targets, training pilots to fly with drones and running cyber-war test ranges.\n\nCBS News, given a report by risk firm Strider Technologies, counted 304 procurements by the Chinese military and related institutions seeking Nvidia hardware between June 2023 and September 2026, of which 64 asked for hardware already under US restrictions. One 2025 project required two A100 80G cards, banned for export to China since August 2022; a November 2024 record offered $374,000 for an image-geolocation system specified with at least 8 A100 and at least 8 RTX 4090 cards.\n\nThe Journal also cites a Jamestown Foundation study finding that China's defence industry still relies on Nvidia Jetson modules as onboard brains for robots and drones, while cautioning that a tender does not prove a chip was acquired.\n\nAn Nvidia spokesperson told CBS: \"We oppose use of our products by any adverse military, and support efforts to combat diversion and misuse.\"",
+      "body_status": "兩套數字來自兩家互不隸屬的研究與報導，正文已分別標明出處與統計區間，未混用：CSET 的「至少 79 次」為華爾街日報口徑（原文站實測 401 付費牆，內容以其授權轉載站 tovima.com 核對，實測 200、署名 WSJ 記者）；Strider 的「304 件／64 件」為 CBS News 口徑（cbsnews.com，實測 200）。Jamestown 研究依 WSJ 稿說法「將於週三發布」，本機對 jamestown.org 原頁實測 403，故未直接引用其原文。兩篇均屬研究機構對採購文件的推定，並非官方確認的實際交貨紀錄，正文已寫明「招標不等於取得」。輝達發言人人對 CBS 的聲明為公司官方說法。記錄層標 12-16 02:00 與 WSJ 刊出日一致。",
+      "_連結備註": "WSJ 原文站對本機回 401 付費牆，內容改以其授權轉載站 tovima.com（實測 200，署名 WSJ 記者 Josh Chin）核對。"
+    },
+    "N-11": {
+      "headline_zh": "路透獨家：Nvidia 暫停符合出口規定之 AI 晶片對華出貨",
+      "headline_en": "Nvidia reportedly halts China shipments of export-compliant AI chips",
+      "deck_zh": "受影響產品含 L20、RTX Pro 5000 與 RTX Pro 6000D（路透稱共 4 項），另取消 RTX Pro 5500 於 12 月的小量出貨；消息來源為 2 名不具名知情人士，Nvidia 未回應置評請求。12-15 收盤下跌 3.56% 至 119.22 美元（盤中低點 119.11）",
+      "deck_en": "Affected parts include the L20, RTX Pro 5000 and RTX Pro 6000D; NVDA closed down 3.56% at $119.22 on 15 December",
+      "coverage": [
+        "路透社",
+        "The Straits Times",
+        "Euronext",
+        "CNBC",
+        "Investing.com",
+        "Wall Street Observer"
+      ],
+      "links": [
+        {
+          "outlet": "路透社（原稿，本站對機器人回 401）",
+          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+          "status": "restricted",
+          "status_code": "401"
+        },
+        {
+          "outlet": "Euronext（路透社稿轉載，含 Reuters 電頭）",
+          "url": "https://live.euronext.com/en/financial-news/exclusive-nvidia-halts-china-shipments-ai-chips-comply-us-export-rules-sources-say",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "StockAnalysis（NVDA 歷史股價，資料來源 S&P Global Market Intelligence）",
+          "url": "https://stockanalysis.com/stocks/nvda/history/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Wall Street Observer",
+          "url": "https://wallstreetobserver.com/articles/nvidia-stock-52-week-low",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "內容核對以帶 Reuters 電頭的路透斯原稿轉載頁為準；原列 Argus 聚合站（連線失敗）與 The Straits Times（頁面 200 但取不到本文）已移除。",
+      "published": "2026-12-15",
+      "body_status": "內容以帶 Reuters 電頭的路透斯原稿全文為依據：路透社原站對本機回 401 機器人牆（restricted），改以 Euronext 轉載頁核對（live.euronext.com，實測 200，文末署 Reporting by Reuters staff）。單一來源預告：本事件核心事實僅有路透一家原始採訪，其餘都是其轉載，引用前需覆核。依查證修正：原 deck 寫 12-15 收盤「下跌約 3.6%」、並記有 119.18 或 119.22 美元兩種收盤值；實測 S&P Global Market Intelligence 日線為收盤 119.22 美元、跌 3.56%、前收 123.62、盤中低點 119.11（stockanalysis.com，實測 200），119.18 與 3.59% 無從證實，已改寫。Wall Street Observer（實測 200）的 119.76 是盤中資料（1 時 02 分美東）與 52 周低點敘述，正文已標明盤中／收盤。12-17 更新：NVDA 12-16 收盤反彈 3.41% 至 123.28 美元；商務部長 Lutnick 的參院銀行委員會聽證排定 12-17 上午 9 時（美東）舉行。",
+      "body_zh": "路透社 12 月 15 日獨家報導，輝達已通知中國客戶，暫停出貨一批依美國出口規定獲准在中國銷售的 AI 晶片；消息來自 2 名不具名的知情人士。暫停出貨涵蓋 4 項產品，包含 L20、RTX Pro 5000 與 RTX Pro 6000D。輝達未即時回應置評請求，路透也未說明暫停原因與持續時間。\n\n同批消息指出，輝達也取消原定 12 月小量出貨的新品 RTX Pro 5500。有一名知情人士說，輝達原本規劃把 256 張 RTX Pro 5500 組成機櫃級系統，因整體算力會超過美國出口限制設定的上限而取消該產品；該型原先預計 2027 年第一季開始商業交貨。路透曾在 10 月報導，ByteDance、阿里巴巴與騰訊合計訂購超過 300 萬張 RTX Pro 5500，售價合計超過 350 億美元；這 3 家公司未即時回應。\n\n報導也把此事放回輝達的中國策略：自 2022 年美國限制最先進晶片銷華後，輝達依靠符合規則的低規產品維持有中國業務；依輝達財報，以中國與香港為總部客戶的收入在截至 2026 年 10 月 25 日的季度為 110.5 億美元，一年前為 29.7 億美元。\n\n股價方面，NVDA 在 12 月 15 日收盤 119.22 美元，較前一日收盤 123.62 美元下跌 3.56%，盤中低點 119.11 美元。另據 Wall Street Observer 以盤中 1 時 02 分（美東）資料報導，當日低點曾至 119.76 美元，為 2025 年 5 月 9 日以來最低，較 2026 年 10 月 6 日高點 243.37 美元回落約 5 成。\n\n下一個關卡是 12 月 17 日美國商務部長盧特尼克出席參院銀行委員會「出口管制監督」聽證。",
+      "body_en": "Nvidia has told Chinese customers it is suspending shipments of several AI chips it may sell in China under US export controls, Reuters reported exclusively on 15 December, citing two people familiar with the matter. The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D. The sources spoke on condition of anonymity; Nvidia did not respond immediately to a request for comment, and neither reason nor duration was given.\n\nNvidia also cancelled planned small December shipments of its new RTX Pro 5500, one person said. Nvidia had planned rack-level systems linking 256 RTX Pro 5500 cards, whose aggregate computing power would have exceeded US export limits, with commercial deliveries expected in the first quarter of 2027. Reuters reported in October that ByteDance, Alibaba and Tencent had ordered over 3 million RTX Pro 5500 cards worth more than $35 billion at list price; none responded immediately.\n\nThe halt reverses a China strategy built on compliant lower-performance products since Washington began restricting the most advanced chips in 2022. Revenue from customers headquartered in China and Hong Kong was $11.05 billion in the quarter ended 25 October 2026, against $2.97 billion a year earlier, Nvidia's results show.\n\nNVDA closed at $119.22 on 15 December, down 3.56% from the prior close of $123.62, with an intraday low of $119.11, according to S&P Global Market Intelligence data. Market reports put the intraday low at $119.76 by 1:02 p.m. ET, the weakest since 9 May 2025 and about 50% below the 6 October high of $243.37.\n\nThe next test is a Senate Banking Committee hearing on export oversight on 17 December, with Commerce Secretary Howard Lutnick as witness."
+    },
+    "N-12": {
+      "headline_zh": "聯合國：海地卡勒富省 9 天掃蕩造成 297 人死亡",
+      "headline_en": "UN raises alarm after Haiti security operation kills nearly 300 in Carrefour",
+      "deck_zh": "另 150 人受傷、約 1.6 萬人流離；人權高專要求就警方與薩爾瓦多軍人作為展開調查",
+      "deck_en": "Binuh recorded 297 deaths and 150 injuries from Dec 2-10 and warned the true toll is likely higher",
+      "coverage": [
+        "聯合國人權高專辦",
+        "JugaNews"
+      ],
+      "links": [
+        {
+          "outlet": "聯合國人權高級專員辦公室（原始新聞稿，對本機回 403）",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "法新社稿（經 Le Temps 刊出）",
+          "url": "https://www.letemps.ch/en/world/americas/haiti-nearly-300-killed-in-a-week-in-an-offensive-against-gangs-that-raises-questions",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-onu-denuncia-cerca-300-muertos-operaciones-contra-pandillas-comuna-carrefour-haiti-20261215145206.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "聯合國人權高級專員圖爾克 12 月 15 日發表談話，對海地為期 9 天的反幫派安全行動造成大量死亡表達關切。人權高專辦說，聯合國海地整合辦公室（BINUH）人權組記錄到 12 月 2 日至 10 日太子港都會區卡勒富 297 人死亡、150 人傷；因部分區域難以進入取證，實際傷亡可能更高。\n\n圖爾克說，恢復安全、保護人民不受幫派暴力是緊急優先事項，「但安全行動必須完全遵守國際人權法，以保護生命為最高考量」；他說「過高的傷亡數字讓人質疑這些行動是怎麼執行的」，並要求迅速、獨立且有效的調查。\n\n高專辦說，卡勒富自 2024 年起由幫派控制，對居民施加「可怕的犯罪治理體系」，包括殺人、性暴力與系統性敲詐；幫派也被指強徵兒童對抗軍警、設置路障、阻撓居民離開，並搶劫糧食與飲水。聯合國估計，截至 12 月 13 日已有超過 1.6 萬名居民流離失所。\n\n行動組成也是焦點：海地國家警察（含特勤單位）在一家民間軍事公司與薩爾瓦多軍人支援下執行任務，薩國部隊依海地政府的雙邊協定抵達；地面與空中行動都用上直昇機射擊與武裝無人機。\n\n圖爾克也說「海地不生產任何武器」，呼籲全面執行安理會的武器禁運，並追究資助與圖利犯罪網絡者。高專辦說，行動讓當局重新控制數處關鍵基礎設施，但要守住成果仍需國家機構長期存在、基本服務恢復。",
+      "body_en": "UN human rights chief Volker Türk said on 15 December he was troubled by the death toll from a nine-day operation against gangs in Haiti. The human rights service of the UN Integrated Office in Haiti (BINUH) recorded 297 people killed and 150 injured between 2 and 10 December in Carrefour, a commune in the Port-au-Prince metropolitan area, and the true toll is likely higher because some areas were hard to access.\n\n\"Restoring security and protecting the Haitian population from gang violence are urgent priorities, but security operations must be conducted in full respect of international human rights law, with the protection of human life the overriding consideration,\" Türk said, adding that the high number of casualties \"raise questions with respect to the manner in which these operations were conducted\". He called for a prompt, independent, transparent and effective investigation.\n\nThe office said gangs have controlled Carrefour since 2024 and imposed \"a horrific system of criminal governance\" involving killings, sexual violence and extortion, and that they coerced and forcibly recruited residents, including children, blocked departures and seized food and water. More than 16,000 people were displaced as of 13 December, UN estimates show.\n\nThe operation's composition is itself a concern: the Haitian National Police, including specialised units, acted with support from a private military company and Salvadoran military personnel under a bilateral agreement with Haiti's government, using helicopter gunfire and armed drones.\n\nTürk also noted that \"no weapons are made in Haiti\", calling for full enforcement of the arms embargo and accountability for those who finance criminal networks. Gains will only hold, he said, if state institutions and services return.",
+      "body_status": "事實與引語均出自聯合國人權高專辦 12-15 新聞稿；該稿原站（ohchr.org）對本機實測 403（擋爬），內容以帶電頭的法新社稿（經瑞士 Le Temps 英文網刊出，實測 200）與 Europa Press（實測 200）兩家獨立刊出核對，數字（297 死、150 傷、12 月 2 至 10 日、1.6 萬人流離、自 2024 年由幫派控制）三家一致。原列 JugaNews 為含博弈廣告的聚合站，未作為依據。「297 人」為聯合國對可進入區域的記錄數，高專辦自陳可能低估，正文已寫明。12-17 未查得聯合國公布修訂數字或調查啟動。",
+      "_連結備註": "原列 JugaNews 為含博弈廣告的聚合站，依規定不作為事實依據，已移除；改列法新社稿與 Europa Press，並以聯合國人權高專辦原文稿標題核對。"
+    },
+    "N-13": {
+      "headline_zh": "3 名薩爾瓦多軍人在海地與幫派交火中喪生",
+      "headline_en": "Three Salvadoran soldiers killed in Haiti as search continues",
+      "deck_zh": "自 10 月 4 名空軍技術人員遭伏擊失蹤以來，薩國罹難人數字已達 6 人，派兵超過 2,000 人（另有報導稱約 2,500 人）",
+      "deck_en": "Six Salvadorans have now died on a mission that has grown well beyond the search for four missing airmen",
+      "coverage": [
+        "薩爾瓦多武裝部隊",
+        "Reuters",
+        "Al Jazeera"
+      ],
+      "links": [
+        {
+          "outlet": "Mediatiko（引述薩爾瓦多武裝部隊官方貼文）",
+          "url": "https://www.mediatiko.com/2026-12-15/tres-soldados-de-el-salvador-mueren/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "El Diario de Hoy",
+          "url": "https://www.eldiariodehoy.com/noticias/nacionales/tres-militares-salvadorenos-murieron-haiti/103875/2026/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Europa Press",
+          "url": "https://www.europapress.es/internacional/noticia-mueren-tres-militares-salvadorenos-otros-dos-resultan-heridos-operativo-contra-pandillas-haiti-20261216051326.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "路透社稿（原站對機器人回 401）",
+          "url": "https://www.reuters.com/world/americas/three-salvadoran-soldiers-killed-haiti-gang-raid-2026-12-15/",
+          "status": "restricted",
+          "status_code": "401"
+        }
+      ],
+      "body_zh": "薩爾瓦多武裝部隊 12 月 15 日在社群平台發文表示：「我們遺憾地說明，3 名薩爾瓦多駐海地分遣隊成員身亡、2 人受傷，我們的官兵是在海地一次突襲行動中與幫派分子交火。」文中對家屬表達「最誠摯的哀悼」，但沒有公布姓名、地點與傷者狀況，只說資訊「仍在發展中」；薩國機關 16 日中午仍未補充說明。\n\n這是該國派兵以來第 2 起死傷事故，薩國軍人在海地死亡人數因而增至 6 人。今年 11 月 20 日，3 名官兵在營區處理爆炸物料時因爆炸身亡，其中 1 人後送多明尼加共和國後不治；總統布格磊隨後公布 3 人身分，並宣布成立 100 萬美元的遺屬扶助基金。\n\n海地總理菲斯-艾梅的辦公室同日發聲明，對「這些使友邦 3 名軍人喪生的犯罪行為深感憤慨」，並說「整個海地與薩爾瓦多人民一同哀悼」。\n\n這支部隊的起源是搜救任務：4 名薩國空軍技術人員屬「打擊幫派部隊」（GSF），10 月 18 日在太子港郊區的克魯瓦德布凱遭伏擊後失蹤，布格磊隨後派兵，最初目的就是找到這 4 人；他們至今仍未尋獲。目前薩國在境內部隊超過 2,000 人、含特種部隊單位，被視為 2017 年聯合國海地穩定團結束後單一國家對海地最大規模的派兵。\n\n此次交火發生在卡勒富攻勢期間。同一日，聯合國人權高專辦剛要求就海地警察、民間軍事公司與薩國軍人在 12 月 2 日至 10 日行動中的作為展開獨立調查（見 N-12）。",
+      "body_en": "El Salvador's armed forces said on 15 December that three members of its contingent in Haiti were killed and two wounded after clashing with gang members during a raid, in a post on X that offered condolences but gave no names, no location and no condition for the wounded, describing the information as still developing. Salvadoran authorities had issued no further detail more than 18 hours later.\n\nThe deaths raise to six the number of Salvadoran troops who have died in Haiti. On 20 November three soldiers were killed by an explosion while handling explosive material at a camp, and one of them died after being airlifted to the Dominican Republic; President Nayib Bukele named the three on 22 November and announced a $1 million fund for their families.\n\nHaiti's prime minister's office, led by Alix Didier Fils-Aimé, issued a statement saying it was deeply outraged by criminal acts that killed three soldiers of a friendly nation, and that all of Haiti mourned with the Salvadoran people.\n\nThe deployment began as a rescue mission. Four Salvadoran air technicians serving with the UN-backed Gang Suppression Force were ambushed on 18 October and remain missing. Bukele's contingent has since grown to more than 2,000 troops, including special forces, described as the largest single-country deployment to Haiti since the UN stabilisation mission ended in 2017.\n\nTuesday's clash came during the Carrefour offensive. The same day, the UN human rights office called for an independent investigation into the conduct of Haitian police, a private military company and Salvadoran personnel in operations from 2 to 10 December.",
+      "_連結備註": "第一手為薩爾瓦多武裝部隊官方 X 貼文，本機取回僅得腳本外殼、內容無法驗證，改以 3 家全文引述該貼文的薩國與西班牙媒體核對。原列 Antigua News（404）與 CitrixNews（連線失敗）已移除。",
+      "body_status": "死亡與受傷人數、官方聲明全文與「資訊仍在發展中」等，以全文引述薩爾瓦多武裝部隊 X 貼文的三家媒體交叉核對：Mediatiko（mediatiko.com，實測 200）、El Diario de Hoy（eldiariodehoy.com，實測 200）、Europa Press（europapress.es，實測 200），三家引述的聲明文字一致；11 月 20 日爆炸案 3 人身分、11 月 22 日 100 萬美元遺屬基金、海地總理府聲明原文，另經 El Diario de Hoy 後續報導（實測 200）核對。第一手貼文本身（x.com/FUERZARMADASV）本機取回僅得腳本外殼，內容無法直接驗證。路透社原稿實測 401 機器人牆，未能開取，因此「3 人身亡」的官方說法目前仍只有薩國軍方一條來源，屬未經獨立證實的自報數字；交火地點與時間亦未獲官方確認；失蹤 4 人所屬部隊與伏擊地點（克魯瓦德布凱）依 El Diario de Hoy 報導。薩國媒體對 11 月爆炸 3 人身分的公布日與遺屬基金日期未附確切日期，正文因此不寫「11 月 22 日」，僅寫「隨後」。依查證修正：原 deck_zh 寫「派兵逾 2,500 人」，薩國兩家媒體與 Mediatiko 均寫「超過 2,000 人」（另有報導稱約 2,500 人），已改為兩者並陳；「4 名空軍人員」依薩國媒體用法修正為「4 名空軍技術人員」。"
+    },
+    "N-14": {
+      "headline_zh": "五角大廈規劃向關塔那摩灣增派數百名美軍演習",
+      "headline_en": "US plans Guantanamo Bay troop exercises amid Cuba tensions",
+      "deck_zh": "官方稱部隊調動與演習屬維持戰備的例行作為、不揣測假設性行動；規劃仍可能調整",
+      "deck_en": "A US official calls troop movements for training routine and will not speculate on hypothetical operations; plans could still change",
+      "coverage": [
+        "NBC News",
+        "CBS News",
+        "ABC News",
+        "Anadolu"
+      ],
+      "links": [
+        {
+          "outlet": "ABC News",
+          "url": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://cbsnews.com/news/u-s-troops-guantanamo-bay-training-cuba",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/americas/us-to-send-troops-to-guantanamo-bay-as-pressure-on-cuba-mounts-report/4160742",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "五角大廈正規劃在數週內向古巴境內的關塔那摩灣美軍基地增派部隊進行演習。CBS News 12 月 15 日引述 2 名美國官員證實，調動可能涉及數百名軍人；ABC News 引述的知情人士則說，規模可能是數百人。此事先由 NBC News 報導，安那杜轉述其引述 3 名美國官員。\n\n知情人士對 ABC 說，其中 1 人指這屬於對古巴領導層施壓、促其下台的行動之一環；但也有人強調，演習規劃雖在進行，計畫仍可能改變，增兵並非確定。\n\n一名國防官員對 ABC 的書面聲明說：「美軍為了支援全球訓練與演習而調動部隊，是維持戰備的例行作為。我們不揣測假設性或未來的行動，戰爭部（即五角大廈）仍是規劃單位，隨時準備執行三軍統帥交辦的任何任務。」\n\n關塔那摩灣目前約有 3,000 名軍事人員駐在，基地內也設有拘留設施；含文職人員、承攬商與家屬在內的人數約 6,000 人。\n\n政治表態同步升溫。川普 15 日在 G20 記者會說：「我認為未來兩年古巴會發生一些事」，並稱這「對古巴人民會非常正面，對以 94% 投票支持我的古巴裔美國人也是如此」；他 3 月曾在白宮稱會「榮幸地拿下古巴」。國務卿魯比歐則說：「我們很樂意為古巴人民做成好事，但這會是過程，不是單一事件。」CBS 報導，美國 10 月攔截約 300 萬美元駛向古巴的燃料貨物；今年 5 月，南方司令部指揮官 Donovan 上將曾在關塔那摩灣附近會晤古巴高階軍官。",
+      "body_en": "The Pentagon plans to send more troops to the US naval base at Guantanamo Bay, Cuba, for training exercises within weeks, CBS News reported on 15 December, citing two US officials who said it could involve hundreds of service members. ABC News also put it at potentially hundreds. NBC News reported it first; Anadolu cited three US officials.\n\nOne source told ABC the move is part of a pressure campaign to oust Cuba's leaders, another stressed the plans could still change and the deployment is not certain.\n\nA defence official said: \"The movement of U.S. forces in support of training and exercises around the world is a routine part of maintaining military readiness. While we do not speculate on hypothetical or future operations, the Department of War remains a planning organization and stands ready to execute any mission directed by the Commander-in-Chief.\"\n\nAbout 3,000 military personnel are stationed at Naval Station Guantanamo Bay, which also houses the detention facility; with civilians, contractors and families the total is about 6,000.\n\nTrump told reporters at the G20 that \"something's going to happen with Cuba over the next two years\", calling it \"very positive for the people of Cuba, and also for Cuban Americans who voted for me at 94%\". In March he said he would have \"the honor of taking Cuba\". Secretary of State Marco Rubio said: \"We'd love to get something good done for the people of Cuba. I think it'll be a process, not a singular event.\" CBS reported the US intercepted about $3 million of fuel bound for Cuba in October, and that SOUTHCOM chief Gen. Francis Donovan met Cuban officers near the base in May.",
+      "_連結備註": "原列 Anadolu 連結為 http 且實測逾時，已改 https（實測 200）。",
+      "body_status": "以 ABC News（abcnews.com，實測 200，含國防官員書面聲明、基地人數與知情人士說法）與 CBS News（cbsnews.com，實測 200，2 名官員證實、10 月攔截 300 萬美元燃料、5 月 Donovan 會晤等）為主，安那杜（aa.com.tr，實測 200）核對「NBC 先報、引 3 名美國官員」與川普、魯比歐引語。三家都把消息來源記名為未具名美國官員，增兵規模與「施壓促使古巴領導層下台」的目的皆非官方證實，正文已用「知情人士」「可能」表述，並保留「計畫仍可能變動」。依查證修正：原 deck_zh「另據報未下令對古巴採取軍事行動」在本次可開取的 ABC、CBS、安那杜三文中查無對應記載，已改為官方聲明實際說法（調動與演習屬例行作為、不揣測假設性行動）。原列安那杜連結為 http 且逾時，已改 https（200）。此為規劃階段而非已執行命令，12-17 未查得白宮或五角大廈證實實際增兵人數。"
+    },
+    "N-15": {
+      "headline_zh": "聯合國：古巴面臨數十年來最艱難的一年",
+      "headline_en": "Cuba facing its 'most difficult year' in decades",
+      "deck_zh": "76% 必需藥品斷貨、逾 230 萬人停水超過 2 周，近百萬人領取糧食援助",
+      "deck_en": "Some 76% of essential medicines are unavailable and more than 2.3 million face water cuts lasting over two weeks",
+      "coverage": [
+        "聯合國",
+        "Caribbean News Global"
+      ],
+      "links": [
+        {
+          "outlet": "聯合國新聞稿（原站對本機回 406）",
+          "url": "https://news.un.org/en/story/2026-12-1542303",
+          "status": "blocked",
+          "status_code": "406"
+        },
+        {
+          "outlet": "Global Issues（聯合國新聞稿全文轉載）",
+          "url": "http://www.globalissues.org/news/2026-12-15/44860",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Scoop News（聯合國新聞稿全文轉載）",
+          "url": "https://www.scoop.co.nz/stories/WO2612/S00137/cuba-facing-its-most-difficult-year-in-decades.htm",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Caribbean News Global",
+          "url": "https://caribbeannewsglobal.com/cuba-facing-its-most-difficult-year-in-decades/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RTTNews",
+          "url": "https://www.rttnews.com/story.aspx?Id=3723669",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "聯合國駐古巴協調員魯伊茲·耶布拉 12 月 15 日對記者說，自美國 1 月收緊制裁以來，古巴醫療、飲水與糧食需求大幅上升，可能是該國近年最艱難的一年；他說「國際社會必須協助減輕那種痛苦。」\n\n聯合國數字顯示累積性塌陷：古巴 GDP 在 2018 至 2025 年間衰退約 15%，2025 年 10 月又受梅麗莎風災打擊；1 月制裁收緊後燃料供應大幅限縮，引發能源緊急狀態，長時間停電衝擊運輸、供水、醫療與糧食配送。聯合國估計今年 GDP 再衰退逾 10%。\n\n缺口包括：約 76% 必需藥品斷貨，超過 230 萬人面臨 2 周以上停水；領取糧食援助者接近百萬、約佔人口 10%，許多家庭跳過餐次或讓弱勢成員先吃飽。「我們認為情況會先變得更糟，才會好轉。」魯伊茲·耶布拉說。\n\n聯合國 3 月把行動計畫擴大到因應能源緊急狀態，請求 9,400 萬美元以協助 420 萬需要者中的 200 萬人；已觸及 170 萬人，僅募得所請求經費約 60%。他與古巴政府正規劃新計畫，盼明年 1 月上路，聚焦糧食不安全、基本醫療與自來水和衛生系統運作；他說若需求倍增也不會驚訝。\n\n他也提到亮點：古巴醫療體系在支出刪減下仍保住疫苗服務、未讓嬰兒死亡率失控上升，再生能源佔發電比例在一年半內由 4% 升至 21%（官方數字）；古巴政府在 6 月宣布 176 項經濟措施，是數十年來最廣泛的改革包。他說若外部限制解除且改革落實，古巴有機會重新成長，但改變需要時間。",
+      "body_en": "Cuba's UN resident coordinator, Pablo Ruiz Hiebra, told journalists on 15 December that health, water and food needs have grown dramatically since US sanctions tightened in January, in what may be the country's most difficult recent year. \"The international community must help ease that suffering,\" he said.\n\nThe figures describe an accumulated collapse: GDP fell around 15 per cent between 2018 and 2025, Hurricane Melissa struck in October 2025, and tighter sanctions from January sharply restricted fuel supplies, triggering an energy emergency. Prolonged outages disrupted transport, water, healthcare and food distribution, and the UN estimates GDP will shrink by well over 10 per cent this year.\n\nSome 76 per cent of essential medicines are unavailable and more than 2.3 million people face water interruptions lasting over two weeks. Nearly a million people, about 10 per cent of the population, receive food support, and families skip meals or ensure children eat first. \"We think that things will get worse before they get any better,\" Ruiz Hiebra said.\n\nThe UN expanded its action plan in March to cover the energy emergency and sought $94 million to reach two million of the 4.2 million people in need; it has reached 1.7 million with about 60 per cent of the funding requested. A new plan with the authorities is being prepared, ideally to launch in January; he would not be surprised if needs doubled.\n\nHe also noted bright spots: vaccination services held despite spending cuts, and renewables rose from 4 to 21 per cent of energy production in a year and a half on official figures, while the government announced 176 economic measures in June, its broadest reform package in decades.",
+      "_連結備註": "可開取的頁面多為聯合國新聞稿的全文轉載，事實原頭為聯合國駐古巴協調員 12-15 對記者說明；原頭站 news.un.org 對本機回 406。",
+      "body_status": "事實原頭為聯合國駐古巴協調員魯伊茲·耶布拉 12-15 對記者說明、由聯合國新聞（UN News）發布的新聞稿；news.un.org 對本機實測 406（不服務此客戶端），內容改以兩份逐字轉載該新聞稿的頁面核對：Global Issues（globalissues.org，實測 200，署 UN News）與 Scoop（scoop.co.nz，實測 200，標示 Press Release: UN News），另經 Caribbean News Global（實測 200）與 RTTNews（實測 200）比對數字一致。需留意：上述頁面均源自聯合國同一場簡報，嚴格而言屬單一原始來源（且為聯合國對古巴情勢的評估，非古巴官方統計），引用前需覆核；「再生能源由 4% 升至 21%」聯合國已註明是古巴官方數字，「今年 GDP 衰退逾 10%」為聯合國估計而非已結算值，正文以估計語氣寫明。記錄層標 12-15 記者會、12-16 刊出，與來源自報時間一致。"
+    }
+  }
+}

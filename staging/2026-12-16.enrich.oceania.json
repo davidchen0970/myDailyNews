@@ -1,0 +1,525 @@
+{
+  "_說明": "大洋洲補強檔。連結均取自實際搜尋結果並經驗證。部分澳洲本地報導原始媒體不可直接存取，改標轉述來源並維持 C 級。",
+  "day": "2026-12-16",
+  "stories": {
+    "O-01": {
+      "headline_zh": "Woolworths 遭駭貨架空置，網購要到 2027 年才恢復",
+      "headline_en": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+      "deck_zh": "攻擊暴露客戶資料並癱瘓物流，新一波攻擊於本週再襲逾 20 家澳洲企業與州屬機構",
+      "deck_en": "A week after attacks exposed customer data and wrecked logistics, online services will not resume until the new year",
+      "coverage": [
+        "AP",
+        "Woolworths",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "Woolworths Group（ASX 公告：執行長 Bardwell 顧客信，官方一手）",
+          "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077xnpz4glsbv1.pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ABC News（澳洲）",
+          "url": "https://www.abc.net.au/news/2026-12-16/woolworths-delays-online-shopping-restart-until-2027/107501788",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Guardian（受害企業統計，12-11）",
+          "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ABC News（12-17 後續：內部說明與新州高院裁定）",
+          "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "Woolworths Group 於 12 月 16 日向股市公告，12 月上旬接連 2 起犯罪網路攻擊後，網路下單與配送服務要到元旦之後才會分階段恢復。執行長 Amanda Bardwell 在給顧客的信中說：「我們的線上服務要到新年後才會還原」，並說服務「會在我們確認安全之後分階段回歸」。\n\n公告指本案為 12 月 4 日與 8 日通報的兩起事件。信中強調信用卡資料並未遭到讀取，但因系統仍關閉、刑事案件仍在進行，公司無法提供更多細節，並提醒顧客留意冒用 Woolworths 與 Everyday Rewards 名義的異常訊息；她說數百名工程人員與國際網駭專家正輪班搶修，並獲得政府單位協助。\n\n物流方面，公告說澳紐每家門市都仍在營業並有固定送貨，但「許多門市出現供應缺口」，配送中心以人工與既有系統混合的方式跨州調貨。ABC 報導，阿德萊德、昆士蘭東南部、墨爾本與雪梨缺貨最嚴重。\n\n過渡期間部分 Woolworths 與 BIG W 商品改由 DoorDash 配送，12 月 16 日起擴及紐西蘭部分地點。衛報 12 月 11 日統計，過去兩週至少 20 家澳洲企業與 2 個政府部門遭攻擊，Woolworths 案最多影響 1,400 萬名顧客、約等同澳洲半數人口。\n\n12 月 17 日後續：Bardwell 改稱線上服務約需「數週」而非數月，但她 16 日已向 8,000 名員工說明全面營運復原需「數個月」。公司證實已於 12 月 13 日取得新南威爾斯州最高法院裁定，禁止任何人取用、瀏覽、發布或傳輸遭竊資料，並稱資料在地下論壇被叫賣的說法「目前尚未查證」。",
+      "body_en": "Woolworths Group told the Australian Securities Exchange on 16 December that online ordering and delivery will not resume until the new year after two criminal cyber attacks in early December. Chief executive Amanda Bardwell wrote in a letter to customers that their \"online services will not be restored until the new year\" and would \"return in stages once we know they are safe\".\n\nThe update covers the 4 and 8 December incidents. Bardwell said credit card information was not accessed, but that the group could not say more while systems remain offline and a criminal investigation continues. Hundreds of engineers and external cyber specialists are working in rotating shifts with government support.\n\nAll stores in Australia and New Zealand remain open and are receiving deliveries, but \"many are experiencing gaps in supply\", with distribution centres rerouting stock between states using a mix of manual and existing systems. The ABC reported Adelaide, south-east Queensland, Melbourne and Sydney have been worst affected.\n\nSome Woolworths and BIG W products are being delivered through DoorDash, extended from 16 December to parts of New Zealand. The Guardian reported on 11 December that at least 20 Australian companies and two government departments had been hit in a fortnight, and that the Woolworths breach affected up to 14 million customers, roughly half the population.\n\nOn 17 December Bardwell said restoring online services would take weeks rather than months, though she had told 8,000 staff full recovery would take \"many months\". The group confirmed a NSW Supreme Court order obtained on 13 December barring anyone from accessing, viewing, publishing or transmitting the stolen data, and said reports the data was for sale are \"unverified at this stage\".",
+      "body_status": "一手來源：Woolworths Group 12-16 ASX 公告（執行長 Amanda Bardwell 顧客信 PDF，實測 HTTP 200，解密後讀取全文）。第二來源：ABC News 12-16 報導（HTTP 200）、The Guardian 12-11 彙整報導（直接 curl 回 HTTP 403，改由替代抓取路徑取得全文）。12-17 更新取自 ABC News 12-17 報導（HTTP 200）。刻意未寫的細節：通訊稿常寫的「1,400 萬筆資料外洩」在本批可開啟的頁面中僅見於衛報，且原文寫的是「多達 1,400 萬名顧客」（up to 14 million customers），正文已照其限定詞轉寫；Woolworths 官方新聞室頁面 woolworthsgroup.com.au 實測 HTTP 403，未取得該公司自行公布的資料筆數與資料類別清單。既有連結 article.wn.com 為 404、monitor-the-situation.com 頁面自稱「Automated event summary」的自動彙整站，兩者僅供溯源、未作為事實依據。"
+    },
+    "O-02": {
+      "headline_zh": "澳洲總理召開緊急內閣，調查連鎖網路攻擊",
+      "headline_en": "Albanese Calls Emergency National Cabinet Meeting as Cyberattacks Hit Over 20 Australian Companies",
+      "deck_zh": "下週邀集州與聯邦領袖會議，並呼籲建立 AI 相關防護規範",
+      "deck_en": "The prime minister says criminal groups are under investigation and urges safeguards on AI use",
+      "coverage": [
+        "澳洲總理府",
+        "Newz Fast"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲總理府（邁阿密記者會逐字稿，官方一手）",
+          "url": "https://www.pm.gov.au/media/press-conference-miami-usa-0",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "路透社稿（Straits Times 轉載）",
+          "url": "https://www.straitstimes.com/asia/australia-probes-criminal-links-to-cyberattacks-albanese-urges-ai-safeguards",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/australasia/australia-cyberattacks-woolworths-anthony-albanese-ai-b3103519.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "僅取得轉述站，未見澳洲總理府原始媒體稿，引用前請覆核",
+      "body_zh": "澳洲總理阿爾巴尼斯在邁阿密 G20 峰會宣布，將於「下週」召開國家內閣會議，與各州、領土領袖討論人工智慧與資安。依總理府公布的逐字稿，他說：「下週我將召開一次會議、一次線上會議——願意的人也可以到我這裡一起開——討論人工智慧，也討論網路安全，以及過去兩週出現的各項問題。」會議確切日期並未寫在逐字稿中。\n\n關於攻擊源頭，他回應記者時說：「說清楚一點，我認為澳洲信號局（ASD）並沒有指出那個方向，我們的調查看的是犯罪行為者。」他也強調必須把中國政府與中國開發的人工智慧模型分開看待：「必須在發展出來的系統和使用它的人之間畫一條線。」\n\n在管制立場上，他說澳洲「認為首先要有澳洲自己的標準，但我們也希望看到某種形式的管理、護欄與作業規則」，並認為川普在峰會上談到護欄「是件好事」；他重申人工智慧「必須安全發展、必須在人類控制之下」。\n\n路透報導，這波攻擊已迫使澳洲最大超市 Woolworths 關閉線上購物超過一週；五金連鎖 Bunnings 通報客戶資料遭未授權存取、National Australia Bank 遭到分散式阻斷服務攻擊，百貨公司 David Jones、多家醫療機構與澳洲郵政近一週也通報外洩。\n\n獨立報則引述政府估計，澳洲平均每 6 分鐘就發生一次網路攻擊，並提到 Origin Energy 與 Universal Store Holdings 在 12 月 16 日新增通報。截至 12 月 17 日，總理府未再公布會議日期或結論。",
+      "body_en": "Prime Minister Anthony Albanese announced at the G20 summit in Miami that he will convene a National Cabinet meeting \"next week\" with state and territory leaders on artificial intelligence and cyber security. According to the official transcript published by the prime minister's department, he said: \"Next week I will convene a meeting, a virtual meeting — people can come and sit with me if they wish — of the National Cabinet to discuss artificial intelligence and to discuss also cyber security and the issues that have arisen in the past couple of weeks.\" No date appears in the transcript.\n\nAsked about attribution, Albanese said: \"To be clear, I don't think it's suggested by ASD, our investigations are looking at criminal actors,\" adding that a distinction had to be drawn between Chinese-developed AI models and the Chinese government.\n\nOn regulation he said Australia wanted \"Australian standards firstly\" plus \"some form of regulation, guardrails, rules of operation\", and welcomed Donald Trump's references to guardrails at the summit.\n\nReuters reported the attacks had forced Woolworths to suspend online shopping for more than a week; Bunnings reported unauthorised access to customer data, National Australia Bank was hit by a distributed denial-of-service attack, and breaches were reported at David Jones, health companies and Australia Post during the week.\n\nThe Independent, citing government estimates, reported that a cyber attack occurs in Australia every six minutes, and that Origin Energy and Universal Store Holdings disclosed incidents on 16 December. As of 17 December the prime minister's office had published no meeting date or outcome.",
+      "body_status": "一手來源：澳洲總理府《Press conference - Miami, USA》逐字稿（自標日期 Tuesday 15 December 2026，即 12-16 澳洲東部時間；pm.gov.au 實測 HTTP 200，引語逐字核對）。第二來源：路透社稿經 Straits Times 轉載（HTTP 200）、The Independent（HTTP 200）。原檔僅剩轉述站 Newz Fast，本次已補上總理府原始逐字稿。刻意未寫的細節：總理府新聞室 www.pmc.gov.au/newsroom 實測 HTTP 403，未取得書面媒體稿；「逾 20 家企業與州屬機構受害」的統計出自衛報 12-11 報導（見 O-01），並非總理府公布的數字，故本檔只在 O-01 標明出處使用、未在此處寫成政府口徑。會議日期查不到，僅能寫「下週」。"
+    },
+    "O-03": {
+      "headline_zh": "紐西蘭首度把網駭寫進全民防災建議，籲儲備 3 天物資",
+      "headline_en": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+      "deck_zh": "央行同時建議民眾維持第 2 個銀行帳戶，以降低服務中斷風險",
+      "deck_en": "The central bank also suggests keeping a second bank account as attacks on businesses surge",
+      "coverage": [
+        "紐西蘭國家應急管理署 NEMA",
+        "紐西蘭儲備銀行",
+        "紐西蘭政府通信安全局",
+        "ABC News",
+        "The Independent"
+      ],
+      "links": [
+        {
+          "outlet": "ABC News（澳洲）",
+          "url": "https://www.abc.net.au/news/2026-12-16/nz-uk-advise-three-day-stockpile-after-cyber-attacks/107508894",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-cyberattacks-essentials-nema-emergency-b3103528.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "SunLive（RNZ 稿，含 NEMA 自我說明）",
+          "url": "https://www.sunlive.co.nz/news/388108-keep-cash-and-supplies-ready--kiwis-urged-by-nema.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "紐西蘭 Get Ready 官網（NEMA 建議原文）",
+          "url": "https://www.getready.govt.nz/emergency/cyber",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "紐西蘭民用應急署 NEMA 轉貼頁",
+          "url": "https://www.civildefence.govt.nz/about/news-and-events/news-and-events/be-prepared-for-a-cyber-incident-or-technology-outage",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "紐西蘭國家應急管理署（NEMA）更新全民準備建議，把「網路攻擊或重大科技中斷」與地震、海嘯放進同一套家戶指引，呼籲民眾備妥至少可撐 3 天的物資，包括每人至少 9 公升飲用水、免烹煮食物、衛生紙、可當緊急馬桶的塑膠桶與一小筆現金，也建議留下紙本聯絡名單與充好電的行動電源。\n\nNEMA 寫道：「網路事件或重大科技中斷幾乎沒有預警就可能影響這些服務」，並說就像準備天然災害一樣，現在有幾個簡單步驟可以在關鍵數位服務中斷時撐過去。\n\n紐西蘭儲備銀行同週建議民眾在另一家銀行保留第 2 個帳戶；央行專門監理主管 Scott McKinnon 向 RNZ 說民眾不必恐慌，但這是「合理的預防措施」。央行本週也曾因「近期發現的弱點」暫時關閉官網。\n\n統計背景：獨立報引述紐國國家資安機構 2026 年報告，截至 6 月的 1 年內重大網駭犯罪活動量超過前 5 年總和；7 至 9 月可能影響國家安全的資安事件增至 179 件，較 2025 年同期近乎倍增；國家網路安全中心稱平均每天處理 1 起人工智慧相關攻擊。\n\n依查證修正：原標題寫「史上首次網駭防範建議」。ABC 引述當地媒體稱這是紐國政府首次要民眾為網駭作準備，但 NEMA 表示該局過去即提供相關建議、此次係因應關注提高而更新，故標題改為「首度寫進全民防災建議」。工黨領袖 Chris Hipkins 則批評政府應對不足。",
+      "body_en": "New Zealand's National Emergency Management Agency has revised its household preparedness guidance to treat a significant cyber incident or technology outage alongside earthquakes and tsunamis, urging residents to keep at least three days of supplies: a minimum of nine litres of drinking water per person, food that needs no cooking, toilet paper, a large bucket for an emergency toilet, and a small amount of cash including small notes and coins.\n\n\"A cyber incident or major technology outage could disrupt these services with little or no warning,\" the agency said. \"Just like preparing for natural hazards, there are simple steps you can take now to help you and your whanau manage if essential digital services are disrupted.\"\n\nThe Reserve Bank of New Zealand separately advised people to keep a second account with a different bank. Specialist supervision director Scott McKinnon said New Zealanders need not panic but that it was a \"sensible precaution\". The central bank also briefly took its own website offline this week to fix \"recently identified vulnerabilities\".\n\nThe national cybersecurity agency's 2026 report found more serious cybercriminal activity in the year to June than in the previous five years combined, while incidents considered potentially significant to national security rose to 179 between July and September, nearly double the same period of 2025. The National Cyber Security Centre says it is handling about one AI-assisted attack a day.\n\nCorrection to the record layer: several outlets, quoted by the ABC, called this the first time the New Zealand government has asked the public to prepare for cyber threats. NEMA has said it has always provided cyber advice and simply updated it because of growing public interest.",
+      "body_status": "來源：ABC News 12-16 報導（HTTP 200）、The Independent 12-16（HTTP 200）、SunLive 轉載 RNZ 稿 12-15（HTTP 200）。NEMA 建議原文的兩個官方網址（getready.govt.nz/emergency/cyber 與 civildefence.govt.nz 轉貼頁）實測皆 HTTP 403（機器人防護），無法直接開啟，因此正文引語改以可開啟的新聞轉載為據，官方頁面仍列入連結並標 blocked。依查證修正：原 headline_zh 寫「發布史上首次網駭防範建議」，實為 NEMA 更新既有網駭建議、首度以全民防災指引形式發布（https://www.sunlive.co.nz/news/388108-keep-cash-and-supplies-ready--kiwis-urged-by-nema.html）。來源歸屬已更正：原 coverage 欄只寫紐西蘭政府通信安全局 GCSB，實際發布單位為國家應急管理署 NEMA，GCSB 旗下國家網路安全中心提供的是攻擊數量數據，第 2 個銀行帳戶的建議出自紐西蘭儲備銀行；coverage 欄已補上這三個單位。"
+    },
+    "O-04": {
+      "headline_zh": "紐西蘭就皮克河礦災提出 29 項過失殺人指控",
+      "headline_en": "New Zealand lays manslaughter charges over Pike River mine disaster",
+      "deck_zh": "起訴書 9 月 3 日已在基督城地方法院提交，因姓名禁制令延至嫌犯落網後才公布；警方證實嫌犯並非前執行長 Peter Whittall",
+      "deck_en": "Charges were filed in Christchurch on Sep 3 but suppressed until the arrest; police say the accused is not ex-CEO Peter Whittall",
+      "coverage": [
+        "紐西蘭警方",
+        "The Guardian",
+        "Stuff",
+        "1News",
+        "Bloomberg",
+        "The Independent"
+      ],
+      "links": [
+        {
+          "outlet": "紐西蘭警方（官方）",
+          "url": "https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Stuff",
+          "url": "https://www.stuff.co.nz/nz-news/361071727/arrest-made-overseas-police-lay-29-manslaughter-charges-heres-what-we-know",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "1News",
+          "url": "https://www.1news.co.nz/2026-12-16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/",
+          "status": "dead",
+          "status_code": "404"
+        },
+        {
+          "outlet": "The Independent",
+          "url": "https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "紐西蘭警方 16 日證實，針對 2010 年 11 月 19 日皮克河煤礦爆炸造成 29 人死亡乙案，已對 1 名人士提出 29 項過失殺人指控。\n警政署長 Chambers 表示，嫌犯於 15 日在海外遭逮捕，目前羈押中，遣返程序正在進行；法院已下令暫禁披露其姓名，直至首次出庭。起訴書其實早於 9 月 3 日在基督城地方法院提交並核發拘票，但受限於禁制令，警方至嫌犯落網後始能對外說明。\nChambers 指出，本案立基於 2018 年重新進入礦坑後取得的新事證，「知道爆炸原因是證明過失殺人的必要環節」；相關指控依《刑法》第 156、160(2)(b)、171 與 177 條提出。警方並證實嫌犯並非時任皮克河煤業執行長 Peter Whittall。\n這起調查歷時 16 年，自 2010 年起共花費 4,950 萬紐元，其中 3,560 萬為 2018 年重啟之後。",
+      "body_en": "New Zealand Police confirmed on 16 December that one person faces 29 counts of manslaughter over the explosion at the Pike River coal mine on 19 November 2010, in which 29 men died.\nCommissioner Richard Chambers said the defendant was arrested by overseas authorities on 15 December and has been remanded in custody, and that extradition proceedings to return the defendant to New Zealand are under way. The court has ordered interim name suppression until the first appearance in a New Zealand court. The charges are older than the announcement: police said they were filed at Christchurch District Court on 3 September, when an arrest warrant was also issued, but suppression orders barred any public statement until the overseas arrest took place.\nChambers said the case rests on new evidence gathered after the mine drift was re-entered following the reopening of the investigation in 2018. \"Knowing the cause is an essential component of proving a charge of manslaughter,\" he said. The counts were laid under sections 156, 160(2)(b), 171 and 177 of the Crimes Act. Police also confirmed the accused is not Peter Whittall, who was chief executive of Pike River Coal at the time of the disaster.\nThe investigation has run for 16 years and has cost NZ$49.5 million since 2010, NZ$35.6 million of it after the case was reopened in 2018.",
+      "body_status": "主要來源：紐西蘭警方官方聲明（https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths，自標 16 December 2026 12:59pm，本次實連 HTTP 200 並讀取全文）。該聲明提供：29 項過失殺人指控、2010 年 11 月 19 日 29 人死亡、9 月 3 日在基督城地方法院提交起訴並核發拘票、暫禁披露姓名直至被告首次出庭、依《刑法》第 156、160(2)(b)、171 與 177 條提出、自 2010 年起花費 4,950 萬紐元、其中 3,560 萬為調查重啟之後，正文引語即以該聲明原文逐字核對（Knowing the cause is an essential component of proving a charge of manslaughter，署名警政署長 Richard Chambers）。\n交叉來源：衛報 12-16 報導（實連 HTTP 200，證實署長姓名、2018 年重新進入坑道與鑽孔取證、9 月在基督城地方法院提交起訴、專家小組評估後始決定起訴）；The Independent 轉載 AP 稿 12-16（實連 HTTP 200，證實嫌犯於 12 月 15 日在海外遭逮捕、首次出庭前維持姓名禁制）；既有連結 1News 本次重測仍為 HTTP 404，未作為依據。\n只能靠二手轉述的部分：Stuff 原頁實連 HTTP 200，但內文需瀏覽器執行腳本才會載入，實際只取得標題與摘要（摘要證實遣返程序進行中、新事證來自重新進入坑道），未能讀到全文。另有 2 句沿用本檔中文正文既有的查證紀錄、在本次能開啟的警方聲明、衛報與 AP 稿中都找不到對應文字：「目前羈押中」與「警方證實嫌犯並非時任皮克河煤業執行長 Peter Whittall」；英文僅照中文既有口徑譯寫，未再加任何細節。\n刻意未寫：警方聲明未說明逮捕所在國家與遣返時程，並表示案件已進入法院程序、現階段無法透露調查與證據細節，正文因此不寫這些項目；「16 年」採用警方聲明（家屬等待 16 年）與衛報標題（災後 16 年才起訴）的算法，未另採衛報內文所稱的 8 年調查。",
+      "byline": "New Zealand Police 官方聲明",
+      "published": "2026-12-16"
+    },
+    "O-05": {
+      "headline_zh": "澳洲稱澳歐自貿協定預計 2027 年 3 月底前簽署",
+      "headline_en": "Albanese Says Australia-EU Trade Deal Expected to Be Signed in Brussels by End of March 2027",
+      "deck_zh": "談判 2018 年啟動、今年 3 月結束；仍需兩邊議會批准",
+      "deck_en": "Talks began in 2018 and concluded in March; ratification by both parliaments is still required",
+      "coverage": [
+        "澳洲總理府",
+        "Newz Fast"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲總理府（邁阿密記者會逐字稿，官方一手）",
+          "url": "https://www.pm.gov.au/media/press-conference-miami-usa-0",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "澳洲通訊社 AAP",
+          "url": "https://aapnews.aap.com.au/news/australia-eu-trade-deal-finalised-after-g20-talks",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "_連結備註": "僅取得轉述站，引用前請覆核原始受訪記錄",
+      "body_zh": "澳洲總理阿爾巴尼斯在 G20 邁阿密峰會證實，澳歐自由貿易協定的簽署時程已排定在明年初，地點為布魯塞爾。依總理府公布的逐字稿，他說：「我們已經敲定明年初簽署澳洲—歐盟自由貿易協定的時程。這當然是一次世代級的貿易協定。」\n\n被記者追問確切月份時，他回答：「是的，我已經定了。地點會在布魯塞爾……我們正在把日子精確到天」，並說「肯定會落在第 1 季」，又說當天晚些時候「也許就能精確到日期」。AAP 報導則把他的說法轉述為 3 月底以前簽署、但確切日期尚未證實。\n\n內容方面：他說協定讓 98% 的澳洲商品以免稅方式進入歐洲、帶來約 100 億元的立即效益（逐字稿未註明幣別），並取得 27 個會員國、4.5 億名消費者的市場通路；他說協定「會透過讓進口到澳洲的部分商品變得更便宜，對國內通膨形成下行壓力」。\n\n程序上，談判 2018 年啟動、今年 3 月結束。阿爾巴尼斯明確表示簽署不必先經國會表決：「程序很複雜，要等 15 天、兩院都得過，還要翻成 27 種語言。但我們有信心掌握過半支持，所以能在有把握的情況下簽署。」不過條約最終仍需兩邊議會批准才會生效。\n\nAAP 報導，綠黨已承諾支持，讓政府在參議院握有足夠票數；聯盟黨則因牛肉與乳品開放幅度不足而反對。阿爾巴尼斯說：「我們現在支持貿易，聯盟黨不支持。」",
+      "body_en": "Prime Minister Anthony Albanese confirmed at the G20 summit in Miami that signing arrangements for the Australia-European Union free trade agreement have been fixed for early next year in Brussels. According to the official transcript, he said: \"We have finalised the timings for the signing of the Australia-European Free Trade Agreement early next year. And this is, of course, a once in a generation trade deal with the European Union.\"\n\nPressed on a date, he said: \"Yes, I have. It will be in Brussels ... we're just finalising down to the days\", adding it would \"certainly be in the first quarter\" and that a precise date might be released the same day. AAP reported his remarks as a signing before the end of March, with no exact date confirmed.\n\nAlbanese said 98 per cent of Australian goods would enter Europe duty free, delivering an immediate benefit of about $10 billion - the transcript does not state the currency - and access to a market of 27 countries and 450 million consumers. He said the deal would also put downward pressure on Australian inflation by making some imports cheaper.\n\nNegotiations opened in 2018 and concluded in March. The prime minister said the signing does not require a prior parliamentary vote: \"It's a complicated procedure, 15 days, both chambers it has to go through. It had to be translated into 27 different languages ... But we're confident that we have majority support.\" Ratification by both legislatures is still needed before the agreement enters into force.\n\nAAP reported the Greens have promised support, giving the government the numbers in the Senate, while the Coalition opposes the deal over beef and dairy market access.",
+      "body_status": "一手來源：澳洲總理府《Press conference - Miami, USA》逐字稿（自標 Tuesday 15 December 2026，即 12-16 澳洲東部時間；HTTP 200，引語逐字核對）。第二來源：澳洲通訊社 AAP 同題材報導（HTTP 200）。原檔僅剩轉述站 Newz Fast，本次已補上。兩處需留意：（1）逐字稿只說「第 1 季」、未說「3 月底前」，「3 月底前」是 AAP 的轉述，正文已標明兩者差異；（2）逐字稿稱「約 100 億」但未註明幣別，故正文寫「約 100 億元」而非「100 億澳元」。另 AAP 稿中「條約需在兩邊議會批准後才能簽署」一句與總理逐字稿直接矛盾（逐字稿明示簽署不必先過議會），正文未採 AAP 該句，改寫為「簽署在前、批准生效在後」。確切簽署日期查不到。"
+    },
+    "O-06": {
+      "headline_zh": "研究：澳洲對美防務依賴已超出可承受範圍",
+      "headline_en": "Lowy Institute Report Warns Australia Is Too Dependent on US for Its Own Defence",
+      "deck_zh": "缺乏燃料、飛彈存量與自主指揮能力，無法獨立保衛領土與關鍵航線",
+      "deck_en": "Jennifer Parker says shortfalls in fuel, missile stocks and sovereign command leave Australia unable to defend alone",
+      "coverage": [
+        "Lowy Institute",
+        "Newz Fast"
+      ],
+      "links": [
+        {
+          "outlet": "洛伊研究所（報告新聞稿與重點摘錄，官方一手）",
+          "url": "https://www.lowyinstitute.org/newsroom/self-reliance-within-the-us-alliance-australia-must-be-able-to-act-when-vital-interests-are-at-stake",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "澳洲通訊社 AAP",
+          "url": "https://aapnews.aap.com.au/news/australia-warned-it-s-too-reliant-on-us-for-defence",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "洛伊研究所公布由 Jennifer Parker 撰寫的國防分析，結論是澳洲目前無法在沒有美軍支援下守衛本國領土與鄰近航道。研究所的新聞稿寫道，套用她提出的框架，澳洲應能在不依賴美軍戰鬥部隊、支援系統或補給的情況下指揮並執行本國防衛，包括保護鄰近海道——「而它今天做不到這件事」。\n\nParker 指出缺口包括燃料、飛彈存量與自主指揮能力。她在接受引述時寫道：「數十年的戰略怠惰，讓澳洲在區域衝突風險上升的時刻，比雙方都該接受的程度更依賴美國。」\n\n報告提出 3 項做法：與美國明確劃分角色與責任，而不是預設把國防軍嵌在美軍指揮架構之下；讓美國更依賴澳洲提供的地理位置、設施、產業與區域責任，以提高談判籌碼；並採用「自主程度」框架，依最嚴苛情境決定各項任務需要的自主層級。AAP 說她建議一套 4 級量表，從完全自主到刻意依賴。\n\n她也主張在危機爆發前就與美方談定作業界線，並以美日防衛指引為例。AAP 報導，Parker 支持 AUKUS，但認為澳洲不應預設套入美方戰時計畫。\n\n背景：這份報告問世時，批評者正質疑 AUKUS 的成本與可行性，特別是今年 5 月改為交付二手維吉尼亞級潛艦的決定。Parker 現任洛伊非常駐研究員、西澳大學國防與安全研究所實務兼任教授，並在坎培拉經營防務顧問公司 Barrier Strategic Advisory。",
+      "body_en": "A Lowy Institute analysis by Jennifer Parker concludes that Australia cannot today defend its own territory or nearby sea lanes without American support. Applying the framework she proposes, the institute's 新聞室 summary says Australia should be able to command and conduct the defence of the country, including protection of proximate sea lines of communication, \"without relying on US combat forces, enablers, or resupply - it cannot do this today.\"\n\nParker identifies shortfalls in fuel, missile stocks and sovereign command, writing that \"decades of strategic complacency have left Australia more dependent on Washington than either country should accept, at a time when the risk of regional conflict is rising\".\n\nThe analysis puts forward three routes to greater self-reliance: divide roles and responsibilities with the United States rather than build the Australian Defence Force around US command structures by default; strengthen Australia's bargaining position by making Washington more reliant on what Australia offers in geography, facilities, industry and regional responsibilities; and adopt a \"degrees of autonomy\" framework to decide the level of autonomy needed for each task under the most demanding circumstances. AAP reported she proposes a four-tier scale running from full independence to deliberate reliance.\n\nShe also argues that operational boundaries with the United States should be agreed before a crisis, citing US-Japan defence guidelines. Parker supports AUKUS but says Australia should not default into US war plans.\n\nThe report lands as critics question the cost and viability of AUKUS, particularly the May decision to supply second-hand Virginia-class submarines.",
+      "body_status": "一手來源：洛伊研究所為該報告發布的新聞稿與 KEY FINDINGS 摘錄（HTTP 200；lowyinstitute.org 直接 curl 逾時，改由替代抓取路徑取得全文）。第二來源：澳洲通訊社 AAP 報導（HTTP 200）。刻意未寫的細節：報告本文頁面（publications/degrees-of-autonomy-…）多次抓取逾時，未能開啟，因此正文只引用研究所自行發布的摘要與 AAP 轉述，未引用報告內頁的其他數字。AUKUS 金額在 AAP 原文為「$368 billion」而未註明幣別，記錄層寫成「3,680 億美元」缺乏依據，故正文不寫金額、只寫改購二手維吉尼亞級潛艦乙事。報告發布日：洛伊頁面顯示 16 December 2026，但該頁未能開啟，正文不寫確切發布日。"
+    },
+    "O-07": {
+      "headline_zh": "斐濟逾 200 個社群擬因氣候變遷遷移，民眾抗拒",
+      "headline_en": "Fiji communities resist relocation as climate threats put 40 at high risk",
+      "deck_zh": "其中 40 個列為高風險需緊急處理；目前僅 6 個完成遷移、2 個進行中",
+      "deck_en": "For Pacific people, losing land means losing part of who we are, says the social workers' association president",
+      "coverage": [
+        "PINA",
+        "斐濟社會工作人員協會"
+      ],
+      "links": [
+        {
+          "outlet": "PINA（轉載 Pacific Island Times）",
+          "url": "https://pina.com.fj/2026-12-16/fiji-communities-resist-relocation-as-climate-threats-put-40-at-high-risk/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Fiji Sun（環境與氣候變遷部說法，2026-09）",
+          "url": "https://fijisun.com.fj/news/environment/six-fiji-communities-relocated-two-more-facing-climate-move",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IslandsBusiness（PACNEWS 1，12-16 通報稿）",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-one-16-december-2026/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "斐濟有 200 多個社群被認定可能需因氣候變遷遷移，但許多居民不願離開祖靈地。斐濟社會工作人員協會理事長 Malakai Waqa-Kaitani 說，其中 40 個社群已被列為高風險、必須緊急遷移；目前有 6 個社群已完成遷移，另有 2 個在第二大島瓦努阿萊武進行中。\n\n「對太平洋的人來說，失去土地就是失去我們的一部分。」他在國際社會工作聯盟亞太區與斐濟、紐西蘭社會工作團體合辦、名為「Drowning Twice」的網路研討會上說，並強調「氣候變遷正在奪走祖靈地、聖地與文化認同」。\n\nWaqa-Kaitani 表示，政府諮詢顯示被點名的社群出現抗拒，問題因此變成如何協助居民留在原地因應環境改變；居民關心的包括能否維持與祖靈祭拜場所的連結、離開後由誰照看文化資產。他同時任教於南太平洋大學。\n\n斐濟環境與氣候變遷部 9 月曾表示，遷移是其他調適手段用盡之後的最後手段；政府任務小組也原則上支持一份文化檢查清單，用於在規畫遷移時保留社群傳統並讓婦女與兒童參與。\n\n同場與談的斐濟衛生部愛滋病預防官員 Keli Koroi 說，斐濟同時正面對特別影響 15 至 29 歲青年的愛滋病爆發，搬遷到較高地的家庭可能已失去生計、居住不安，兩類緊急狀態共享社會與經濟成因，也讓第一線人員出現職業倦怠。",
+      "body_en": "More than 200 communities in Fiji have been identified as possibly needing to relocate because of climate change, but many are reluctant to leave ancestral land, says Malakai Waqa-Kaitani, president of the Association of Fiji Social Workers. He said 40 of those communities are classified as high risk and need urgent relocation, while six have already moved and two more on Vanua Levu, the country's second-largest island, are part way through the process.\n\n\"For Pacific people, losing land means losing part of who we are,\" Waqa-Kaitani said during a webinar titled \"Drowning Twice\", organised by the Asia-Pacific region of the International Federation of Social Workers with the Fiji and New Zealand social workers associations. \"Climate change is basically taking away ancestral lands, sacred places and cultural identities.\"\n\nGovernment consultations have shown resistance among the communities identified, he said, raising the question of how authorities can help residents adapt in place. Residents have asked whether they will keep their ties to ancestral places of worship, and who will look after cultural heritage once they leave.\n\nFiji's Ministry of Environment and Climate Change said in September that relocation remains a last resort after other adaptation measures are exhausted, and a government task force endorsed, in principle, a cultural checklist for planned relocations. Health official Keli Koroi, also on the panel, said Fiji's HIV outbreak, which has particularly affected people aged 15 to 29, compounds the strain on displaced families and on front-line workers.\n\nThe 200-plus and 40-community figures come from Waqa-Kaitani alone and are not a published government tally.",
+      "body_status": "主要來源：PINA 12-16 轉載 Pacific Island Times 稿（HTTP 200，已讀全文，含當事人直接引語）。交叉來源：Fiji Sun 9 月報導（HTTP 200）獨立證實「6 個社群已遷移、2 個進行中」出自斐濟環境與氣候變遷部常務次長之口；IslandsBusiness 的 PACNEWS 1 通報稿（HTTP 200）刊有同一篇 Pacific Island Times 稿，屬同一通訊系統、非獨立採集。刻意未寫的細節：「逾 200 個待遷社群」與「40 個高風險」查不到政府公布的對應統計，正文已標明為單一發言人說法；來源稱該研討會為 recent、未給日期，正文因此不寫辦理日。"
+    },
+    "O-08": {
+      "headline_zh": "巴新在聯合國抨擊裁撤非殖民化委員會主張",
+      "headline_en": "PNG challenges UN members over efforts to end decolonisation committee",
+      "deck_zh": "強調 17 個非自治領土中太平洋佔 6 個，終止 C24 授權將削弱自決努力",
+      "deck_en": "Ambassador Fred Sarufa says ending the C24 mandate would undermine 17 remaining non-self-governing territories",
+      "coverage": [
+        "PINA",
+        "Radio New Zealand"
+      ],
+      "links": [
+        {
+          "outlet": "PINA（轉載 PACNEWS）",
+          "url": "https://pina.com.fj/2026-12-16/png-challenges-un-members-over-efforts-to-end-decolonisation-committee/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Scoop（RNZ 稿）",
+          "url": "https://www.scoop.co.nz/stories/WO2612/S00142/png-criticises-countries-who-oppose-decolonisation-at-the-un.htm",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "巴布亞紐幾內亞常駐聯合國代表 Fred Sarufa 在聯合國大會「反殖民主義一切形式與表現國際日」（12 月 14 日）發言，批評部分會員國主張裁撤非殖民化特別委員會（C24），並警告終止其授權會削弱仍存的 17 個非自治領土的自決努力，其中 6 個在太平洋：美屬薩摩亞、法屬玻里尼西亞、關島、新喀里多尼亞、皮特凱恩群島與托克勞。\n\n他說移除 C24 的嘗試不相干而且牽強：「殖民主義的殘餘不容為了少數人的狹隘利益而持續……以今日的現實來看，C24 不應停止其在聯合國大會的授權職責。」他也說，在 1960 年《准許殖民地國家及民族獨立宣言》通過六十多年後，仍有 17 個非自治領土存在，是對聯合國誠信與公信力的嚴重挑戰。\n\nRNZ 報導，薩魯法點名以色列與美國近期推動解散 C24，且兩國今年在聯合國對每一項太平洋非殖民化決議都投下反對票。\n\n他也談到每年飛赴紐約為領土自決權請願的太平洋代表，並提及今年 10 月 1 名來自非自治領土的請願者在聯合國第四委員會會議期間去世，問「這個聯合國還必須見證多少這樣的悲劇」，並保證「他們的戰鬥就是我們的戰鬥」。\n\n背景：聯合國大會 2025 年透過第 A/RES/80/106 號決議，把 12 月 14 日定為反殖民主義國際日，對應 1960 年宣言通過週年；巴布亞紐幾內亞為 C24 成員。",
+      "body_en": "Papua New Guinea's Permanent Representative to the United Nations, Fred Sarufa, criticised calls by some member states to abolish the UN Special Committee on Decolonisation, warning that ending its mandate would undermine efforts affecting the 17 remaining non-self-governing territories, six of them in the Pacific: American Samoa, French Polynesia, Guam, New Caledonia, the Pitcairn Islands and Tokelau.\n\nSarufa made the remarks during the General Assembly's International Day Against Colonialism in All Its Forms and Manifestations on 14 December. He said attempts to remove the committee, known as the C24, were irrelevant and far-fetched: \"The vestiges of colonialism must not be allowed to continue for the vested parochial interests of a few.\" The continued existence of 17 territories more than six decades after the 1960 Declaration, he said, is a serious challenge to the UN's credibility and integrity.\n\nRNZ reported that Sarufa named Israel and the United States as having pushed to dismantle the C24, and that both voted against every Pacific decolonisation resolution at the UN this year.\n\nHe also referred to the death of a petitioner from a non-self-governing territory during a Fourth Committee session in October, asking how many more such tragedies the UN must witness, and reaffirmed that \"their fight is our fight\".\n\nThe General Assembly established the 14 December observance in 2025 through resolution A/RES/80/106. PNG is a member of the C24.",
+      "body_status": "來源：PINA 12-16 稿（HTTP 200，自標來源 PACNEWS，含薩魯法長段直接引語、17 個領土與 6 個太平洋領土名單、A/RES/80/106 決議編號）與 Scoop 轉載的 RNZ 12-16 稿（HTTP 200，屬另一家新聞室，並提供 PINA 稿未寫的「以色列與美國」與兩國今年對所有太平洋非殖民化決議投反對票乙節），兩家為不同新聞室，可互為交叉。刻意未寫細節：聯合國正式會議紀錄與薩魯法發言稿原文查不到（聯合國代表團頁面未取得），因此表決逐筆紀錄未寫入正文；10 月去世請願者的姓名與領土歸屬來源未載，故不寫。"
+    },
+    "O-09": {
+      "headline_zh": "萬那德氣候變遷部長：不能忽視氣候科學",
+      "headline_en": "Vanuatu cannot afford to ignore climate science: Regenvanu",
+      "deck_zh": "辯論以「不能忽視氣候科學、也不能依賴進口化石燃料」為主軸；東帝汶與法屬玻里尼西亞同日分別以會晤聲明與公開信聲援萬那德",
+      "deck_en": "The climate change minister argues the country cannot keep relying on imported fossil fuels",
+      "coverage": [
+        "PINA"
+      ],
+      "links": [
+        {
+          "outlet": "PINA（轉載 PACNEWS／萬那德每日郵報）",
+          "url": "https://pina.com.fj/2026-12-16/vanuatu-cannot-afford-to-ignore-climate-science-regenvanu/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "PINA（東帝汶聲援稿）",
+          "url": "https://pina.com.fj/2026-12-16/timor-leste-backs-vanuatu-to-resolve-matthew-and-hunter-dispute/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "PINA（法屬玻里尼西亞 Tavini Huiraatira 公開信稿）",
+          "url": "https://pina.com.fj/2026-12-16/maohi-nui-stands-with-vanuatu/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "萬那德氣候變遷部長 Ralph Regenvanu 說，該國無法承受忽視氣候科學、也無法持續依賴進口化石燃料。他在一檔名為「Kava mo Kajap」的公開辯論中，與自稱氣候懷疑論者的澳洲農場主 Peter Angus 就全球暖化科學交鋒。\n\n雷格納努說，萬那德只佔全球排放量約 0.00016%，卻持續承擔後果：他以氣旋 Pam 為例稱該災損失相當於國內生產毛額 64%，且超過 20% 的國家預算花在修復學校與道路，「那些錢原本可以花在教育、衛生與其他社會服務」。\n\n他也批評國際社會未兌現《巴黎協定》限制升溫 1.5 攝氏度與氣候融資的承諾，並說 COP31 有 130 多個國家支持擬議決定，卻因包括俄羅斯與若干阿拉伯國家在內的反對而未能形成共識；他說萬那德仍不會杯葛談判，「要處理氣候變遷，唯一的辦法是全星球一起合作」。\n\n能源面，依國家能源藍圖，政府目標 2030 年達到 100% 再生能源發電，艾法特島被視為最難一關；Santo 已有水力電廠、第 2 座預計明年 5 月商轉，Tanna 的太陽光電與儲能案也預計明年商轉。他說轉型可省下花在進口柴油的數十億瓦圖。\n\n同日的另一條線：東帝汶總理 Xanana Gusmão 在 11 月 26 日於帝力會晤萬那德總理 Jotham Napat 時表達聲援；萬那德已就馬修島與杭特島主權、以及與新喀里多尼亞之間的海洋劃界向國際法院提出聲請。法屬玻里尼西亞的 Tavini Huiraatira 則發公開信呼籲法國接受國際法院管轄，說「萬那德在這條路上並不孤獨」。",
+      "body_en": "Vanuatu's Climate Change Minister Ralph Regenvanu says the country cannot afford to ignore climate science or stay dependent on imported fossil fuels, arguing the case in a public \"Kava mo Kajap\" debate with Australian farmer and self-described climate sceptic Peter Angus.\n\nRegenvanu said Vanuatu contributes about 0.00016 per cent of global emissions yet keeps paying the consequences, citing Tropical Cyclone Pam, which he said wiped out 64 per cent of GDP, and noting that more than 20 per cent of the national budget now goes to repairing damaged schools and roads.\n\nHe said the international community had failed to deliver on the Paris Agreement's 1.5 degree target and on climate finance, and that at COP31 more than 130 countries backed proposed decisions but consensus was blocked by some, including Russia and several Arab states. Vanuatu would not boycott the talks, he added: \"the only way we are going to address climate change is by working together as a planet.\"\n\nUnder the National Energy Roadmap the government aims for 100 per cent renewable electricity by 2030, with Efate seen as the hardest island; Santo already has hydropower and a second plant is expected to be commissioned in May, while Tanna's solar and battery project is expected to start next year.\n\nTwo expressions of solidarity were published the same day. Timor-Leste's prime minister Kay Rala Xanana Gusmao backed Vanuatu at a 26 November meeting in Dili, after Vanuatu filed an application at the International Court of Justice over Matthew and Hunter islands and its maritime boundary with New Caledonia. The Tavini Huiraatira party in French Polynesia issued an open letter urging France to accept the court's jurisdiction.",
+      "body_status": "來源：PINA 12-16 刊出的 3 篇（皆 HTTP 200，原始採集單位同為萬那德每日郵報／PACNEWS，已在連結欄分別列出）。刻意未寫細節：辯論的實際辦理日期來源只寫近期，故不寫；「氣旋 Pam 損失佔 GDP 64%」與「COP31 有 130 多國支持」均為雷格納努個人轉述，未查到官方或會議紀錄佐證，正文以「他說」標示。\n依查證修正：原 deck_zh 寫「同日東帝汶與法屬玻里尼西亞分別表態聲援」，實為東帝汶的立場出自 11 月 26 日帝力會晤、12 月 16 日才由媒體刊出，deck_zh 已照實改寫（https://pina.com.fj/2026-12-16/timor-leste-backs-vanuatu-to-resolve-matthew-and-hunter-dispute/）。"
+    },
+    "O-10": {
+      "headline_zh": "澳洲依納卡馬爾協議對萬那德提供 500 萬澳元預算支援",
+      "headline_en": "Vanuatu receives VT411 million in Australian budget support under Nakamal Agreement",
+      "deck_zh": "款項為首批直接預算支援，直通萬那德政府財政系統",
+      "deck_en": "The first instalment of general budget support is channelled directly through government systems",
+      "coverage": [
+        "PACNEWS",
+        "澳洲駐萬那德高專公署"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲總理府（納卡馬爾協議生效聯合媒體稿，官方一手）",
+          "url": "https://www.pm.gov.au/media/entry-force-landmark-vanuatu-australia-nakamal-agreement",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "VBTC 萬那德廣播電視（萬那德國家媒體，引述新聞稿）",
+          "url": "https://vbtc.vu/australia-budget-support-vanuatu-nakamal-agreement/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IslandsBusiness（PACNEWS 2，12-15 通報稿）",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "萬那德在納卡馬爾協議架構下取得澳洲 500 萬澳元、約 4.11 億瓦圖的直接預算支援。PACNEWS 12 月 15 日通訊稿說，這是一筆新融資協議簽署後的首波一般預算支援，款項直接透過萬那德政府財政系統執行。\n\n依該稿記載，融資協議由當時代理副總理並兼任財政與經濟管理部長的教育與訓練部長，與澳洲駐萬那德高等專員 Max Willis 簽署。安排目的是支持政府主導的改革，包括改善公共財政管理、保護弱勢家戶與強化國家連結。威利斯說這代表兩國互信與合作的新層次，夥伴關係反映納卡馬爾的精神——兩國以平等身份共同努力。\n\n萬那德國家廣播電視台 VBTC 引述新聞稿報導，這筆資金在 12 月 4 日（星期五）宣布。總理 Jotham Napat 說協議為兩國經濟夥伴關係揭開新篇章，會「把投資、技術、基礎建設與更穩固的制度結合在一起，同時確保萬那德的優先項目繼續主導我們的發展」。VBTC 並提到澳洲是萬那德最大發展夥伴，2026-27 年度提供超過 8,330 萬澳元發展支援。\n\n背景：澳洲總理府與萬那德總理於 11 月 27 日發布聯合媒體稿，宣布 6 月簽署的納卡馬爾協議正式生效；首屆納卡馬爾委員會 10 月 15 日在坎培拉舉行。\n\n時序待釐清：PACNEWS 把這筆預算支援寫成「使協議生效」，與總理府 11 月 27 日已宣布生效的聯合媒體稿不一致；VBTC 與 PACNEWS 對撥款公布日也分別寫 12 月 4 日與 12 月 15 日，本檔不採信任何一方的因果寫法。",
+      "body_en": "Vanuatu has received AUD 5 million, about VT 411 million, in direct budget support under the Nakamal Agreement. A PACNEWS bulletin dated 15 December said the money is the first instalment of general budget support under a new financing agreement and will be channelled directly through Vanuatu's government financial systems. PACNEWS reported the financing agreement was signed by Vanuatu's Minister of Education and Training, acting as deputy prime minister and finance minister, and by Australian High Commissioner to Vanuatu Max Willis. The arrangement is intended to support government-led reforms, including public financial management, protection of vulnerable households and stronger national connectivity.\n\nWillis said the milestone marked a new level of trust and co-operation and that the partnership reflected the spirit of the nakamal, with the two countries working as equals towards shared priorities.\n\nVanuatu's national broadcaster VBTC, citing a press release, reported the announcement was made on Friday 4 December. Prime Minister Jotham Napat said the agreement opens a new chapter in the economic partnership, combining investment, skills, infrastructure and stronger institutions. VBTC also noted Australia is Vanuatu's largest development partner, providing more than AUD 83.3 million in 2026-27.\n\nThe agreement itself entered into force on 27 November, according to a joint media release from the Australian and Vanuatu prime ministers; it had been signed in June, and the inaugural Nakamal Committee met in Canberra on 15 October.\n\nTiming remains unresolved: PACNEWS describes the financing as bringing the agreement into force, which conflicts with the 27 November joint release, and VBTC and PACNEWS give different announcement dates.",
+      "body_status": "一手來源：澳洲總理府與萬那德總理 11 月 27 日聯合媒體稿（pm.gov.au，HTTP 200，用於確認協議生效日、簽署月份與首屆委員會日期）。第二來源：PACNEWS 12-15 通訊稿（經 IslandsBusiness 刊出，HTTP 200，含金額、簽署人職銜與威利斯談話）與萬那德國家廣播電視台 VBTC 報導（HTTP 200，含納帕特談話與 2026-27 發展支援總額）。澳洲外交部與澳洲駐萬那德高專公署網站（dfat.gov.au）多次抓取逾時，查不到該單位的對應新聞稿，因此高專公署未列為一手來源。金額換算（500 萬澳元＝4.11 億瓦圖）為來源自報，未自行驗算。澳洲外交部的納卡馬爾協議條約頁與委員會成果聲明雖可搜得，但本次未逐一開啟，正文因此不引用條約條文。"
+    },
+    "O-11": {
+      "headline_zh": "世界糧食計畫署為 5 個太平洋國家買下熱帶氣旋保險",
+      "headline_en": "WFP buys first tropical cyclone cover for five Pacific nations amid El Nino",
+      "deck_zh": "3 年期安排、年度給付上限 390 萬美元（WFP 新聞稿），觸發後數日內撥付",
+      "deck_en": "The three-year arrangement with PCRIC pays out within days when triggers are met",
+      "coverage": [
+        "WFP",
+        "PCRIC"
+      ],
+      "links": [
+        {
+          "outlet": "世界糧食計畫署 WFP（新聞稿，官方一手）",
+          "url": "https://www.wfp.org/news/pcric-and-wfp-put-pre-arranged-cyclone-finance-place-five-pacific-island-countries-el-nino",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "聯合國 ReliefWeb（同一新聞稿正式檔）",
+          "url": "https://reliefweb.int/report/fiji/pcric-and-wfp-joint-effort-strengthen-financial-preparedness-against-natural-disaster-amid-el-nino-concerns",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Parametric Insurance Reporter（產業報導，含保費數字）",
+          "url": "https://www.theinsurer.com/parametric-insurer/news/pcric-agrees-39-million-tropical-cyclone-cover-for-world-food-programme-2026-12-07",
+          "status": "restricted",
+          "status_code": "401"
+        },
+        {
+          "outlet": "IslandsBusiness (PACNEWS)",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "世界糧食計畫署（WFP）向太平洋巨災風險保險公司（PCRIC）買下區域性參數化熱帶氣旋保險，為斐濟、薩摩亞、索羅門群島、東加與萬那德預先安排人道應變資金。WFP 12 月 7 日在蘇瓦發布新聞稿說，這張保單為期 3 年、每年給付上限 390 萬美元，未來也擴大涵蓋其他災害。\n\nWFP 說，給付由事先約定的參數觸發，不必等待費時的事後損失評估，因此資金能在符合條件的氣旋來襲後數天內撥付，讓該機構儘速擴大對政府主導應變的支援。\n\nPCRIC 執行長 Aholotu Palu 說，這「是太平洋災後風險融資的重要一步，把 PCRIC 的工作帶到應變與復原的第一線」；WFP 太平洋多國辦公室代理國家主任 Emma Conlan 說，預先安排的資金能在災害演變成飢荒危機前觸及受影響家庭，並感謝美國政府資助此計畫。\n\n這張保單建立在雙方 2024 年建立的夥伴關係上；WFP 此前已為同 5 國部分分擔保費，並協助訂定國家撥款計畫，預先寫明一旦取得給付、政府管理的災害基金如何用在受影響家戶。\n\nWFP 說此舉屬於其災後風險融資工具箱的一環，把預警、預先融資、前瞻式作為與早期應變串起來，並呼應全球把「已預先安排的危機資金」佔比從約 2% 提高到 20% 的目標。",
+      "body_en": "The UN World Food Programme has bought regional catastrophic parametric tropical cyclone insurance from the Pacific Catastrophe Risk Insurance Company to pre-fund humanitarian responses in Fiji, Samoa, Solomon Islands, Tonga and Vanuatu. In a release issued from Suva on 7 December, WFP said the policy runs for three years and provides annual coverage of up to USD 3.9 million, extending to other disasters in future.\n\nBecause payouts are triggered by pre-agreed parameters rather than post-disaster loss assessments, funds can be released within days of a qualifying cyclone, allowing WFP to scale up support to national response efforts without delay.\n\nPCRIC chief executive Aholotu Palu said the purchase \"marks an important step forward for disaster risk financing in the Pacific, bringing PCRIC's work closer to the front lines of disaster response and recovery\", and that predictable financing matters most for communities already facing heightened El Nino risks.\n\nEmma Conlan, acting country director for WFP's Pacific Multi-Country Office, said pre-arranged finance lets the agency reach families \"before a disaster turns into a hunger crisis\", and credited United States government support for the initiative.\n\nThe policy builds on a partnership formalised in 2024 under which WFP has helped the same five countries access PCRIC coverage and has supported national disbursement plans setting out in advance how government disaster funds will reach affected households. WFP said the purchase fits its disaster risk financing toolkit, linking early warning, pre-arranged finance, anticipatory action and early response, and supports a global ambition to raise the pre-arranged share of crisis financing from about 2 per cent to 20 per cent.",
+      "body_status": "一手來源：WFP 12-07 新聞稿（wfp.org，HTTP 200，已讀全文）與聯合國 ReliefWeb 刊出的同一份新聞稿（HTTP 200）。刻意未寫的數字：既有 deck_zh 寫的「保費 200 萬美元」在 WFP 新聞稿中不存在，僅見於 Parametric Insurance Reporter（HTTP 401，付費／存取限制）與 Asia Insurance Review（多次抓取逾時），兩者均無法開啟，故正文不寫保費、僅保留新聞稿可證實的「3 年期」與「每年上限 390 萬美元」。給付觸發的風速與路徑門檻條件，來源未載，查不到。另需說明：原檔唯一連結 islandsbusiness.com 的 PACNEWS 12-15 通報頁（HTTP 200）經逐一比對後並未收錄本新聞稿，故該連結只作區域通訊來源背景、不是本檔事實依據。；原小標「保費 200 萬美元」經查世界糧食計劃署官方新聞稿（實測 200，僅載 「annual coverage of up to USD 3.9 million」）與 ReliefWeb 均無對應記載，僅見於需訂閱的產業媒體（實測 401），已自小標移除，不使用無出處的數字"
+    },
+    "O-12": {
+      "headline_zh": "聖嬰衝擊南太平洋，東加嚴重乾旱宣布緊急狀態",
+      "headline_en": "Severe drought grips Tonga as El Nino takes toll on South Pacific island nations",
+      "deck_zh": "東加、斐濟宣布國家緊急狀態，索羅門群島與巴布亞紐幾內亞亦宣布乾旱；機構警告明年兒童營養不良將惡化",
+      "deck_en": "Fiji, Tonga, Solomon Islands and PNG have declared emergencies as pastures turn brown and rivers dry",
+      "coverage": [
+        "PINA",
+        "RNZ Pacific",
+        "World Vision"
+      ],
+      "links": [
+        {
+          "outlet": "PINA（轉載新華社，12-14）",
+          "url": "https://pina.com.fj/2026-12-14/severe-drought-grips-tonga-as-el-nino-takes-toll-on-south-pacific-island-nations/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IslandsBusiness（PACNEWS 2，內含 RNZ Pacific 世界宣明會稿）",
+          "url": "https://islandsbusiness.com/pacnews/pacnews-two-15-december-2026",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "強烈聖嬰讓南太平洋今年異常乾旱。PINA 轉發新華社 12 月 14 日報導說，東加曾經綠意盎然的草原全面轉為枯黃，該國與斐濟都已宣布國家災害緊急狀態，東加政府也把這輪長期乾旱定性為重大天然災害。\n\n東加農業、糧食與林業部資深農學家 Taufa Tu'a 在政府設於 Vaini 的實驗農場說：「幾乎舉目所見，已經沒有多少綠色植被，土壤嚴重缺水。」他警告若聖嬰影響持續，東加與鄰近島國可能面臨糧食短缺，而恰逢收穫季節的農業生產已嚴重受創。\n\n副總理 Viliami Latu 在電視談話說，乾旱已嚴重衝擊日常生活、水資源、農業與畜牧，並可能進一步危及公共衛生。鄉村家戶仰賴的雨水箱見底，緊急水車開始送水；政府暫停洗車業務並推動全國節水。\n\n報導說中國駐東加大使館已為供水工作提供經費，包括協助受災的哈派群島行政；與哈派締有友好關係的廣東省東莞市也確認將提供經費，當地中國僑界捐贈飲用水。\n\n區域層面：PACNEWS 12 月 15 日刊出的 RNZ Pacific 報導說，世界宣明會與紐西蘭政府正協助巴布亞紐幾內亞與索羅門群島，斐濟、東加、索羅門群島與巴新都已宣布國家緊急狀態或乾災。世界宣明會紐西蘭分會計畫經理 Andy Robinson 說，巴新高地有些社區超市貨架已空、河川乾涸使貨輪必須減載運行，他擔心「兒童死亡率可能上升」，並說現在減災，才不會讓 2027 年變成人道危機。",
+      "body_en": "A strong El Nino has left the South Pacific unusually dry this year. A Xinhua report carried by PINA on 14 December said grasslands across Tonga that were once lush have turned brown and barren, and that Tonga and Fiji have both declared national disaster emergencies, with Tonga classifying the prolonged dry spell as a major natural disaster.\n\n\"Almost everywhere you look, there is hardly any green vegetation left, and the soil is severely deprived of moisture,\" said Taufa Tu'a, a senior agronomist at Tonga's Ministry of Agriculture, Food and Forests, speaking at a government farm at Vaini. He warned that Tonga and neighbouring island countries could face food shortages if the El Nino impact persists, with harvest-season production already hit.\n\nDeputy prime minister Viliami Latu said on television that the drought had seriously affected daily life, water resources, agriculture and livestock and could pose further public health risks. Rural rainwater tanks are running dry, emergency water trucks are making deliveries, and the government has suspended car-washing and launched water-saving campaigns.\n\nChina's embassy in Tonga has funded water supply work, including support for drought-hit Ha'apai, the city of Dongguan has confirmed financial support, and the local Chinese community has donated drinking water.\n\nRegionally, an RNZ Pacific report in PACNEWS on 15 December said World Vision and the New Zealand government are helping Papua New Guinea and the Solomon Islands prepare, and that Fiji, Tonga, the Solomon Islands and PNG have all declared national emergencies or droughts. World Vision New Zealand's Andy Robinson said shelves were empty in some PNG Highland communities and cargo vessels were running light as rivers dried up, warning of \"a potential risk for higher child mortality\".",
+      "body_status": "來源：PINA 12-14 轉載新華社稿（HTTP 200，東加部分的一手敘事來自新華社記者現場訪問，屬中國官方通訊社，正文已標明報導來源）與 PACNEWS 12-15 通報稿內的 RNZ Pacific 世界宣明會報導（HTTP 200，屬另一家新聞室，並獨立證實「斐濟、東加、索羅門群島與巴新已宣布國家緊急狀態或乾災」）。刻意未寫細節：東加宣布緊急狀態的正式公文與生效日期、以及斐濟緊急狀態的發布日期，兩個來源都未載，查不到，正文因此寫「已宣布」而不寫日期；傷亡與損失金額無來源，故不寫。記錄層的時序（12-14 至 12-15 來源自報、12-16 收錄）與本檔兩個來源的日期一致，未調整。"
+    },
+    "O-13": {
+      "headline_zh": "紐西蘭空軍啟用空戰與太空戰中心",
+      "headline_en": "RNZAF opens Air and Space Warfare Centre as New Zealand expands its military focus",
+      "deck_zh": "中心設於奧基亞基地，象徵紐國軍方擴大太空領域投入",
+      "deck_en": "The centre at RNZAF Base Ohakea marks a step in New Zealand's growing focus on the space domain",
+      "coverage": [
+        "New Zealand Defence Force",
+        "Oceania Aviation Insider"
+      ],
+      "links": [
+        {
+          "outlet": "紐西蘭國防軍 NZDF（官方新聞稿，一手）",
+          "url": "https://www.nzdf.mil.nz/media-centre/news/rnzaf-opens-air-and-space-warfare-centre/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Scoop（NZDF 新聞稿全文轉載）",
+          "url": "https://www.scoop.co.nz/stories/AK2612/S00481/rnzaf-opens-air-and-space-warfare-centre.htm",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Oceania Aviation Insider",
+          "url": "https://oceaniaaviationinsider.com/articles/rnzaf-opens-air-and-space-warfare-centre-as-new-zealand-expands-its-military-focus",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "紐西蘭皇家空軍的空戰與太空戰中心正式啟用。紐西蘭國防軍 12 月 14 日發布新聞稿說，啟用儀式本月稍早在奧基亞基地的集會堂 Tūrangawaewae 舉行，中心主任、空軍上校 Michael Duyvene de Wit 在接受中心的 taonga 後接任。\n\n稿中說，中心將與皇家空軍的航空與太空單位共事，理解現有與下世代通訊、感測與電子戰能力。航空兵力指揮官、空軍准將 Mark Whiteside 說，安全環境正以多數人未見過的步調改變：「科技演進快速，資訊瞬間流動，太空已成為日益被爭奪且關鍵的領域。戰爭的形態持續改變，不肯提前思考的人就有落後之虞。」他說中心的角色是「確保未來到來時我們已經準備好」，而不是預測未來。\n\nDuyvene de Wit 說，今年對這個團隊來說是「第 0 年」，工作放在制訂中心在國防軍內運作的政策，包括舉辦巡迴說明並與首長、前線單位及後勤支援接觸。\n\n明年進入「第 1 年」，規劃有 3 條主線：一是建立航空兵力領域的總行事曆以提升情境感知、找出重複與缺口，範圍涵蓋無人航空系統，也包括與第 62 中隊在太空領域接軌、理解衛星影像與依賴太空資產的通訊；二是與各單位推動集體訓練，將在明年的多國戰術飛行演習 Mobility Astra 中示範；三是持續與澳洲皇家空軍建立互操作性。\n\n中心也將處理「非動能效應」，包括網路加固、電子反制與網駭防護。明年的節點包括皇家空軍 90 週年與在澳洲舉行的多國演習 Exercise Talisman Sabre。",
+      "body_en": "The Royal New Zealand Air Force's Air and Space Warfare Centre has officially opened. In a release published 14 December, the New Zealand Defence Force said the opening ceremony was held earlier this month at Tūrangawaewae on RNZAF Base Ohakea, where the centre's director, Group Captain Michael Duyvene de Wit, received the centre's taonga.\n\nThe centre will work alongside the Air Force's air and space units to understand current and next-generation communications, sensor and electronic warfare capabilities. Air Component Commander Air Commodore Mark Whiteside said: \"Technology is evolving rapidly. Information moves instantly. Space has become an increasingly contested and critical domain. The nature of warfare continues to adapt, and those who fail to think ahead risk falling behind.\" The centre's role is \"to help ensure that when the future arrives, we are ready for it\", he said.\n\nDuyvene de Wit said 2026 had been \"year zero\", spent writing policy for how the centre fits inside the Defence Force through roadshows and engagement with leaders, frontline units and support elements.\n\nYear one has three lines of effort: a master event schedule across the air power domain to improve situational awareness, remove duplication and identify gaps, covering uncrewed aerial systems and alignment with No. 62 Squadron on satellite imagery and space-based communications; collective training to be demonstrated at next year's multinational exercise Mobility Astra; and continued interoperability with the Royal Australian Air Force.\n\nThe centre will also work on \"non-kinetic effects\" including network hardening, electronic countermeasures and cyber protections, ahead of a 2027 calendar that includes the RNZAF's 90th anniversary and Exercise Talisman Sabre.",
+      "body_status": "一手來源：紐西蘭國防軍官方新聞稿（nzdf.mil.nz，HTTP 200，已讀全文，所有引語逐字核對）與 Scoop 刊出的同一新聞稿全文（HTTP 200）。原檔唯一來源 Oceania Aviation Insider 屬航空產業部落格型網站、自標「Source: New Zealand Defence Force」，本次已補上國防軍原始稿。刻意未寫細節：來源只寫儀式「本月稍早」舉行、未給確切日期，正文因此不寫儀式日；該中心的編制人數、預算與成立公告日期均查不到，故不寫。RNZ 的同題材報導頁面實測為 JavaScript 挑戰頁（HTTP 200 但無內容），無法作為可開啟來源，未列入連結。"
+    },
+    "O-14": {
+      "headline_zh": "紐卡斯爾男子就恐襲未遂罪認罪",
+      "headline_en": "Man Pleads Guilty to Terror Plot Targeting NSW Labor MP",
+      "deck_zh": "案情為 2024 年持鎚與刀闖入新南威爾斯州工黨議員辦公室",
+      "deck_en": "Jordan Patten admitted attempting to engage in a terrorist act after entering an MP's office with a hammer and knife",
+      "coverage": [
+        "紐省警方",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-16/man-pleads-guilty-to-mp-terror-charge/107351248",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "紐卡斯爾先驅報",
+          "url": "https://www.newcastleherald.com.au/story/9410656/jordan-patten-pleads-guilty-in-newcastle-mp-terrorism-case",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "紐卡斯爾男子 Patten（案發時 18 歲、現年 22 歲，住在 Raymond Terrace）12 月 16 日在新南威爾斯州最高法院，就「意圖實施恐怖行為未遂」改採認罪。他在 2 月時曾對 3 項罪名採不認罪；16 日再以更新起訴書被傳訊，該起訴書僅保留 1 項違反聯邦《刑法》的意圖實施恐怖行為未遂罪。他透過影音連線從 Nowra 的懲教中心出庭。\n\n法官 Richard Weinstein 當場正式將他定罪，並訂 2027 年 4 月 2 日量刑。起訴書指他打算殺害工黨紐卡斯爾選區州議員 Tim Crakanthorp（克拉坎索普），理由是「他的工黨立場」。\n\n案情回到 2024 年 6 月 26 日。警方書證指出，Patten 在落網前數分鐘曾短暫進入克拉坎索普的市中心辦公室，當時他身穿突擊服裝、帶著鎚子與刀，在一隔街外被捕。他在紐卡斯爾市劇院的洗手間裡戴安全帽、口罩與防彈背心，過程全程直播。克拉坎索普當時不在辦公室，而是與州長 Chris Minns 一起在 Lake Macquarie 面對媒體。\n\n法官說，量刑時將採信監視器畫面、錄影與照片，Patten 事前分享的 205 頁自述文件也會完整送交法院；德肯大學研究暴力極端主義與恐怖主義的副教授 Joshua Roose 的報告同樣會被審酌。地方法院法官先前曾說，這起案件可能帶有「心理健康問題的色調」。\n\n克拉坎索普在聲明中說：「這件事對我、我的家人、我的幕僚，以及同樣在事件中受到威脅的博物館人員，都非常痛苦。」他說「政治暴力在全光譜惡性上升……對全國各地議員與幕僚的威脅增加，這是不可接受的。」",
+      "body_en": "Jordan Patten, 22, who was 18 at the time of the offending and lives in Raymond Terrace, changed his plea in the New South Wales Supreme Court on 16 December, admitting a single count of attempting to engage in a terrorist act. In February he had pleaded not guilty to three charges; he was re-arraigned on a fresh indictment containing only that one count, contrary to the Commonwealth Criminal Code, and pleaded guilty by audio-visual link from a correctional centre at Nowra.\n\nJustice Richard Weinstein formally convicted him and set sentencing for 2 April 2027. The charge sheet said Patten intended to kill Tim Crakanthorp, Labor's member for Newcastle, \"due to his position in the Labor Party\".\n\nPolice facts tendered in court said Patten momentarily entered Mr Crakanthorp's inner-city office minutes before his arrest on 26 June 2024, dressed in a commando outfit and carrying a hammer and knife. Footage showed him fitting a helmet, a surgical face mask and a ballistic vest in a bathroom at Newcastle's Civic Theatre, live-streaming it. Mr Crakanthorp was not there; he was speaking to reporters alongside premier Chris Minns at Lake Macquarie.\n\nJustice Weinstein said he would rely on CCTV, video and images at sentencing, and that a 205-page manifesto Patten shared beforehand would be tendered in full. A report from Deakin University associate professor Joshua Roose will also be considered. A Local Court judge had earlier observed the case could have \"overtones of mental health issues\".\n\nMr Crakanthorp said the ordeal had been \"very distressing\" for his family, staff and museum employees who were also threatened, adding that \"the increase in threats towards politicians and their staff across the nation is unacceptable\".",
+      "body_status": "沿用 12-16 已完成之查證與連結，未回退：認罪罪名為「單一」意圖實施恐怖行為未遂罪、法官 Richard Weinstein 已正式定罪、量刑日 2027-04-02、目標人物譯名統一為 Tim Crakanthorp（克拉坎索普，不用舊寫「克拉克安索普」）、來源以 ABC News 與紐卡斯爾先驅報原稿為準、可信度分級維持 B。一手／主要來源：ABC News 12-16 報導（HTTP 200，已讀全文，含出庭細節與雙方直接引語）與紐卡斯爾先驅報 12-16 報導（HTTP 200，僅取得開頭數段與標題、作者 Anna Falkenmire，其後內容為訂閱牆，屬部分受限）。數字差異需留意：先驅報寫「200-page manifesto」、ABC 寫「205 頁」，正文採法院書證轉述較明確的 ABC 版本。刻意未寫細節：辯方律師、檢方指控的另 2 項原罪名名稱與起訴日期，兩份來源都未完整載明，查不到，故只寫「曾對 3 項罪名不認罪」。12-17 未見新的審判進展。"
+    },
+    "O-15": {
+      "headline_zh": "新南威爾斯雪嶺林火過燃近 400 公頃，富林德斯島火勢控制",
+      "headline_en": "Firefighter Injured, Home Lost in Snowy Mountains Blaze",
+      "deck_zh": "圖馬特以東火場燒毀 1 棟民宅與多座附屬建物、1 名消防員受傷；富林德斯島林火近 1 個月後已控制",
+      "deck_en": "Nearly 400 hectares have burned east of Tumut, while the Flinders Island fire is now contained after 25 structures were destroyed or damaged",
+      "coverage": [
+        "新南威爾斯鄉郊消防局",
+        "Monitor the Situation"
+      ],
+      "links": [
+        {
+          "outlet": "ABC News（Goobarragandra Valley 火場）",
+          "url": "https://www.abc.net.au/news/2026-12-16/firefighter-injured-in-goobarragandra-valley-blaze/107504782",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ABC News（富林德斯島火勢控制）",
+          "url": "https://www.abc.net.au/news/2026-12-16/tas-flinders-island-bushfire-under-control/107505120",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "澳洲通訊社 AAP（富林德斯島善後）",
+          "url": "https://aapnews.aap.com.au/news/hard-to-fathom-island-grapples-with-bushfire-impact",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "新南威爾斯鄉郊消防局 Major Fire Update（Little River Rd Fire）",
+          "url": "https://www.rfs.nsw.gov.au/fire-information/major-fire-updates/mfu?id=20025",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "新州雪嶺地區圖馬特以東的 Goobarragandra 谷地林火自 12 月 15 日燒起，過燃面積近 400 公頃，在 Little River 一帶燒穿草地、灌木與松林。鄉郊消防局說火勢曾在星期二升到緊急級別、之後下調；James Morris 督察說火一度跨越 Goobarragandra 河，地面人員與重型機具通宵加固防火線並由飛機支援。\n\n消防局證實 1 棟民宅與多座附屬建物遭焚毀，ABC 理解該民宅屬於現在外州的 Snowy Valleys 區議員 Michael Inglis。1 名消防員手臂灼傷、現場處理後送醫；Essential Energy 說谷地有 44 戶停電，圖馬特已開設疏散收容中心。\n\n在谷地經營住宿的區議員 David Sheldon 說火勢曾逼近他的場域 800 公尺內：「昨天下午完全混亂，飛機、直升機多得像雪梨機場。」河川分區行動官 Brad Stewart 說風勢明顯比前一天小，可望在 16 日下午控制火場；消防局說起火原因仍不明，數日內派員調查。氣象局說炎熱天氣將持續，星期四可能有雷陣雨。\n\n另一端，塔斯馬尼亞富林德斯島林火經近 1 個月後已控制。火勢疑由 11 月初 1 道閃電引起，燒過島北的 Palana、Killiecrankie、Leeka 與 Wingaroo，過燃 18,718 公頃、約佔全島 13%，並有 25 棟建物遭焚毀或受損，含 1 棟民宅與約 12 座豪華露營帳。事故指揮官 Tony Wood 說防火線守住、但仍有明火，隊員還在 198 公里周長中的 11 公里上作業，並擔心強風高溫讓火場復燃。\n\nAAP 報導，超過 100 名消防員、重機與航空人員參與滅火，園林部長 Nick Duigan 說隊員在前線超過 27 天；塔州消防局同時啟用新的空中作業中心，讓滅火機不必再飛回澳洲大陸補給。",
+      "body_en": "A bushfire in the Goobarragandra Valley east of Tumut in the NSW Snowy Mountains has burned nearly 400 hectares since breaking out on Tuesday 15 December, burning grass, bushland and pine plantations near Little River. The Rural Fire Service said the fire reached emergency level on Tuesday before being downgraded, and Inspector James Morris said it jumped the Goobarragandra River, with crews and heavy machinery strengthening containment lines overnight.\n\nThe RFS said one house and several outbuildings were destroyed; the ABC understands the property belongs to Snowy Valleys councillor Michael Inglis. A firefighter suffered burns to his arms and was taken to hospital, Essential Energy said 44 homes lost power, and an evacuation centre opened in Tumut.\n\nFellow councillor David Sheldon said flames came within 800 metres: \"Yesterday afternoon was absolutely chaotic here... it was like Sydney Airport.\" The RFS said the cause remained unclear, while the Bureau of Meteorology forecast continued heat and possible thunderstorms on Thursday.\n\nOn Flinders Island, Tasmania, a fire believed to have been started by lightning in early November has been brought under control after almost a month, burning 18,718 hectares - more than 13 per cent of the island - and destroying or damaging 25 structures, including one home and about a dozen glamping tents. Incident controller Tony Wood said containment lines were holding but crews were still working 11 kilometres of a 198-kilometre perimeter.\n\nAAP reported more than 100 firefighters, machine operators and aviation personnel have worked the incident, with Parks Minister Nick Duigan saying crews had been on the fireground for more than 27 days. The Tasmania Fire Service has also opened a new Air Operations Centre so tankers can reload in-state.",
+      "body_status": "來源：ABC News 兩篇 12-16 報導（Goobarragandra 火場與富林德斯島，皆 HTTP 200，已讀全文）與澳洲通訊社 AAP 同題材報導（HTTP 200，不同新聞室，用於交叉過燃面積 18,718 公頃、25 棟建物與 100 人以上人力）。新南威爾斯鄉郊消防局 Major Fire Update 頁面實測 HTTP 403（blocked），官方火場卡原文未能開啟，因此「緊急級別」「疏散收容中心」等事項改以轉述消防局說法的 ABC 報導為據。依查證修正：原 deck_en 寫 25 棟建物「were lost」，實為「遭焚毀或受損」（destroyed or damaged，ABC 與 AAP 一致），已照實改寫。刻意未寫細節：Goobarragandra 火場是否已達成控制，來源只寫「可望在今天下午控制」，屬進行式而非結果，正文未寫成已控制；損失金額無來源，查不到，故不寫。"
+    }
+  }
+}

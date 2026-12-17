@@ -1,0 +1,650 @@
+{
+  "_說明": "歐洲補強檔。連結均取自實際搜尋結果，並逐條實連驗證。headline_en 若為外媒原始標題則原樣收錄；無英文原始標題者（如義語、西語來源）由本彙整依原意譯寫。",
+  "day": "2026-12-16",
+  "stories": {
+    "E-01": {
+      "headline_zh": "俄烏完成最大戰俘交換首階段，各返 500 人",
+      "headline_en": "Russia and Ukraine carry out prisoner exchange agreed last week",
+      "deck_zh": "12-15 首階段雙方各返 500 人、共 1,000 人；1,702 對 1,702（共 3,404 人）為美方 12-11 宣布的協議規模，最終人數待 12-16 第二階段結算後公布",
+      "deck_en": "The 1,702-for-1,702 swap, described by both sides as the war's largest, continues on Dec 16",
+      "coverage": [
+        "烏克蘭國家通訊社",
+        "塔斯社",
+        "安那杜通訊社",
+        "Kyiv Independent",
+        "德國之聲",
+        "The Edge Malaysia",
+        "RBC-Ukraine"
+      ],
+      "links": [
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/morning-briefing-dec-16-2026/4160772",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-society/4195563-ukraine-brings-home-500-more-defenders-in-first-stage-of-major-prisoner-exchange.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-society/4195632-zelensky-announces-second-stage-of-largescale-prisoner-exchange.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社 TASS",
+          "url": "https://tass.com/politics/2235541",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "安那杜通訊社 Anadolu",
+          "url": "https://www.aa.com.tr/en/eurasia/russia-ukraine-launch-largest-ever-prisoner-exchange-involving-1-702-servicemen-from-each-side/4159811",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "德國之聲 DW",
+          "url": "https://www.dw.com/en/russia-and-ukraine-stage-largest-prisoner-exchange/live-80226795",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（第二階段各 502 人）",
+          "url": "https://www.ukrinform.net/rubric-society/4195948-second-stage-of-major-swap-brings-502-more-ukrainian-pows-home.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（交換進度與後續規劃）",
+          "url": "https://www.ukrinform.net/rubric-society/4195918-another-major-prisoner-exchange-planned-by-yearend-arakhamia-says.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社 TASS（俄國防部：第二日各 502 人、兩日累計 1,002 人）",
+          "url": "https://tass.com/politics/2236343",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社 TASS（美方特使庫什納談話）",
+          "url": "https://tass.com/world/2236041",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "published": "2026-12-15",
+      "body_status": "以烏克蘭國家通訊社（Ukrinform，HTTP 200）與塔斯社（TASS，HTTP 200）各自主動證實的人數為主：12-15 各 500 人、12-16 各 502 人、兩日累計各 1,002 人，兩家通訊社的數字一致；安那杜（HTTP 200）確認交換地點在白俄羅斯戈梅爾、由阿聯酋與美國調停，Kyiv Independent（HTTP 200）提供 78 次交換與阿布達比會談背景。1,702 對 1,702（3,404 人）依查證為美方 12-11 宣布的協議規模：塔斯社報導由 Ushakov 宣布普丁提議 12-15 至 16 交換、川普在通話後給出 3,404 人這個數字，故內文不寫成已完成。庫什納「節前返家」之說出自其 12-16 對 Fox News 的談話（塔斯社轉述，HTTP 200），屬預期而非結果。刻查不到、因此未寫：雙方交換人員的完整名冊與國籍組成、第三階段日期與人數。12-17 凌晨覆核：兩家通訊社最新都只更新到 12-16 第二階段，尚無新階段完成的記載。；第二階段各 502 人、兩日累計各 1,002 人經烏克蘭（Ukrinform、RBC-Ukraine、Kyiv Independent）與俄羅斯（塔斯社 12-16 兩篇、Interfax）雙邊各自證實；另有雙方官員表示年底前擬再交換約各 700 人",
+      "_來源更正": "移除預測報連結：overmorrownews.com 版面自述「Every report in this edition is a forecast…with its probability」，屬推測而非事實來源",
+      "body_zh": "俄烏 12 月 15 日至 16 日在白俄羅斯戈梅爾與邊境檢查站，完成這場戰爭以來最大的戰俘交換前兩階段。烏克蘭總統澤倫斯基與俄羅斯國防部同聲證實：15 日雙方各返 500 人（共 1,000 人），16 日各返 502 人，兩日累計各有 1,002 人。\n\n至於 1,702 對 1,702、合計 3,404 人，是美方 12 月 11 日在川普與普丁通話後宣布的協議規模，並非已完成的人數。美方特使庫什納 16 日說「今天是重大突破」，預期這 3,404 人能在耶誕節前返家。\n\n烏克蘭國會人權監察使 Lubinets 說，15 日的 500 人是第 78 次交換，其中 387 人（77.4%）屬烏軍、480 人（96%）為士兵與士官；截至 12 月，烏克蘭已接回 9,083 名軍人與 915 名平民。\n\n澤倫斯基說，返國者來自頓涅茲克、哈爾基夫等方向，「下一個階段應在不久的將來進行」，並感謝美方調停；交換源於 11 月 10 日至 11 日阿布達比的烏、美、俄三方會談。",
+      "body_en": "Russia and Ukraine completed the first two stages of the war's largest prisoner exchange on 15 and 16 December, at Gomel in Belarus and the Novaya Guta crossing on the border. President Volodymyr Zelensky and the Russian Defence Ministry independently confirmed the same figures: 500 returned by each side on 15 December and 502 on 16 December, a running total of 1,002 on each side.\n\nThe 1,702-for-1,702 figure, or 3,404 prisoners, is the scale of the deal announced by the US side on 11 December after a call between Donald Trump and Vladimir Putin, not a completed count. US envoy Jared Kushner, attending the swap in Gomel, called it \"a great breakthrough\" and said the 3,404 would rejoin their families before the holidays; that total has not been settled by either side.\n\nUkrainian ombudsman Dmytro Lubinets said the 500 released on 15 December, the 78th exchange since the invasion, included 387 armed forces personnel (77.4%) and 480 enlisted ranks and sergeants (96%). He put the cumulative number brought back by Ukraine at 9,083 service members and 915 civilians.\n\nZelensky said the released men had fought in the Donetsk and Kharkiv sectors, thanked Washington for its mediation, and said further stages should follow shortly. The swap was agreed during trilateral talks between Ukraine, the United States and Russia in Abu Dhabi on 10 and 11 November, mediated by the UAE and the United States."
+    },
+    "E-02": {
+      "headline_zh": "俄軍飛彈襲基輔，7 死 20 傷含 4 名兒童",
+      "headline_en": "Seven killed, 20 injured in Russian missile attack on Kyiv on Dec 15",
+      "deck_zh": "第聶伯羅另有 1 死；熱力管線受損影響兩區供熱，烏方稱防空攔截 116 架無人機",
+      "deck_en": "Ballistic missiles and 140 drones hit Kyiv and Dnipro as a heating pipeline was damaged",
+      "coverage": [
+        "Ukrinform",
+        "RBC-Ukraine",
+        "Reuters",
+        "Anadolu",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-ato/4195702-seven-killed-at-least-10-injured-in-russian-missile-attack-on-kyiv-on-dec-15.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/news/russian-strike-on-kyiv-leaves-20-injured-1797404669.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（空軍統計：140 架無人機、擊落 116 架）",
+          "url": "https://www.ukrinform.net/rubric-ato/4195721-air-defense-forces-neutralize-116-drones-used-by-russia-to-attack-ukraine-overnight.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（第聶伯羅彼得羅夫斯克州 2 死）",
+          "url": "https://www.ukrinform.net/rubric-ato/4195714-two-people-killed-in-russian-attacks-on-dnipropetrovsk-region.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（基輔 2 區供熱可能中斷）",
+          "url": "https://www.ukrinform.net/rubric-ato/4195669-critical-infrastructure-facility-damaged-in-kyiv-heating-disruptions-possible-in-two-districts.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社 TASS（俄國防部聲明的打擊目標，未經獨立驗證）",
+          "url": "https://tass.com/politics/2235949",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "俄軍 12 月 15 日入夜後以彈道飛彈與大量無人機襲擊烏克蘭。烏克蘭空軍公布的統計顯示，自 15 日 18 時起，俄軍自布良斯克與羅斯托夫州發射伊斯坎德爾-M／S-400 彈道飛彈，並出動 140 架攻擊型無人機，其中 75 架為噴射動力的沙赫德型；截至 16 日 8 時，防空部隊擊落或壓制 116 架，20 處地點被擊中。\n\n基輔市的部分，市長克利奇科與市軍政部門更新：飛彈攻擊造成 7 人死亡、20 人受傷，含 4 名兒童，其中 1 名傷者送醫後不治。Obolonskyi 區有汽車與公車站起火、鄰棟窗框與立面受損；Podilskyi 區一棟非住宅建物火災、一條熱力管線破損漏水。市長稱關鍵基礎設施受損，這 2 區供熱可能中斷。\n\n第聶伯羅彼得羅夫斯克州軍政首長 Hanzha 說，同夜該州 2 人死亡，含第聶伯羅市 1 名 37 歲女性，另有校舍與電車受損。\n\n俄羅斯國防部則稱當夜打擊基輔、哈爾基夫、第聶伯羅等地的國防工業與能源設施，點名基輔熱電廠 2 號；此為單方版本，尚無獨立驗證。",
+      "body_en": "Russian forces struck Ukraine with ballistic missiles and mass drone waves after nightfall on 15 December. Figures published by Ukraine's Air Force say that from 18:00 the Russians fired Iskander-M and S-400 ballistic missiles from Bryansk and Rostov regions and launched 140 attack drones, 75 of them jet-powered Shahed-type. By 08:00 on 16 December air defences had shot down or suppressed 116 drones, with impacts recorded at 20 locations.\n\nIn Kyiv, mayor Vitalii Klitschko and the city military administration said the missile strike killed 7 people and injured 20, including 4 children, with one victim dying in hospital. Cars and a bus stop burned in the Obolonskyi district, damaging a neighbouring building's windows and facade, while a non-residential building caught fire in Podilskyi and a heating pipeline was breached; the mayor said damage to critical infrastructure could interrupt heat supply in both districts.\n\nOleksandr Hanzha, head of the Dnipropetrovsk regional administration, said 2 people died in the region that night, including a 37-year-old woman in Dnipro, with damage to a school and a tram.\n\nThe Russian Defence Ministry said it hit defence-industrial and energy facilities in Kyiv, Kharkiv and Dnipro, naming Kyiv's CHPP-2. That account is the Russian side's own and has not been independently verified.",
+      "body_status": "傷亡與供熱細節以烏克蘭國家通訊社（HTTP 200，引述基輔市應急部門、市長克利奇科與市軍政部門的 Telegram 更新）為主，經 RBC-Ukraine（HTTP 200）交叉核對；飛彈與無人機數量、擊落數取自烏克蘭空軍統計之 Ukrinform 報導（HTTP 200）；第聶伯羅彼得羅夫斯克州死傷取自該州軍政首長 Hanzha 之 Ukrinform 報導（HTTP 200）；俄方打擊目標取自塔斯社對俄國防部聲明的報導（HTTP 200），屬單方說法、未獨立驗證，內文已標明。注意：Ukrinform 記載第聶伯羅彼得羅夫斯克州當夜共 2 死（第聶伯羅市 1 人、Kamianske 區 1 人）。刻查不到、因此未寫：該州傷者人數、彈道飛彈的攔截成功率與發射總數。原站上安那杜新聞網（anews.com.tr）連結實測 404，已移除，改以塔斯社與 ukrinform 兩份可開頁面替代。"
+    },
+    "E-03": {
+      "headline_zh": "克宮稱歐洲領導人 G20 抨擊普丁「在預期之內」",
+      "headline_en": "Kremlin calls European leaders' G20 criticism of Putin 'expected'",
+      "deck_zh": "佩斯科夫指歐方「全面否定俄羅斯」並沿虛無主義路徑加壓；又稱普丁講完後續聽半小時，並非立即離線",
+      "deck_en": "Dmitry Peskov said Europeans adhered to a stance of 'total rejection' of Russia, and disputed claims Putin left the summit call early",
+      "coverage": [
+        "塔斯社",
+        "interfax",
+        "The Straits Times",
+        "POLITICO"
+      ],
+      "links": [
+        {
+          "outlet": "塔斯社（原文）",
+          "url": "https://tass.com/politics/2235267",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社（原文）",
+          "url": "https://tass.com/politics/2235313",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "interfax（原文）",
+          "url": "https://www.interfax.ru/russia/1135705",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/world/europe/kremlin-says-european-g20-criticism-of-putin-reflects-refusal-to-narrow-positions-on-ukraine",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "塔斯社（12-15 克宮記者會重點整理，含「虛無主義路徑」與「續聽半小時」原文）",
+          "url": "https://tass.com/politics/2235377",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_status": "以塔斯社 12-15 兩則新聞稿與同日克宮記者會重點整理（含「虛無主義路徑」與「發言後續聽約半小時」的原始談話，HTTP 200）、interfax 原文（HTTP 200）為主，英文經星報所刊路透稿（HTTP 200）交叉核對；歐洲領導人批評普丁的名單取自路透稿，非俄方說法。刻查不到、因此未寫：佩斯科夫談話的完整逐字稿、各國領袖在峰會發言的原始全文。",
+      "published": "2026-12-15",
+      "link_note": "",
+      "body_zh": "克里姆林宮發言人佩斯科夫 12 月 15 日對記者說，歐洲領導人在邁阿密 G20 峰會批評普丁的俄方立場，是「預期中的批評」，並反駁德國總理梅爾茨「講完就下線」的說法。\n\n「這是預期中的批評，歐洲人持有一套大家清楚的立場。」佩斯科夫說，「歐洲人現在完全否定俄羅斯，也否定任何理解俄方立場、縮近兩方立場的嘗試。」他指歐方「走在一條虛無主義的路徑上」，「一邊談啟動談判的意圖，一邊敲定新一輪制裁、繼續供應武器，很難說這是有利和平解決的氣氛」。\n\n關於普丁 12 月 14 日視訊與會是否提前離線，佩斯科夫說普丁在發言前聆聽前面的演說，發言後「也聽了大約半小時」；依峰會規則，與會者只在現場看到他發言的畫面，「這提供給德方參考」。克宮並對美方安排發言機會表示滿意。\n\n路透報導，英國首相柏南姆在峰會開場把結束戰爭的責任歸給克宮，梅爾茨、法國總統馬克宏、義大利總理梅洛尼與加拿大總理卡尼跟進；普丁未親身與會，並否認戰爭是非法入侵。佩斯科夫說，克宮想了解歐洲人以這樣的立場能否對解決烏克蘭衝突作出貢獻。",
+      "body_en": "Kremlin spokesman Dmitry Peskov told reporters on 15 December that European leaders' criticism of Vladimir Putin at the G20 summit in Miami was \"expected criticism\", and pushed back at German Chancellor Friedrich Merz's remark that Putin had logged off without listening.\n\n\"This is the criticism we expected. Europeans adhere to a well-known position and we are aware of it,\" Peskov said, adding that Europeans were \"completely rejecting Russia and all attempts to understand its position and bring the two sides closer\". He said they were \"following a nihilistic path, a path of attempts to continue exerting pressure on Russia\", and that talking about starting negotiations while agreeing new sanctions packages and continuing arms supplies \"is hardly an atmosphere that fosters a peaceful settlement\".\n\nOn Putin's video address of 14 December, Peskov said the president listened to the speakers before him and \"for about half an hour after his own speech\", and that under the summit's rules participants saw him only while he was speaking — a point he directed at the German side. The Kremlin said it was satisfied that the host country had arranged for Putin to address the meeting.\n\nReuters reported that British Prime Minister Andy Burnham led the criticism at the summit's opening, with Merz, French President Emmanuel Macron, Italian Premier Giorgia Meloni and Canadian Prime Minister Mark Carney echoing him. Putin, who did not attend in person, denied the war was an illegal invasion."
+    },
+    "E-04": {
+      "headline_zh": "歐洲議會表決放寬 2035 年汽車排放目標",
+      "headline_en": "European Parliament votes to weaken car emission targets",
+      "deck_zh": "363 票對 189 票、102 票棄權，通過把 2035 年車隊減排目標由 100% 降為 95%（最多 7.5% 以歐盟境內低碳鋼信用抵償），取代原本的燃油車禁令；下一步進入與成員國的三方談判",
+      "deck_en": "MEPs adopted a 95% 2035 fleet-wide CO2 target, down from 100%, with up to 7.5 points compensable by EU low-carbon steel credits, and will now open talks with member states",
+      "coverage": [
+        "歐洲議會",
+        "Polidato",
+        "Cupure"
+      ],
+      "links": [
+        {
+          "outlet": "Polidato",
+          "url": "https://polidato.com/briefs/2026-12-15-european-parliament-votes-to-weaken-car-emission-targets",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室（官方新聞稿，表決結果與條文內容）",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐洲議會 12 月 15 日在史特拉斯堡通過新車與廂型車二氧化碳排放目標修正案的立場，363 票贊成、189 票反對、102 票棄權，接下來將與歐盟成員國展開三方談判。\n\n依歐洲議會新聞室公布內容，議員把 2035 年車隊減排目標從原本的 100% 下調至 95%，也就是不再以全面禁售燃油車為目標；其中最多 7.5% 須以歐盟境內生產的低碳鋼信用額度抵償。廂型車則設定 2030 年減排 35%、2035 年減排 80%，同樣可使用最多 7.5% 的低碳鋼信用。\n\n新聞室也說明，議會採行新的「零排放車輛」定義，除排氣管零排放的車輛外，納入完全使用合格再生能源與低碳燃料的車輛。為提高電動車比重，歐盟境內生產、車長不超過 4.2 公尺的小型電動車在計算平均排放時以 1.4 輛計，高能效電動車以 1.2 輛計。\n\n報告人、義大利籍議員 Salini 說，這次表決「是歐洲汽車產業的轉捩點」，「脫碳不代表強迫採用單一技術」。該案源於執委會 2025 年 12 月提出的規則草案。",
+      "body_en": "The European Parliament adopted its negotiating position on revised CO2 targets for cars and vans in Strasbourg on 15 December, by 363 votes to 189 with 102 abstentions, clearing the way for trilogue talks with EU member states.\n\nUnder the text described in Parliament's own press release, the 2035 fleet-wide CO2 reduction target falls from 100% to 95%, dropping the effective ban on combustion-engine registrations, and up to 7.5 percentage points must be compensated with credits for low-carbon steel made in the EU. For vans, MEPs want a 35% cut by 2030 and 80% by 2035, again with up to 7.5% steel credits, which can also be used before end-2034 counting no more than 3% towards the targets.\n\nParliament also revised the definition of \"zero-emission vehicle\" to include vehicles running exclusively on eligible renewable and low-carbon fuels. To lift electric-vehicle shares, small EVs up to 4.2 metres made in the EU would count as 1.4 vehicles in a manufacturer's average, and highly efficient EVs as 1.2.\n\nRapporteur Massimiliano Salini said the vote \"marks a turning point for the European automotive industry\" and that \"decarbonisation does not mean imposing one technology\". The file originates from a Commission proposal of December 2025.",
+      "body_status": "全則以歐洲議會新聞室官方新聞稿（實測 HTTP 200）為唯一依據：363/189/102、2035 年目標 100%→95%、最多 7.5% 歐盟境內低碳鋼信用抵償、廂型車 35%／80%、零排放車輛新定義、super credit 計算與 Salini 談話皆見於該稿；立法進程另以議會 12-16 新聞稿交叉比對（HTTP 200）。依查證修正：原小標寫「以 2035 年較 2021 年減排 87.5% 取代燃油車禁令，門檻低於執委會提議的 90%」——官方公布值是 95% 目標加最多 7.5% 信用抵償，87.5% 只是由此推導的數字，而「執委會提議 90%」與減排基準年在官方新聞稿均查無依據，故小標已改為官方口徑（https://www.europarl.europa.eu/news/en/press-room/20261210IPR49328/revised-co2-emission-targets-and-more-incentives-for-cleaner-cars）。刻查不到、因此未寫：執委會提案的具體門檻數值、表決的黨團分布。原站上 Polidato 屬聚合站、Cupure 回 403，均不採為事實依據。"
+    },
+    "E-05": {
+      "headline_zh": "歐洲議會今日表決印尼貿易協定並辯論退場俄羅斯原油",
+      "headline_en": "European Parliament to vote on two Indonesia trade deals and debate phasing out Russian oil on 16 December",
+      "deck_zh": "俄油佔比已由 2022 年初 27% 降至 2%，僅剩 2 個會員國仍在進口",
+      "deck_en": "EU oil imports from Russia have fallen from 27% in early 2022 to 2%, with two member states still buying",
+      "coverage": [
+        "歐洲議會新聞室",
+        "Cyprus Inform"
+      ],
+      "links": [
+        {
+          "outlet": "Cyprus Mail",
+          "url": "https://www.kiprinform.com/en/news/european-parliament-to-vote-on-two-indonesia-trade-deals-and-debate-phasing-out-russian-oil-on-16-december/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室（12-16 當日議程 ep-today）",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49323/ep-today",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室（對印尼 2 項協定表決結果）",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐洲議會 12 月 16 日院會議程以俄羅斯能源、對印尼貿易協定與大型科技課責為主軸。依議會新聞室當日議程，10 時 45 分議員與執委 Jørgensen 辯論退場俄羅斯原油的迫切需要；新聞室引述執委會數據，俄油在歐盟進口佔比已從 2022 年初的 27% 降到目前的 2%，僅剩 2 個會員國仍在進口。\n\n中午 12 時表決 2 項歐盟與印尼協定；13 時起是 S&D 黨團要求的主題辯論「讓大型科技負起責任」。另有 15 時歐洲檢察署權限、17 時 15 分機器人與自主系統 2 場辯論，排定 17 日表決。\n\n18 時就 3 項人權議題緊急辯論：突尼西亞新聞自由（點名 Dahmani 等 5 名記者）、約旦河西岸定居者攻擊教堂與宗教自由，以及阿富汗在「第 18 號命令」下對女性權利的限制與童婚制度化。\n\n表決結果依新聞室公布：綜合經濟夥伴協定以 471 票贊成、91 票反對通過，投資保護協定以 528 票贊成、75 票反對通過，前者將消除超過 98% 稅目項目的進口關稅。",
+      "body_en": "The European Parliament's Strasbourg agenda for 16 December centred on Russian energy, the Indonesia trade files and Big Tech accountability. Parliament's own \"EP today\" release said MEPs and Commissioner Dan Jørgensen debated the urgent need to phase out imports of Russian oil from 10:45; citing European Commission data, it notes that Russian oil has fallen from 27% of EU imports at the start of 2022 to 2% today, with only two member states still buying, after Parliament and member states agreed in December 2025 to phase out Russian gas and prepare the oil phase-out.\n\nTwo agreements with Indonesia were voted on at noon, and the topical debate requested by the S&D group on making Big Tech accountable ran from 13:00 with Executive Vice-President Henna Virkkunen and Thomas Byrne for the Irish presidency. Debates on extending the powers of the European Public Prosecutor's Office at 15:00 and on robotics and autonomous systems at 17:15 were scheduled for a vote on 17 December.\n\nFrom 18:00 MEPs held urgent debates on press freedom in Tunisia, naming five journalists, on Israeli settler attacks on churches in the West Bank, and on restrictions on women's rights and the institutionalisation of child marriage in Afghanistan under \"Decree 18\".\n\nParliament's separate release on the Indonesia votes records that the Comprehensive Economic Partnership Agreement passed 471 to 91 with 80 abstentions and the Investment Protection Agreement 528 to 75 with 40, the former removing import duties on more than 98% of tariff lines.",
+      "body_status": "以歐洲議會新聞室的當日議程稿（ep-today，HTTP 200）與對印尼協定表決結果稿（HTTP 200）為主，兩者皆為一手發布；另以賽普勒斯通訊社（Cyprus Inform，HTTP 200）對同一議程的報導交叉核對。俄油 27%→2%、僅剩 2 個會員國進口、各場次時間與緊急辯論名單皆出自議會新聞室。刻查不到、因此未寫：俄油議題的表決結果（該場次為辯論而非立法表決）、12-16 其他臨時加案的票數。"
+    },
+    "E-06": {
+      "headline_zh": "歐盟領導人今日晚間召開烏克蘭專題峰會",
+      "headline_en": "EU leaders to hold short summit on 16 December with Ukraine as sole agenda item",
+      "deck_zh": "結論草稿呼籲俄方先同意能源停火與黑海民用船隻安全通行；澤倫斯基 17 日赴布魯塞爾",
+      "deck_en": "Draft conclusions urge an energy ceasefire and safe passage for civilian vessels in the Black Sea",
+      "coverage": [
+        "European Pravda",
+        "Agence Europe"
+      ],
+      "links": [
+        {
+          "outlet": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026-12-14/8067712",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Agence Europe",
+          "url": "https://agenceurope.eu/en/bulletin/article/14004/22/once-again-european-council-expected-to-reiterate-support-for-ukraine",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室（梅措拉 12-16 在歐洲理事會發言全文）",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/metsola-to-eu-leaders-our-resolve-and-support-to-ukraine-must-continue",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐盟 27 國領導人 12 月 16 日晚間在布魯塞爾召開歐洲理事會，烏克蘭是唯一議題。歐洲真理報引述歐盟消息人士稱，領導人會前先與印度總理莫迪共進晚餐，峰會 20 時後開始。\n\n依安閣斯歐洲通訊社取得、12 月 15 日版本的結論草稿，領導人將再度確認支持基輔，強調必須讓烏克蘭維持韌性、具備預算與軍事手段以行使固有自衛權，「在談判出公正且持久和平時有盡可能強的立場」。草稿呼籲俄羅斯展現真正談判意願，認為全面無條件停火是和平程序的前提，並作為「停止敵對行動的第一步」「敦促俄羅斯同意能源停火與黑海民用船隻的安全通行」。\n\n軍援方面，草稿要求緊急增加雙邊協助，「特別是防空與飛彈防禦能力」。填補烏克蘭 2027 年預算缺口的 450 億歐元貸款不在本次議程，領導人僅承諾滿足基輔的財政需求。\n\n澤倫斯基 17 日前往布魯塞爾，16 日早些時候在巴黎參加反飛彈聯盟會議。歐洲議會主席梅措拉 16 日在峰會發言說，「和平需要雙方坐在桌上，本週的跡象顯示目前只有烏克蘭準備好」，財政支持與意志必須持續。",
+      "body_en": "The EU's 27 leaders met in Brussels on the evening of 16 December for a European Council devoted to a single item, Ukraine. European Pravda, citing EU sources, reported that leaders dined with Indian Prime Minister Narendra Modi beforehand and that the session began after 20:00 and was expected to run several hours; no exact start time was published.\n\nIn draft conclusions dated 15 December, obtained by Agence Europe, the leaders again confirm support for Kyiv, saying it is critical that Ukraine \"remains resilient\" and keeps the budgetary and military means to exercise its inherent right of self-defence so it is \"in the strongest possible position to negotiate a just and lasting peace\". The text urges Russia to show genuine willingness to negotiate, calls a full and unconditional ceasefire essential, and — \"as a first step towards a cessation of hostilities\" — urges Russia to agree an energy ceasefire and safe passage for civilian vessels in the Black Sea.\n\nOn military aid, leaders were expected to call for an urgent increase in bilateral assistance, \"in particular for air and missile defence capabilities\". The new 45 billion euro loan meant to cover Ukraine's 2027 budget gap was not on the agenda.\n\nVolodymyr Zelensky was due in Brussels on 17 December, after an anti-ballistic missile coalition meeting in Paris. European Parliament President Roberta Metsola, addressing the summit, said \"peace needs two sides at the table, and the indications this week are that for now only Ukraine is ready\".",
+      "body_status": "以安閣斯歐洲通訊社（Agence Europe，HTTP 200）取得的 12-15 版結論草稿引文為主，歐洲真理報（Ukrainska Pravda，curl 回 403，屬擋爬，已改用完整瀏覽器用戶端開取 HTTP 200 並讀到內文；連結 status 照 curl 結果記 blocked）對會期、議程與 20 時後開始的報導為第二來源；梅措拉的峰會發言取自歐洲議會新聞室 12-16 官方新聞稿（HTTP 200）。450 億歐元貸款不在本次議程一事出自安閣斯歐洲。刻查不到、因此未寫：峰會實際開始與結束時間、結論是否照草稿定稿（歐洲理事會官網 consilium.europa.eu 對本機客戶端回 403，無法查驗正式結論文本）。12-17 覆核：本次查核（12-17 清晨 UTC）未取得 16 日夜間峰會的正式結論或記者會全文，故內文對草稿一律以「呼籲、寫道」等進行式表述，不寫成已生效結論。"
+    },
+    "E-07": {
+      "headline_zh": "歐央行管理委員會今日開會，明日宣布利率決定",
+      "headline_en": "Morning note: the agenda for Wednesday 16 December",
+      "deck_zh": "為期 2 日會議；同時處理下任總裁接任程序與執行董事會人事",
+      "deck_en": "Two-day Governing Council meeting opens in Frankfurt; rate decision due tomorrow",
+      "coverage": [
+        "Il Sole 24 Ore",
+        "Overmorrow"
+      ],
+      "links": [
+        {
+          "outlet": "Il Sole 24 Ore",
+          "url": "https://en.ilsole24ore.com/art/morning-note-the-agenda-for-wednesday-16-december-AJFaRdnC",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲央行（主要利率與生效日）",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲央行（管理委員會決策公布時程）",
+          "url": "https://www.ecb.europa.eu/press/govcdec/html/index.en.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室（德科斯與執行董事會人事表決）",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49332/meps-endorse-pablo-hernandez-de-cos-for-european-central-bank-president",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐央行管理委員會 16 日在法蘭克福開始為期 2 日的會議，利率決定依慣例在翌日 17 日 14 時 15 分（歐洲中部時間）公布。按仍適用的決定，三大政策利率為存款便利 2.50%、主要再融資 2.65%、邊際借貸 2.90%，自 2026 年 9 月 16 日生效。\n\n歐元區央行人事同天也在峰會議程上。歐洲議會 12 月 10 日以無記名投票表達意見：477 票贊成、89 票反對、37 票棄權，支持西班牙籍候選人德科斯出任下任行長；另以 467 票贊成法國籍的 Boone、478 票贊成德國籍的 Brunnermeier 進入執行董事會。\n\n依歐盟運作條約第 283 條第 2 項，行長、副行長與執行董事會其他成員由歐洲理事會以歐元區會員國合格多數任命，並須先諮詢議會與管理委員會。德科斯將接替 2027 年 2 月卸任的拉嘉德；梅措拉 16 日在峰會上向拉嘉德致謝，並歡迎他盡早推出數位歐元。\n\n截至 17 日清晨查核時，歐央行新聞稿清單最新一筆仍為 14 日，利率決定尚未公布。",
+      "body_en": "The European Central Bank's Governing Council opened a two-day meeting in Frankfurt on 16 December, with the rate decision due the next day, published as a press release at 14:15 CET. Under the decision still in force, effective 16 September 2026, the deposit facility stands at 2.50%, main refinancing operations at 2.65% and the marginal lending facility at 2.90%.\n\nEurosystem personnel was also on the EU leaders' agenda the same day. Parliament gave its opinion on 10 December by secret ballot: Spanish candidate Pablo Hernández de Cos was endorsed as the next ECB president by 477 votes to 89 with 37 abstentions, while France's Laurence Boone was approved 467 to 128 with 30 abstentions and Germany's Markus K. Brunnermeier 478 to 91 with 51.\n\nParliament's press release notes that under Article 283(2) TFEU the president, vice-president and other Executive Board members are appointed by the European Council acting by a qualified majority of euro area member states, after consulting Parliament and the Governing Council. Hernández de Cos is to succeed Christine Lagarde, who steps down in February 2027; Parliament President Roberta Metsola thanked Lagarde at the 16 December summit and welcomed his pledge to deliver the digital euro \"as quickly as possible\".\n\nAt the time of checking, early on 17 December, the ECB's press-release feed still showed 14 December as its latest item and the December rate decision had not been published.",
+      "body_status": "利率層級與公布時點取自歐央行官網「主要利率」頁與管理委員會決策頁（皆 HTTP 200）；人事表決票數、TFEU 第 283(2) 條程序與德科斯接替拉嘉德（2027 年 2 月卸任）取自歐洲議會新聞室 12-10 官方新聞稿（HTTP 200）；16 日峰會議程含歐央行任命、梅措拉談話取自議會 12-16 官方新聞稿（HTTP 200）；「12-16 開會、12-17 公布決定」取自 Il Sole 24 Ore 晨間議程（HTTP 200）。刻查不到、因此未寫：任何市場預期或預估的利率變動（屬預測值，一律不寫）、12-17 的實際決定內容（查核時尚未公布）、小標中「2027-02-07」這個確切卸任日（官方稿只寫 2027 年 2 月）與德科斯曾任西班牙央行行長的職銜（所開頁面未載）。歐洲理事會官網對本機客戶端回 403，無法確認任命案是否已在 16 日正式完成。"
+    },
+    "E-08": {
+      "headline_zh": "英國實質薪資年減 0.2%，1 月電價上限再漲 26%",
+      "headline_en": "Average weekly earnings in Great Britain: December 2026",
+      "deck_zh": "經通膨調整後實質薪資年減 0.2%；ONS 同時警示稅務海關資料串存在問題，可能低估 2026 年薪資成長約 0.2 百分點",
+      "deck_en": "Real regular pay fell 0.2% on the year; ONS separately warned an HMRC data-feed issue may understate 2026 AWE growth by about 0.2 percentage points",
+      "coverage": [
+        "英國國家統計局",
+        "下議院圖書館"
+      ],
+      "links": [
+        {
+          "outlet": "Ofgem（電價上限官方新聞稿）",
+          "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "英國國家統計局（官方）",
+          "url": "https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/employmentandemployeetypes/bulletins/averageweeklyearningsingreatbritain/december2026",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ONS 網誌（資料品質聲明）",
+          "url": "https://blog.ons.gov.uk/2026-12-15/joint-ons-and-hmrc-statement-on-issue-with-data-feed-into-idbr/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "下議院圖書館",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/sn02795/",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "_連結備註": "此為轉載站，原始數據出自英國國家統計局，引用前應覆核官方發布",
+      "body_status": "全則以英國國家統計局官方統計發布（HTTP 200）與其網誌上 ONS 與 HMRC 的共同聲明（HTTP 200）為依據，屬一手資料；兩份文件同屬統計局體系，故本則實質上為單一機構來源，引用前需覆核。刻查不到、因此未寫：小標稱的「為 6 年最低」「2023 年春以來最差」等比較語（官方發布內未見此類字眼，也未查到可支持的頁面）、Ofgem 電價上限自 1 月 1 日起由 1,723 英鎊上調 26% 至 2,166 英鎊與受影響戶數（Ofgem 官網價格頁為用戶端動態載入、新聞頁查無該筆公告，本次無法驗證，內文完全不寫）。下議院圖書館簡報對本機客戶端回 403。；電價上限數字經主線另行查證補回：Ofgem 官方新聞稿（11-25 發布，標題即「Energy price cap to rise by 26% from January 2027」）與該機構費率頁一致記載 1,723→2,166 英鎊、+26%、約 2,000 萬個標準浮動費率家庭；sub-agent 當時無法開啟該頁因此未寫入，屬保守有餘而非數字有誤",
+      "published": "2026-12-15",
+      "body_zh": "英國國家統計局 12 月 15 日發布平均薪資統計（期間為 2026 年 8 至 10 月）：員工平均經常薪資年增 3.4%、含紅利的總薪資年增 3.3%；但經含屋主住房成本的消費者物價（CPIH）調整後，實質經常薪資年減 0.2%、實質總薪資年減 0.1%。若改用不含屋主住房成本的 CPI 調整，實質經常薪資年增 0.0%、實質總薪資年減 0.1%。\n\n分部門看，公共部門經常薪資年增 4.7%、私人部門 3.0%，統計局說公部門漲薪時點造成的基期效應已大致消退；私人部門以金融與商業領域的 3.6% 最高。\n\n統計局同時揭露一項資料品質問題：海關與稅務總署（HMRC）供給跨部門企業登記表的薪資資料串，因 2025 年 1 月的一項處理變更而出現落差，使登記上的就業人口偏向小企業，而該統計假設小企業平均薪資較低。初步分析認為，這可能讓 2026 年以來全經濟薪資成長率低約 0.2 個百分點，完整影響仍在評估。\n\n統計局提醒，這是對企業抽樣的估計值，不是精確數字，且會受勞動力組成變化影響。\nOfgem 已於 11 月 25 日宣布，預設費率電價上限自 2027 年 1 月 1 日起上調 26%，典型直接扣款家庭年度支出從 1,723 英鎊升至 2,166 英鎊，約 2,000 萬個標準浮動費率家庭受影響；該機構指漲勢主因是中東衝突推升國際氣價，政府另宣布 1 月起每戶補貼 100 英鎊",
+      "body_en": "The Office for National Statistics published its Average Weekly Earnings bulletin for Great Britain on 15 December, covering August to October 2026. Regular pay excluding bonuses grew 3.4% on the year and total pay including bonuses grew 3.3%, but after adjusting for consumer price inflation including owner occupiers' housing costs, real regular pay fell 0.2% and real total pay fell 0.1%. On the CPI measure excluding housing, real regular pay was flat at 0.0% and real total pay down 0.1%.\n\nBy sector, public sector regular pay rose 4.7% and private sector pay 3.0%; the ONS said the base effect from the timing of pay awards is now having minimal impact on public sector growth, with finances and business the strongest private sector at 3.6%.\n\nThe ONS also disclosed a data-quality problem: a processing change introduced in January 2025 affected the HM Revenue and Customs payroll feed used for the Inter-Departmental Business Register, shifting recorded employment towards smaller businesses, which the AWE method assumes pay less on average. Preliminary analysis suggests whole-economy pay growth measured by AWE may have been about 0.2 percentage points lower than it would otherwise have been since the start of 2026, with the full impact still being assessed.\n\nThe ONS stressed that the figures come from a business sample and are estimates, not precise measurements, and can be affected by changes in workforce composition."
+    },
+    "E-09": {
+      "headline_zh": "傳多國因彈藥過少取消演習，塞國炸藥廠爆炸加劇缺口",
+      "headline_en": "Ammo shortages force European countries to cancel military drills",
+      "deck_zh": "英國取消多場 2026 年演習；法國默茲省部隊僅獲去年 30% 配額，每兵每年不足 40 發；比利時部長坦承演習時士兵曾因無彈藥而口頭模擬開火",
+      "deck_en": "Britain scrapped several 2026 exercises; units in France's Meuse received 30% of last year's allocation — under 40 rounds a soldier — and a Belgian minister said troops had to shout 'bang-bang' for lack of ammunition",
+      "coverage": [
+        "Financial Times",
+        "Sky News",
+        "RBC-Ukraine",
+        "UNITED24"
+      ],
+      "links": [
+        {
+          "outlet": "Financial Times（原文）",
+          "url": "https://ft.com/content/95e9dc76-f8d5-45ae-92b4-8e3656eda078",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "RBC-Ukraine（英文）",
+          "url": "https://newsukraine.rbc.ua/news/ammo-shortages-force-european-countries-to-1797346635.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "UNITED24 Media",
+          "url": "https://united24media.com/world/british-tank-drills-canceled-french-soldiers-short-of-bullets-as-europe-faces-ammunition-crunch-25241",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "英國金融時報指出，俄烏戰爭與歐洲重整軍備同時推升需求，多地彈藥庫存已低到影響正課訓練。\n\n英國今（2026）年取消多場演習，9 月並取消數場坦克與實彈演練，攻擊直升機飛行員與預備軍人訓練亦縮減。法國因彈藥不足修改射擊訓練課程，國會議員表示默茲省部隊僅拿到去年 30% 的配額，相當於每人每年不到 40 發。\n\n比利時國防部長 12 月 10 日在議會透露，早年演習時士兵因無彈藥只能喊「bang-bang」模擬開火，該國 9 月已核准 2,200 萬歐元彈藥採購。愛爾蘭因武器供應中斷與 1,200 萬歐元刪減，暫緩多項軍購。\n\n12 月 12 日塞爾維亞巴里奇的 Prva Iskra 工廠爆炸，至少 14 死、逾 1,700 人受傷；該廠是歐洲兩大生產梯恩梯與黑索金等炸藥的設施之一，用於砲彈、水雷與攻擊型無人機。\n\n歐盟 27 國 2025 年防務支出約 4,180 億歐元，2026 年預估增至 4,540 億歐元，但預算成長未解消產能與庫存的物理限制。",
+      "body_en": "Ammunition stockpiles across Europe have fallen so low that they are cutting into routine training, the Financial Times reports, as the war in Ukraine and Europe's rearmament push demand up at the same time.\n\nBritain has cancelled several exercises in 2026, and in September called off tank and live-fire drills; training for attack helicopter pilots and reservists was also reduced. France revised its shooting courses because of the shortage, with a lawmaker saying units in the Meuse department received only 30% of last year's allocation, equivalent to fewer than 40 rounds a soldier a year.\n\nBelgium's defence minister told parliament on 10 December that in earlier exercises soldiers with no ammunition had to shout \"bang-bang\" to imitate firing, and the government approved a 22 million euro ammunition purchase in September. Ireland suspended several arms procurement programmes after disrupted weapons supplies and a 12 million euro cut.\n\nAn explosion on 12 December at the Prva Iskra plant in Baric, Serbia, killed at least 14 people and injured more than 1,700. The plant was one of only two facilities in Europe producing explosives such as TNT and RDX, used in artillery shells, mines and attack drones.\n\nThe 27 EU countries spent about 418 billion euro on defence in 2025 and are forecast to reach 454 billion euro in 2026, but that budget growth has not removed the physical limits on capacity and stockpiles.",
+      "body_status": "以金融時報原文為主，經 RBC-Ukraine 與 UNITED24 英文報導交叉核對",
+      "published": "2026-12-15",
+      "link_note": ""
+    },
+    "E-10": {
+      "headline_zh": "捷克眾議院批准 2027 至 2028 年海外派兵計畫",
+      "headline_en": "Czech lower house approves foreign troop deployments for 2027-28",
+      "deck_zh": "12-15 晚間臨時會表決，在場 170 名議員全數支持（門檻為 200 席中 101 席）；NATO 東翼上限由 2,000 人降為 1,600 人，在捷克境內受訓烏軍由 800 人降為 100 人",
+      "deck_en": "Renews mandates that would otherwise have expired at the end of the year",
+      "coverage": [
+        "捷克眾議院",
+        "捷克國防部",
+        "Novinky.cz",
+        "Echo24",
+        "EuroZprávy.cz",
+        "České noviny"
+      ],
+      "links": [
+        {
+          "outlet": "捷克眾議院（官方立法紀錄）",
+          "url": "https://psp.cz/sqw/historie.sqw?o=10&T=265",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "捷克國防部",
+          "url": "https://mocr.mo.gov.cz/informacni-servis/zpravodajstvi/poslanecka-snemovna-schvalila-zahranicni-mise-armady-do-roku-2028-267225",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Novinky.cz",
+          "url": "https://www.novinky.cz/clanek/domaci-zahranicni-mise-vojaku-dostaly-zelenou-poslanci-je-schvalili-na-posledni-chvili-40614062",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Echo24（ČTK）",
+          "url": "https://www.echo24.cz/a/H7rkH/zpravy-svet-snemovna-schvalila-zahranicni-mise-armady-cesko-snizi-pocet-vojaku-pro-vychodni-kridlo-nato",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "published": "2026-12-15",
+      "body_status": "以捷克眾議院官方立法紀錄（第 10 屆第 265 號文件頁面，載明 12-15 第 40 會期表決通過、usnesení č. 404、此前 11-26 第 37 會期依第 362 號決議中止審議，HTTP 200）與國防部官方新聞稿（170 名在場議員全數支持、東翼 1,600 人、EUMAM UA 100 人加 60 人、各任務名額、Zůna 談話、15,896 增至 19,946 人，HTTP 200）為主；101 席門檻、東翼由 2,000 降至 1,600、在捷克受訓烏軍由 800 降至 100，經 Novinky.cz（HTTP 200）與 Echo24 所刊 ČTK 稿（HTTP 200）交叉核對。刻查不到、因此未寫：各黨團表決分布、參議院表決的日期與票數（官方稿只寫 9 月底同意）。原站上此則把國會列為來源卻未附官方連結，現已補上立法紀錄與國防部新聞稿。",
+      "_來源更正": "移除預測報連結：overmorrownews.com 版面自述「Every report in this edition is a forecast…with its probability」，屬推測而非事實來源",
+      "body_zh": "捷克眾議院 12 月 15 日晚間臨時會通過政府的 2027 至 2028 年海外派兵與外國部隊在捷克境內駐留計畫，在場 170 名議員全數贊成；門檻是 200 席中至少 101 席。國會立法紀錄把此案列為第 40 會期第 404 號決議；本案 11 月 26 日曾於第 37 會期擱置，參議院已於 9 月底同意，兩院須以相同版本通過。\n\n依國防部新聞稿，授權範圍涵蓋部隊參與北約、歐盟與聯合國任務、前沿存在與訓練顧問。變動最大的是守護北約東翼的人數上限，由原本的 2,000 人降為 1,600 人；在捷克境內訓練烏克蘭軍員的人數由最多 800 人降為 100 人，另有最多 60 人在歐盟訓練任務外執行同類任務。\n\n其他名額含科索沃 KFOR 明年最多 50 人與波赫 EUFOR Althea 最多 15 人。\n\n國防部長 Zůna 在議會說，被指派的人力與裝備總量增加；名額合計從今年的 15,896 人增至 2028 年的 19,946 人。反對黨的附帶決議與跨黨防衛辯論提議全數被否決。",
+      "body_en": "Czech lower house approved the government's plan for foreign deployments of its armed forces and for the stay of foreign troops in the Czech Republic through 2028, voting at an extraordinary evening session on 15 December with all 170 MPs present in favour; the statutory threshold is 101 of the 200 seats. The chamber's legislative record logs the vote as resolution No. 404 of the 40th session on document 265, shelved on 26 November at the 37th session; the Senate backed the plan at the end of September and both chambers must adopt identical wording.\n\nThe defence ministry's press release says the mandate covers deployments in NATO, EU and UN missions, forward presence and training. The largest change is the cap for defending NATO's eastern flank, cut from 2,000 to 1,600 soldiers; the list of possible host countries also widens to Finland and Estonia. The number of Ukrainian servicemen who may train in the Czech Republic falls from as many as 800 to 100, with up to 60 more performing the same tasks outside the EU training mission EUMAM UA.\n\nOther ceilings are up to 50 soldiers in KFOR next year and up to 15 in EUFOR Althea.\n\nDefence Minister Jaromír Zůna told MPs the total of earmarked forces was rising sharply, with planned volumes growing from 15,896 this year to 19,946 in 2028. Opposition amendments, including a call for an all-party defence debate, were rejected."
+    },
+    "E-11": {
+      "headline_zh": "德國 12 月 ZEW 景氣預期指數下降 11.6 點至 24.0 點",
+      "headline_en": "ZEW indicator of economic sentiment experiences year-end decline, to plus 24.0 points",
+      "deck_zh": "景氣預期指數下降 11.6 點至 24.0 點；現況指數下降 4.9 點至 -38.1 點。ZEW 會長 Wambach 稱預期走弱、改革動能停滯",
+      "deck_en": "The ZEW indicator of economic sentiment fell 11.6 points to plus 24.0, while the current situation index dropped 4.9 points to minus 38.1",
+      "coverage": [
+        "ZEW 曼漢姆",
+        "dpa-AFX",
+        "Il Sole 24 Ore Radiocor"
+      ],
+      "links": [
+        {
+          "outlet": "ZEW 曼漢姆（英文新聞稿）",
+          "url": "https://www.zew.de/en/zew/news/indicator-of-economic-sentiment-experiences-year-end-decline",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ZEW 曼漢姆（德文新聞稿）",
+          "url": "https://zew.de/presse/pressearchiv/konjunkturerwartungen-sinken-zum-jahresende",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ZEW 曼漢姆（12 月調查數據表）",
+          "url": "https://download.zew.de/e_12_2026_Tabelle.pdf",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "published": "2026-12-15",
+      "body_status": "以 ZEW 曼漢姆官方新聞稿的英文版與德文版（皆 HTTP 200，15.12.2026 發布，景氣預期 24.0 點、下降 11.6 點；現況指數 -38.1 點、下降 4.9 點；Wambach 談話；產業別與歐元區數字）為唯一依據，另附該機構公布的 12 月調查數據表 PDF（HTTP 200）。本則屬單一來源（調查發布機構本身即一手來源），引用前需覆核：本次查核找不到任何其他可開啟的第二報導（多家財經媒體對本機客戶端回 403 或需用戶端執行 JavaScript）。依查證修正：原標題寫「重挫至 24.0 點，低於市場預期」，但「低於市場預期」與對照的預估數 31.0 在官方新聞稿查無依據，且該 34.6 點的舊記載實為預測站點估計，已一律改採官方公布值；英文標題原寫「維持近 10 個月高檔」同屬預測站說法，亦已改掉（https://www.zew.de/en/zew/news/indicator-of-economic-sentiment-experiences-year-end-decline）。刻查不到、因此未寫：市場預估值、調查訪查日期與家數（官方兩份新聞稿未附方法說明）。",
+      "_來源更正": "移除預測報連結：overmorrownews.com 版面自述「Every report in this edition is a forecast…with its probability」，屬推測而非事實來源",
+      "body_zh": "德國智庫 ZEW 曼漢姆 12 月 15 日公布 12 月金融市場調查：反映未來 6 個月景氣預期的「景氣預期指數」下降 11.6 點，來到正 24.0 點；評估現況的指數同樣下滑，降 4.9 點至負 38.1 點。兩者同步走弱，德國景氣情緒在 2026 年收尾時明顯轉冷。\n\nZEW 校長 Wambach 在官方新聞稿說：「預期轉弱，有一部分是改革動能減緩所致；德國經濟缺少民間部門的動能。」他認為需要能降低行政負擔與能源成本、並把養老金與健保放在可持續基礎上的改革，並對養老金改革延後表示「更加遺憾」。\n\n官方新聞稿也列出產業別的變化：銀行業的預期惡化最多，較 11 月下降 8.9 點；供給業、服務業以及化學與醫藥產業的餘額也下滑。相對地，私人消費的餘額上升 5.1 點。\n\n同一份調查中，歐元區的景氣預期也轉弱，指數下降 4.9 點至正 21.6 點；現況評價大致不變，為負 15.9 點、下降 1.2 點。ZEW 同時發布 12 月調查的完整數據表。",
+      "body_en": "Germany's ZEW Mannheim research institute published its December financial market survey on 15 December: the index of economic expectations, which gauges the outlook for the next six months, fell 11.6 points to plus 24.0, while its assessment of the current economic situation dropped 4.9 points to minus 38.1, a marked cooling of sentiment as the year ends.\n\nZEW president Achim Wambach said in the institute's press release: \"Economic expectations are weaker, also because the momentum of reform has stalled. The German economy lacks private-sector impetus,\" adding that reforms are needed to cut red tape and energy costs and to put pensions and health care on a viable footing. Against that background, he said, the postponement of pension reform is \"all the more regrettable\".\n\nSector detail in the release shows expectations deteriorating most for banking, down 8.9 points from November, with losses also for utilities, service providers and the chemical and pharmaceutical industries. The balance for private consumption, by contrast, rose 5.1 points.\n\nFor the eurozone, expectations also worsened, the index falling 4.9 points to plus 21.6, while the assessment of the current situation was broadly unchanged at minus 15.9, down 1.2 points. ZEW published the results together with a full data table for the December survey."
+    },
+    "E-12": {
+      "headline_zh": "愛爾蘭航空工會罷工投票通過 97.9%，12-23 將罷工",
+      "headline_en": "Aer Lingus strike called for 23 December after Fórsa ballot backs action by 97.9%",
+      "deck_zh": "愛爾蘭航空空服員與總部員工以 97.9% 通過含罷工在內的工業行動，工會已送達 12-23 罷工通知",
+      "deck_en": "Aer Lingus cabin crew and headquarters staff back industrial action including a strike by 97.9%; the Fórsa union has served notice for a walkout on 23 December",
+      "coverage": [
+        "Fórsa（官方聲明，機器人牆回 403）",
+        "BBC News",
+        "Irish Examiner",
+        "FlightGlobal",
+        "Business Plus",
+        "ECHO Live"
+      ],
+      "links": [
+        {
+          "outlet": "Fórsa（工會官方新聞稿）",
+          "url": "https://www.forsa.ie/aer-lingus-cabin-crew-and-office-staff-back-industrial-action/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c32l54klrxrqo",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Irish Examiner",
+          "url": "https://www.irishexaminer.com/business/companies/arid-41950897.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/12/aer-lingus-cabin-crew-to-strike-on-23-december/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Business Plus",
+          "url": "https://businessplus.ie/news/aer-lingus-hcynical-step-uncertainty/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "published": "2026-12-15",
+      "body_status": "以愛爾蘭時報（Irish Examiner，HTTP 200）為主（97.9%、投票率 85.2%、逾 2,000 名會員投票、12-23 05:00–17:00、按章工作與加班禁令、自願申請短少 40 人、機場旅客人數），經 FlightGlobal（HTTP 200）、BBC News（HTTP 200）與 Business Plus（HTTP 200）交叉核對；Nolan 與資方談話、Moriarty 對 RTÉ 的說明取自上述多家報導。工會官方新聞稿（forsa.ie）對本機客戶端回 403，屬擋爬，其內容已由 3 家獨立媒體報導核對。依查證修正：原英文標題與小標寫工會「發起投票（opens ballot／calls a ballot）」，實為 12-15 已公布投票結果 97.9%、投票率 85.2% 並已送達 12-23 罷工通知，時態落後一整步，亦非任何「罷免投票」，故英文標題與小標已改為完成式；先前查證另指出的「罷免投票」誤譯與「愛爾納斯」錯字已不在本檔欄位中。刻查不到、因此未寫：資方精簡計畫的金額目標、12-23 實際停飛班數（查核時尚未發生）。",
+      "_來源更正": "移除預測報連結：overmorrownews.com 版面自述「Every report in this edition is a forecast…with its probability」，屬推測而非事實來源",
+      "body_zh": "工會 Fórsa 12 月 15 日公布愛爾蘭航空（Aer Lingus）空服員與總部員工的罷工投票結果：逾 2,000 名投票者中 97.9% 支持含罷工在內的工業行動，投票率 85.2%。同日已送達 12 月 23 日 5 至 17 時的 12 小時罷工通知，同日起按章工作並停止加班。\n\n資方 7 月宣布裁減 500 個職位（總部 290 人、空服員 140 人、機師 70 人）並縮減 6% 運能；因自願離職短少 40 人，資方 12 月 7 日表明 1 月將強制裁員。工會全國書記 Nolan 說，8 月已提部分工時與留職停薪等替代方案，但資方「在這些選項尚未用盡前，就走向強制裁員」。\n\n罷工選在旅運高峰，都柏林機場 23 日估逾 10 萬名旅客。資方稱這是「刻意在耶誕節為旅客帶來焦慮與不確定」，要求工會 24 小時內撤回並到勞資關係委員會談判。\n\n該公司約有 6,000 名員工，Moriarty 說，面臨強制裁員的總部員工已由 47 降至 34 人，另有 180 人自願資遣或轉任。",
+      "body_en": "Ireland's Fórsa union published its ballot result on 15 December: of more than 2,000 Aer Lingus cabin crew and head-office members who voted, 97.9% backed industrial action up to and including a strike, on a turnout of 85.2%. The union served notice the same day of a 12-hour stoppage on 23 December from 05:00 to 17:00, with a work-to-rule and a ban on all overtime starting the same date.\n\nThe dispute stems from a cost-cutting plan announced in July: 500 job cuts — 290 head-office roles at Dublin Airport, 140 cabin crew and 70 pilots — alongside a 6% cut in capacity. After voluntary applications came in 40 short, management said on 7 December that compulsory redundancies would be issued in January. Fórsa national secretary Hazel Nolan said the union had offered alternatives in August, including part-time working and incentivised career breaks, but \"management has moved towards compulsory redundancies without exhausting those options\".\n\nThe walkout falls on one of the busiest days before Christmas: more than 100,000 passengers are expected through Dublin Airport on 23 December. Aer Lingus called the decision \"a cynical step designed to cause anxiety and uncertainty for customers at Christmas\" and asked Fórsa to withdraw it within 24 hours and engage at the Workplace Relations Commission.\n\nThe airline employs about 6,000 people. Corporate affairs chief Donal Moriarty told RTÉ that the number of head-office staff at risk of compulsory redundancy has fallen from 47 to 34, with 180 others given voluntary severance or new roles."
+    },
+    "E-13": {
+      "headline_zh": "義大利私鐵 Italo 今日發動 23 小時罷工",
+      "headline_en": "Italo Strike 16 December 2026 and Italy's Christmas Truce",
+      "deck_zh": "16 日 03:00 至 17 日 02:00，影響 14 個大區高速鐵路；18 日起進入耶誕罷工保護期",
+      "deck_en": "A 23-hour stoppage across 14 regions, just before the year-end protected period",
+      "coverage": [
+        "義大利鐵路網 RFI",
+        "ENAC"
+      ],
+      "links": [
+        {
+          "outlet": "Weekend in Europe",
+          "url": "https://weekendineurope.net/news-italy-italo-strike-16-december-christmas-strike-truce-2026",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "義大利民用航空管理局 ENAC（罷工期必要航班與保護時段）",
+          "url": "https://www.enac.gov.it/trasporto-aereo/diritto-alla-mobilita/scioperi-nel-trasporto-aereo/voli-garantiti/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "義大利基礎設施與交通部（交通部門罷工日曆入口，L.146/1990）",
+          "url": "https://www.mit.gov.it/calendario-scioperi",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "義大利私營高速鐵道業者 Italo 員工 12 月 16 日 3 時至 17 日 2 時發動 23 小時罷工，是耶誕假期前最後一場全國交通罷工。依轉述義大利鐵路網 RFI 公告的報導，罷工影響 Italo 高速鐵路，涵蓋 14 個大區，包括拉齊奧、倫巴底與坎帕尼亞等，等於覆蓋南北高速幹線。\n\n同日另有工會宣布 9 時 01 分至 16 時 59 分的 8 小時罷工。RFI 提醒罷工前後都可能調整車次；Italo 會在罷工前於官網公布保障車次名單。國鐵 Trenitalia 的 Frecciarossa 不在罷工範圍。\n\n依義大利對必要公共服務罷工的規範，年終假期有不得罷工的保護期。民航局 ENAC 官網列出罷工期須確保的「必要航班」機制，並說明空運罷工期仍有 7 至 10 時、18 至 21 時的保護時段；該頁記載最近一次全國空運業罷工為 12 月 4 日。\n\n媒體報導，客運鐵路保護期同樣是 12 月 18 日至 2027 年 1 月 7 日，地方公車與地鐵自 17 日起受保護。",
+      "body_en": "Staff at the private high-speed operator Italo staged a 23-hour strike from 03:00 on 16 December to 02:00 on 17 December, the last national transport walkout before Italy's year-end holiday period. A notice issued by rail infrastructure manager RFI, as reported by a travel news site, says the action affects Italo's high-speed services across 14 regions, including Lazio, Lombardy and Campania — effectively the north-south high-speed corridor.\n\nOther unions called a separate eight-hour stoppage the same day, from 09:01 to 16:59. RFI warned that services can be adjusted in the hours before and after a strike, and Italo publishes a list of guaranteed trains shortly before each action; Trenitalia's Frecciarossa services were not part of this strike.\n\nItalian rules on strikes in essential public services set protected periods in the busiest travel seasons. ENAC, the civil aviation authority, publishes a list of flights identified as indispensable for each air-transport strike and notes that protected bands of 07:00-10:00 and 18:00-21:00 must still be operated; its page records the most recent national air transport strike as the 24-hour action of 4 December.\n\nItalian media report that the same 18 December to 7 January window applies to passenger rail, with local buses and metros protected from 17 December, after which unions may act again.",
+      "body_status": "本則取得受限：RFI 針對 12-16 Italo 罷工的官方公告頁面在 12-17 查核時已下架（https://www.rfi.it/it/news-e-media/infomobilita/avvisi/2026-12-16/sciopero-del-personale-di-italo.html 實測 404，故未列入連結），罷工時距、14 個大區、8 小時罷工時段等細節僅有 Weekend in Europe（HTTP 200）轉述 RFI 公告這一個來源，屬單一來源轉述，引用前需覆核。可獨立驗證的部分：民用航空管理局 ENAC 官網「罷工時必要航班」頁（HTTP 200）證實必要航班機制、7 至 10 時與 18 至 21 時的保護時段，以及 12 月 4 日 24 小時全國空運業罷工；交通部（MIT）官網罷工日曆入口（HTTP 200）證實該部依 L.146/1990 第 2 條第 1 項維運交通部門罷工查詢系統。刻查不到、因此未寫：實際取消班次數與受影響旅客人數、鐵路保護期的官方文號。"
+    },
+    "E-14": {
+      "headline_zh": "義大利率會 3 年內提 84 項軍備計畫，承諾逾 450 億歐元",
+      "headline_en": "Italy's military procurement requests pass 80 under Meloni",
+      "deck_zh": "較前一國會期的 378 億歐元增加近 20%；F-35 更新案追加 73 億為最大單項，僅 2027 年就要再增 30 億歐元",
+      "deck_en": "Up nearly 20% on the €37.8bn of the previous legislature; the F-35 Block 4 update adds €7.3bn, and 2027 alone carries €3bn more",
+      "coverage": [
+        "Milex",
+        "Reuters",
+        "L'Espresso",
+        "Defence Matters"
+      ],
+      "links": [
+        {
+          "outlet": "Milex 軍費觀察站（官方原文）",
+          "url": "https://www.milex.org/2026-12-15/da-inizio-legislatura-approvati-84-programmi-di-riarmo-per-45-miliardi-di-costo/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://live.euronext.com/en/financial-news/military-procurement-requests-rise-italy-under-meloni-watchdog-says",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "L'Espresso",
+          "url": "https://lespresso.it/c/politica/2026-12-15/armamenti-difesa-governo-meloni-spesa-armi-decreti-difesa-caccia-f35-droni/66450",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Defence Matters",
+          "url": "https://defencematters.eu/italy-meloni-military-procurement-45-billion/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_status": "以 Milex 官方原文（HTTP 200：84 項、超過 450 億歐元、12 月送審 6 項、2027 年再增 30 億、SMD 5/2026 與 Atto Governo 452 等案號、F-35 由 135 億升至 208 億並延伸至 2039、Centauro 2、G550 與小型無人機金額及廠商）為主，經路透社稿（刊於 Euronext 財經新聞頁，HTTP 200）交叉核對 378 億歐元、近 20%、483 億美元、GCAP 88 億歐元、Vignarca 談話與國防部未回應；L'Espresso（HTTP 200）與 Defence Matters（HTTP 200）另供「6 項在審」的範疇說明。需留意：Milex 為反戰團體支持的觀察站，其軍備計畫範圍與彙總方式屬自行認定，非國防部官方統計。刻查不到、因此未寫：GCAP 的議會文件編號（僅見於路透稿）、各案的年度攤分數字。",
+      "published": "2026-12-15",
+      "link_note": "",
+      "body_zh": "據軍費觀察站 Milex 12 月 15 日統計，梅洛尼政府自 2023 年上任已提出 84 項軍備計畫，多年期財務承諾超過 450 億歐元；其中 6 項 12 月正在兩院國防與預算委員會審查，依參謀本部排程，光是 2027 年就要再增 30 億歐元。\n\n最大單項是 F-35 更新案。Milex 說，參謀本部第 5/2026 號命令（政府文件第 452 號）把 2009 年核定、135 億歐元的計畫上調為 208 億歐元，要求追加 73 億歐元、延伸到 2039 年，用於 Block 4 軟硬體更新、後勤支援與卡梅里中心擴充；不含再添購的 25 架飛機。\n\n同批還有 3 億歐元增購 20 輛 Centauro 2 戰車，使該型採購升至 170 輛，另有 7.12 億歐元完成 G550 偵察機任務系統安裝。\n\n路透社引述 Milex 分析員 Vignarca 說，軍購是整體增幅的主要來源，人員與作業投資大致持平；前一國會期送審 378 億歐元，兩者相差近 20%。國防部未回應置評請求。",
+      "body_en": "Italy's Milex observatory reported on 15 December that 84 rearmament programmes have been tabled in parliament since Giorgia Meloni's government took office in 2023, with multi-year commitments exceeding 45 billion euro. Six are under review this month in the defence and budget committees of both chambers, and the schedule submitted by the defence general staff carries a further 3 billion euro for 2027 alone.\n\nThe largest single item is the F-35 upgrade. Milex says general staff decree SMD 5/2026 (government act 452) raises the 2009 programme from 13.5 billion to 20.8 billion euro, requesting an additional 7.3 billion through 2039 for Block 4 hardware and software updates, extended logistical support, base adjustments and cost increases from inflation and the euro-dollar rate. It does not cover the 25 additional aircraft of the programme's third phase.\n\nAlso under review are 20 more Centauro 2 wheeled tanks for 300 million euro, lifting the total order to 170. 712 million euro also covers completing the mission systems on Gulfstream G550 surveillance aircraft, involving L3Harris, BAE Systems and Israel's ELTA Systems. \n\nReuters, citing Milex analyst Francesco Vignarca, reported that arms spending accounts for most of the overall increase, with investment in personnel, bases and operations broadly stable, and that programmes worth 37.8 billion euro were submitted in the previous legislature, mostly in 2021 and 2022 under Mario Draghi — a rise of nearly 20%. The defence ministry did not respond to a request for comment."
+    },
+    "E-15": {
+      "headline_zh": "丹麥推全禁俄客簽證碰壁，義方稱俄客是無辜旅客、不全是間諜",
+      "headline_en": "Denmark and Italy clash over visa ban for Russian tourists",
+      "deck_zh": "第 22 輪制裁未納入全禁案；芬、瑞典、愛、拉、立、波、荷 7 國支持丹麥，法國承諾 2027 年簽發量較 2025 減半",
+      "deck_en": "The dispute shows the EU has not settled its approach to Russian visitor visas",
+      "coverage": [
+        "Euronews"
+      ],
+      "links": [
+        {
+          "outlet": "POLITICO Europe",
+          "url": "https://www.politico.eu/article/italy-and-others-resist-danish-push-to-ban-russian-tourists",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Il Foglio（英文）",
+          "url": "https://www.ilfoglio.it/en/world/2026-12-14/news/il-no-dellitalia-al-divieto-dei-visti-turistici-russi-puo-rovinare-i-buoni-rapporti-con-la-danimarca--416669",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "EUobserver",
+          "url": "https://euobserver.com/259391/eu-ski-resorts-remain-open-to-russian-tourists-as-denmark-pushes-for-travel-ban-before-summer-season",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_status": "以 POLITICO Europe（HTTP 200：第 22 輪內容、拉斯穆森與塔雅尼、巴羅談話、執委會 67.9 萬件與 3 國佔 70%、2025-11 停發多入口簽證、內長同意「限到最低」）與 EUobserver（HTTP 200：簽證效力限於簽發國、第 23 輪時程、芬瑞外長表態、德波支持）為主，Il Foglio 英文版（HTTP 200）補塔雅尼「無辜旅客」談話、2 月 24 日節點、法國承諾減半簽發量、萊比錫案嫌疑人持義簽簽證。刻查不到、因此未寫：小標所列「芬、瑞典、愛、拉、立、波、荷 7 國支持丹麥」的完整 7 國名單（查得到的只有丹麥外長稱許多同僚支持並點名德、波，加上芬、瑞公開表態）、法國承諾的適用年度（只查到「承諾減半」未附年份）。依查證修正：原標題寫義方以「等於對遊客作有罪推定」反對，該語出自已失效的 Euronews 連結（實測 404）；本次查得的塔雅尼原話為「innocent tourists; they are not all spies or secret service agents」與「cancelling all visas seems to me to be wrong as well」（Il Foglio、POLITICO），標題已改採查得口徑。原站上 Euronews 與 Meduza 連結實測 404，已移除。簽證數字查證（12-17 覆核；對應記錄層所稱「2025 年歐盟共簽發 477,478 份俄客簽證、義大利 161,000 份居首」）。（1）義國 161,121 份已查到原始出處：執委會內政總司公布的 2025 年領事館簽證統計 2025-consulates-schengen-visa-statistics.xlsx（自 https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/short-stay-visas-issued-schengen-countries_en 下載，頁面 HTTP 200、檔案 HTTP 200），以「領事館所在國＝RUSSIAN FEDERATION」篩選後逐列加總：義國駐 MOSCOW 140,508 份、ST PETERSBURG 20,613 份、合計 161,121 份，居各國駐俄領事館之首（第 2 名法國駐 MOSCOW 156,547 份、第 3 名西班牙 2 館 123,359 份，其餘依序為希臘 59,020 份、匈牙利 26,292 份）；全俄領事館收件 679,425 件、簽發統一簽證 618,806 份、另有限領土效力簽證 11,799 份；逐列加總與檔案內『Totals - third country』的 RUSSIAN FEDERATION 列完全一致。口徑是「簽發份數（issued，統一簽證含多次入境、不含限領土效力簽證）」、年度 2025 年、地理範圍是「設在俄羅斯境內的領事館」，與正文 67.9 萬件收件同屬同一份檔案、可並列。SchengenVisaInfo.com 11-02 一篇把義國寫成 163,908 份，是本檔案 161,121 份統一簽證加 2,787 份限領土效力簽證的加總（該篇全俄簽發 630,605 份也是 618,806 加 11,799），屬同一份統計的 2 種加總，非互相矛盾。（2）477,478 份查得到數字，但它不是簽發總數：POLITICO（https://www.politico.eu/article/eu-seeks-reduce-russia-shengen-visas-minimum ，實連讀到全文與該數字，curl 直連回 403 屬擋爬）與 Euronews（https://www.euronews.com/2026-12-02/rise-in-hybrid-attacks-drives-eu-push-to-curb-visas-for-russians ，實連讀到全文與該數字，curl 直連回 406）都寫道，此數出自愛爾蘭輪值主席府在 12 月 3 日內政與司法部長會前傳閱、並未公開的文件，該文件稱 2025 年簽發給俄籍人員的 618,806 份簽證中屬非必要旅行者為 477,478 份；EUobserver（https://euobserver.com/220235/nordic-states-urge-eu-to-block-russian-tourists-as-visa-approvals-surge-for-second-year-in-a-row ，HTTP 200）同一件事記為 477,878 份、佔 77%，末位數與前兩家不同，本檔採 POLITICO 與 Euronews 一致的 477,478。所以它是「非必要旅行／觀光」類別的簽發份數，不是簽證總數 618,806、也不是申請件數 679,425，不能與 67.9 萬件共用分母。（3）口徑提醒：執委會公布統計按領事館所在地分類、不按申請人國籍，主席府文件的總數與之同值，可見沿用同一份資料集；但該公布檔案沒有旅行目的欄位，因此 477,478 無法以公開統計驗證，內文已標明它是主席府文件經媒體報導的數字。另據 SchengenVisaInfo.com 轉述，Euractiv 5 月以未公開資料報導時，以國籍口徑是法國居首而非義國；該原文本機回 403 未讀到，故不採其排名。記錄層該句把 477,478 寫成歐盟簽發的總數，屬口徑誤植，補強層內文不沿用其原敘述。；主線將記錄層「歐盟共簽發 477,478 份」改為正確口徑（實查執委會 2025 領事館統計原始檔：收件 679,425、簽發統一簽證 618,806、限領土效力 11,799；義國 161,121＝莫斯科 140,508＋聖彼得堡 20,613，已自行加總覆核），並將第 4、5 段合併以消除重複敘述",
+      "published": "2026-12-14",
+      "link_note": "",
+      "body_zh": "歐盟外長 12 月 14 日在布魯塞爾通過第 22 輪對俄制裁，但丹麥力推的「全面禁止俄客申根簽證」未納入。丹麥外長拉斯穆森說：「一方面我們支持烏克蘭、對俄制裁，另一方面又說歐洲對俄國人是敞開的，這看起來有點矛盾。」新增的是對俄運動員與前戰鬥人員的簽證禁令，制裁效期也由 6 個月改為 3 年。\n義國外長塔雅尼反對：「限制可以，但全面禁止對我來說過於複雜」，並強調「我們沒有和俄羅斯開戰」；他說俄國遊客是「無辜的旅客，不全是間諜」。法國外長巴羅則說，若要點名戰爭受害者，「那就是俄羅斯人民自己」。\n拉斯穆森主張若無法全面禁止，起碼應把簽證效力限定在簽發國一國，而非全部 29 個申根國家；他說第 23 輪制裁打算在 2027 年 2 月 24 日、開戰滿 5 週年前通過，並點名德國與波蘭支持，芬蘭與瑞典外長同樣支持收緊。\n依執委會統計，2025 年在俄羅斯境內遞交的短期簽證申請為 67.9 萬件（679,425 件），法、義、西合計佔 70%；執委會已在 2025 年 11 月停止對俄國人核發多次入境簽證。該統計以領事館所在地分類、非以申請人國籍分類：同年這些領事館簽發統一簽證 618,806 份，以義國駐莫斯科與聖彼得堡 2 館的 161,121 份居首，法國 156,547 份、西班牙 123,359 份次之。POLITICO 與 Euronews 報導，愛爾蘭輪值主席府 12 月 3 日傳閱、並未公開的文件稱該 618,806 份中屬非必要旅行者為 477,478 份；這是子集而非簽證總數，且官方統計沒有旅行目的欄位，無法以公開資料驗證。",
+      "body_en": "EU foreign ministers endorsed the 22nd package of Russia sanctions on 14 December, but Denmark's push for a blanket ban on Schengen visas for Russian tourists was left out. \"It just seems a little paradoxical that, on the one hand, we are supporting Ukraine financially and with military equipment and imposing sanctions on Russia, while on the other hand saying that Europe is open to Russians,\" Danish foreign minister Lars Løkke Rasmussen said on the sidelines. The package adds visa bans for Russian athletes and ex-combatants and changes the duration of EU sanctions from six months to three years.\n\nItalian foreign minister Antonio Tajani opposed a ban: \"Restricting, yes, but banning everything seems a bit complicated to me,\" he told reporters, adding \"we are not at war with Russia\" and calling Russian visitors \"innocent tourists; they are not all spies or secret service agents\". French foreign minister Jean-Noël Barrot said if there was one victim of the war to highlight, \"it is the Russian people themselves\".\n\nRasmussen argued that without a blanket ban, visas should at least be valid only in the issuing country rather than all 29 Schengen states, and said Denmark would press again with the 23rd package, due before the fifth anniversary of the invasion on 24 February, naming German and Polish support; Finnish and Swedish ministers also voiced backing, and Italian media report that the Russian suspect in the failed August plot at Leipzig airport had entered the EU on an Italian tourist visa.\n\nCommission statistics show 679,000 short-stay visa applications were filed in Russia in 2025, with France, Italy and Spain accounting for 70%. The Commission stopped issuing multiple-entry visas to Russians in November 2025.\n\nTwo different measures of the visa figures are often conflated. The Commission's consular statistics are classified by where the consulate is located, not by the nationality of the applicant: alongside the 679,425 applications lodged in Russia in 2025, those consulates issued 618,806 uniform visas, led by the Italian consulates in Moscow and St Petersburg with 161,121, followed by France with 156,547 and Spain with 123,359. POLITICO and Euronews reported that a paper circulated on 3 December by the Irish presidency, and not made public, described 477,478 of those 618,806 visas as having gone to travellers for non-essential purposes. That figure is a subset rather than the total, and the published statistics contain no travel-purpose field, so it cannot be verified from public data."
+    }
+  }
+}
