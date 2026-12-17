@@ -1,6 +1,9 @@
+/.news/
+/staging/*/.inbox/
 local/
 __pycache__/
 *.pyc
+*.pyo
 .DS_Store
 *.swp
 .venv/

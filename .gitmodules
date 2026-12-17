@@ -1,0 +1,4 @@
+[submodule "tools"]
+	path = tools
+	url = git@github.com:davidchen0970/myDailyNews-tools.git
+	branch = main
