@@ -1,0 +1,719 @@
+{
+  "_說明": "補強層：連結、雙語標題、跨源報導與全文。與 staging 的 Markdown 依 id 對應，可反覆重跑。連結一律來自實際搜尋結果，並逐條實連驗證；驗證失敗者會被剔除並標示。",
+  "day": "2026-12-17",
+  "day_en": {
+    "_說明": "報告層英文：封面用的報頭標題與一分鐘摘要，由中文摘要逐條譯寫。內容以中文為準，這裡只是譯文；缺這組欄位時封面退回中文並標示待補。",
+    "title_en": "17 December 2026",
+    "summary_en": [
+      "The day's organising thread is the aftermath of the G20 summit taking concrete shape: the European Union and India formally signed a free-trade agreement in Brussels, the 27 EU leaders named the head of the Bank for International Settlements as the next European Central Bank president (starting 8 February 2027), and the European Central Bank's own rate decision on 17 December had not been published when this edition was filed. Brazil's public refusal to sign the \"Doral Declaration\" put the climate and tariff rifts inside the summit on the record.",
+      "The second thread is the Russia-Ukraine war moving from prisoner swaps into the mechanics of a ceasefire: President Volodymyr Zelensky said Ukrainian, American and Russian delegations have discussed response mechanisms for ceasefire violations and successive ceasefire windows; he arrived in Brussels on the night of 16 December to meet Antonio Costa and Ursula von der Leyen on the 17th. The EU summit simultaneously prepared language to issue fewer short-stay visas to Russians and to bar combatants from entering, while France's Court of Cassation rejected Marine Le Pen's constitutional priority questions, fixing her appeal trial for 4 March 2027, days before the first round of the presidential election. Romania's air force shot down a high-altitude balloon that had crossed from Ukraine.",
+      "The third thread is rising risk from Gulf shipping and peacekeeper casualties: Iraq's Security Media Cell said drones attacked two tankers off Basra, the UK Maritime Trade Operations centre separately confirmed a tanker struck by an unknown projectile, and Iran's Revolutionary Guard claimed four tankers exploded in the Strait of Hormuz, a claim with no independent verification. An Israeli artillery shell hit a UN position on the Syrian side of the Golan, killing Nepali peacekeepers with the toll still disputed.",
+      "The fourth thread is institutional and data news across Asia-Pacific and Oceania: North Korea launched missiles for a third day in a week; South Korea's Constitutional Court opened its first full-bench deliberation on the chief justice's impeachment and Korean Air began integrated operations with Asiana; the Philippine Senate was set to vote on Vice President Sara Duterte's remaining impeachment article; Australia's statistics office reported November unemployment of 4.8 percent, with all jobs added being part-time; and El Nino has driven 15 Pacific countries to declare emergencies or activate response plans.",
+      "The edition records 83 items in total: 15 for Asia, 15 for Europe, 15 for North America, 12 for South America, 14 for Africa and 12 for Oceania. Each carries the source's self-reported timestamp and time zone, plus a credibility grade."
+    ]
+  },
+  "stories": {
+    "A-01": {
+      "headline_zh": "北韓向西部海域發射近程彈道飛彈，1 週內第 3 個發射日",
+      "headline_en": "North Korea fires close-range ballistic missiles toward the Yellow Sea, third launch day in a week",
+      "deck_zh": "南韓聯合參謀本部稱 16 日 16 時 20 分自平安北道定州一帶監測到發射；時值韓美國防部長華府會談後 1 天、18 日韓美領袖會談前",
+      "deck_en": "JCS says launch detected at 16:20 KST on Dec 16 from the Jongju area, a day after the Pentagon talks and two days before the Lee-Trump meeting",
+      "coverage": [
+        "南韓聯合參謀本部",
+        "Yonhap",
+        "Reuters",
+        "Korea JoongAng Daily",
+        "The Straits Times",
+        "Herald Corporation"
+      ],
+      "links": [
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261209009151315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216009400315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says-2026-12-16/",
+          "status": "restricted",
+          "status_code": "401"
+        },
+        {
+          "outlet": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/korea/north-launches-shortrange-ballistic-missiles-toward-yellow-sea/13026729",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-fires-short-range-ballistic-missiles-off-its-west-coast-seoul-says",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Herald Corporation",
+          "url": "https://biz.heraldcorp.com/article/10971800",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "南韓聯合參謀本部表示，軍方於 12 月 16 日 16 時 20 分許（南韓時間）發現北韓自平安北道定州一帶向半島西部海域發射多枚飛行物，其中包含近程彈道飛彈。\n\n韓聯社引述軍方評估報導，這批飛彈被認定為 KN-23 系列；近程彈道飛彈一般指射程低於 300 公里的彈道飛彈。聯合參謀本部未公開飛彈數量、飛行距離與高度，僅表示正在分析規格。\n\n聯合參謀本部在聲明中說：「南韓軍方已加強監視以因應北韓再度發射，同時與美國、日本緊密共享相關資訊，並維持全面戒備態勢。」韓聯社另報導，韓美情報單位自發射初期即持續追蹤並共享資料。\n\n這是北韓 12 月的第 3 次飛彈發射、連續第 2 週試射；前 2 次為 12 月 9 日與 10 日自平壤一帶向東海發射。韓聯社中文網報導稱，此為北韓今年第 21 次發射，也是 10 月 31 日之後再度向西部海域發射彈道飛彈。\n\n時機上，韓聯社指出，此輪發射出現在總統府宣布南韓總統李在明將於 12 月 18 日在佛州與美國總統川普會談之後，距離韓美國防部長 12 月 15 日在五角大廈討論同盟現代化僅 1 天。截至上述發稿，北韓官媒未報導此事。",
+      "body_en": "South Korea's Joint Chiefs of Staff said it detected multiple projectiles, including close-range ballistic missiles, fired from the Jongju area of North Phyongan Province toward the sea off the peninsula's west coast at about 4:20 p.m. Korea time on Dec. 16.\n\nYonhap, citing the military, reported the projectiles were believed to be KN-23 type missiles. Close-range ballistic missiles are generally defined as having a range of less than 300 km. The Joint Chiefs did not disclose the number fired, the flight distance or the altitude, saying the specifications were being analysed.\n\n\"The South Korean military has stepped up surveillance for potential additional launches while sharing relevant information with the United States and Japan and maintaining an all-out readiness posture,\" the Joint Chiefs said in a notice. Yonhap added that South Korean and U.S. intelligence authorities tracked the launch from its early stages.\n\nIt was North Korea's third launch of December and its second consecutive week of firing; the previous two came on Dec. 9 and Dec. 10 from the Pyongyang area toward the East Sea. Yonhap's Chinese-language desk reported it as the 21st launch this year and the first toward the west coast since Oct. 31, when Pyongyang test-fired tactical ballistic missiles carrying cluster warheads.\n\nYonhap noted the launch followed the announcement that President Lee Jae-myung would meet U.S. President Donald Trump in Florida on Dec. 18, and came a day after the South Korean and U.S. defence chiefs met at the Pentagon. North Korean state media had not reported the launch as of the source articles.",
+      "body_status": "以南韓聯合參謀本部通報（經韓聯社、路透社、The Straits Times 刊出原文）為主，韓聯社英文網（實測 200）、Korea JoongAng Daily（實測 200）、The Straits Times（實測 200）與 Herald Corporation 英文網（實測 200）交叉核對；路透社連結實測 401（付費牆），依政策保留。發射時間、地點與「KN-23」認定均出自南韓軍方單方評估，北韓官媒未證實，飛彈數量、飛行距離與高度軍方未公布。「今年第 21 次」為韓聯社中文網之統計口徑。刻意未寫：飛彈落點細節、美韓日情報共享的具體機制、北韓官媒後續表態。"
+    },
+    "A-02": {
+      "headline_zh": "南韓國土交通部核准整合營運證明，大韓航空 17 日起統一營運",
+      "headline_en": "Korean Air starts unified operations after transport ministry grants merged carrier's certificate",
+      "deck_zh": "整合營運證明 16 日核准、17 日 0 時生效，韓亞同項證明同時失效；合併後機隊約 230 架、員工約 2.8 萬名、預估年營收約 23 兆韓元",
+      "deck_en": "Merged certificate takes effect at midnight Dec 17 as Asiana's lapses; combined fleet about 230 aircraft, 28,000 staff, estimated revenue near 23 trillion won",
+      "coverage": [
+        "南韓國土交通部",
+        "Yonhap",
+        "大韓航空聲明",
+        "FlightGlobal",
+        "Herald Corporation",
+        "Pulse（Maeil Business）"
+      ],
+      "links": [
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216002500320",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://www.yna.co.kr/view/AKR20261216103900003",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "FlightGlobal",
+          "url": "https://www.flightglobal.com/airlines/2026/12/korean-air-receives-new-aoc-as-asiana-merger-nears-end/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Herald Corporation",
+          "url": "https://mbiz.heraldcorp.com/article/10971349",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Pulse",
+          "url": "https://pulse.mk.co.kr/news/english/12236514",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "大韓航空表示，已在 12 月 16 日完成整合航空公司飛航安全營運系統的變更檢查，並取得南韓國土交通部核發的整合營運證明，17 日 0 時（南韓時間）起以此營運航空運輸業務；韓亞航空原有的營運證明在同一時刻失效。\n\n營運證明是政府對航空公司的人力、設備、設施、維修與營運管理支援系統是否符合安全飛航要求的綜合驗證。大韓航空說，為取得整合證明，兩家公司的飛航營運手冊與營運支援文件已整合為 100 份以上單一手冊，並就飛航、維修、客艙與管制等面向擬定 172 項整合執行計畫，接受等同新設立航空層級的航空安全監督員檢查。\n\n韓聯社報導，整合後的大韓航空成為南韓唯一的國籍全服務航空公司，預估年營收約 23 兆韓元（約 174 億美元）、機隊約 230 架、員工約 2.8 萬名。FlightGlobal 報導並指出，這是南韓首次核發因大型航空公司合併而生的整合營運證明，交通部說審核流程依美國聯邦航空總署規範建模、並與國際民航組織標準接軌。\n\n大韓航空負責人說，這項核准「證明我們把安全置於一切之上的堅定意志」。韓聯社另引述韓進集團會長 Cho Won-tae 上週對媒體表示，合併對旅客最大的便利是「更多元的航班安排」。\n\n此案自 2020 年 11 月提出，大韓航空於 2024 年 12 月以 1.5 兆韓元取得韓亞 63.9% 股權；為換取各國監管核准，大韓航空讓渡 4 條歐洲重疊航線的航權與機場時段，並出售韓亞的貨運業務。",
+      "body_en": "Korean Air said it received final approval from South Korea's Ministry of Land, Infrastructure and Transport on Dec. 16 for an air operator certificate covering the merged carrier, and will run its air transport business under that certificate from midnight Korea time on Dec. 17, the moment Asiana Airlines' own certificate expires.\n\nAn air operator certificate verifies that an airline has the personnel, equipment, facilities, maintenance and operations-control systems needed for safe flight. To obtain the merged certificate, Korean Air consolidated more than 100 manuals from the two carriers, including their flight operations manuals, and drew up 172 integration implementation plans spanning flight operations, maintenance, cabin services and operations control, undergoing inspector checks equivalent to those required to certify a new airline.\n\nYonhap reported the combined airline is now South Korea's only full-service carrier, with estimated annual revenue of about 23 trillion won (US$17.4 billion), a fleet of some 230 aircraft and roughly 28,000 employees. FlightGlobal said the certificate is the first of its kind for South Korean full-service carriers and that the transport ministry modelled its verification on United States Federal Aviation Administration regulations aligned with International Civil Aviation Organization standards.\n\nA Korean Air official said the approval demonstrated an unwavering commitment to prioritising safety above all else. Yonhap separately quoted Hanjin Group chairman Cho Won-tae as saying last week that the biggest passenger benefit would be \"more diverse flight schedules\".\n\nThe takeover was announced in November 2020; Korean Air acquired a 63.9 percent stake for 1.5 trillion won in December 2024 after ceding traffic rights and slots on four overlapping European routes and selling Asiana's cargo business.",
+      "body_status": "以大韓航空對整合營運證明的說明（經韓聯社韓文網實測 200、英文網實測 200 記錄）為主，與 FlightGlobal（實測 200）、Herald Corporation 英文網（實測 200）、Pulse 英文網（實測 200）交叉核對。100 份以上手冊、172 項整合計畫、63.9% 股權、1.5 兆韓元、機隊約 230 架與員工約 2.8 萬名等數字均見於上述來源；年營收約 23 兆韓元為韓聯社之預估數字。國土交通部的新聞稿本次未取得可直接連結的網址（入口站傳回 307 轉址未具單篇頁），故本則以交通部口徑之通訊社報導與企業聲明為準。刻意未寫：記錄層所述「韓亞 38 年獨立營運結束」（未見於本次查證來源）、新航班編號的具體作業規則。"
+    },
+    "A-03": {
+      "headline_zh": "日本爭取 18 日閣議決定新版安保 3 文書，草案寫入原潛艦「儘速結論」",
+      "headline_en": "Japan targets Dec 18 Cabinet decision on revised security documents; draft pledges swift call on nuclear subs",
+      "deck_zh": "共同社稱最快星期五由內閣決定；草案首度寫入「審酌引入核動力潛艦後儘速做成結論」，2027 年度起 5 年核心防衛費 66.3 兆日圓",
+      "deck_en": "Kyodo says Friday Cabinet approval is the target; draft for the first time says a decision on nuclear-powered submarines will be made swiftly",
+      "coverage": [
+        "共同社",
+        "毎日新聞",
+        "時事通信",
+        "讀賣新聞",
+        "日本經濟新聞"
+      ],
+      "links": [
+        {
+          "outlet": "Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/94775",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Mainichi Shimbun",
+          "url": "https://mainichi.jp/articles/20261216/k00/00m/010/265000c",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Jiji Press",
+          "url": "https://www.nippon.com/ja/articles/-/59055",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yomiuri Shimbun",
+          "url": "https://www.yomiuri.co.jp/politics/20261216-GYT1T00491",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Nikkei",
+          "url": "https://www.nikkei.com/article/DGXZQOUA1472Y0U6A211C2000000/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "共同社 12 月 16 日 19 時 14 分（日本時間）報導，日本政府正做最後安排，爭取最快 12 月 18 日（星期五）由內閣決定新版國家安全戰略、國家防衛戰略與防衛力整備計畫 3 份文件；這 3 份文件上一版採納於 2022 年 12 月。\n\n讀賣新聞報導，國家安全戰略草案就核動力潛艦寫下「審酌引入與否後儘速做成結論」，並認為安保環境較 2022 年改版時的判斷「早於預期地進入歷史的、根本的轉捩點」。每日新聞報導，原本規畫把「不允許核武進入日本國土」的例外條款寫入 3 文書一案已見擱置，改以「推動強化美國擴大抑止實效性的具體作為」表述取代；時事通信稱自民黨與日本維新會最快 17 日就政府原案大綱達成合意，政府再經黨內程序爭取 18 日閣議決定。\n\n防衛費方面，共同社報導，首相高市早苗 12 月 11 日宣布 2027 至 2031 年度核心防衛費約 66.3 兆日圓（約 4,110 億美元），較現行 5 年 43 兆日圓增加約 50%；5 年間新簽合約金額約 70 兆日圓，連同防衛相關支出全計約 90 兆日圓，2031 年度核心防衛費約 13.5 兆日圓、約合國內生產毛額的 3%。\n\n日本維新會安保調查會事務局長阿部圭史 12 月 14 日在國會對記者說，兩黨與政府已就把基本防衛強化數字定為 70 兆日圓取得共同認知。自民黨國防部會長本田太郎同日說，兩黨對部分項目「評價有些不同」。\n\n讀賣新聞另報導，防衛力整備計畫為搭載垂直發射系統的首艘潛艦編列約 6,400 億日圓建造費，含港口與造船廠整備共約 1.3 兆日圓。上述內容均屬草案或原案階段，尚未由內閣決定。",
+      "body_en": "The Japanese government is making final arrangements for Cabinet approval of its updated national security strategy and two related documents as early as Friday, Dec. 18, Kyodo News reported on Dec. 16, citing a senior official. The three documents were last adopted in December 2022.\n\nA draft of the national security strategy states for the first time that a decision on whether to introduce nuclear-powered submarines will be made \"swiftly following consideration\", the Yomiuri Shimbun reported. The draft also says the security environment has reached a historic and fundamental turning point earlier than envisaged at the 2022 revision. Mainichi Shimbun reported the government dropped a plan to write an explicit exception to the principle of not allowing nuclear weapons onto Japanese territory, replacing it with language on practical steps to strengthen the credibility of the United States extended deterrent. Jiji Press reported the governing parties were expected to broadly endorse the draft on Dec. 17, after which the government would seek a Cabinet decision on Dec. 18.\n\nOn spending, Kyodo reported that prime minister Sanae Takaichi announced on Dec. 11 that core defence spending for fiscal 2027 through fiscal 2031 would total about 66.3 trillion yen (US$411 billion), roughly 50 percent more than the current five-year plan of 43 trillion yen. Contracts over the period are expected to reach about 70 trillion yen and total security-related spending about 90 trillion yen, with core defence outlays of about 13.5 trillion yen, or around 3 percent of projected GDP, in fiscal 2031.\n\nAbe Keishi, secretariat head of the Japan Innovation Party's security panel, told reporters in the Diet on Dec. 14 that both parties and the government shared the understanding that the basic defence buildup figure is 70 trillion yen. Honda Taro, chair of the Liberal Democratic Party's defence division, said the parties still assessed some items differently. Yomiuri reported about 640 billion yen earmarked for the first submarine fitted with vertical launch systems, part of some 1.3 trillion yen including port and shipyard works.",
+      "body_status": "以共同社英文網（實測 200，自報 12-16 19:14 JST）為主，經毎日新聞（實測 200，12-16 21:28 JST）、時事通信經 nippon.com 刊出稿（實測 200，12-16 22:06 JST）、讀賣新聞（實測 200）與日本經濟新聞（實測 200）交叉核對。需要人工覆核的差異：記錄層寫「爭取最快 12-19 由內閣決定」，但本次查證的共同社（標題即為星期五）、毎日、時事與讀賣四家一致記為 12 月 18 日，未見任何來源支持 12 月 19 日；補強層依來源改為 12-18。另註：非核三原則例外條款改寫（改為擴大抑止表述）與原潛艦文字，各源均標明為草案或與在野聯盟協調中的內容，內閣尚未決定，故本文一律寫為草案內容。刻意未寫：財源（防衛增稅）細節與 3 文書全文字句。"
+    },
+    "A-04": {
+      "headline_zh": "南韓憲法法院首度由 9 名裁判官全員合議大法院長彈劾案",
+      "headline_en": "South Korea's Constitutional Court holds first full-bench deliberation on chief justice's impeachment",
+      "deck_zh": "17 日 10 時起進行不公開評議；答辯期限 12 月 21 日、第 1 次準備程序期日訂在 12 月 29 日；首爾北部地方法院長表達請辭",
+      "deck_en": "Closed deliberation of all nine justices began at 10 a.m. Dec 17; response due Dec 21, first preparatory hearing Dec 29",
+      "coverage": [
+        "南韓憲法法院",
+        "Yonhap",
+        "SBS NEWS",
+        "Kukmin Daily",
+        "Seoul Economic Daily"
+      ],
+      "links": [
+        {
+          "outlet": "Constitutional Court of Korea",
+          "url": "https://www.ccourt.go.kr/eng/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261216003852315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "SBS NEWS",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008896829",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kukmin Daily",
+          "url": "https://www.kmib.co.kr/en/article/20261217500339",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Seoul Economic Daily",
+          "url": "https://en.sedaily.com/society/2026/12/16/constitutional-court-to-hold-full-bench-conference-dec-17",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "南韓憲法法院 12 月 17 日 10 時起召開全員合議庭評議，9 名裁判官全員出席，討論大法院長彈劾審判的爭點與法律原則；這是 12 月 10 日彈劾案送達以來的第 1 次全員評議，全程不公開。\n\n大法院長 Cho Hee-dae 因執政黨共同民主黨主導的彈劾案於 12 月 10 日停止職務，彈劾事由共 6 項，包含被控在前總統尹錫悅 2024 年戒嚴事件中未採取維護司法權的必要措施。韓聯社報導，法院依法有 180 天審理期間，至明年 6 月 8 日止，但該期限不具強制力。\n\n憲法法院裁判官 Kim Hyung-du 12 月 16 日在法院前對記者說：「明天整天都有全員合議庭評議，大概會就審判進度討論。」法院已指定裁判官 Jung Kye-sun 與 Cheong Hyung-sik 負責準備程序，前者任報告裁判官；彈劾案答辯書提交期限為 12 月 21 日，第 1 次準備程序期日為 12 月 29 日。\n\n前憲法法院所長 Lee Jong-seok 作為大法院長方面代理人 17 日對記者說：「我們認為必須判斷這究竟是為了達成彈劾原本的目的，也就是把他免職，還是另有其他目的。」並說不排除就特定裁判官提出迴避申請。\n\n另據韓聯社報導，首爾北部地方法院長 Yoon Sang-do 表達請辭意向，為大法院長彈劾案以來第 1 位請辭的現任法院院長；韓聯社記其請辭意向出於週一（12 月 14 日），SBS 於 12 月 16 日晚間公開此一消息。",
+      "body_en": "South Korea's Constitutional Court began a closed full-bench deliberation at 10 a.m. on Dec. 17, with all nine justices taking part, to discuss the issues and legal principles in the impeachment trial of Supreme Court Chief Justice Jo Hee-de, the first such session since the case arrived on Dec. 10.\n\nJo was suspended on Dec. 10 after the National Assembly, led by the ruling Democratic Party, approved an impeachment motion citing six grounds, including his alleged failure to take measures to protect judicial authority during former President Yoon Suk Yeol's failed martial law bid in 2024. By law the court has 180 days to rule, until June 8 next year, a deadline that is not legally binding.\n\n\"As the full bench will hold deliberations throughout the day tomorrow, we may discuss the progress in the proceedings,\" justice Kim Hyung-du told reporters on Dec. 16. The court has assigned justices Chung Kye-sun and Cheong Hyung-sik to the preliminary stage, with Chung as rapporteur; the written response is due Dec. 21 and the first preparatory hearing is set for Dec. 29.\n\nFormer Constitutional Court president Lee Jong-seok, representing Jo, told reporters on Dec. 17 that the team must determine \"whether this is truly intended to remove him from office, the original purpose of impeachment, or whether it serves another purpose\", and said recusal motions against some justices had not been ruled out.\n\nSeparately, Yonhap reported that Yoon Sang-do, head of the Seoul Northern District Court, expressed his intention to resign, the first sitting court chief to do so since the impeachment; Yonhap dated that expression of intent to Monday, Dec. 14, while SBS reported it publicly on Dec. 16.",
+      "body_status": "以憲法法院官方網站（實測 200，供讀者核對機關身分）、韓聯社（2nd LD 稿，實測 200）、SBS NEWS 英文網（實測 200）、Kukmin Daily（實測 200）與 Seoul Economic Daily（實測 200）交叉核對。限制說明：評議為不公開程序，法院未發布新聞稿，內容均出自裁判官場邊發言與代理律師談話，屬單一來源轉述、無法由法院文件直接驗證。時序差別：記錄層寫「現任地方法院長同日表達請辭」，但韓聯社記為 12 月 14 日（週一）、SBS 於 12 月 16 日公開，並非與 12 月 17 日評議同日，補強層已按來源調整時序。人名採韓聯社英文拼法，中文譯名各源不一，未強行統一。刻意未寫：評議結論與裁判官個別立場（法院未公開）。"
+    },
+    "A-05": {
+      "headline_zh": "中國法院依反間諜法判南韓籍半導體技術人員 8 年徒刑",
+      "headline_en": "Chinese court jails South Korean chip engineer for eight years on espionage charges",
+      "deck_zh": "合肥市中級人民法院 12 月 16 日另科 10 萬人民幣罰金，檢方原求刑 13 年；判決細節僅經家屬與韓方轉述，尚無獨立驗證",
+      "deck_en": "Hefei court also fined Nam 100,000 yuan on Dec 16 after prosecutors sought 13 years; details come from his daughter and South Korean reports, unverified",
+      "coverage": [
+        "路透社（經 The Straits Times 刊出）",
+        "Yonhap",
+        "韓國外交部（經韓聯社轉述）",
+        "Seoul Economic Daily"
+      ],
+      "links": [
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/east-asia/china-jails-south-korean-chip-engineer-for-8-years-on-espionage-charges-daughter-says",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261217002700315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://www.yna.co.kr/view/AKR20261216190700083",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Herald Corporation",
+          "url": "https://mbiz.heraldcorp.com/article/10971988",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "路透社報導，中國安徽省合肥市中級人民法院 12 月 16 日以間諜罪嫌判處曾在中國記憶體製造廠長鑫存儲（CXMT）任職的南韓籍工程師 8 年徒刑，並科罰金 10 萬人民幣（約 1.49 萬美元）。報導引述到場聽判的當事人女兒；路透社同時說明，間諜案多依國安理由不公開審理，其無法獨立驗證判決內容。\n\n韓聯社引述消息來源報導，檢察單位原求刑 13 年，當事人方面評估上訴；法院認定其把 CXMT 的組織圖與部分員工名單等資料交給南韓國家情報院人士。當事人女兒則說，其父在 CXMT 任管理職，並無接觸核心資料的權限。\n\n韓聯社報導，這名工程師曾任職三星電子約 20 年，2016 年前後轉往 CXMT，2023 年 12 月被中國單位逮捕，是中國 2023 年 7 月施行修訂反間諜法後，已知第 1 名以間諜罪嫌遭羈押的南韓人；修訂後法律把間諜行為客體從國家機密與情報，擴大到與國家安全及利益相關的文件、資料與物品。\n\n韓國外交部官員 12 月 17 日對韓聯社說：「外交部將持續為該名我國國民提供領事協助，並與中方進行必要交涉。」另表示必要時將持續要求中方迅速、公正進行司法程序，並說是否上訴由當事人決定。\n\n韓聯社與路透社均報導，南韓檢察單位 2025 年曾起訴 10 人（含三星前工程師），指其涉嫌把記憶體製造技術外洩給 CXMT。中國外交部門與 CXMT 依路透社報導未即時回應置評。",
+      "body_en": "A court in Hefei, Anhui province, sentenced a South Korean engineer who had worked for Chinese memory chipmaker ChangXin Memory Technologies to eight years in prison on espionage charges on Dec. 16 and fined him 100,000 yuan, Reuters reported, citing his daughter, who attended the hearing. Reuters said it could not independently verify the ruling because espionage cases are usually tried in secret on national security grounds.\n\nYonhap, citing sources, reported prosecutors had sought 13 years and that the defence was weighing an appeal. The court was said to have found that the man passed ChangXin's organisational chart and part of an employee list to an official of South Korea's National Intelligence Service. His daughter said he was a manager at the company and had no access to core information.\n\nThe engineer worked about two decades at Samsung Electronics before moving to ChangXin around 2016 and was detained in December 2023. Yonhap said he was the first South Korean known to have been detained on espionage charges after China's revised counter-espionage law took effect in July 2023, which broadened the objects of espionage to documents, data and items linked to national security and interests.\n\n\"The foreign ministry will continue to provide consular assistance to our citizen in question and hold necessary talks with the Chinese side,\" a ministry official told Yonhap on Dec. 17, adding that Seoul would keep asking Beijing for swift and fair judicial proceedings and that the decision to appeal rests with the man himself.\n\nBoth Reuters and Yonhap noted that South Korean prosecutors indicted 10 people, including former Samsung engineers, during 2025 on suspicion of leaking memory chip manufacturing technology to ChangXin.",
+      "body_status": "以路透社稿（經 The Straits Times 刊出，實測 200）與韓聯社英文網（實測 200）、韓聯社韓文網（實測 200）交叉核對，Herald Corporation 韓文網（實測 200）旁證。關鍵限制：判決書未公開、法院未發布新聞稿，罪名認定與事實描述出自「當事人女兒對路透社的說法」與「韓聯社引述消息來源」；路透社已明示無法獨立驗證，故本文以「報導稱」「認定」等措詞呈現，不寫成法院已公開查明之事實。記錄層所述「中國反間諜法修訂後第 1 起南韓人民被定罪案件」，韓聯社原文口徑為修訂法施行後「第 1 名以間諜罪嫌遭羈押的南韓人」、路透社則稱「已知最早被羈押的外籍人士之一」，補強層依來源措辭呈現。刻意未寫：當事人中文姓名（僅知姓氏 Nam）、上訴是否已提起。"
+    },
+    "A-06": {
+      "headline_zh": "三星電子擬在德州追加 960 億美元投資，總額上看 1,330 億美元",
+      "headline_en": "Samsung plans about $96 billion more for Texas chips, lifting commitment to as much as $133 billion",
+      "deck_zh": "其中約 750 億美元在 Taylor 新建 3 座廠，產 2 奈米及以下邏輯晶片與高頻寬記憶體基座晶圓；三星新聞稿與美國商務部發布同步證實",
+      "deck_en": "About $75 billion of the add-on builds three Taylor fabs for sub-2nm logic and HBM base dies; Samsung's own release and US Commerce confirm the figures",
+      "coverage": [
+        "三星電子新聞稿",
+        "美國商務部",
+        "Yonhap",
+        "CNBC",
+        "Korea Times"
+      ],
+      "links": [
+        {
+          "outlet": "Samsung Semiconductor",
+          "url": "https://semiconductor.samsung.com/sas/local-news/samsung-electronics-to-expand-advanced-semiconductor-manufacturing-investment-in-texas-to-us133-billion/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "U.S. Department of Commerce",
+          "url": "https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261217000351315",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261217/samsung-electronics-plans-nearly-96-bil-in-additional-us-chip-investment-in-texas",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "三星電子 12 月 16 日宣布，計畫在美國德州半導體營運追加近 960 億美元投資，使德州投資承諾自原先的 370 億美元以上，提高到最多 1,330 億美元；韓聯社 12 月 17 日 8 時 42 分（南韓時間）刊出報導，三星半導體官方新聞稿同日發布。\n\n依三星新聞稿，追加投資中約 750 億美元用於在 Taylor 新建 3 座晶圓廠，以 2 奈米及以下製程生產邏輯晶片，並支援高頻寬記憶體（HBM）的基座晶圓與先進封裝；餘款用於強化在美國進行中的計畫基礎設施。投資由其全資子公司 Samsung Austin Semiconductor 執行。\n\n三星說，Taylor 第 1 廠已啟用、量產目標為 2027 年；第 2 廠在建、生產目標 2030 年；Austin 廠的製程與設施升級同步進行。新建 3 廠的興建與投產時程未對外公布；1,330 億美元為規畫投資上限，非已執行金額。\n\n主管半導體部門的副會長 Jeon Young-hyun 在新聞稿中說，這筆投資將揭開新頁，「協助美國客戶把先進技術推向市場、強化美國半導體供應鏈，並為我們視為家鄉的社區創造長久機會」。美國商務部長 Lutnick 稱這筆投資將「創造數千個美國工作，並在美國本土打造先進半導體」；韓聯社引述美國商務部發布內容報導，其確認追加 960 億美元、總額 1,330 億美元與在美國共 5 座先進廠。\n\nCNBC 報導，特斯拉去年與三星簽訂 165 億美元供應合約、至 2033 年為新廠主要客戶，並引述南韓媒體稱超微與輝達可能成為基座晶圓潛在客戶；這部分客戶名單三星新聞稿未證實。",
+      "body_en": "Samsung Electronics said on Dec. 16 it plans to invest nearly $96 billion more in its semiconductor operations in Texas, raising its total commitment in the state from more than $37 billion to as much as $133 billion, Yonhap reported. Samsung published its own release the same day.\n\nAbout $75 billion of the additional money will build three new fabs in Taylor, Texas, to produce logic chips on 2-nanometre and below process technologies, including base dies that are a critical component of high-bandwidth memory, and to support advanced packaging, Samsung said. The remainder will bolster infrastructure for its ongoing projects in the United States, with the investment executed through wholly owned subsidiary Samsung Austin Semiconductor.\n\nSamsung said its first Taylor plant is now operational, with mass production targeted for 2027, while a second is under construction with production targeted for 2030, and that process and infrastructure upgrades at Austin are also underway. No construction or production schedule was published for the three new fabs, and the $133 billion figure is a ceiling on planned investment rather than money already spent.\n\nVice chairman Jeon Young-hyun, who heads the semiconductor business, said the investment opens \"a new chapter to facilitate our U.S. customers to bring advanced technologies to market, strengthen the U.S. semiconductor supply chain and create lasting opportunities for the communities we call home\". Commerce Secretary Howard Lutnick said it would \"create thousands of American jobs and build advanced semiconductors right here in America\", and Yonhap, citing the Commerce Department release, reported the $96 billion increment, the $133 billion total and a five-facility footprint in the United States.\n\nCNBC reported Tesla signed a $16.5 billion supply agreement running to 2033 and that AMD and Nvidia could become customers for HBM base dies, a claim Samsung's release did not confirm.",
+      "body_status": "以三星半導體官方新聞稿（實測 200，已逐字核對 1,330 億美元、750 億美元、2 奈米及以下、基座晶圓與 Taylor 兩廠時程）為主，經韓聯社（實測 200）、CNBC（實測 200）、Korea Times（實測 200）交叉核對；美國商務部新聞稿連結實測 403（站方擋爬，本次讀不到內文），依政策保留，其證實之數字以韓聯社引述該發布內容之報導為準。更正提示：記錄層註「三星正式新聞稿待補」，本次已補上三星新聞稿與美國商務部發布兩條一手連結。數字性質：960 億、1,330 億美元為上限型規畫數字，不含逐年執行進度；新增 3 廠的建廠與投產日期三星未公布。超微與輝達為潛在客戶出自 CNBC 引述南韓媒體，三星未證實，本文已標明。刻意未寫：財源配置與美國補助金額。"
+    },
+    "A-07": {
+      "headline_zh": "台積電宣布德州布拉索斯郡建 2 奈米廠，資本支出約 226 億美元",
+      "headline_en": "TSMC confirms $22.6 billion 2nm fab in Brazos County, its third US manufacturing site",
+      "deck_zh": "新聞稿 12 月 17 日發布：直接創造逾 2,000 個高科技職缺；德州先前公布第 1 階段 2,099 個工作與逾 2.61 億美元州級補助",
+      "deck_en": "Release issued Dec 17 cites more than 2,000 direct high-tech jobs; Texas had announced 2,099 phase-one jobs and over $261 million in state grants",
+      "coverage": [
+        "台積電新聞稿",
+        "德州州長辦公室",
+        "中央社",
+        "路透社（經 CNA 刊出）",
+        "聯合新聞網"
+      ],
+      "links": [
+        {
+          "outlet": "TSMC",
+          "url": "https://pr.tsmc.com/english/news/3364",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Office of the Texas Governor",
+          "url": "https://gov.texas.gov/news/post/governor-abbott-announces-tsmc-expansion-in-brazos-county",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CNA",
+          "url": "https://www.channelnewsasia.com/business/tsmc-confirms-new-226-billion-factory-in-texas-6721661",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Central News Agency",
+          "url": "https://money.udn.com/money/story/5612/9945145",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "United Daily News",
+          "url": "https://money.udn.com/money/story/5612/9944846",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "台積電 12 月 17 日在新竹發布新聞稿，宣布規畫在美國德州布拉索斯郡興建並營運 1 座先進半導體晶圓廠，採用 2 奈米製程，此計畫資本支出總額預估約 226 億美元；該廠將成為台積電在美國的第 3 個生產基地。\n\n新聞稿指出，該廠將直接創造超過 2,000 個高科技專業工作，以及數以萬計的營造與間接工作；台積電已開始在當地購置土地，並向多家供應鏈夥伴訂購客製化設備與長交期廠務料件，以啟動場外作業。台積電目前在美國有華盛頓州卡馬斯與亞利桑那州鳳凰城晶圓廠，另有德州奧斯汀與加州聖荷西設計中心。\n\n台積電董事長暨執行長魏哲家在新聞稿中說：「在德州的拓展是對強勁結構性市場需求與客戶持續演進需求的直接回應，客戶仰賴我們提供最先進、最可靠的製造平台。」\n\n德州州長辦公室新聞稿顯示，州長艾波特 12 月 15 日先行宣布台積電選定布拉索斯郡，並稱這 226 億美元投資在第 1 階段創造 2,099 個工作；州府提供 2.3 億美元德州半導體創新基金補助與 3,148.5 萬美元德州企業基金補助（含 3 萬美元退伍軍人創造就業獎金），合計超過 2.61 億美元，且該案符合 JETI 地產稅減免資格。\n\n中央社引述台積電重訊資料顯示，董事會 12 月 16 日通過購地案，取得面積上限 3,300 英畝、以每英畝 5.5 萬美元估算約 1.815 億美元，實際金額以最終合約為準。另據 KBTX 報導，郡級租稅減免案尚未經縣委員會表決。",
+      "body_en": "TSMC announced in a release issued in Hsinchu on Dec. 17 that it plans to build and operate an advanced semiconductor fab in Brazos County, Texas, using its 2-nanometre technology, with total capital expenditure on the project estimated at about US$22.6 billion. The company said the site would be its third manufacturing location in the United States.\n\nThe facility will directly create more than 2,000 high-tech professional jobs plus tens of thousands of construction and indirect jobs, TSMC said, adding that it has begun buying land and has started off-site work by ordering customised equipment and long-lead facility parts from supply-chain partners. In the United States it currently operates fabs in Camas, Washington, and Phoenix, Arizona, with design centres in Austin, Texas, and San Jose, California.\n\nChairman and CEO C.C. Wei said in the release that the Texas expansion is \"a direct response to robust, structural market demand and the evolving needs of our customers, who count on us for the most advanced and reliable manufacturing platforms\".\n\nTexas Governor Greg Abbott had announced on Dec. 15 that TSMC selected Brazos County, saying the $22.6 billion project would create 2,099 jobs in the first phase. His office said Texas offered a $230 million Texas Semiconductor Innovation Fund grant and a $31.485 million Texas Enterprise Fund grant, including a $30,000 bonus for jobs created for veterans, and that the project qualifies for the state's JETI property-tax programme.\n\nCentral News Agency reported, citing TSMC's disclosures to the Taiwan stock exchange, that the board approved a land purchase on Dec. 16 covering up to 3,300 acres at an estimated $55,000 an acre, or about $181.5 million, subject to final contracts. KBTX reported county-level tax incentives have not yet been voted by commissioners.",
+      "body_status": "以台積電官方新聞稿（本次實測 200，全文可讀；其數字並與中央社稿（實測 200）、CNA 刊出之路透社稿（實測 200）逐字比對一致）與德州州長辦公室新聞稿（實測 200）為主，另引聯合新聞網經濟日報稿（實測 200）旁證時程與補助數字。更正提示：記錄層來源欄寫「台積電說明會」，本次查證台積電係以 12 月 17 日新聞稿與 12 月 16 日董事會通過之重訊（購地案）對外說明，未見當日說明會之公開紀錄，建議人工覆核該欄用詞。數字差別提示：台積電新聞稿為「超過 2,000 個」直接工作、州府為第 1 階段 2,099 個，兩者統計口徑不同故並列。刻意未寫：月產能與廠區廠數（台積電未公布）、州府與郡級補助的最終簽核狀態。"
+    },
+    "A-08": {
+      "headline_zh": "菲律賓參議院彈劾庭 17 日 13 時就杜特蒂剩餘條項記名投票表決",
+      "headline_en": "Philippine Senate impeachment court to vote on sole remaining Duterte charge at 1 p.m. Thursday",
+      "deck_zh": "庭長埃斯庫德羅將於表決前確認計票基數；以 20 名得以參與之參議員計算，定罪需 14 票、7 票即無罪；第 2 條項指不明財源約 8.17 億披索",
+      "deck_en": "Threshold to be fixed before the roll call; on a base of 20 senators, 14 votes convict and 7 acquit under Article II on about 817 million pesos",
+      "coverage": [
+        "菲律賓新聞通訊社 PNA",
+        "參議院彈劾庭",
+        "路透社（經 The Straits Times 刊出）",
+        "AP",
+        "GMA News",
+        "Manila Standard"
+      ],
+      "links": [
+        {
+          "outlet": "Philippine News Agency",
+          "url": "https://www.pna.gov.ph/article/senate-court-to-finalize-conviction-threshold-before-dec-17-vote",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Straits Times",
+          "url": "https://www.straitstimes.com/asia/explainer-how-will-judges-reach-a-decision-in-philippine-vp-dutertes-impeachment-trial",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/philippines-vice-president-sara-duterte-impeachment-3e24aae8219f869dcdb1104a45ee12f8",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "GMA News",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012834/sara-duterte-impeachment-trial-the-verdict/story/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Interaksyon",
+          "url": "https://interaksyon.philstar.com/politics-issues/2026-12-16/323593/explainer-how-will-judges-reach-a-decision-in-philippine-vp-dutertes-impeachment-trial/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Manila Standard",
+          "url": "https://manilastandard.net/news/politics/314831690/guilty-or-not-vp-sara-awaits-verdict.html",
+          "status": "ok",
+          "status_code": "202"
+        }
+      ],
+      "body_zh": "菲律賓參議院彈劾庭定 12 月 17 日 13 時（馬尼拉時間）復庭，就副總統莎拉杜特蒂剩下的第 2 條項記名投票表決；該條項指其累積不明財源、財產申報不實與涉違禁商業利益。檢方已在 10 月撤回其餘 3 條項。\n\n菲律賓新聞通訊社報導，庭長埃斯庫德羅 12 月 16 日說，表決前將先依參議院院長 Gatchalian 有關於表決時各議員能否參與的報告，宣布計票基數與門檻。依 1987 年憲法第 11 章第 3 節第 6 款，定罪需全體參議員 3 分之 2 同意；彈劾庭 9 月 23 日改以「法律上與事實上得以參與之議員」計算，最高法院 12 月 9 日以 9 比 5 駁回挑戰。若基數為 20 人，定罪需 14 票，獲 7 票即為無罪。GMA News 報導，4 名未能參與的參議員中，2 羈押中、1 在國際刑事法院通緝中、1 病假中。\n\n埃斯庫德羅在最終口頭辯論結束後說：「今天我們最後一次聽取雙方陳述，明天我們將依規則與憲法各自投票。」並指出程序歷 51 個審理日、共 264 小時。\n\n路透社報導，檢方主張杜特蒂與丈夫在 2022 至 2025 年間累積約 8.17 億披索（約 1,280 萬美元）未申報資產與所得；杜特蒂否認不當行為，並稱此案為政治追訴。首席檢察代表 Luistro 在結辯中說：「這個條項不只是關於財富，更重要的是關於問責。」辯方律師 Sison 則稱唯一公正的結果是無罪。\n\n表決採議員依字母順序進行，每人最多說明 15 分鐘，參議院院長最後投票。若定罪，除免職外並可能永久禁止擔任公職；若無罪，則為其 2028 年競選總統鋪路。截至本彙整發稿時，表決結果未見於任何查證來源。",
+      "body_en": "The Philippine Senate impeachment court reconvenes at 1 p.m. Manila time on Dec. 17 to vote on the only remaining charge against Vice President Sara Duterte, an Article II allegation covering unexplained wealth and false asset declarations after prosecutors withdrew three other articles in October, the Philippine News Agency reported.\n\nPresiding officer Francis Escudero said the court would fix the voting base immediately before the roll call, using a report from Senate president Sherwin Gatchalian on which senators can take part. The constitution requires two-thirds for conviction; on Sept. 23 the court ruled the base is senators \"legally and factually capable of participating\", and the Supreme Court dismissed challenges 9-5 on Dec. 9. On a base of 20, conviction takes 14 votes and acquittal takes 7. GMA News reported the four senators not taking part are two in detention, one wanted by the International Criminal Court and one on medical leave.\n\n\"Today, we heard from the parties for the last time. Tomorrow, we shall cast our respective votes in accordance with our rules and in accordance with the Constitution,\" Escudero said after closing arguments, adding the trial had run 51 trial days and 264 hours of proceedings.\n\nReuters reported prosecutors allege Duterte and her husband accumulated about 817 million pesos ($12.8 million) in undeclared assets and income between 2022 and 2025, which she denies, calling the case persecution. Lead prosecutor Gerville Luistro said in closing arguments, \"This Article is not just about wealth. More importantly, this is about accountability\", while defence counsel Sheila Sison argued the only just verdict is acquittal.\n\nSenators vote in alphabetical order with up to 15 minutes each to explain, and the Senate president votes last. Conviction would remove Duterte and could bar her from public office for life. No verdict appeared in the sources consulted when this entry was compiled.",
+      "body_status": "以菲律賓新聞通訊社 PNA（pna.gov.ph，實測 200）與彈劾庭當庭談話（PNA、GMA News 實測 200 記錄原話）為主，經路透社稿（經 The Straits Times 實測 200）、AP（實測 403，站方擋爬）、Interaksyon（實測 200）與 Manila Standard（實測 202，可達）交叉核對。數字差別提示：審理日數 PNA 與 Manila Standard 記 51 個審理日、264 小時，埃斯庫德羅另在 Philstar 報導中稱自 5 月 18 日開庭至宣判歷 52 個審理日，兩說並存，本文採 PNA 口徑並註明。不明財源金額：記錄層為 8.1787 億披索，路透社寫「約 8.17 億披索（1,280 萬美元）」，本文採檢方鑑識報告之路透社口徑。表決結果截至發稿未見於查證來源，故不預寫。"
+    },
+    "A-09": {
+      "headline_zh": "印尼證實 46 人參與俄方軍事單位，並遣返 2 名遭招募誘騙的國民",
+      "headline_en": "Indonesia confirms 46 nationals detected in Russian military service, repatriates two",
+      "deck_zh": "外交部說 46 人為現行已核識之數、其餘待驗證；另證實 2 名在俄身亡，遺體返國仍待協調。數字出自印尼官方，尚無獨立驗證",
+      "deck_en": "Ministry says 46 detected so far with others pending verification, and confirms two deaths; figures are the government's own and unverified independently",
+      "coverage": [
+        "印尼外交部",
+        "Antara",
+        "Tempo（英文網）",
+        "CNN Indonesia"
+      ],
+      "links": [
+        {
+          "outlet": "Antara",
+          "url": "https://antaranews.com/berita/5924735/kemlu-46-wni-jadi-tentara-bayaran-rusia-2-dipulangkan-usai-kabur",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Tempo",
+          "url": "https://en.tempo.co/read/2125819/indonesia-repatriates-two-citizens-lured-to-russia-as-46-join-its-military",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Tempo",
+          "url": "https://en.tempo.co/read/2125813/indonesia-confirms-at-least-46-mercenaries-in-russia",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "CNN Indonesia",
+          "url": "https://www.cnnindonesia.com/internasional/20261216173608-106-1439652/46-wni-diduga-terlibat-militer-rusia-ukraina-2-dipulangkan",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "印尼外交部公民保護司司長 Heni Hamidah 12 月 16 日在雅加達例會說，截至目前已查明 46 名印尼國民參與俄羅斯與烏克蘭方面的外國軍事單位，其餘通報案件仍須進一步驗證；其中 2 人已由駐莫斯科大使館協助返回原鄉。官營通訊社 Antara 於 12 月 16 日 22 時 25 分（印尼西部時間）刊出此會談內容。\n\nHeni 說：「到目前為止已偵測到 46 人，其餘仍需進一步驗證；我們已協助 2 人返國。」她並指出，駐莫斯科與駐基輔代表處持續與相關單位協調，查證身分、所在地、狀態、涉嫌的招募過程、所屬單位與部署地點。\n\n據 Antara 報導，獲遣返的 2 人來自西爪哇，原本因工作機會出境，抵達後察覺將被帶去加入軍事單位，遂逃往代表處求助，由駐俄大使館安排返國。Heni 同時證實有 2 名在俄參戰的印尼國民身亡，遺體返國仍需與相關單位協調。\n\n她說，代表處無法第一時間把仍在衝突地區的國民帶離，但協助返國的管道對任何已報到並完成查證者開放：「一旦印尼國民經查證、我們評估其在當地狀態後，就會與相關單位協調安排返國。」\n\n背景部分，Tempo 報導，法律、人權、移民與矯正事務協調部長 Yusril Ihza Mahendra 在 11 月初表示，國家警察正調查以參加俄軍為名的招募詐騙，但迄今尚未就「為何愈來愈多印尼人加入外國軍隊」作成結論。46 人與 2 人身亡兩項數字均為印尼政府單方通報，尚無獨立驗證。",
+      "body_en": "Indonesia's foreign ministry said on Dec. 16 that 46 of its nationals had been detected joining foreign military service involving Russia and Ukraine, with other reports still requiring verification, and that two nationals had already been brought home with the help of the embassy in Moscow. State news agency Antara published the Jakarta press briefing at 22:25 Western Indonesia Time.\n\n\"So far, 46 individuals have been identified, while others still require further verification. In the meantime, we have facilitated the return of two people,\" said Heni Hamidah, the ministry's director for the protection of Indonesian citizens. She said the embassies in Moscow and Kyiv were coordinating with authorities to verify identities, locations, status, suspected recruitment networks, units and deployment sites.\n\nAntara and Tempo reported the two returned men are from West Java, had travelled after receiving what appeared to be civilian job offers, and fled to the embassy once they realised they were being routed into military service. Heni also confirmed reports that two Indonesians serving with Russian forces had been killed, saying the return of their remains still required coordination with the relevant authorities.\n\nShe said missions cannot simply extract citizens who are already in a conflict zone, but that facilitation remains open to anyone who reports in and is verified: \"Once an Indonesian citizen is verified, we assess their status there and coordinate with the relevant parties to arrange for their return.\"\n\nTempo reported that coordinating minister Yusril Ihza Mahendra said in early November that the national police were investigating fraudulent recruitment for the Russian military, with no conclusion yet on why more Indonesians are joining foreign forces. The 46-person tally and the two deaths are the government's own figures and have not been independently verified.",
+      "body_status": "以印尼官營通訊社 Antara 之記者會實錄（antaranews.com 連結實測 200，標題與引語已逐字核對）為主，經 Tempo 英文網 2 篇（實測 403，站方擋爬；其中 1 篇為 Antara 稿之轉載，已在 coverage 標明）與 CNN Indonesia（實測 200）交叉核對；Heni Hamidah 的直接引語同時見於印尼文與英文版報導。數字性質：46 人、2 人獲遣返、2 人身亡均為印尼外交部記者會口徑，Antara 亦寫「其餘仍待驗證」，故本文明確標示為官方單方通報、尚無獨立驗證。刻意未寫：個別國民姓名、所屬單位與部署地點（官方稱仍在查證）、以及部分媒體報導的攔阻出境人數與薪資引誘金額（本次未取得穩定一手連結）。"
+    },
+    "A-10": {
+      "headline_zh": "世界衛生組織認證不丹消除瘧疾，為東南亞區域第 4 例",
+      "headline_en": "WHO certifies Bhutan malaria-free, the fourth in its South-East Asia region",
+      "deck_zh": "不丹 1994 年病例高峰近 4 萬例，最後 1 例本地感染在 2021 年 11 月；全球已認證 48 個國家與 1 個領地",
+      "deck_en": "Bhutan recorded nearly 40,000 cases at its 1994 peak and no local transmission since November 2021; 48 countries and one territory are now certified",
+      "coverage": [
+        "世界衛生組織",
+        "聯合國新聞",
+        "不丹衛生部",
+        "法新社（經 BSS 轉載）"
+      ],
+      "links": [
+        {
+          "outlet": "World Health Organization",
+          "url": "https://www.who.int/news/item/16-12-2026-bhutan-certified-malaria-free-by-who",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "UN News",
+          "url": "https://news.un.org/en/story/2026/12/1169011",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Bhutan Ministry of Health",
+          "url": "https://moh.gov.bt/events/bhutan-completes-who-independent-mission-for-malaria-elimination-certification/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "世界衛生組織 12 月 16 日以廷布、新德里與日內瓦為共同發布地，發布新聞稿認證不丹消除瘧疾，稱這是 60 年持續政治承諾、公共衛生措施與跨境合作的結果。不丹在 1994 年疫情高峰時報告近 4 萬例，最後 1 例本地感染為 2021 年 11 月。\n\n新聞稿指出，不丹採行國家消除策略後，病例在 2006 至 2012 年間下降逾 95%；世界衛生組織的認證條件是本地傳播在全國範圍中斷至少連續 3 年，並具備能快速偵測與回應每個病例的監測體系。不丹自 2019 年起與印度合作降低跨境傳播風險，對入境外國工作者在關卡一律實施瘧疾篩檢，確診當日即給予免費治療，並在 24 至 48 小時內展開周邊住戶篩檢；其與瘧疾流行區的邊界約 699 公里。\n\n世界衛生組織總幹事 Tedros Adhanom Ghebreyesus 在新聞稿中說：「數代人以來，瘧疾曾威脅不丹家庭的健康與生命，但曾經遙遠的消除目標如今已經實現。」他說在全球防治進展承受壓力之時，不丹的成功提醒外界堅持路線所能達成的成果。\n\n不丹衛生部長 Lyonpo Tandin Wangchuk 在同份新聞稿說：「消除瘧疾是不丹具歷史意義的公共衛生成就。」他表示下一步將以持續警戒、強化監測與對輸入病例的即時回應，防止瘧疾在國內重新建立傳播。\n\n統計面，世界衛生組織說加上不丹共已認證 48 個國家與 1 個領地，其中馬爾地夫、斯里蘭卡、東帝汶與不丹屬其東南亞區域辦事處。該組織最新世界瘧疾報告指出，2025 年全球估計有 2.87 億病例與 63.4 萬人死亡，約 95% 病例在非洲。",
+      "body_en": "The World Health Organization certified Bhutan as malaria-free in a news release issued on Dec. 16 from Thimphu, New Delhi and Geneva, calling the designation the culmination of six decades of sustained political commitment, public health measures and cross-border collaboration. Bhutan reported nearly 40,000 cases at the height of its burden in 1994 and recorded its last indigenous case in November 2021.\n\nCases fell more than 95 percent between 2006 and 2012 after a national elimination strategy was adopted, the release said. WHO grants certification only when local transmission has been interrupted nationwide for at least three consecutive years and the country has a functioning surveillance and response system. Bhutan has worked with India since 2019 to reduce cross-border risk along its roughly 699 km border, requires malaria screening of foreign workers at entry points, starts free treatment on the day of diagnosis and begins house-to-house screening within 24 to 48 hours.\n\n\"For generations, malaria threatened the health and lives of families in Bhutan, but the once distant goal of being malaria-free has now been realised,\" WHO director-general Tedros Adhanom Ghebreyesus said in the release, adding that at a time when progress is under pressure globally, Bhutan's success shows what countries can achieve when they stay the course.\n\nHealth minister Lyonpo Tandin Wangchuk called it \"a historic public health achievement for Bhutan\" and said the next priority is sustaining it through continued vigilance, stronger surveillance and timely response to imported cases.\n\nWith Bhutan, WHO has certified 48 countries and one territory malaria-free, including four in its South-East Asia Region: the Maldives, Sri Lanka, Timor-Leste and Bhutan. WHO's latest world malaria report estimated 287 million cases and 634,000 deaths globally in 2025, with about 95 percent of cases in Africa.",
+      "body_status": "以世界衛生組織官方新聞稿（實測 200；所有數字與總幹事、不丹衛生部長 2 位當事人的直接引語均出處該稿）為主，經聯合國新聞稿（實測 200）交叉核對；不丹衛生部頁面（實測 200）供核 2026 年 8 月 24 至 31 日完成之獨立認證任務背景。世界瘧疾報告的 2.87 億病例、63.4 萬人死亡與約 95% 在非洲等數字，同時見於世界衛生組織稿與聯合國新聞稿。刻意未寫：不丹人口數（僅見於法新社稿，本次連不到轉載頁以確認原文）與證書頒發儀式細節。"
+    },
+    "A-11": {
+      "headline_zh": "尼泊爾證實 8 月冰川洪水死與失蹤共 4,627 人，確認死亡 4,027 人",
+      "headline_en": "Nepal confirms 4,627 dead or missing from August glacier flood, 4,027 deaths recorded",
+      "deck_zh": "國家減災管理局說另有 541 人正在辦理死亡宣告、59 名外籍失蹤者待補件；已拾獲 1,477 具遺體或部位、化驗逾 3,300 份檢體",
+      "deck_en": "Disaster authority says 541 more death declarations are in process and details on 59 foreigners are outstanding; 1,477 remains recovered, 3,300-plus DNA samples tested",
+      "coverage": [
+        "尼泊爾國家減災管理局",
+        "法新社（經 Le Monde 等刊出）",
+        "Nepal News",
+        "The Himalayan Times"
+      ],
+      "links": [
+        {
+          "outlet": "Nepal News",
+          "url": "https://english.nepalnews.com/s/nation/flood-reconstruction-estimated-to-cost-over-rs-706-billion/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Himalayan Times",
+          "url": "https://thehimalayantimes.com/kathmandu/we-need-477-billion-to-recover-but-have-less-than-1-billion",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Le Monde",
+          "url": "https://www.lemonde.fr/planete/article/2026/12/16/inondations-dans-l-himalaya-le-nepal-confirme-la-mort-ou-la-disparition-de-4-627-personnes_6822198_3244.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Sciences et Avenir",
+          "url": "https://www.sciencesetavenir.fr/nature-environnement/nepal-la-crue-devastatrice-du-mois-d-aout-a-fait-plus-de-4600-morts-et-disparus_196877",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ABC Nepal",
+          "url": "https://abcnews.com.np/ndrrma-orders-immediate-relief-for-families-of-missing-in-rasuwa-bhotekoshi-floods/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "尼泊爾國家減災與管理管理局表示，8 月 26 日尼中邊境高海拔冰川崩塌引發的洪水，造成死與失蹤合計 4,627 人，其中已確認死亡 4,027 人。該局發言人 Ram Bahadur KC 對法新社說：「目前確認的死亡人數總計為 4,027 人。」\n\n法新社報導，這 4,027 人包含 112 名已辨識身分的遺體，以及 12 月初經正式宣告死亡的 3,915 人，其中 623 名為外籍人士；另有 541 人（含 38 名外籍）正在辦理死亡宣告，當局另在收集 59 名外籍失蹤者的資料。該局表示，先前所列 5,000 人以上失蹤的數字因「重複通報」而偏高。\n\n報導指出，災後共拾獲 1,477 具遺體或遺體部位，加德滿都 2 處法醫實驗室化驗逾 3,300 份 DNA 檢體並與親屬基因比對，迄今約 30 名尼泊爾籍受害者經此辨識、遺體已交還家屬；該局局長 Dharam Raj Uprety 說部分外籍受害者的檢體也已比對成功，「程序完成後即交還」。\n\nNepal News 報導，該局 12 月 15 日的更新報告顯示，Rasuwa-Bhotekoshi、Kaligandaki 與 Budhigandaki 三起災害的死與失蹤合計 4,666 人，其中 Rasuwa-Bhotekoshi 為 4,627 人；重建與修復費用估算逾 7,066.5 億尼泊爾盧比，已核定 658 項重建計畫，並向財政部請求 2,402.3 億盧比。\n\n尼泊爾今年也以修訂法大幅縮短災區失蹤者宣告死亡所需期間，讓家屬得辦理死亡登記、保險理賠與財產過戶；依規定每位亡者家屬可領救濟金 20 萬尼泊爾盧比。中國官媒通報中方境內 43 人死亡、519 人失蹤，該數字出自中國官方媒體，未經尼泊爾方面核對。",
+      "body_en": "Nepal's National Disaster Risk Reduction and Management Authority said the Aug. 26 disaster, triggered by the collapse of a high-altitude glacier on the Nepal-China border, left 4,627 people dead or missing, with the confirmed death toll now at 4,027. \"In total, the confirmed number of dead is 4,027 right now,\" authority spokesman Ram Bahadur KC told AFP.\n\nThe figure includes 112 victims whose remains were identified and 3,915 people formally declared dead in early December, among them 623 foreigners, AFP reported. A further 541 names, including 38 foreigners, are in the process of being declared deceased, and authorities are still collecting details on 59 foreigners listed as missing. The authority said an earlier list of more than 5,000 missing people had been inflated by double reporting.\n\nNepal recovered 1,477 bodies or body parts, and forensic laboratories in Kathmandu have analysed more than 3,300 DNA samples against relatives' genetic material, identifying about 30 Nepali victims so far. Authority chief Dharam Raj Uprety said matches for some foreign victims had also been made and that remains \"will be handed over once the process is complete\".\n\nNepal News reported that the authority's Dec. 15 updated report put the combined dead and missing across three flood disasters at 4,666, with the Rasuwa-Bhotekoshi event accounting for 4,627; reconstruction and rehabilitation were estimated at more than Rs 706.65 billion, 658 projects have been approved and Rs 240.23 billion has been requested from the finance ministry.\n\nNepal has shortened the legal period for declaring missing disaster victims dead so families can obtain certificates, insurance payouts and property transfers, and pays Rs 200,000 to the family of each deceased person. Chinese state media reported 43 deaths and 519 missing on the Chinese side; that toll comes from Chinese official media and was not reconciled with Nepali records.",
+      "body_status": "以尼泊爾國家減災與管理管理局發言人與局長談話（法新社稿，經 Le Monde（實測 200）與 Sciences et Avenir（實測 200）刊出）為主，經 Nepal News（實測 200）、The Himalayan Times（實測 200）與 ABC Nepal（實測 200）交叉核對。數字差別（未強行統一，請人工覆核）：正在辦理死亡宣告的人數，法新社引述發言人為 541 人（含 38 名外籍），該局 12 月 15 日更新報告則寫 505 人；已拾獲遺體數法新社為 1,477 具、該局 12 月初說明為 1,478 具；已辨識交還部分，更新報告寫 142 具已辨識交還、30 人經 DNA 比對，法新社寫 112 具已辨識。中方 43 死、519 失蹤出自中國官媒，無獨立驗證。刻意未寫：各縣個別傷亡分布與實支救濟金額。"
+    },
+    "A-12": {
+      "headline_zh": "以軍砲彈擊中戈蘭高地敘利亞一側 UNDOF 陣地，尼泊爾籍維和人員殉職",
+      "headline_en": "Israeli shell hits UNDOF position on Syria side of Golan; Nepali peacekeepers killed",
+      "deck_zh": "死亡人數各說未一致：聯合國秘書長稱 2 死 12 傷、以方稱 4 死、尼泊爾與印度媒體稱 3 死 15 傷；UNDOF 任務期至 12 月 31 日",
+      "deck_en": "Counts diverge: Guterres cited two dead and 12 wounded, Israeli officials four, Nepali and Indian reports three dead and 15 wounded; UNDOF mandate ends Dec 31",
+      "coverage": [
+        "尼泊爾外交部",
+        "聯合國秘書長談話",
+        "以軍發言人室",
+        "路透社",
+        "BBC News",
+        "Anadolu Agency",
+        "The Kathmandu Post"
+      ],
+      "links": [
+        {
+          "outlet": "Ministry of Foreign Affairs of Nepal",
+          "url": "https://www.mofa.gov.np/content/1947/condemnation-of-the-heinous-attack/",
+          "status": "unreachable",
+          "status_code": "連線失敗"
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6j9mkke711no",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Al-Monitor",
+          "url": "https://www.al-monitor.com/originals/2026/12/israeli-strike-kills-least-four-nepalese-peacekeepers-un-facility-syria",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/world/un-chief-expresses-sorrow-over-israeli-killing-of-nepalese-peacekeepers-in-syrias-golan/4161757",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Kathmandu Post",
+          "url": "https://kathmandupost.com/world/2026/12/17/three-nepali-peacekeepers-killed-in-israeli-strike-on-un-post-in-syria",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Ynet",
+          "url": "https://www.ynetnews.com/article/hyej11xez7g",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "以軍發言人室表示，12 月 16 日在敘利亞南部「安全區」行動中發射的 1 發砲彈「不慎擊中國際組織設施」，事後證明為聯合國離脫觀察員部隊（UNDOF）位於赫蒙山一帶的陣地。以軍聲明說：「事發後立即向聯合國提供醫療與後送協助，我們對這次誤擊表示遺憾，將立即徹底調查並記取教訓。」\n\n殉職人數各說仍未一致。聯合國秘書長 Guterres 在年末記者會上說，有 2 名尼泊爾籍維和人員「清晨在戈蘭高地的陣地遭以軍火力擊中」時喪生、另有 12 人受傷；以軍官員後續對媒體稱 4 人死亡；尼泊爾與印度媒體則引述尼方消息稱 3 死 15 傷。尼泊爾外交部 12 月 16 日聲明譴責攻擊，但未給出死亡人數。\n\n尼泊爾外交部聲明說，攻擊「完全不可接受，構成對國際法與聯合國憲章原則的嚴重違反」，並呼籲聯合國與以色列查明事實、追究責任，強調「對攻擊聯合國維和人員的行為不能有免責」。尼泊爾外長 Khanal 同晚與以色列外長 Lapid 通話。\n\n以軍初步調查指出，隸屬第 810 旅的預備砲兵單位所發 1 發砲彈偏離原定目標擊中陣地；參謀總長 Zamir 稱此事「嚴重」，下令由少將主持調查委員會。總理 Eisenkot 表達「深切遺憾」，並重申以色列重視聯合國人員的安全。\n\n敘利亞外交部聲明以最強烈措辭譴責，稱這是「對國際法的公然違反，並侵犯聯合國設施的不可侵性與人員安全」。UNDOF 成立於 1974 年，路透社報導其現由 13 個派出國組建、尼泊爾為最大派員國；另有報導指現部署兵力來自尼泊爾、印度、斐濟與烏拉圭。任務期至 2026 年 12 月 31 日，聯合國安理會近期將表決延長案。",
+      "body_en": "The Israeli military said an artillery shell fired during operations in what it calls the security zone in southern Syria \"inadvertently struck a UN facility\", later identified as a United Nations Disengagement Observer Force position near Mount Hermon. \"Immediately following the incident, the UN was offered assistance in providing medical treatment and evacuation,\" the Israeli spokesperson's office said, adding it regretted the unintended hit and would investigate immediately and thoroughly.\n\nThe death toll was not consistent across accounts. Secretary-General Antonio Guterres told his year-end press conference that two Nepali peacekeepers had been killed and 12 wounded, Israeli officials later put the toll at four, and Nepali and Indian media, citing Nepali sources, reported three killed and 15 wounded. Nepal's foreign ministry condemned the attack on Dec. 16 without giving a number.\n\nNepal's ministry said attacks on peacekeepers are \"utterly unacceptable and constitute a grave violation of international law and the principles of the UN Charter\", and called on the United Nations and Israel to establish the facts and ensure accountability. Foreign minister Shisir Khanal held a phone call that evening with his Israeli counterpart Yair Lapid, who conveyed condolences.\n\nAn initial Israeli inquiry found a shell fired by a reserve artillery battery under the 810th Brigade deviated from its intended target; chief of staff Eyal Zamir called the incident serious and ordered an investigative committee led by a major general, and prime minister Gadi Eisenkot expressed deep regret.\n\nSyria's foreign ministry said it condemned \"in the strongest terms\" the targeting of the UNDOF position, calling it \"a flagrant violation of international law\". UNDOF, set up in 1974, has a mandate running to Dec. 31, 2026, with a Security Council decision on renewal pending; Reuters reported Nepal is the largest of 13 troop-contributing countries, while other reports describe the current contingent as drawn from Nepal, India, Fiji and Uruguay.",
+      "body_status": "以尼泊爾外交部新聞稿（mofa.gov.np，本次多次請求於 200 與連不上之間交替，實際狀態見 links）、以軍發言人室聲明（經 Al-Monitor 實測 200、Ynet 實測 200 全文刊出）與聯合國秘書長記者會談話（經 Anadolu 實測 200、BBC News 實測 200 記錄）為主。重要更正：記錄層寫「UNIFIL」，本次查證所有來源均指遭擊中者為戈蘭高地敘利亞一側的 UNDOF（聯合國離脫觀察員部隊）陣地，UNIFIL 為黎巴嫩境內任務，建議人工覆核記錄層該欄。單方與未定數字：死傷人數至今多方不一致（2、3、4 死；8、12、15 傷），本文逐條標明出處、不採信單一數字；以軍「預備單位偏靶」屬其初步調查說法，調查未完成。記錄層提及「美方敘利亞特使呼籲克制」乙語，本次未見於任何查證來源，故未寫入正文。"
+    },
+    "A-13": {
+      "headline_zh": "伊朗宣布設立經濟戰委員會應對施壓，並稱破解封鎖措施已備妥",
+      "headline_en": "Iran forms Economic War Council as officials say plans to break US blockade are ready",
+      "deck_zh": "佩澤什基揚稱委員會獲最高領袖授權、結合省長與國會排除經商障礙；陸軍高層稱破封鎖規畫已完成、將在指定時間實施",
+      "deck_en": "Pezeshkian says the council operates with delegated authority from the Leader; an army coordinator says blockade-breaking plans await only the designated time",
+      "coverage": [
+        "IRNA（伊朗官營通訊社）",
+        "伊朗總統府",
+        "Anadolu Agency",
+        "Press TV",
+        "Tehran Times"
+      ],
+      "links": [
+        {
+          "outlet": "IRNA",
+          "url": "https://en.irna.ir/news/86352017/Pezeshkian-announces-formation-of-economic-war-council-amid-US",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "IRNA",
+          "url": "https://en.irna.ir/news/86351625/Blockade-breaking-plans-ready-to-be-implemented-when-due-Iran-s",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/us-israel-iran-war/tehran-steps-up-efforts-to-protect-economy-amid-us-economic-war-says-iranian-president/4161690",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Press TV",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/16/783300/iran-calls-for-end-to-us-naval-blockade-at-imo-meeting-in-london",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Tehran Times",
+          "url": "https://www.tehrantimes.com/news/533233/Iran-at-IMO-calls-for-immediate-end-to-naval-blockade-U-S-accountability",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "伊朗官營通訊社 IRNA 12 月 16 日報導，總統佩澤什基揚在法爾斯省與投資人及經濟界人士會談中宣布設立經濟戰委員會，說政府將運用擴大的職權、賦予省長更大權限，並與國會合作排除經濟活動與投資的障礙；IRNA 報導稱該委員會的權力來自最高領袖授權。\n\n佩澤什基揚說：「任何問題都會在這個委員會中被審查，我們會作出決定以排除障礙，並且每天追蹤經濟從業者面臨的問題是否解決。」他並稱：「今天我們正與美國及其盟友進行經濟戰，因為他們已放棄以軍事力量迫使伊朗投降的希望。」又說「敵人想封鎖我們的貿易與經濟路線，但我們準備好讓所有可能的路線保持暢通」。\n\nIRNA 同日另一報導說，陸軍協調副參謀長 Sayyari 海軍中將表示，關於啟動破解封鎖的措施，已完成的規畫將走完必要程序後「在指定時間實施」，現階段無法對外公開細節與時程。\n\n在國際場域，伊朗代表團 12 月 16 日在倫敦舉行之國際海事組織海上安全委員會第 112 屆會議發言，要求「立即、永久終止對伊朗的攻擊、無條件解除非法海上封鎖」，並另提文件要求查處美方長期佔用國際遇險通訊頻道 16（156.8 MHz）對民用船員施壓；Tehran Times 報導，該文件登記為 MSC 112/10/1，關於封鎖影響的文件登記為 MSC 112/INF.25。伊朗並要求把該案提交航海、通訊與搜救小組委員會審查。Press TV 報導，秘書長 Dominguez 回應說頻道 16 是用於遇險警示與安全通訊。\n\n需注意：上述「美方濫用緊急頻道」與「封鎖造成損害」等指控均為伊朗單方說法，尚無獨立驗證；IRNA 稱取得之錄音檔內容亦未經第三方查證。經濟背景部分，Anadolu 引述伊朗統計中心數據說，截至 11 月 21 日的 12 個月平均通膨 80.1%、年增率 91%，飲料與食品類價格年增 114.1%。",
+      "body_en": "Iran's state news agency IRNA reported on Dec. 16 that president Masoud Pezeshkian announced the formation of an Economic War Council at meetings with investors in Fars province, saying the government would use expanded powers, give provincial governors greater authority and work with parliament to remove obstacles to economic activity and investment. IRNA said the council operates with powers delegated by the Leader.\n\n\"Any problem that exists will be examined in this council and we will take decisions to remove obstacles. Every day we follow up on the problems facing economic actors,\" Pezeshkian said. He also said, \"Today, we are engaged in an economic war with the US and its allies because they have lost hope of forcing Iran to surrender through military force.\"\n\nIRNA reported separately on Dec. 16 that rear admiral Habibollah Sayyari, the army's deputy chief for coordination, said plans to break the US-imposed naval blockade had been drawn up and would be put into effect at the designated time after the required stages, declining to give details or timing.\n\nAt the International Maritime Organization's 112th Maritime Safety Committee session in London, Iran's delegation demanded an \"immediate and permanent end to aggression against Iran, the unconditional lifting of the illegal naval blockade\", Press TV reported. Iran also submitted document MSC 112/10/1 asking the committee to investigate what it describes as prolonged US military occupation of distress channel 16, and registered MSC 112/INF.25 on the blockade's effects; Press TV said secretary-general Arsenio Dominguez replied that the channel is meant for distress alerts and safety communication.\n\nIran's allegations about misuse of the emergency channel and the damage caused by the blockade are its own account and have not been independently verified. On the domestic economy, Anadolu, citing the Statistical Center of Iran, reported average annual inflation of 80.1 percent for the 12 months to Nov. 21, year-on-year inflation of 91 percent and a 114.1 percent rise in food, beverage and tobacco prices.",
+      "body_status": "以 IRNA 兩則報導（實測均 200：經濟戰委員會稿與「破封鎖規畫已備妥」稿）為一手依據，經 Anadolu（實測 200）、Press TV（實測 200）、Tehran Times（實測 200）交叉核對；佩澤什基揚與 Sayyari 的直接引語均標明發言場合（法爾斯省投資人會談、陸軍研究人員表揚儀式）與轉述通訊社。單方說法提示：伊朗對美方佔用頻道 16、強制商船改道與扣押船舶的指控，以及國際海事組織文件編號，出自伊朗代表團與伊朗官媒，尚無獨立驗證；美軍單位先前曾公開否認類似指控。用詞提示：記錄層寫「經濟戰指揮部」，IRNA 英文用詞為 Economic War Council（經濟戰委員會），補強層依來源用詞呈現。刻意未寫：委員會成員名單與已作出的具體決定（各來源均未記載）。"
+    },
+    "A-14": {
+      "headline_zh": "巴士拉外海 2 艘油輪遭無人機襲擊，英國海事機構另通報油輪中彈起火",
+      "headline_en": "Drones hit two tankers off Basra as UKMTO logs separate projectile strike and engine-room fire",
+      "deck_zh": "UKMTO 警訊 251-26 證實巴士拉港外 1 艘油輪遭不明彈體擊中、248-26 記 96 海里外機艙起火；革命衛隊稱荷姆茲 4 艘油輪爆炸，尚無獨立驗證",
+      "deck_en": "UKMTO warnings 251-26 and 248-26 confirm a projectile strike near Basra and an engine-room fire 96 NM off Ras Al Khafji; an IRGC claim of four Hormuz tankers is unverified",
+      "coverage": [
+        "英國海事貿易行動組織 UKMTO",
+        "伊拉克安全媒體中心",
+        "路透社（經 Arab News 刊出）",
+        "Anadolu Agency",
+        "Daily News Egypt"
+      ],
+      "links": [
+        {
+          "outlet": "UKMTO",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_251_26.pdf?rev=e5a9b18270ea4b66b804ab70a46872b5",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "UKMTO",
+          "url": "https://www.ukmto.org/-/media/ukmto/products/20261216-ukmto_warning_248_26-1.pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Anadolu Agency",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unidentified-projectile-off-saudi-arabia-triggering-fire-ukmto/4161389",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Daily News Egypt",
+          "url": "https://africa.dailynewsegypt.com/hormuz-tankers-iran-guards/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "英國海事貿易行動組織（UKMTO）警訊 251-26 顯示，該單位接獲 1 件遲報通報，指 12 月 16 日在巴士拉港附近有 1 艘油輪遭不明彈體擊中，「船組員狀況未確認，也未通報環境影響」，並建議航經船隻提高警覺、通報可疑活動，由相關單位調查。\n\n同組織警訊 248-26 記載，12 月 16 日 05 時 55 分（世界時間）在沙烏地阿拉伯拉斯拉夫哈法吉以東 96 海里處，1 艘油輪的船端安全長通報船體左後側遭不明彈體擊中、機艙起火。兩份警訊均未指名船舶、也未判定責任方。Daily News Egypt 整理的 UKMTO 紀錄另顯示，同日前後還有 Fujairah 錨地碎片落船（249-26）與吉布提境外 1 艘油輪中彈後沉沒（250-26），關聯未確立。\n\n伊拉克安全媒體中心稱，12 月 16 日有 2 艘外籍油輪在伊拉克領海、巴士拉港以西約 7 至 8 公里的船對船裝卸區遭無人機攻擊。路透社報導引述安全與港務人員說，1 艘船尾中彈後持續燃燒、另 1 艘受損未起火，兩船船員均已撤離且無人傷亡。伊拉克政府聲明稱遭攻擊船舶包含由國營石油行銷公司 SOMO 聘僱者，其中 1 艘載運伊拉克原油，並指此為「對國家主權的嚴重違反」、企圖打擾原油輸出。\n\n路透社另引述石油部消息人士說，第 3 艘載運伊拉克原油的油輪在距巴士拉港口 185 公里以外遭鎖定，是否即 UKMTO 所記那 1 艘尚不明確。在此之前 1 天，12 月 15 日 1 艘掛聖克里斯多福及尼維斯旗的「Pure Point」在巴士拉港外錨地被無人機擊中，僅輕微受損、全員平安。\n\n伊朗革命衛隊宣稱 12 月 16 日荷姆茲海峽有 4 艘油輪爆炸起火，其中 2 艘觸碰水雷；此項說法尚無獨立驗證。Daily News Egypt 報導並指出，美軍中央司令部 12 月 13 日曾稱主要通航水道已完成掃雷、維持暢通。",
+      "body_en": "The UK Maritime Trade Operations centre said in warning 251-26 that it received a time-late report of a tanker struck by an unknown projectile near the port of Basra on Dec. 16, adding that \"the status of the crew is unconfirmed and there has been no reported environmental impact\". Its warning 248-26 recorded a separate incident at 05:55 UTC that day, 96 nautical miles east of Ras Al Khafji in Saudi Arabia, where a tanker's company security officer reported a strike on the port quarter that started an engine-room fire. Neither warning names a vessel or attributes blame.\n\nIraq's Security Media Cell said two foreign tankers were attacked by drones inside Iraqi territorial waters about 7 to 8 km west of Basra port, in a ship-to-ship loading area. Reuters, cited by Arab News, reported one tanker was struck at the stern and remained on fire while a second was damaged without catching fire, that both crews were evacuated and that no casualties were reported. Iraq's government said the vessels included ships contracted by state oil marketer SOMO, one carrying Iraqi crude, and called the attacks \"a serious violation of Iraq's sovereignty\".\n\nReuters also quoted an oil ministry source saying a third tanker carrying Iraqi crude was targeted more than 185 km from Basra's ports, and it was not immediately clear whether that was the ship described in UKMTO's warnings. A day earlier a drone struck the St Kitts and Nevis-flagged tanker Pure Point at Basra's anchorage, causing minor damage with all crew safe.\n\nIran's Revolutionary Guard said four tankers exploded and caught fire in the Strait of Hormuz that day, two of them after striking naval mines; that claim has not been independently verified, and US Central Command had said on Dec. 13 that the main transit routes had been cleared of mines. UKMTO also logged falling debris on ships at the Fujairah anchorage and a tanker that sank after a projectile strike off Djibouti the same day, with no link established between the incidents.",
+      "body_status": "以 UKMTO 警訊原文 PDF 為主（251-26 與 248-26 連結本次實測 200，PDF 可下載；內容另與 Anadolu（實測 200）、Arab News 刊出之路透社稿（實測 403，站方擋爬）交叉核對），並引 Daily News Egypt（實測 200）整理之 249-26、250-26 紀錄與革命衛隊說法。歸因與未定項：船舶名稱、國籍與受損程度多未公布；傷亡部分伊拉克方面稱無人傷亡，UKMTO 對巴士拉案則稱船組員狀況未確認，兩者性質不同，本文分別呈現。革命衛隊「4 艘油輪、其中 2 艘觸雷」說法完全出自伊方，尚無獨立驗證。記錄層所列「The Maritime Executive」本次未取得對應事件的可連網頁，故未列入連結。刻意未寫：保額、貨物價值與出口中斷天數（查證來源未提供）。"
+    },
+    "A-15": {
+      "headline_zh": "新加坡 11 月非石油國內出口年增 28.3%，電子產品為主要推升",
+      "headline_en": "Singapore non-oil domestic exports grow 28.3% in November on AI-linked electronics demand",
+      "deck_zh": "企業發展局統計：電子類出口增 149.2%、非電子類減 10.2%；前 11 月累計增 33%，11 月總商品貿易額 1,831 億新元",
+      "deck_en": "EnterpriseSG data show electronics up 149.2% and non-electronics down 10.2%, with 33% growth over the first 11 months and S$183.1 billion in total trade",
+      "coverage": [
+        "新加坡企業發展局",
+        "CNA",
+        "The Business Times",
+        "Xinhua"
+      ],
+      "links": [
+        {
+          "outlet": "Enterprise Singapore",
+          "url": "https://www.enterprisesg.gov.sg/resources/media-centre/media-releases/2026/december/mr06526_singapore-external-trade-november-2026",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/nodx-november-rise-ai-demand-electronics-growth-6721676",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Business Times",
+          "url": "https://businesstimes.com.sg/singapore/singapore-key-exports-chart-smaller-expected-28-3-rise-november-non-electronics-contract",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "新加坡企業發展局 12 月 17 日公布統計（新聞稿編號 MR 065/26），11 月非石油國內出口年增 28.3%，較 10 月的 79.8% 明顯趨緩，主要仍由人工智慧相關電子產品需求支撐；前 11 個月累計年增 33%。\n\n細項顯示，電子類非石油國內出口年增 149.2%，高於 10 月的 73.7%，其中積體電路增 116.7%、磁片媒體產品增 356%、個人電腦增 161.6%；非電子類則年減 10.2%，與 10 月的 81.9% 大幅成長逆轉，拖累項目包括藥品減 80.5%、幫浦類減 73.3%。\n\n市場別部分，商業時報報導，11 月對前 10 大市場中的 8 個成長：對南韓出口年增 193.9%、對台灣增 93.9%、對中國大陸增 53.7%、對香港增 61.6%、對馬來西亞增 25.4%，對印度、印尼與泰國分別增 53.9%、43.9% 與 22.2%；相對地，對歐盟減 16.3%、對美國減 34.3%，均由 10 月的成長轉為收縮。\n\n其他貿易面向，企業發展局統計非石油轉口出口年增 56.8%，延續 10 月的 48% 成長，其中電子類轉口增 76.7%；11 月總商品貿易額年增 53% 至 1,831 億新元（約 1,404 億美金），出口增 50.8%、進口增 55.4%。\n\n商業時報另指出，28.3% 的成長明顯低於彭博訪調預估的 51.1%。企業發展局 11 月 24 日發表的第 3 季貿易回顧曾把 2026 全年非石油國內出口預測上修為成長 30% 至 32%，並預估 2027 年成長 5% 至 7%，同時列出人工智慧需求修正與中東衝突延長為下行風險。",
+      "body_en": "Singapore's non-oil domestic exports rose 28.3 percent year on year in November, moderating from October's 79.8 percent expansion as electronics continued to surge on sustained artificial-intelligence-related demand, Enterprise Singapore said in media release MR 065/26 on Dec. 17. NODX grew 33 percent over the first 11 months of the year.\n\nElectronic NODX jumped 149.2 percent, up from 73.7 percent in October, on integrated circuits (+116.7 percent), disk media products (+356 percent) and personal computers (+161.6 percent). Non-electronic NODX contracted 10.2 percent, reversing October's 81.9 percent growth, with pharmaceuticals down 80.5 percent and pumps down 73.3 percent, The Business Times reported.\n\nShipments rose to eight of the top ten markets. Exports to South Korea surged 193.9 percent, to Taiwan 93.9 percent, to mainland China 53.7 percent, to Hong Kong 61.6 percent and to Malaysia 25.4 percent, while India (53.9 percent), Indonesia (43.9 percent) and Thailand (22.2 percent) returned to growth. Exports to the European Union fell 16.3 percent and to the United States 34.3 percent.\n\nNon-oil re-exports grew 56.8 percent, extending October's 48 percent rise, led by electronics re-exports up 76.7 percent. Total merchandise trade expanded 53 percent to S$183.1 billion (US$140.4 billion), with exports up 50.8 percent and imports 55.4 percent.\n\nThe Business Times noted the November figure fell well short of the 51.1 percent Bloomberg consensus. In its third-quarter review published Nov. 24, EnterpriseSG raised its 2026 NODX forecast to growth of 30 to 32 percent, projected 5 to 7 percent for 2027, and flagged a sharper correction in AI-related demand and a prolonged Middle East conflict as downside risks.",
+      "body_status": "以新加坡企業發展局官方統計新聞稿（enterprisesg.gov.sg，實測 200，頁面自報「First published 17 Dec 2026／MR No. 065/26」，28.3% 主數字與之核對一致）為主，經 CNA（實測 200）與 The Business Times（實測 200）交叉核對；細項百分比與市場別增減出自該局統計，媒體為轉述。本則為官方統計類，當事端為發布機關本身、無直接引語，故以統計數字的原稿表述取代。換算提示：1,831 億新元對應來源之「S$183.1 billion」；彭博預估 51.1% 出自商業時報引述之訪調口徑。刻意未寫：環比變化與定值（實質）面數字，本次查證來源未列。"
+    }
+  }
+}

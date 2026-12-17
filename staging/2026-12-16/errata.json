@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "id": "O-04",
+      "at": "2026-12-17 13:20",
+      "field": "body_status",
+      "before": "主要來源：紐西蘭警方官方聲明（https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths，自標 16 December 2026 12:59pm，本次實連 HTTP 200 並讀取全文）。該聲明提供：29 項過失殺人指控、2010 年 11 月 19 日 29 人死亡、9 月 3 日在基督城地方法院提交起訴並核發拘票、暫禁披露姓名直至被告首次出庭、依《刑法》第 156、160(2)(b)、171 與 177 條提出、自 2010 年起花費 4,950 萬紐元、其中 3,560 萬為調查重啟之後，正文引語即以該聲明原文逐字核對（Knowing the cause is an essential component of proving a charge of manslaughter，署名警政署長 Richard Chambers）。\n交叉來源：衛報 12-16 報導（實連 HTTP 200，證實署長姓名、2018 年重新進入坑道與鑽孔取證、9 月在基督城地方法院提交起訴、專家小組評估後始決定起訴）；The Independent 轉載 AP 稿 12-16（實連 HTTP 200，證實嫌犯於 12 月 15 日在海外遭逮捕、首次出庭前維持姓名禁制）；既有連結 1News 本次重測仍為 HTTP 404，未作為依據。\n只能靠二手轉述的部分：Stuff 原頁實連 HTTP 200，但內文需瀏覽器執行腳本才會載入，實際只取得標題與摘要（摘要證實遣返程序進行中、新事證來自重新進入坑道），未能讀到全文。另有 2 句沿用本檔中文正文既有的查證紀錄、在本次能開啟的警方聲明、衛報與 AP 稿中都找不到對應文字：「目前羈押中」與「警方證實嫌犯並非時任皮克河煤業執行長 Peter Whittall」；英文僅照中文既有口徑譯寫，未再加任何細節。\n刻意未寫：警方聲明未說明逮捕所在國家與遣返時程，並表示案件已進入法院程序、現階段無法透露調查與證據細節，正文因此不寫這些項目；「16 年」採用警方聲明（家屬等待 16 年）與衛報標題（災後 16 年才起訴）的算法，未另採衛報內文所稱的 8 年調查。",
+      "after": "主要來源：紐西蘭警方官方聲明（https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths，自標 16 December 2026 12:59pm，本次實連 HTTP 200 並讀取全文）。該聲明提供：29 項過失殺人指控、2010 年 11 月 19 日 29 人死亡、9 月 3 日在基督城地方法院提交起訴並核發拘票、暫禁披露姓名直至被告首次出庭、依《刑法》第 156、160(2)(b)、171 與 177 條提出、自 2010 年起花費 4,950 萬紐元、其中 3,560 萬為調查重啟之後，正文引語即以該聲明原文逐字核對（Knowing the cause is an essential component of proving a charge of manslaughter，署名警政署長 Richard Chambers）。交叉來源：衛報 12-16 報導（實連 HTTP 200，證實署長姓名、2018 年重新進入坑道與鑽孔取證、9 月在基督城地方法院提交起訴、專家小組評估後始決定起訴）；The Independent 轉載 AP 稿 12-16（實連 HTTP 200，證實嫌犯於 12 月 15 日在海外遭逮捕、首次出庭前維持姓名禁制）；既有連結 1News 本次重測仍為 HTTP 404，未作為依據。只能靠二手轉述的部分：Stuff 原頁實連 HTTP 200，但內文需瀏覽器執行腳本才會載入，實際只取得標題與摘要（摘要證實遣返程序進行中、新事證來自重新進入坑道），未能讀到全文。另有 2 句沿用本檔中文正文既有的查證紀錄、在本次能開啟的警方聲明、衛報與 AP 稿中都找不到對應文字：「目前羈押中」與「警方證實嫌犯並非時任皮克河煤業執行長 Peter Whittall」；英文僅照中文既有口徑譯寫，未再加任何細節。刻意未寫：警方聲明未說明逮捕所在國家與遣返時程，並表示案件已進入法院程序、現階段無法透露調查與證據細節，正文因此不寫這些項目；「16 年」採用警方聲明（家屬等待 16 年）與衛報標題（災後 16 年才起訴）的算法，未另採衛報內文所稱的 8 年調查。",
+      "reason": "https://www.1news.co.nz/2026-12-16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/ 連結已失效",
+      "by": "分洲編輯器"
+    },
+    {
+      "id": "O-04",
+      "at": "2026-12-17 13:20",
+      "field": "links",
+      "before": "[{\"outlet\": \"紐西蘭警方（官方）\", \"url\": \"https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths\", \"status\": \"ok\", \"status_code\": \"200\"}, {\"outlet\": \"The Guardian\", \"url\": \"https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb\", \"status\": \"ok\", \"status_code\": \"200\"}, {\"outlet\": \"Stuff\", \"url\": \"https://www.stuff.co.nz/nz-news/361071727/arrest-made-overseas-police-lay-29-manslaughter-charges-heres-what-we-know\", \"status\": \"ok\", \"status_code\": \"200\"}, {\"outlet\": \"1News\", \"url\": \"https://www.1news.co.nz/2026-12-16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/\", \"status\": \"dead\", \"status_code\": \"404\"}, {\"outlet\": \"The Independent\", \"url\": \"https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html\", \"status\": \"ok\", \"status_code\": \"200\"}]",
+      "after": "[{\"outlet\": \"紐西蘭警方（官方）\", \"url\": \"https://www.police.govt.nz/news/release/manslaughter-charges-laid-relation-pike-river-mine-deaths\", \"status\": \"ok\", \"status_code\": \"200\"}, {\"outlet\": \"The Guardian\", \"url\": \"https://www.theguardian.com/world/2026/dec/16/pike-river-mine-disaster-new-zealand-29-manslaughter-charges-ntwnfb\", \"status\": \"ok\", \"status_code\": \"200\"}, {\"outlet\": \"Stuff\", \"url\": \"https://www.stuff.co.nz/nz-news/361071727/arrest-made-overseas-police-lay-29-manslaughter-charges-heres-what-we-know\", \"status\": \"ok\", \"status_code\": \"200\"}, {\"outlet\": \"The Independent\", \"url\": \"https://www.independent.co.uk/news/world/australasia/new-zealand-pike-river-explosion-suspect-arrest-b3103487.html\", \"status\": \"ok\", \"status_code\": \"200\"}]",
+      "reason": "https://www.1news.co.nz/2026-12-16/a-long-road-manslaughter-charges-laid-over-pike-river-mine-disaster/ 連結已失效",
+      "by": "分洲編輯器"
+    }
+  ]
+}

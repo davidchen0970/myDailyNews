@@ -1,0 +1,844 @@
+{
+  "_說明": "歐洲補強層（2026-12-17）。連結一律取自實際搜尋結果，並逐條以 HTTP 請求覆核：403／406 標記 blocked（站方擋爬，瀏覽器通常可開）、401 標記 restricted（付費牆，連結有效）、404 一律不收錄並在 body_status 註明屬「找過但已失效」。時間戳沿用來源自報值與原始時區，未自行換算。",
+  "day": "2026-12-17",
+  "stories": {
+    "E-01": {
+      "headline_zh": "歐盟領袖正式任命德科斯為下任歐洲央行總裁，2027-02-08 接任",
+      "headline_en": "EU leaders formally appoint Hernández de Cos as ECB president from 8 February 2027",
+      "deck_zh": "歐洲理事會 12-16 晚在布魯塞爾峰會完成任命，任期 8 年且不得連任；歐洲議會 12-15 以無記名投票給出 477 贊成、89 反對、37 棄權的同意意見，同日並同意 Boone 與 Brunnermeier 進入執行董事會",
+      "deck_en": "The European Council named the sitting BIS general manager to a non-renewable eight-year term; Parliament's secret ballot on 15 December carried 477-89-37",
+      "coverage": [
+        "歐洲理事會（Consilium）",
+        "歐洲中央銀行（ECB）",
+        "歐洲議會新聞室",
+        "RTÉ News",
+        "Il Sole 24 Ore（英文版）",
+        "Bloomberg",
+        "EU Perspectives",
+        "路透社（Reuters，經 Euronext Live 刊出）"
+      ],
+      "links": [
+        {
+          "outlet": "歐洲理事會（Consilium）12-16 峰會頁",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026-12-16/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "歐洲理事會（Consilium）11-26 提名新聞稿",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026-11-26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "歐洲中央銀行（央行）12-14 新聞稿",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室 12-15 院會表決新聞稿",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49332/meps-endorse-pablo-hernandez-de-cos-for-european-central-bank-president",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會新聞室 12-07 經幣委員會新聞稿",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49243",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RTÉ News",
+          "url": "https://www.rte.ie/news/2026/1216/1603185-ecb-de-cos",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Il Sole 24 Ore（英文版）",
+          "url": "https://en.ilsole24ore.com/art/eu-council-ukraine-late-night-session-budget-debate-postponed-frozen-budget-45-billion-loan-kyiv-AJgfUQoC",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "路透社（Euronext Live 刊出）",
+          "url": "https://live.euronext.com/en/financial-news/eu-leaders-appoint-cos-next-ecb-head",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/first-spaniard-to-lead-ecb-wins-lawmakers-backing-by-wide-margin/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/de-cos-gets-eu-leaders-green-light-to-succeed-lagarde-at-ecb",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "歐洲理事會 12 月 16 日晚間在布魯塞爾峰會任命德科斯（Pablo Hernández de Cos）為下任歐洲央行總裁，任期 8 年、不得連任。央行 12 月 14 日新聞稿寫明，他將於 2027 年 2 月 8 日在拉嘉德卸任後接任；同日被任命的 Boone 於 2027 年 1 月 4 日、Brunnermeier 於 2027 年 6 月 1 日進入執行董事會。\n\n任命前需完成 2 道諮詢程序：央行管理委員會 12 月 14 日通過意見，稱 3 人均屬歐盟運作條約第 283(2) 條所定「具聲望且有貨幣或銀行事務專業經驗」的人選；歐洲議會 12 月 15 日以無記名投票表達意見，德科斯拿到 477 贊成、89 反對、37 棄權，Boone 為 467 贊成、128 反對、30 棄權，Brunnermeier 為 478 贊成、91 反對、51 棄權。稍早 12 月 7 日，經幣委員會以 41 贊成、1 反對、4 棄權表達同意。\n\n德科斯 55 歲（RTÉ），2018 至 2024 年執掌西班牙央行，2025 年 7 月起任國際清算銀行總經理；多家媒體稱他是第 1 位領導央行的西籍人士。路透社報導，他將主持 2027 年 3 月 18 日的政策會議。\n\n他在 12 月 7 日議會聽證會上說：「我準備果斷行動，捍衛價格穩定、貨幣政策的順暢傳導與金融穩定。」（EU Perspectives 刊出該段談話）他也把人工智慧的監管列為監理重點。\n\n人事交替與貨幣政策重疊：12 月 17 日的利率決定是拉嘉德任內倒數第 2 次，她的最後一次會議訂在 2027 年 2 月 4 日。",
+      "body_en": "The European Council appointed Pablo Hernández de Cos as the next president of the European Central Bank at its Brussels summit on the evening of 16 December, for a single eight-year term. The ECB said on 14 December that he would take office on 8 February 2027, immediately after Christine Lagarde steps down. Laurence Boone and Markus K. Brunnermeier were appointed to the Executive Board the same evening, joining on 4 January and 1 June 2027 respectively.\n\nTwo consultative opinions preceded the decision. The Governing Council said on 14 December that it had no objection, describing all three as \"persons of recognised standing and professional experience in monetary or banking matters\" under Article 283(2) TFEU. Parliament then voted by secret ballot on 15 December: Hernández de Cos won 477 votes in favour, 89 against and 37 abstentions, Boone 467-128-30 and Brunnermeier 478-91-51. Parliament's Economic and Monetary Affairs Committee had endorsed him 41-1-4 on 7 December.\n\nHernández de Cos, 55 according to RTÉ, governed the Bank of Spain from 2018 to 2024 and has been general manager of the Bank for International Settlements since July 2025. Reuters reported that he will chair his first policy meeting on 18 March 2027.\n\nAt his committee hearing he pledged: \"I will be ready to act decisively to defend price stability, the smooth transmission of monetary policy and financial stability\" (EU Perspectives). The 17 December rate decision is Lagarde's penultimate; her final meeting is 4 February 2027.",
+      "body_status": "以 3 個一手來源為主：歐洲央行 12-14 新聞稿（實測 200）、歐洲議會 12-15 院會新聞稿（實測 200）、歐洲理事會 12-16 峰會頁與 11-26 提名新聞稿（皆實測 403，站方擋爬，依政策保留）；交叉核對 RTÉ（200）、Il Sole 24 Ore 英文版（200）、路透社稿（經 Euronext Live 刊出，200）、EU Perspectives（200）與 Bloomberg（403 擋爬，保留）。查證更正 2 處：記錄層寫「歐洲議會 447 名議員表態支持」，議會新聞稿實載 477 贊成、89 反對、37 棄權，正文以議會新聞稿為準；德科斯現職為國際清算銀行總經理（General Manager），非「總裁」。",
+      "_連結備註": "一手來源與主流媒體連結均通過實測（403 者為擋爬、非失效）。記錄層所引 ANSA 12-16 22:55 CET 原稿，以及 La Stampa、Gazzetta di Parma、ANSA Brasil 的轉載連結，實測皆 404，屬「找過但已失效」；因此科斯塔在社群平台的祝賀語未寫進正文。"
+    },
+    "E-02": {
+      "headline_zh": "歐洲央行 12-17 下午公布利率決定，市場全數預期升息 25 基礎點至 2.75%",
+      "headline_en": "ECB decides on 17 December with all 73 economists in Reuters poll expecting a hike to 2.75%",
+      "deck_zh": "決議預定 14:15 CET 公布、14:45 CET 記者會並附新一期內部人員預測；現行存款利率 2.50%、主要再融資 2.65%、邊際借貸 2.90%。截至 12-17 05:30 UTC 覆核時尚未公布，實際結果仍待央行新聞稿",
+      "deck_en": "The decision is due at 14:15 CET with new Eurosystem staff projections; the outcome was not yet published when this entry was checked at 05:30 UTC, so the result is listed as pending",
+      "coverage": [
+        "歐洲中央銀行（ECB）",
+        "路透社（Reuters，經 Euronext Live 刊出）",
+        "Morningstar Europe"
+      ],
+      "links": [
+        {
+          "outlet": "歐洲中央銀行（央行）利率決策頁",
+          "url": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲中央銀行（央行）主要政策利率頁",
+          "url": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/key_ecb_interest_rates/html/index.en.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲中央銀行（央行）管理委員會會議曆頁",
+          "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "路透社（Euronext Live 刊出）12-17 決策前瞻",
+          "url": "https://live.euronext.com/en/financial-news/ecb-hike-rates-again-investors-look-ahead-2027",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "路透社民調稿（Euronext Live 刊出）",
+          "url": "https://live.euronext.com/en/financial-news/ecb-hike-rates-december-17-and-again-next-quarter-economists-say-reuters-poll",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Morningstar Europe",
+          "url": "https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐洲央行管理委員會的利率決定預定 12 月 17 日 14:15（歐洲中部時間）以新聞稿公布，14:45 舉行記者會，並同時發布新一期內部人員宏觀經濟預測（央行利率決策頁、會議曆頁）。截至 12 月 17 日 05:30 UTC 覆核時，央行尚未刊出決議，實際結果為「待查」，需以央行新聞稿覆核。\n\n現行 3 項政策利率為存款機制 2.50%（自 2026 年 9 月 16 日生效）、主要再融資 2.65%、邊際借貸 2.90%（央行主要政策利率頁）。路透於 12 月 7 日至 9 日訪問的 73 位經濟師全數預期存款利率上調 25 基礎點至 2.75%；其中 38 位認為第 1 季還會再到 3.00%。這將是今年第 3 次升息，前 2 次分別在 6 月與 9 月。\n\n推動升息的背景是能源價格衝擊。路透民調稿寫道，11 月歐元區通膨為 3.7%，約為央行 2% 目標的 2 倍，物價在未來數月未必回落；但成長放緩、勞動力市場軟化，也讓對後續路徑的看法出現分歧。\n\nMorningstar 歐洲市場首席策略師 Field 在 12 月 14 日的分析中說：「下週升息到 2.75% 看來已是既定結果，較有爭議的是還得再升多少，才能把通膨從目前的 3.7% 壓回接近 2% 的目標。」\n\n此次會議也是人事交替前的一次：拉嘉德預定 2027 年 2 月 7 日卸任，德科斯次日接任。是否再於 2027 年 3 月加息，研究機構見解分歧；此為市場推估，並非央行的對外說明。",
+      "body_en": "The ECB Governing Council's decision is scheduled for 14:15 CET on 17 December, followed by a 14:45 CET press conference, with new Eurosystem staff macroeconomic projections published the same afternoon, according to the central bank's decisions and meetings pages. As of 05:30 UTC on 17 December no press release had appeared, so the outcome is recorded as pending and must be checked against the ECB's own statement.\n\nThe three key rates currently stand at 2.50% on the deposit facility (in force since 16 September 2026), 2.65% on main refinancing operations and 2.90% on marginal lending, per the ECB's key rates page. All 73 economists polled by Reuters between 7 and 9 December expect a 25 basis point rise in the deposit rate to 2.75%, which would be the third increase this year after June and September; 38 of the 73 see another move to 3.00% next quarter.\n\nReuters reports that the poll was framed by inflation of 3.7% in November, roughly double the ECB's target, after the energy-price shock, while slowing growth and a softening labour market divide forecasters over what follows.\n\n\"An interest rate increase to 2.75% next week seems like a foregone conclusion, according to a recent poll of economists,\" said Michael Field, chief European markets strategist at Morningstar, on 14 December. \"What's more debatable is how much further interest rates will have to rise to beat back inflation from the current 3.7% level, to closer to the ECB's 2% target.\"\n\nThe meeting is Christine Lagarde's penultimate before her successor takes office on 8 February 2027.",
+      "body_status": "以歐洲央行 3 個官方頁面（利率決策頁、主要政策利率頁、管理委員會會議曆頁，皆實測 200）為基準事實來源，確保現行 3 率與公布時刻不出錯；預期值與民調數字取自路透社稿（經 Euronext Live 刊出，實測 200）與 Morningstar Europe（實測 200）。記錄層另列的 AWP Alliance News 查無可驗證的對應網址（試查的 Allianz 頁面實測 403、內文與本篇無關），故不附連結。決議結果刻意留白：撰寫與覆核時間（12-17 05:30 UTC）早於央行 14:15 CET 公布時間，任何「已升息」或「已按兵」的寫法都會是臆測。"
+    },
+    "E-03": {
+      "headline_zh": "歐盟與印度在布魯塞爾正式簽署自由貿易協定",
+      "headline_en": "EU and India sign free trade agreement at Brussels leaders' meeting",
+      "deck_zh": "執委會稱之為「歷史性」協定、雙方在會後聲明稱「所有協議之母」；涵蓋消除或調降 96.6% 歐盟對印貨品輸出的關稅，估每年省下約 40 億歐元關稅，生效仍需歐洲議會同意",
+      "deck_en": "Signed by Trade Commissioner Šefčovič and Minister Goyal, the pact cuts duties on 96.6% of EU goods exports to India and saves about €4 billion a year, but still needs Parliament's consent",
+      "coverage": [
+        "歐盟執委會新聞室",
+        "歐盟理事會（Consilium）",
+        "Politico Europe",
+        "Il Sole 24 Ore（英文版）",
+        "路透社（Reuters）",
+        "The Indian Express"
+      ],
+      "links": [
+        {
+          "outlet": "歐盟執委會新聞室 12-16 新聞稿",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟執委會新聞室 12-16 領袖會後聯合新聞稿",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/read_26_2859",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟執委會新聞室 12-16 馮德萊恩、科斯塔與莫迪聯合聲明",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2861",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟理事會 12-09 授權簽署新聞稿",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026-12-09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Politico Europe",
+          "url": "https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Il Sole 24 Ore（英文版）",
+          "url": "https://en.ilsole24ore.com/art/the-eu-and-india-sign-a-free-trade-agreement-AJKTz1nC",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐盟與印度 12 月 16 日在布魯塞爾的歐盟—印度領袖會談中簽署自由貿易協定。執委會新聞稿寫明，協定由歐盟貿易執委 Šefčovič 與印度貿易部長 Goyal 簽署，在場包括執委會主席馮德萊恩、歐洲理事會主席科斯塔與印度總理莫迪，並兌現雙方 1 月結束談判時「1 年內完成簽署」的承諾。\n\n關稅數字（執委會新聞稿）：協定將消除或調降 96.6% 歐盟對印貨品輸出的關稅，每年為歐盟產品省下約 40 億歐元關稅；雙方現行年貿易額超過 1,800 億歐元、支撐 80 萬個歐盟工作職位；執委會另估 2037 年歐盟對印輸出較目前基準增加 54%。理事會 12 月 9 日的新聞稿補充，歐盟汽車進入印度的關稅將由最高 110% 分階段降至 10%，並設每年 25 萬輛配額。\n\n簽署不等於生效：執委會與理事會都寫明，協定須送歐洲議會取得同意後，才由理事會完成結論程序；雙方同時授權「臨時適用」，待彼此完成國內程序並互相通知後啟動。Politico Europe 報導，議會表決預計落在 2027 年上半年。\n\n馮德萊恩在執委會新聞稿中說：「我們正一同向世界證明，基於規則的貿易仍是全球穩定與繁榮的重要力量。」她在與科斯塔、莫迪的聯合聲明中另說，這份協定「被稱為所有協議之母，這是有意義的」。\n\n時間軸：談判 2007 年啟動、2013 年中止、2022 年重啟，2026 年 1 月 27 日在新德里第 16 屆歐盟—印度峰會上宣告完成。",
+      "body_en": "The European Union and India signed their free trade agreement on 16 December at the EU-India leaders' meeting in Brussels. The Commission's press release says EU Trade Commissioner Maroš Šefčovič and Indian Trade Minister Piyush Goyal signed the text in the presence of Commission President Ursula von der Leyen, European Council President António Costa and Prime Minister Narendra Modi, delivering on a commitment made when negotiations closed in January.\n\nThe agreement eliminates or reduces tariffs on 96.6% of EU goods exports to India and saves about €4 billion a year in duties, the Commission says; bilateral trade in goods and services already exceeds €180 billion annually and supports more than 800,000 EU jobs. The Commission projects EU exports to India to be 54% higher by 2037 than the current baseline, and the Council noted on 9 December that Indian tariffs on EU cars would fall from up to 110% to 10% within an annual quota of 250,000 vehicles.\n\nSignature is not entry into force: the deal still requires the European Parliament's consent before the Council concludes it, although both sides authorised provisional application. Politico Europe reports a parliamentary vote is expected in the first half of 2027.\n\n\"Together we are showing the world that rules-based trade is still a vital force for global stability and prosperity,\" von der Leyen said in the Commission release. Talks began in 2007, stalled in 2013 and concluded on 27 January 2026.",
+      "body_status": "數字與程序以歐盟執委會新聞室 3 份官方文件為主（12-16 新聞稿 ip_26_2838、領袖會後聯合新聞稿 read_26_2859、三人聯合聲明 statement_26_2861，皆實測 200），以歐盟理事會 12-09 授權簽署新聞稿補關稅與配額細節（實測 403，站方擋爬，依政策保留），並與 Politico Europe（實測 403，保留）、Il Sole 24 Ore 英文版（實測 200）交叉核對。查證提醒：執委會官方用詞為「historic／landmark free trade agreement」，「所有協議之母」一語出現在馮德萊恩與科斯塔、莫迪的聯合聲明中，非執委會新聞稿的正式定性。印尼端與英國端媒體的「99% 印度對歐出口取得優先市場進入」屬印度商務部口徑、非歐盟文件，未與執委會數字併入同一句。"
+    },
+    "E-04": {
+      "headline_zh": "歐洲議會通過歐盟—印尼貿易與投資協定，關稅大幅調換關鍵礦產供應",
+      "headline_en": "European Parliament approves EU-Indonesia trade and investment agreements",
+      "deck_zh": "院會 12-16 記名投票：經濟夥伴協定 471 贊成、91 反對、80 棄權，投資保護協定 528 贊成、75 反對、40 棄權；執委會稱取消 98% 以上關稅稅目，印尼方面力推 2027-01-01 起臨時適用",
+      "deck_en": "MEPs gave consent on 16 December, 471-91-80 on the partnership deal and 528-75-40 on investment protection, clearing the way for provisional application from 1 January 2027",
+      "coverage": [
+        "歐洲議會新聞室",
+        "歐盟執委會新聞室",
+        "歐盟理事會（Consilium）",
+        "EUobserver",
+        "安塔拉通訊社（Antara）",
+        "The Brussels Times",
+        "EU Perspectives",
+        "路透社（Reuters）"
+      ],
+      "links": [
+        {
+          "outlet": "歐洲議會新聞室 12-16 表決新聞稿",
+          "url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49335/more-trade-with-indonesia-less-dependence-on-china",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "EUobserver",
+          "url": "https://euobserver.com/260065/meps-approve-eu-indonesia-trade-pact-with-tariffs-slashed-in-return-for-access-to-critical-minerals",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟執委會新聞室 11-21 簽署新聞稿",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2532",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟理事會 11-18 授權簽署新聞稿",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026-11-18/eu-indonesia-council-greenlights-signature-of-landmark-trade-and-investment-agreements/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "安塔拉通訊社（Antara）",
+          "url": "https://en.antaranews.com/news/448783/ri-to-ratify-ieu-cepa-via-presidential-regulation-by-end-of-2026",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "安塔拉通訊社（Antara）",
+          "url": "https://en.antaranews.com/news/449815/ri-targets-50-pct-eu-trade-jump-within-three-years-of-trade-pact",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Brussels Times",
+          "url": "https://www.brusselstimes.com/eu-affairs/2453281/meps-back-eu-indonesia-trade-pact-reshaping-a-740-million-strong-market",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "EU Perspectives",
+          "url": "https://euperspectives.eu/2026/12/eu-indonesia-trade-deal-parliament-critical-materials/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐洲議會 12 月 16 日在史特拉斯堡院會通過歐盟與印尼的 2 項協定：綜合經濟夥伴協定（CEPA）471 贊成、91 反對、80 棄權；投資保護協定（IPA）528 贊成、75 反對、40 棄權（議會新聞稿）。依同意程序，議會只能批准或否決，不能修改條文；理事會此後可正式完成協定。\n\n內容（執委會 11-21 簽署新聞稿）：對歐盟銷印貨品的 98.5% 關稅稅目取消關稅，簡化農食與工業產品程序，估為歐盟出口商每年省下超過 6 億歐元關稅；執委會並預測 15 年內歐盟對印輸出增加近 40%、印尼對歐輸出與服務增加 14% 以上。EUobserver 引述貿易執委 Šefčovič 在院會的話說，協定將自 1 月 1 日起臨時適用，並稱歐盟出口 15 年內可望增加 60 億歐元；路透社報導的省稅數字為 6.5 億歐元，屬不同估算口徑。\n\n時間壓力來自優惠地位：印尼自 2027 年 1 月 1 日起將被歸類為中上位收入經濟體、不再適用歐盟普惠制（GSP），因此雙方力推同日啟動新協定（EUobserver、路透社）。印尼政府方面，安塔拉通訊社報導，雅加達已以第 122、123 號總統規章完成國內程序並於 12 月 15 日向執委會送交認證印尼文文本的外交照會，目標是 1 月 1 日臨時適用。\n\n戰略面：議會新聞稿指出，協定旨在多元化貿易與供應鏈、降低對中國的過度依賴，並改善鎳等關鍵原物料的取得；雙方約 7.4 億消費者的市場由此成形。\n\n報告人 Winkler 認為協定為歐洲企業與農民帶來「新的機會與可預期性」，並可作為歐盟與其他東南亞國家談判的基準（議會新聞稿、布魯塞爾時報）。",
+      "body_en": "The European Parliament approved the EU-Indonesia Comprehensive Economic Partnership Agreement on 16 December by 471 votes to 91, with 80 abstentions, and the separate Investment Protection Agreement by 528 to 75, with 40 abstentions, according to Parliament's press release. Under the consent procedure MEPs could accept or reject the texts but not amend them, so the Council of the EU can now formally conclude both.\n\nThe trade deal removes import duties on 98.5% of tariff lines for EU exports to Indonesia and saves European firms more than €600 million a year, the Commission said when the agreements were signed on 21 November. It also projects EU goods exports to India's south-east Asian neighbour to rise by almost 40% within 15 years, and Indonesian exports of goods and services to the EU by more than 14%. EUobserver reported that Trade Commissioner Maroš Šefčovič told MEPs the agreement would be provisionally applied from 1 January and that the Commission expected EU exports to grow by €6 billion over 15 years; Reuters put the duty saving at €650 million.\n\nTiming is driven by trade preferences: Indonesia leaves the EU's Generalised Scheme of Preferences on 1 January 2027, so both sides want the new pact running the same day. Antara reported that Jakarta completed its domestic procedures through Presidential Regulations 122 and 123 of 2026 and sent a diplomatic note authenticating the Indonesian text on 15 December.\n\nRapporteur Iuliu Winkler said the deal brings \"new opportunities and predictability for European businesses and farmers\".",
+      "body_status": "表決數字與程序以歐洲議會新聞室 12-16 新聞稿（實測 200）為準；協定內容與省稅數字以執委會 11-21 簽署新聞稿（實測 200）與理事會 11-18 授權簽署新聞稿（實測 403，擋爬保留）為主，並與 EUobserver（200）、The Brussels Times（200）、EU Perspectives（200）交叉核對；印尼端國內程序與總統規章編號取天安塔拉英文網 2 篇（皆實測 200）。記錄層原寫「以 15:56 UTC 表決報導」，此處不重複給出未經議會新聞稿確認的時刻。差異保留：執委會稱省稅逾 6 億歐元、路透社報導 6.5 億歐元，兩者為不同估算，正文分別標明出處、未取平均。",
+      "_連結備註": "記錄層所列 euobserver 與 Antara 連結均可開；The Jakarta Post 對路透社該篇的轉載連結實測 404（找過但已失效），故未收錄，路透社原文改以數字出處的方式在正文標明。"
+    },
+    "E-05": {
+      "headline_zh": "法國最高司法法院駁回勒龐的合憲性抗辯，上訴案確定 2027-03-04 審理",
+      "headline_en": "Cour de cassation refuses Le Pen's constitutional question, keeping 4 March 2027 hearing",
+      "deck_zh": "刑事庭認為 11 件合憲性優先問題（QPC）不受理或不具嚴肅性，不予移送憲法委員會；判決預計審理後約 4 週作出，落在 4-18 總統大選第 1 輪投票前數日。勒龐透過律師稱「獲悉」，並說實體爭點留待刑事庭判斷",
+      "deck_en": "The criminal chamber declined to refer 11 priority preliminary rulings on constitutionality to the Constitutional Council, so the appeal against the 7 July conviction proceeds on schedule",
+      "coverage": [
+        "法國最高司法法院（新聞稿，經 AFP 刊出）",
+        "RTL（含 AFP 報導）",
+        "Public Sénat",
+        "Le Parisien",
+        "La Dépêche",
+        "actu17",
+        "Europe 1",
+        "CNEWS"
+      ],
+      "links": [
+        {
+          "outlet": "RTL（引述法院新聞稿與 AFP）",
+          "url": "https://www.rtl.fr/actu/justice-faits-divers/proces-du-rn-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-l-audience-est-fixee-au-4-mars-2027-7900708068",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Public Sénat",
+          "url": "https://www.publicsenat.fr/actualites/politique/affaire-des-assistants-parlementaires-du-fn-la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Le Parisien",
+          "url": "https://www.leparisien.fr/politique/assistants-parlementaires-du-rn-la-cour-de-cassation-rejette-la-qpc-de-marine-le-pen-audience-au-fond-le-4-mars-16-12-2026-5O6IPVKEPNGGZNYU3I4QFL5XVM.php",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "La Dépêche",
+          "url": "https://www.ladepeche.fr/2026-12-16/proces-du-rn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation-une-audience-se-tiendra-le-4-mars-13707117.php",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "actu17",
+          "url": "https://actu17.fr/justice/marine-le-pen-la-cour-de-cassation-rejette-ses-qpc-son-pourvoi-sera-examine-le-4-mars.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Europe 1",
+          "url": "https://www.europe1.fr/politique/la-cour-de-cassation-rejette-la-question-prioritaire-de-constitutionnalite-de-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-1259777",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "CNEWS",
+          "url": "https://www.cnews.fr/france/2026-12-16/proces-du-rn-la-cour-de-cassation-rejette-les-qpc-de-marine-le-pen-1973670",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "法國最高司法法院刑事庭 12 月 16 日晚間決定，不把勒龐與同案被告提出的合憲性優先問題（QPC）移送憲法委員會。法院新聞稿（經 AFP 刊出）寫道：「合憲性優先問題不予移送憲法委員會。對巴黎上訴法院判決提起的上訴，將於 2027 年 3 月 4 日審理。」多家媒體引述法院說法，本案共 11 件 QPC 被認定不受理或不具嚴肅性。\n\n爭點在於刑法第 432-15 條「公職人員挪用公款」的適用範圍：勒龐一方主張歐洲議員不屬該條所定「肩負公共服務任務之人」，據此認為有罪判決違憲。Europe 1 報導，法院也拒絕了同案 7 人（含 Odoul、Aliot、Gollnisch）與政黨本身的 QPC；該媒體並指出，檢方先前認為條文無歧義、建議不予移送。\n\n原判：7 月 7 日巴黎上訴法院維持有罪認定（Public Sénat、La Dépêche），勒龐被判 1 年徒刑以電子監控執行、罰金 10 萬歐元，並科 45 個月公職禁任，其中 30 個月緩期、無暫行執行，因此她仍可參選 2027 年總統。\n\n當事方說法：勒龐透過律師表示「獲悉」此結果，並稱「挪用公款罪是否適用於歐洲議員、以及構成要件是否成立，仍是未決問題，將由刑事庭就實體判斷」（RTL）。她 12 月 16 日午前對 BFMTV 說，即使上訴在投票前被駁回，也準備「帶著腳鐐、雙手被綁地競選」（La Dépêche）。\n\n後續時程：上訴審理後通常約 4 週後宣判，即落在 3 月底或 4 月初，距 4 月 18 日第 1 輪投票數日（Public Sénat、La Dépêche）。",
+      "body_en": "France's Cour de cassation ruled on the evening of 16 December that it would not refer the priority preliminary rulings on constitutionality raised by Marine Le Pen and co-defendants to the Constitutional Council. In a statement carried by AFP, the criminal chamber said: \"The priority preliminary rulings on constitutionality are not referred to the Constitutional Council. The examination of the appeals against the Paris court of appeal decision will take place on 4 March 2027.\"\n\nEleven questions were filed in the case on alleged misappropriation of European Parliament assembly funds, and media citing the court said they were ruled either inadmissible or insufficiently serious. Le Pen argues that the offence under Article 432-15 of the penal code, which covers persons entrusted with a public-service mission, cannot apply to Members of the European Parliament. Europe 1 reported that questions from seven other convicted people, including Julien Odoul, Louis Aliot and Bruno Gollnisch, and from the RN party itself were also refused, and that advocates general had recommended against referral.\n\nOn 7 July the Paris court of appeal upheld the conviction, sentencing her to one year of imprisonment enforced with an electronic bracelet, a €100,000 fine and a 45-month ban from holding public office, 30 months of which were suspended without provisional execution, leaving her eligible to stand (Public Sénat).\n\nLe Pen said in a statement transmitted by her lawyers that she took note of the decision, adding that the question of whether the offence applies to European parliamentarians \"remains open and will be decided on the merits by the criminal chamber\" (RTL). A ruling is expected about four weeks after the 4 March hearing, days before the first presidential round on 18 April.",
+      "body_status": "法院見解以最高司法法院新聞稿為據，但法院官網未提供可直接連結的該篇新聞稿，故一律標明「經 AFP 刊出、由 RTL／Le Parisien／actu17 等引述」（RTL 實測 200、Le Parisien 實測 403 擋爬保留、actu17 實測 200）。刑期與公職禁任細節以 Public Sénat（200）與 La Dépêche（200）為主，兩者對緩期與已執行期間的敘述一致；勒龐談話出自其律師聲明（RTL）與 12-16 對 BFMTV 的訪談（La Dépêche 轉述），後者為電視訪談的文字轉述、非逐字稿。此案尚無就上訴實體作出的裁判，正文未對最終結果作任何推測。"
+    },
+    "E-06": {
+      "headline_zh": "羅馬尼亞證實 F-16 以飛彈擊落闖入領空的高空氣球，歷時 2 小時 26 分",
+      "headline_en": "Romania confirms F-16 shot down high-altitude balloon after 2 hours 26 minutes over its territory",
+      "deck_zh": "國防部 12-16 第 248 號新聞稿：12-15 晚 2 個氣球狀物體自烏克蘭空域進入，1 個 22:10 在梅赫丁茨縣庫吉米爾附近被擊落、RO-Alert 涵蓋 9 縣；第 2 個 12-16 01:52 在卡拉卡爾以東消失於雷達，境內未通報墜落殘骸，物體來源未認定",
+      "deck_en": "Ministry press release No. 248 says one aerostatic device was engaged over Cujmir at 22:10 while a second vanished east of Caracal at 01:52; no debris reported, origin not established",
+      "coverage": [
+        "羅馬尼亞國防部（MApN）",
+        "AGERPRES",
+        "B1 TV（部長訪談，經 AGERPRES 轉述）"
+      ],
+      "links": [
+        {
+          "outlet": "羅馬尼亞國防部（MApN）第 248 號新聞稿（英文）",
+          "url": "https://english.mapn.ro/cpresa/6928_press-release",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AGERPRES（國防部通報全文）",
+          "url": "https://agerpres.ro/comunicate/2026-12-16/comunicat-de-presa---ministerul-apararii-nationale--1623019",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "AGERPRES（國防部：境內無墜落物體）",
+          "url": "https://agerpres.ro/social/2026-12-16/mapn-despre-cazul-baloanelor-din-spatiul-aerian-al-romaniei-nu-au-fost-obiecte-cazute-pe-teritoriul---1623029",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "AGERPRES（國防部長 Oprea 談話）",
+          "url": "https://agerpres.ro/social/2026-12-15/ministrul-oprea-sunt-niste-baloane-care-au-tranzitat-nu-sunt-un-pericol-comparativ-cu-dronele--1622811",
+          "status": "blocked",
+          "status_code": "403"
+        }
+      ],
+      "body_zh": "羅馬尼亞國防部 12 月 16 日發布第 248 號新聞稿，說明 12 月 15 日晚間 2 個高空氣球狀物體進入領空的處理過程。新聞稿指出，雷達在 Sighetu Marmației 以北約 36 公里的烏克蘭空域發現目標，空軍自第 71 航空基地起飛 2 架 F-16 攔截，飛行員回報該物為「高空氣球裝置」，隨後順著風向與風速從馬拉穆列什穿越到多爾日縣南方。\n\n時序（國防部新聞稿）：19:44 對馬拉穆列什縣發出第 1 則 RO-Alert，接著 20:08 比斯特里察-訥薩烏德、20:18 克盧日、20:49 阿爾巴、21:07 錫比烏、21:20 胡內多阿拉、21:24 戈爾日、21:52 梅赫丁茨與多爾日，共 9 縣；22:10 目標在梅赫丁茨縣庫吉米爾附近被 F-16 以飛彈擊落，從第 1 則警報到擊落歷時 2 小時 26 分。\n\n國防部說明，飛行員已獲授權接戰，但在「兼顧後果管理、亦即民眾安全」的條件成立前不得執行，條件直到庫吉米爾上空才具備；普洛耶什蒂市區南側聽到的巨響，是第 86 航空基地起飛的 F-16 在 1 萬公尺高空進行超音速飛行所致。\n\n第 2 個同類物體另於 22:09 起對蘇恰瓦等地發出警報，由土耳其空軍與羅馬尼亞空軍的 F-16 接連監偵，飛越蘇恰瓦、穆列什、布拉索夫、阿爾傑什與奧爾特等縣，12 月 16 日 01:52 在卡拉卡爾以東消失於雷達。國防部說，迄今未接獲境內事故或墜落物體的通報，已下令在相關區域執行偵察任務，並全程與盟軍保持聯繫。\n\n來源與性質仍未認定。國防部長奧普雷亞 12 月 15 日在 B1 電視台說，這些物體「不是危險，它們是隨風移動的氣球」，並說「它們是什麼，此刻我無法告訴各位」（AGERPRES 轉述）。國防部新聞稿也用「氣球裝置」而非武器描述，未歸屬任何一方。",
+      "body_en": "Romania's Ministry of National Defence published press release No. 248 on 16 December describing two aerostatic objects that entered Romanian airspace from Ukraine on the evening of 15 December. Radar first detected a target about 36 km north of Sighetu Marmației, inside Ukrainian airspace; two F-16s from the 71st Air Base scrambled and the pilots reported a high-altitude aerostatic device drifting with the wind from Maramureș to the south of Dolj county.\n\nThe ministry's timeline shows the first RO-Alert for Maramureș at 19:44, followed by Bistrița-Năsăud at 20:08, Cluj at 20:18, Alba at 20:49, Sibiu at 21:07, Hunedoara at 21:20, Gorj at 21:24 and Mehedinți and Dolj at 21:52 — nine counties in all. At 22:10 an Air Force F-16 engaged the device with a missile and shot it down near Cujmir in Mehedinți county, 2 hours 26 minutes after the first alert. The ministry said pilots had authorization to engage but could not do so until conditions protecting the population were met, and that the boom heard south of Ploiești came from a supersonic transit at 10,000 m.\n\nA second similar object, tracked by Turkish and Romanian F-16s over Suceava, Mureș, Brașov, Argeș and Olt counties, disappeared from radar east of Caracal at 01:52. No incidents or fallen objects have been reported on national territory and reconnaissance missions were ordered.\n\nDefence Minister Ștefan-Radu Oprea told B1 TV that the objects posed no danger compared with drones and said he could not yet say what they were (AGERPRES).",
+      "body_status": "以羅馬尼亞國防部英文第 248 號新聞稿為唯一時序與事實基準（實測 200，網頁標註日期 16.12.2026、最後更新 17.12.2026）；AGERPRES 刊出的國防部通報原文、部長談話共 3 條連結實測 403（站方擋爬，依政策保留），其中國防部長「不是危險」「此刻無法告訴各位」兩句出自 AGERPRES 對 B1 電視台訪談的文字轉述。RO-Alert 涵蓋縣數依新聞稿逐條計算為 9 縣（第 2 個物體的警報另計 5 縣），記錄層「9 至 10 縣」在此收斂為 9 縣。物體來源、所屬方與是否俄製，國防部未作認定，正文不寫入任何歸因。"
+    },
+    "E-07": {
+      "headline_zh": "歐盟峰會通過對俄簽證語言縮減版結論，愛爾蘭半年輪值主席任期收尾",
+      "headline_en": "EU summit adopts softened wording on Russian visas as Ireland's presidency closes",
+      "deck_zh": "12-16 晚的短峰會把先前草案「縮到絕對最小」的說法改成「大幅減少」俄籍非必要旅行，也未設具體削減數字；領袖同時同意年底前為烏克蘭開啟其餘入盟談判集群，450 億歐元貸款推到 1 月再談",
+      "deck_en": "Leaders trimmed the draft's \"absolute minimum\" wording on Russian tourist visas to \"substantially reducing\" non-essential travel, agreed to open Ukraine's remaining accession clusters this year and deferred the €45 billion loan to January",
+      "coverage": [
+        "歐洲理事會（Consilium）",
+        "歐盟執委會新聞室",
+        "Euronews",
+        "RTÉ News",
+        "TheJournal.ie",
+        "Kyiv Independent"
+      ],
+      "links": [
+        {
+          "outlet": "Euronews（峰會現場報導）",
+          "url": "https://www.euronews.com/2026-12-16/eu-summit-leaders-to-meet-modi-after-free-trade-deal-signature",
+          "status": "blocked",
+          "status_code": "406"
+        },
+        {
+          "outlet": "歐洲理事會 12-16 峰會頁",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026-12-16/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "歐洲理事會 12-03 內政與司法理事會頁",
+          "url": "https://www.consilium.europa.eu/en/meetings/jha/2026-12-03",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "歐洲理事會輪值主席頁",
+          "url": "https://www.consilium.europa.eu/en/council-eu/presidency-council-eu/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "歐盟執委會新聞室 12-16 峰會後聯合聲明",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RTÉ News",
+          "url": "https://www.rte.ie/news/2026/1217/1603188-ireland-eu-presidecy/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "TheJournal.ie",
+          "url": "https://www.thejournal.ie/ireland-eu-presidency-achievements-7260143-Dec2026/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyiv Independent",
+          "url": "https://kyivindependent.com/european-leaders-agree-to-open-ukraines-final-accession-clusters-by-end-of-year-eu-council-says/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐盟 27 國領袖 12 月 16 日晚在布魯塞爾完成本輪峰會，烏克蘭是主軸。執委會主席馮德萊恩、理事會主席科斯塔與愛爾蘭總理馬丁會後聯合聲明說，「在你的主席任內開啟了 3 個談判集群，我們同意在年底前開啟其餘的」（執委會新聞室）；Kyiv Independent 同樣報導，領袖同意年底前為烏克蘭開啟最後 2 個入盟談判集群。\n\n爭議最大的俄籍旅客簽證，措辭在過程中收軟。Euronews 在峰會現場報導，較早版本寫著把對俄籍非必要旅行的核發縮到「絕對最小」，更新版只保留「大幅減少」，也沒有設定具體削減目標；簽證核發屬各國權限，但任何申根國簽出的簽證可在整個申根區通行。此前 12 月 3 日的內政與司法理事會已同意對俄推動「明顯更嚴格」的簽證政策，並要求儘速啟動對現役與前俄方戰鬥人員的簽證禁令。\n\n經費議題沒有推進。馮德萊恩在聲明中說，除了 900 億歐元貸款按進度撥付，執委會已就 2027 年提議另 450 億歐元貸款，「我們會在 1 月討論這件事」；理事會把下一場峰會訂在 2027 年 1 月。\n\n馬丁在峰會前說：「任何聖誕停火都值得歡迎，但我們迫切需要永久停火，能帶來公正且持久的和平解決；看不出俄國準備認真投入這樣的程序。」（TheJournal）\n\n愛爾蘭的本輪輪值主席任期於 12 月 31 日結束，2027 年 1 月 1 日起由立陶宛接任（RTÉ、歐盟理事會輪值主席頁）。",
+      "body_en": "EU leaders wrapped up a shortened Brussels summit on the evening of 16 December with Ukraine at the top of the agenda. In a joint statement after the meeting, Commission President Ursula von der Leyen, European Council President António Costa and Taoiseach Micheál Martin noted that three accession negotiating clusters had been opened during the Irish presidency and that \"we agreed to open the remaining by the end of this year\"; the Kyiv Independent reported the same commitment on Ukraine's final two clusters.\n\nThe most contested passage, on visas for Russians, was softened during the night. Euronews reported from the summit that an earlier version of the conclusions spoke of cutting non-essential travel by Russian nationals \"to an absolute minimum\", while the later text only referred to \"substantially reducing\" it, with no numerical target. Visa issuance remains a national competence, although any Schengen visa allows travel across the whole area. At their 3 December council, EU home affairs ministers had already agreed to implement a \"significantly more restrictive\" visa policy towards Russia and to activate the visa ban for current and former Russian combatants.\n\nNo decision came on money. Von der Leyen said disbursements under the €90 billion loan are proceeding and that the Commission's proposed additional €45 billion for 2027 would be discussed in January.\n\nMartin said before the meeting: \"While any Christmas ceasefire is welcome, we urgently need a permanent ceasefire.\" Ireland's presidency ends on 31 December and Lithuania takes over on 1 January (RTÉ).",
+      "body_status": "本則為 B 級（多為現場報導與轉述），因此逐條標明出處：簽證措辭軟化出自 Euronews 峰會現場報導（實測 406，站方擋爬、瀏覽器通常可開，依政策保留）；「年底前開啟其餘集群」「450 億歐元 1 月再談」以執委會新聞室的峰會後聯合聲明原文為準（實測 200）；馬丁談話出自 TheJournal（200）；任期交接以 RTÉ（200）與歐盟理事會輪值主席頁（403 擋爬，保留）核對。歐洲理事會 12-16 峰會頁與 12-03 內政與司法理事會頁實測 403，屬擋爬而非失效。未寫入正文者：結論全文的逐點條文（本場峰會未公開逐點版本）、成員國對簽證分歧的個別表態細節。"
+    },
+    "E-08": {
+      "headline_zh": "歐盟 3 機構院長簽署 2027 年共同優先事項，主軸為競爭力、韌性與可負擔性",
+      "headline_en": "EU institutional presidents sign joint declaration on 2027 priorities",
+      "deck_zh": "執委會 12-16 16:02 GMT 發布：36 項「一個歐洲、一個市場」路徑圖倡議已確立 32 項；宣言涵蓋單一市場、簡化法規、能源與住宅可負擔、防務整備與對混合威脅的韌性，將在數日內刊登歐盟公報",
+      "deck_en": "The joint declaration commits Parliament, Council and Commission to competitiveness, resilience and affordability through end-2027; a review found 32 of 36 roadmap initiatives already laid down",
+      "coverage": [
+        "歐盟執委會新聞室",
+        "歐洲議會研究服務處（EPRS）",
+        "歐洲理事會（Consilium）",
+        "Agence Europe"
+      ],
+      "links": [
+        {
+          "outlet": "歐盟執委會新聞室 12-16 共同優先事項新聞稿",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2864",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟執委會新聞室 12-16 峰會後聯合聲明",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐洲議會研究服務處（EPRS）主席任期優先議題簡報",
+          "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/797084/EPRS_BRI(2026)797084_EN.pdf",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐盟 3 機構院長 12 月 16 日簽署關於 2027 年共同立法優先事項的新聯合宣言，主題是競爭力、韌性與可負擔性（執委會新聞室，12-16 16:02 GMT 發布）。執委會說明，宣言承接歷年聯合宣言與「一個歐洲、一個市場」路徑圖，3 機構將在 2027 年底前為共同目標注入新的政治動能，內容包括落實已商定的立法、以及推動歐盟下一期長期預算。\n\n重點面向（執委會新聞稿）：深化單一市場、促進永續成長、公平貿易、優質工作與社會進步；在 2027 年加快移除障礙、簡化法規；強化產業、調動投資、讓能源與住宅更可負擔、推進數位轉型並降低關鍵依賴；加速歐洲防務整備、維持對烏克蘭支持；強化對混合威脅與天然災害的韌性、管理歐盟外部邊界；維護民主價值與法治、反制外部干預、強化媒體自由與兒童線上保護。\n\n檢視數字：3 位院長同時完成對 2026 年聯合宣言與路徑圖的第 3 次檢視。馬丁在執委會發布的聲明中說：「我們常說單一市場是歐洲的皇冠寶石，現在必須讓它持續發亮… 基礎已經打好，36 項倡議中已確立 32 項，接下來重點是落實。」馮德萊恩則說「2027 年維持動能、把政治焦點放在共同立法優先事項的落實，將十分重要」。\n\n後續：執委會說宣言數日內刊登歐盟公報，3 機構將定期檢視進度。依 2016 年「更好立法」互機構協議，年度聯合宣言是 3 機構就次年立法優先事項的正式安排；EPRS 簡報原本就預期 2027 年宣言會在 12 月峰會期間簽署。",
+      "body_en": "The presidents of the European Parliament, the Council and the Commission signed a new joint declaration on shared legislative priorities for 2027 on 16 December, framed by the Commission around competitiveness, resilience and affordability. The Commission's release, published at 16:02 GMT, says the declaration builds on earlier declarations and the \"One Europe, One Market\" roadmap and that the three institutions will give fresh political impetus to their shared objectives by the end of 2027, including by implementing agreed legislation and adopting the next long-term budget.\n\nThe text commits the institutions to deepening the single market, promoting sustainable growth, fair trade, quality jobs and social progress, and to faster action in 2027 to remove barriers and simplify rules. It also covers strengthening industry, mobilising investment, making energy and housing more affordable, advancing digital transformation while reducing critical dependencies, accelerating European defence readiness, maintaining support for Ukraine, strengthening resilience against hybrid threats and natural hazards, managing external borders, and protecting democratic values, the rule of law, media freedom and children online.\n\nThe presidents also completed a third review of the 2026 declaration and roadmap. \"We have laid the groundwork - with 32 out of 36 initiatives already. Now, the focus must be on delivery,\" Taoiseach Micheál Martin said in the Commission release. The Commission said the declaration will be published in the Official Journal in the coming days.",
+      "body_status": "以執委會新聞室 2 份官方文件為唯一事實來源：12-16 共同優先事項新聞稿（實測 200，含 3 位院長署名談話與 32／36 項數字）與峰會後聯合聲明（實測 200）；程序背景（年度聯合宣言的法律基礎、2027 年宣言簽署時點）以歐洲議會研究服務處 EPRS 簡報 PDF（實測 200）核對。正文刻意不寫：7 大面向的官方分項標題（此處依執委會新聞稿的文字概述，未逐項對號）、各面向對應的具體立法案號。記錄層所列時間戳 16:02 GMT 與執委會發布時刻一致，17:38 GMT 的聯合聲明為另一份文件（statement_26_2865）。"
+    },
+    "E-09": {
+      "headline_zh": "澤倫斯基赴布魯塞爾，12-17 與科斯塔、馮德萊恩會談並爭取年內再開 2 項入盟集群",
+      "headline_en": "Zelensky holds Brussels talks with Costa and von der Leyen on 17 December",
+      "deck_zh": "他 12-16 晚抵達布魯塞爾，稱時點「具象徵意義」（G20 之後）；對 BFMTV 說三邊會晤地點「俄羅斯、烏克蘭、白俄羅斯都不行」，其他國家可談。會談重點包括 450 億歐元貸款、入盟進度與空防飛彈短缺",
+      "deck_en": "The Ukrainian president said the timing right after the G20 was symbolic, and named France or any country other than Ukraine, Russia and Belarus as a possible venue for a trilateral meeting",
+      "coverage": [
+        "烏克蘭國家通訊社（Ukrinform）",
+        "Kyiv Post",
+        "Interfax-Ukraine",
+        "Euronews",
+        "烏克蘭總統府"
+      ],
+      "links": [
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（12-16 22:28 EET）",
+          "url": "https://www.ukrinform.net/rubric-polytics/4196089-zelensky-announces-key-talks-with-partners-in-brussels.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（12-16 23:32 EET）",
+          "url": "https://www.ukrinform.net/rubric-polytics/4196101-zelensky-names-france-as-possible-venue-for-meeting-with-putin.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93176",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Interfax-Ukraine（執委會發言人確認會晤）",
+          "url": "https://en.interfax.com.ua/news/general/1253173.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭總統府（澤倫斯基與馬克宏會後說明）",
+          "url": "https://president.gov.ua/en/news/volodimir-zelenskij-obgovoriv-z-emmanyuelem-makronom-pidsumk-107849",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Euronews",
+          "url": "https://www.euronews.com/2026-12-16/excluded-from-g20-zelenskyy-turns-to-european-allies-in-brussels",
+          "status": "blocked",
+          "status_code": "406"
+        }
+      ],
+      "body_zh": "澤倫斯基 12 月 16 日晚抵達布魯塞爾。他在 Telegram 寫道：「今天與明天在布魯塞爾有與夥伴的重要會談。這緊接在 G20 之後，具有象徵意義。協調、共同決定與對烏克蘭的後續支持」（烏通社 12-16 22:28 EET 譯述）。烏克蘭總統辦公室發言人證實，他 12 月 17 日 09:00（布魯塞爾時刻、基輔 10:00）與歐洲理事會主席科斯塔、執委會主席馮德萊恩會談；執委會發言人也確認此行程，並說他隨後前往塞爾維亞（Interfax-Ukraine）。\n\n會晤地點的立場：澤倫斯基 12 月 16 日晚接受法國 BFMTV 訪問說，「俄羅斯、烏克蘭、白俄羅斯都不能是兩位總統會談的地點」，但其他國家可以，列舉瑞士等中立國，以及已表示願承辦的沙烏地阿拉伯、阿聯、卡塔爾，也提到一直擔任調停者的土耳其，另提及法國、義大利、匈牙利、梵蒂岡與亞洲國家；他說曾向川普提議辦三邊會談、由美方自選地點（烏通社 23:32 EET）。普丁方面對該訪談內容未公開回應，此部分只有烏方單方敘述。\n\n入盟進度：Kyiv Post 引述烏克蘭總統府說法，澤倫斯基說「我們正設法在今年內再開啟 2 項入盟談判集群，烏克蘭已做完該做的事，法國的支持至關重要」。此前法國總統馬克宏 12 月 16 日在巴黎向他說明 G20 結果。\n\n議程面：Euronews 報導，這 2 天會談包括 450 億歐元貸款的進度、入盟前景，以及在俄軍持續攻擊下的空防飛彈短缺。\n\n同場背景：12 月 16 日晚間歐盟領袖峰會已同意年底前開啟烏克蘭其餘入盟談判集群（見 E-07）。",
+      "body_en": "Volodymyr Zelensky arrived in Brussels on the evening of 16 December for talks with European partners. \"Today and tomorrow, important talks with our partners will take place in Brussels. It is symbolic that this comes immediately after the G20. Coordination, joint decisions and further support for Ukraine,\" he wrote on Telegram, as reported by Ukrinform at 22:28 EET. A spokeswoman for European Council President António Costa said he would meet Costa and Commission President Ursula von der Leyen at 09:00 Brussels time on 17 December, and Commission spokesperson Arianna Podestà confirmed the meeting, adding that he would travel on to Serbia afterwards (Interfax-Ukraine).\n\nIn an interview with France's BFMTV, broadcast the same evening, Zelensky said the venue for a meeting with Vladimir Putin could not be Russia, Ukraine or Belarus, but that other countries were possible, naming Switzerland, Saudi Arabia, the United Arab Emirates, Qatar and Turkey, and also mentioning France, Italy, Hungary, the Vatican and Asian countries. He said he had proposed to Donald Trump that the US side choose the venue for a trilateral meeting, possibly with Europeans invited (Ukrinform). Moscow did not publicly respond to that account, so this part rests only on the Ukrainian side's description.\n\nOn accession, Zelensky said after talks with Emmanuel Macron in Paris that \"we are also doing everything to open two more EU negotiating clusters this year - Ukraine has done everything necessary for this. France's support on this matter is key\" (Kyiv Post, citing the Presidential Office). Euronews reported that the Brussels agenda also includes the €45 billion loan for 2027 and shortages of air-defence missiles.",
+      "body_status": "以烏通社（Ukrinform）2 篇為主：12-16 22:28 EET 的 Telegram 談話、12-16 23:32 EET 的 BFMTV 訪談譯述（皆實測 200，時間戳即來源自報值）；行程確認以 Interfax-Ukraine 引述執委會發言人（200）與 Kyiv Post（200）交叉核對；議程面向參考 Euronews（實測 406，擋爬保留）。烏克蘭總統府頁面實測 403（擋爬，依政策保留）。查證更正：記錄層寫「除俄、美以外之任何地點均可」，烏通社原文排除的是烏克蘭、俄羅斯與白俄羅斯 3 國，正文依原文。BFMTV 訪談為電視逐字轉譯、由烏通社文字轉述，非可直接核對的官方稿。"
+    },
+    "E-10": {
+      "headline_zh": "烏、美、俄代表團談節日停火的記錄與回應機制，布丹諾夫稱盼年底前再返 700 人",
+      "headline_en": "Ukrainian, US and Russian delegations discuss how to document holiday truce violations",
+      "deck_zh": "布丹諾夫 12-16 在社群平台說，三邊會談在第 78 次戰俘交換第 2 階段於新胡塔檢查站舉行；他稱已返國 1,002 人、年底前盼再返 700 人。3 段節日停火共 9 天的時程出自烏方報導，俄方說法尚無獨立驗證",
+      "deck_en": "Budanov says the trilateral meeting at the Nova Huta crossing covered mechanisms for recording and responding to ceasefire violations over the Christmas and New Year holidays",
+      "coverage": [
+        "烏克蘭國家通訊社（Ukrinform）",
+        "RBC-Ukraine",
+        "Kyiv Post",
+        "歐盟執委會新聞室"
+      ],
+      "links": [
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform（12-16 20:20 EET）",
+          "url": "https://www.ukrinform.net/rubric-polytics/4196047-ukraine-us-russian-delegations-discuss-mechanisms-for-responding-to-ceasefire-violations-budanov.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "RBC-Ukraine",
+          "url": "https://newsukraine.rbc.ua/news/ukraine-us-and-russia-discuss-monitoring-1797443534.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyiv Post",
+          "url": "https://www.kyivpost.com/post/93157",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "歐盟執委會新聞室 12-16 峰會後聯合聲明",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2865",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "烏克蘭總統辦公室主任布丹諾夫 12 月 16 日在社群平台表示，依總統澤倫斯基指示，烏方談判代表團與美國總統特使 Kushner、Witkoff 以及俄方代表舉行三邊會談；地點在烏白邊界的新胡塔檢查站，時間與第 78 次複合式戰俘交換的第 2 階段重疊（烏通社 12-16 20:20 EET）。\n\n他表示，與會者除交換戰俘外，「也討論了聖誕與跨年連假期間若出現違反停火情形的記錄方式與回應機制」。烏方與會者除布丹諾夫外，還包括其第一副手 Kyslytsya 與執政黨團領袖 Arakhamia。\n\n交換進度：布丹諾夫說「我們已把 1,002 名烏克蘭戰士接回家，並期待年底前再有 700 名防衛者返國」，並稱這是「規模最大的一次交換，來自阿布達比談判的成功」。RBC-Ukraine 與 Kyiv Post 對人數與地點的報導與之一致；12 月 15 日雙方各返 500 人、16 日各返 502 人，此數字此前已由烏、俄雙方各自證實。\n\n停火時程：烏媒報導節日停火分 3 段、共 9 天，為 12 月 24 至 26 日、12 月 31 日至 1 月 2 日、1 月 6 至 8 日。其中俄方同意把聖誕停火延伸到 12 月 24 至 26 日的說法，出自烏方轉述俄國防部 12 月 14 日的表態，尚無獨立驗證；會談是否達成任何具體機制，各方也未公布細節。\n\n歐盟立場：執委會主席馮德萊恩 12 月 16 日晚在布魯塞爾峰會後聲明說：「我們歡迎持續進行的戰俘交換——迄今規模最大的一次——以及聖誕期間停火的消息，美方在其中扮演關鍵角色。這個聖誕停火可能是持久和平的起點。」（執委會新聞室）",
+      "body_en": "Kyrylo Budanov, head of the Ukrainian President's Office, said on 16 December that Ukraine's negotiating team had held a trilateral meeting with US special envoys Jared Kushner and Steve Witkoff and representatives of Russia, acting on President Volodymyr Zelensky's instructions. The talks took place at the Nova Huta crossing on the Ukrainian-Belarusian border during the second stage of the 78th combined prisoner exchange, Ukrinform reported at 20:20 EET.\n\n\"We have already brought 1,002 Ukrainian soldiers home. And we expect another 700 defenders to return by the end of the year. This is the largest-scale exchange, made possible by the success of our negotiations in Abu Dhabi,\" Budanov said. He added that participants also discussed \"mechanisms for documenting and responding to any violations of a ceasefire during the Christmas and New Year holidays\". Ukraine was represented by Budanov, his first deputy Sergiy Kyslytsya and Servant of the People faction leader Davyd Arakhamia.\n\nRBC-Ukraine reported the same venue and figures. Ukrainian media put the holiday truce at three windows totalling nine days: 24-26 December, 31 December to 2 January and 6-8 January. The claim that Russia agreed to extend the Christmas truce to 24-26 December rests on a 14 December statement by the Russian defence ministry as relayed by Ukrainian outlets, without independent verification.\n\nEuropean Commission President Ursula von der Leyen said the same evening in Brussels: \"We welcome the ongoing exchange of prisoners - the biggest so far - and the news of a ceasefire during Christmas time. The US were instrumental in this. This Christmas truce could be the beginning of a lasting peace.\"",
+      "body_status": "以烏通社 12-16 20:20 EET 報導（實測 200，引述布丹諾夫的社群貼文）為主，RBC-Ukraine（200）與 Kyiv Post（200）交叉核對地點、與會名單與人數；馮德萊恩談話以執委會新聞室官方聲明原文為準（200）。3 點查證說明：一、布丹諾夫職銜依烏通社為總統辦公室主任，記錄層列為國家安全與國防委員會秘書，兩者不一致，已另行回報請人工裁定；二、3 段停火日期與「俄方同意延長到 12 月 24 至 26 日」出自烏媒轉述，屬單方資訊，正文已標明尚無獨立驗證；三、三邊會談是否產出具體機制，各方均未公布，正文不寫結論。"
+    },
+    "E-11": {
+      "headline_zh": "英國提「國家媒體執照」取代電視執照：2028 年起全數家戶年繳 150 英鎊",
+      "headline_en": "UK proposes £150 national media licence for all households from 2028, replacing TV licence",
+      "deck_zh": "文化大臣南迪 12-16 公布章程審查白皮書：現行 180 英鎊改為全部家戶 150 英鎊、設 100 英鎊基本級，75 歲以上領年金免繳與視障半價維持；原定 2027 年 4 月漲至 185 英鎊的調整取消。白皮書未載明未繳是否仍屬刑事犯行",
+      "deck_en": "The charter white paper sets a universal £150 levy collected by TV Licensing from 1 January 2028, with a £100 basic tier to be consulted on; enforcement arrangements are left to later legislation",
+      "coverage": [
+        "英國數字文化傳媒與體育部（DCMS）",
+        "BBC News",
+        "The Guardian",
+        "The National",
+        "STV News"
+      ],
+      "links": [
+        {
+          "outlet": "英國數字文化傳媒與體育部（DCMS）12-16 新聞稿",
+          "url": "https://www.gov.uk/government/news/first-cut-to-licence-fee-in-history-brings-price-down-for-millions-of-households",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "英國政府 BBC 皇家章程審查白皮書（CP 1736）",
+          "url": "https://www.gov.uk/government/publications/our-national-broadcaster-personal-local-universal-the-bbc-royal-charter-review-white-paper",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/media/2026/dec/16/bbc-licence-fee-all-households-universal-levy-cut-150-burnham",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "The National",
+          "url": "https://www.thenationalnews.com/news/uk/2026-12-16/britain-to-impose-bbc-charge-for-all-households-to-protect-national-institution/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "STV News",
+          "url": "https://news.stv.tv/world/bbc-licence-fee-shake-up-who-will-pay-the-new-150-charge-and-when",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "英國政府 12 月 16 日公布 BBC 皇家章程審查白皮書（CP 1736），計畫以「國家媒體執照」取代電視執照。數字文化傳媒與體育部新聞稿寫明：新章程自 2028 年 1 月 1 日生效，全部家戶年繳 150 英鎊（現行 180 英鎊），月繳由約 15 英鎊降為 12.50 英鎊；現繳的 80% 家戶每年至少省 30 英鎊、共及 2,300 萬繳費戶；政府稱這是執照費史上第 1 次調降。\n\n分級與緩衝：另設 100 英鎊基本級（每月約 8.33 英鎊），適用對象在明年徵詢後決定；研議 25 歲以下入門優惠與由 BBC 出資的困頓基金；75 歲以上領取年金的免繳、視障者半價等既有減免維持。BBC News 報導，原定 2027 年 4 月漲至 185 英鎊的調整取消。\n\n執行面由 TV Licensing 續辦，不併入地方稅；執照費與中央政府稅分開、不由財政部分配，以維持 BBC 獨立。白皮書第 5 章承諾訂出「有效率且比例相當」的執法框架，要求 BBC 現代化 iPlayer 以驗證持照身分，也可使用部分政府資料協助查核；白皮書未寫明未繳是否仍屬刑事犯行，僅提到現行逃漏追訴超過 70% 針對女性。記錄層所述「由刑事改為民事程序」在本次查閱的官方文件中無依據，故不寫入正文。\n\n其他改革：章程永久化、每 10 年重點檢視；BBC 董事會除董事長外停止政治任命；主要總部在本章程期移出倫敦，並擴大地方新聞與青少年教育服務。\n\n雙方說法：南迪向下院表示，幾乎所有人都使用 BBC，但不到 80% 的人分攤全部成本「不公平、不正確、也不可持續」，並警告不改革這機構將「消亡」；BBC 總裁 Brittin 說這項宣布帶來「清晰度」，但細看仍會有「一些挑戰」。保守黨領袖 Badenoch 則稱這是「電視人頭稅」，並批評對勞工加稅（The National）。",
+      "body_en": "The UK government published its BBC royal charter review white paper on 16 December, proposing to replace the television licence with a \"national media licence\" paid by every household. From 1 January 2028 the charge would be £150 a year, against the current £180 licence, cutting the monthly cost from about £15 to £12.50 and saving the 80% of households that already pay at least £30 a year, the Department for Digital, Culture, Media and Sport said, describing it as the first cut to the licence fee in the BBC's history.\n\nA £100 basic tier, about £8.33 a month, would be introduced, with eligibility settled after a consultation next year; the government is also weighing an introductory deal for under-25s and a hardship fund paid for by the BBC. Existing concessions remain, including free licences for over-75s on pension credit and a 50% discount for registered blind people. BBC News reported that a planned £5 rise to £185 in April 2027 has been scrapped.\n\nCollection stays with TV Licensing rather than moving to council tax, and the fee remains outside central government taxation. The white paper promises an enforcement framework that is \"efficient and proportionate\" and requires iPlayer verification of licence holders, but it does not state whether non-payment remains a criminal offence; it notes that more than 70% of prosecutions for licence evasion are against women.\n\nCulture Secretary Lisa Nandy told the Commons that fewer than 80% of households were carrying the whole cost, which she called unfair and unsustainable, warning the BBC would \"die\" without reform. Conservative leader Kemi Badenoch called the plan a \"TV poll tax\" (The National).",
+      "body_status": "以一手來源為主：DCMS 12-16 新聞稿與白皮書全文（皆實測 200，白皮書含第 5 章籌資與執法章節、文件編號 CP 1736），並與 BBC News（200）、The Guardian（實測 403，擋爬保留）、The National（200）、STV News（200）交叉核對。3 點說明：一、記錄層所稱「未繳的執行由刑事改為民事程序」在本次查閱的官方文件中無依據，白皮書僅說執法框架日後另行公布，正文據實寫「未載明」；二、記錄層所列路透社未取得可驗證的原文網址（不依規則臆造 URL），改以政府文件與其他媒體覆核；三、南迪的下院談話與 Badenoch 的批評皆為媒體文字轉述，非逐字紀錄稿。"
+    },
+    "E-12": {
+      "headline_zh": "薩克森-安哈特邦議會啟動終止 7 項媒體國家條約，生效日定 2029 年底",
+      "headline_en": "Saxony-Anhalt parliament votes to initiate termination of seven media state treaties",
+      "deck_zh": "12-16 馬德堡院會以在場 82 席中 43 贊成、39 反對通過 AfD 提案，贊成票來自 AfD 與 BSW；正式終止仍需邦議會另行同意、且州長宣布後須隔 4 週，期間民眾仍須繳廣播費",
+      "deck_en": "The motion, backed by AfD and BSW, instructs the state government to terminate the treaties effective 31 December 2029 and set up an expert commission; the contribution obligation continues meanwhile",
+      "coverage": [
+        "tagesschau（ARD）",
+        "MDR SACHSEN-ANHALT",
+        "ZDFheute",
+        "epd medien",
+        "Legal Tribune Online"
+      ],
+      "links": [
+        {
+          "outlet": "tagesschau（ARD）12-16 17:04 CET",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "tagesschau（ARD）條約終止程序說明",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "MDR SACHSEN-ANHALT",
+          "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/landtag-debatte,medienstaatsvertraege-kuendigung-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "epd medien",
+          "url": "https://medien.epd.de/article/5717",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/nachrichten/n/beschlussantrag-afd-sachsen-anhalt-rundfunk-vertraege-kuendigung",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "薩克森-安哈特邦議會 12 月 16 日在馬德堡通過 AfD 提案，要求邦政府啟動終止規範廣播與媒體的各州共同條約。tagesschau（12-16 17:04 CET）報導，在場 82 席中 43 贊成、39 反對，贊成票來自執政的 AfD 與左翼民粹的 BSW；提案並要求與其他邦協商公共廣播新架構、設專家委員會。\n\n終止範圍：epd medien 與 MDR 報導，涉及媒體國家條約、廣播費、廣播財務及 ARD、ZDF、德國廣播電台、MDR 等 7 項條約，青少年媒體保護條約除外。生效時點定為 2029 年 12 月 31 日，非 AfD 100 日計畫原定的 2028 年底；邦總理 Siegmund 稱這是依 BSW 要求的妥協，但仍要在今年內完成終止。\n\n程序限制：tagesschau 的法律說明指出，依邦憲法第 69 條第 2 項，條約終止需邦議會同意；順序是先由邦總理宣布終止、再由議會同意，兩者間須隔 4 週，因此正式終止恐怕要到 2027 年。LTO 補充，本次提案是否已構成該當同意，法律見解分歧；終止生效前民眾仍須繳廣播費。\n\n各方說法：AfD 媒體政策發言人 Rausch 說「薩克森-安哈特的言論自由不會被廢除」，但公共廣播必須精簡改革（ZDFheute）；Siegmund 則批評公共廣播散佈不實資訊。ZDF 台長 Himmler 稱這是對德國整個自由、獨立媒體體系的攻擊（ZDFheute）；ARD、ZDF 與德國廣播電台 3 家台長在表決前聲明稱「這個決定會是給整個德國媒體體系的錯誤訊號」（LTO）。\n\n政治背景：Siegmund 上週成為德國第 1 位 AfD 籍邦總理，率少數政府；AfD 在 83 席中取得 39 席，需 BSW 的 5 席支持過關（tagesschau、epd）。ZDFheute 並報導，邦憲法保護機構把該黨列為確證右翼極端組織。",
+      "body_en": "The parliament of Saxony-Anhalt voted on 16 December in Magdeburg to instruct the state government to begin terminating the interstate treaties that underpin public broadcasting in Germany. tagesschau reported that 43 of the 82 MPs present backed the AfD motion, with 39 against, and that the yes votes came from the AfD and the left-populist BSW. The motion also asks the government to open talks with other states on redesigning public broadcasting and to appoint an expert commission.\n\nepd medien and MDR list seven treaties in scope: the media state treaty, the contribution treaty, the financing treaty and the treaties establishing ARD, ZDF, Deutschlandradio and the MDR; the youth media protection treaty is excluded. The termination is to take effect at the end of 2029 rather than 2028 as the AfD originally demanded, a compromise Minister-President Ulrich Siegmund attributed to BSW's insistence.\n\nThe procedural constraints matter. Under article 69(2) of the state constitution the parliament must consent to terminating treaties, and four weeks must elapse between a declaration by the minister-president and parliamentary approval, so a formal termination looks unlikely before 2027, tagesschau's legal explainer says. Legal Tribune Online notes that jurists disagree over whether Wednesday's vote already constitutes that consent, and the licence fee obligation continues until any termination takes effect.\n\n\"Freedom of expression will not be abolished in Saxony-Anhalt,\" said AfD media spokesman Tobias Rausch, while calling for a slimmer public broadcaster. ZDF intendant Norbert Himmler called the move an attack on Germany's whole free and independent media system.",
+      "body_status": "以德國公共媒體為主：tagesschau 表決報導與法律說明（皆實測 200，自報時間 12-16 17:04 CET）、MDR（200）、ZDFheute（200）、epd medien（200）、LTO（200）。6 家對票數、條約清單與生效日的記載一致，未見矛盾。引語出處：Rausch 與 Himmler 出自 ZDFheute、3 家台長聯合聲明出自 LTO，皆為媒體轉述的原話。「邦憲法保護機構將 AfD 列為確證右翼極端組織」一句出自 ZDFheute 對該邦政治背景的報導，屬德國當局的分類認定、非本專案判斷。正文刻意不寫：各黨團辯論全文、終止後對 MDR 組織與人員的具體影響（尚無官方評估）。"
+    },
+    "E-13": {
+      "headline_zh": "德國社民黨確定黨主席搭檔人選：施薇西與前勞工部長海爾共同參選",
+      "headline_en": "SPD leadership ticket set: Schwesig to run with former labour minister Heil",
+      "deck_zh": "12-16 晚黨主席團與中執會完成提名，施薇西在社群帳號宣布搭檔參選；全黨領導將在不來梅黨代會改選。原被點名的萊比錫市長 Jung 說尊重決定",
+      "deck_en": "The party's board nominated Heil alongside Schwesig on 16 December; delegates elect the full leadership at a federal congress in Bremen",
+      "coverage": [
+        "tagesschau（ARD）",
+        "ZDFheute",
+        "Deutschlandfunk",
+        "Berliner Zeitung",
+        "taz"
+      ],
+      "links": [
+        {
+          "outlet": "tagesschau（ARD）12-16 11:24 CET",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "tagesschau（ARD）人選前情整理",
+          "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-146.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "ZDFheute",
+          "url": "https://www.zdfheute.de/politik/deutschland/schwesig-heil-kandidatur-spd-vorsitz-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/schwesig-und-heil-kandidieren-gemeinsam-fuer-spd-parteivorsitz-100.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/spd-vorsitz-manuela-schwesig-hubertus-heil-doppelspitze-10709896",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "taz",
+          "url": "https://taz.de/Neue-SPD-Doppelspitze/!6238963/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "德國社民黨 12 月 16 日確定新的雙人參選組合：梅克倫堡-前波美拉尼亞省長施薇西（Manuela Schwesig）與前聯邦勞工部長海爾（Hubertus Heil）將搭檔競選黨主席。tagesschau 在 12 月 16 日 11:24 CET 依柏林訊源報導此事後，兩人當晚向黨主席團與中執會報告，施薇西並在社群帳號宣布共同參選（ZDFheute、Deutschlandfunk）。\n\n程序與時程：施薇西上週六已獲黨內 2 個領導單位一致提名，並被授權與現任黨魁 Klingbeil 共同商討搭檔人選；Berliner Zeitung 報導，海爾 12 月 16 日晚同樣獲得一致提名。全黨領導將在不來梅舉行的聯邦黨代會改選，會期訂 2027 年 1 月 16 至 17 日。\n\n起因於今年 10 月時任共同主席的 Bas 辭職，其後由聯邦財政部長兼副總理 Klingbeil 獨任黨魁；他已表明不再參選黨主席，並保留閣內職務（Deutschlandfunk）。\n\n施薇西在聲明中說：「早上出門上班的人想知道，5 年後自己的工作還在不在；養孩子的人希望托兒與學校值得依靠。這就是社民黨存在的理由，因此我們一起參選黨主席。」（ZDFheute 刊出該段文字）她也重申會繼續留在省政府，把黨務日常交給黨中央。\n\n黨內異議與出局者：海爾的參選此前在北萊茵-西法倫黨部遭遇反對，認為他不代表新局；其後黨內勞工翼、不來梅市長以及巴登-符騰堡、巴伐利亞部分領導相繼表態支持（tagesschau）。曾被點名的萊比錫市長 Jung 表示，「我很願意承擔黨主席這個職務，結果並非如此，我尊重這個決定」（Berliner Zeitung）。",
+      "body_en": "Germany's SPD settled on its leadership ticket on 16 December: Manuela Schwesig, premier of Mecklenburg-Vorpommern, and former federal labour minister Hubertus Heil will stand together for the party chairmanship. tagesschau reported the choice at 11:24 CET on information from party circles, and the two were then presented to the party's presidium and executive, with Schwesig announcing the joint candidacy on social media (ZDFheute, Deutschlandfunk).\n\nSchwesig had already been nominated unanimously by both leadership bodies the previous Saturday and was mandated, together with incumbent chair Lars Klingbeil, to negotiate the rest of the team; the Berliner Zeitung reported that Heil received the same unanimous endorsement on Wednesday evening. The full leadership is to be elected at a federal congress in Bremen on 16-17 January 2027.\n\nThe reshuffle follows the October resignation of co-chair Bärbel Bas, after which federal finance minister and vice-chancellor Lars Klingbeil led the party alone; he has said he will not stand again as chair while keeping his government posts.\n\n\"Anyone who leaves for work in the morning wants to know: will my job still exist in five years? People raising children want to be able to rely on childcare and schools. That is why the SPD exists - and that is why we are running together for the chairmanship,\" Schwesig said in the message published on her account (ZDFheute).\n\nHeil had faced resistance, particularly from the powerful North Rhine-Westphalia association, before gaining backing from the party's labour wing, the mayor of Bremen and leaders in Baden-Württemberg and Bavaria. Leipzig mayor Burkhard Jung, also mentioned as a candidate, said he would have gladly taken the office but respected the decision.",
+      "body_status": "以德國廣播與報章為主：tagesschau 2 篇（皆實測 200，其中 11:24 CET 一篇自報依 ARD 柏林總部的黨內訊源）、ZDFheute（200，刊出施薇西的社群聲明文字）、Deutschlandfunk（200）、Berliner Zeitung（200）、taz（200）。5 家對「主席團與中執會一致提名」「黨代會 1 月 16 至 17 日於不來梅」的記載一致。本則在記錄層為 B 級：提名結果來自黨內訊源與黨方公告的媒體轉述，尚未見黨方新聞稿可直接連結（社民黨官網對應連結實測 404，屬「找過但已失效」）。施薇西與 Jung 的談話皆為媒體刊出的原話轉錄，其中施薇西談話由德文原文譯寫。"
+    },
+    "E-14": {
+      "headline_zh": "比利時與加拿大加入反彈道飛彈防禦「Freyja」計畫，參與國增至 13 個",
+      "headline_en": "Belgium and Canada join FREYJA anti-ballistic defence project, taking coalition to 13 countries",
+      "deck_zh": "馬克宏與澤倫斯基 12-16 在巴黎愛麗舍宮主持聯盟部長級會議後宣布；已定管理架構、財務與授權事項，專案辦公室設丹麥，2026 年底至 2027 年初首次試射、目標 2027 年上線",
+      "deck_en": "At the Paris ministerial meeting partners agreed governance, financing and licensing rules for the Ukrainian-led FREYJA system, with a first trial scheduled for early 2027",
+      "coverage": [
+        "法國總統府（愛麗舍宮）",
+        "烏克蘭總統府",
+        "Politico Europe",
+        "hromadske",
+        "Kyiv Independent",
+        "烏克蘭國家通訊社（Ukrinform）"
+      ],
+      "links": [
+        {
+          "outlet": "法國總統府（愛麗舍宮）12-16 聯盟會議頁",
+          "url": "https://elysee.fr/en/emmanuel-macron/2026-12-16/anti-ballistic-missile-coalition-meeting",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Politico Europe",
+          "url": "https://www.politico.eu/article/belgium-canada-join-multinational-missile-shield-project/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "烏克蘭總統府新聞稿",
+          "url": "https://president.gov.ua/news/nastupnij-rik-maye-stati-dijsno-spravzhnim-startom-dlya-anti-107845",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "hromadske",
+          "url": "https://hromadske.ua/en/war/276096-belgium-canada-join-ukraine-led-freyja-missile-defense-project-office-to-open-in-denmark",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Kyiv Independent",
+          "url": "https://kyivindependent.com/ukrainian-european-air-defense-initiative-freyja-to-launch-in-2027-zelensky-says/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "烏克蘭國家通訊社 Ukrinform",
+          "url": "https://www.ukrinform.ua/rubric-polytics/4195907-do-antibalisticnoi-koalicii-priednalisa-se-dvi-kraini-ii-operativnij-stab-bude-v-danii-makron.html",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "法國總統馬克宏與烏克蘭總統澤倫斯基 12 月 16 日在巴黎愛麗舍宮主持反彈道飛彈防禦聯盟部長級會議後宣布，比利時與加拿大加入「Freyja」計畫。澤倫斯基說明，聯盟成員自此為烏克蘭、法國、德國、英國、波蘭、義大利、西班牙、荷蘭、比利時、丹麥、挪威、瑞典與加拿大，共 13 國（Kyiv Independent、hromadske）。\n\n計畫內容：由烏克蘭廠商 Fire Point 領頭，把烏製飛彈與發射器同歐洲的雷達、追蹤與導引技術整合成一套系統，目標是能攔截各型彈道飛彈、並可量產、成本低於現行美製系統，作為 SAMP/T 與愛國者之外的另一選項；參與廠商 12 家，包括 Safran、Thales、Diehl Defence、Hensoldt、Kongsberg、Saab、MBDA、Leonardo、WB Group 與 Weibel（Ukrinform、hromadske）。\n\n治理與時程：與會國已決定管理架構、財務與授權事項，設立指導委員會，專案辦公室設在丹麥；馬克宏說首次試射訂在 2026 年底至 2027 年初，目標是 2027 年內投入運轉與量產（Politico Europe、hromadske）。\n\n雙方談話：馬克宏在記者會說，「聯盟的創始成員迎來比利時與加拿大加入，對我們是好消息」；澤倫斯基說：「我們知道這很困難，從未有過這麼快做出這類系統的前例，但我們沒有選擇，明年它必須上線。」（Politico Europe 刊出記者會談話）\n\n背景：該聯盟 2026 年 7 月 13 日在巴黎由 10 國成立，波蘭稍後加入。澤倫斯基另提到美製攔截飛彈交貨延宕的問題；此為烏方單方說法，本則未取得美方對應說明。",
+      "body_en": "Belgium and Canada have joined the FREYJA anti-ballistic missile project, French President Emmanuel Macron and Ukrainian President Volodymyr Zelensky announced on 16 December after a ministerial meeting of the coalition at the Elysee Palace in Paris. Zelensky said the coalition now comprises 13 countries: Ukraine, France, Germany, the United Kingdom, Poland, Italy, Spain, the Netherlands, Belgium, Denmark, Norway, Sweden and Canada.\n\nThe project is led by the Ukrainian manufacturer Fire Point and combines a Ukrainian interceptor missile and launcher with European radar, tracking and guidance technology to create a system able to shoot down ballistic missiles that European industry can produce at a fraction of the cost of current US-made systems, supplementing SAMP/T and Patriot units. Twelve defence companies take part, including Safran, Thales, Diehl Defence, Hensoldt, Kongsberg, Saab, MBDA, Leonardo, WB Group and Weibel.\n\nPartners agreed governance, financing and licensing arrangements, created a steering committee and decided that the project office will be located in Denmark. A first trial is scheduled for late 2026 or early 2027, with the aim of having the system operational and in production during 2027.\n\n\"Founding members of the coalition are now joined by Belgium and Canada, which is great news for us,\" Macron told reporters. Zelensky said: \"We know it is difficult - there has never been a case of such rapid implementation for this system - but we have no choice; it has to be up and running next year\" (Politico Europe).\n\nThe coalition was launched in Paris on 13 July 2026 by ten countries, with Poland joining later. Zelensky also raised delays in US interceptor deliveries, a claim not independently verified here.",
+      "body_status": "以法國總統府會議頁（實測 200；同一網址加 www 前綴實測 404，故用可達的網址）與烏克蘭總統府新聞稿（實測 403，擋爬保留）為一手依據，並與 Politico Europe（403 擋爬保留）、hromadske（200）、Kyiv Independent（200）、Ukrinform（200）交叉核對。查證更正：記錄層寫「參與國約 12 個」，澤倫斯基在記者會列出的名單為 13 國（含烏克蘭與新增的比利時、加拿大），正文採 13 國並標明出處。首次試射與上線時點為馬克宏與澤倫斯基的會議後說法，屬計畫目標而非已完成事項；美製攔截飛彈延遲的說法只有烏方表述，正文已標明尚無獨立驗證。"
+    },
+    "E-15": {
+      "headline_zh": "執委會歡迎瑞士 2027 年重返 Erasmus+，國會已通過 1 億 9,260 萬瑞郎預算",
+      "headline_en": "Commission welcomes Switzerland's return to Erasmus+ in 2027 after parliament approves funding",
+      "deck_zh": "瑞士國民院 12-14 以 122 對 71、無棄權通過 2027 年參與預算，上議院 10-01 已表決通過；瑞士自 2014 年起不在該計畫內，將與英國同步自 2027-01-01 起參與。此為議會預算表決，非公民投票",
+      "deck_en": "The National Council approved the CHF 192.6 million credit, comprising a CHF 176.8 million mandatory contribution and CHF 15.8 million in national costs; Swiss applicants can join the 2027 call published on 18 November",
+      "coverage": [
+        "歐盟執委會新聞室",
+        "Erasmus+ 專案網站",
+        "瑞士聯邦行政資訊頁（admin.ch）",
+        "瑞士議會（parlament.ch）",
+        "SWI swissinfo.ch",
+        "Le Temps",
+        "Times Higher Education"
+      ],
+      "links": [
+        {
+          "outlet": "歐盟執委會新聞室 12-16 新聞稿",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2851",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Erasmus+ 專案網站（歐盟執委會）",
+          "url": "https://erasmus-plus.ec.europa.eu/whats-new/news/switzerland-welcomed-into-the-erasmus-family-in-2027",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "瑞士聯邦行政資訊頁（admin.ch）",
+          "url": "https://www.admin.ch/de/newnsb/QgsBY3QXtZfB",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "瑞士議會（parlament.ch）通報",
+          "url": "https://www.parlament.ch/de/services/news/Seiten/2026/20261214200336091194158159026_bsd159.aspx",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "SWI swissinfo.ch",
+          "url": "https://www.swissinfo.ch/eng/foreign-affairs/national-council-approves-193-million-swiss-francs-for-erasmus/92542771",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Le Temps（英文版）",
+          "url": "https://www.letemps.ch/en/switzerland/switzerland-rejoins-erasmus-after-twelve-years-away-national-council-approves-funding-by-122-votes-to-71",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Times Higher Education",
+          "url": "https://www.timeshighereducation.com/news/switzerland-agrees-budget-rejoin-eus-erasmus-programme",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "歐盟執委會 12 月 16 日發新聞稿，歡迎瑞士議會表決通過在 2027 年重返 Erasmus+。新聞稿寫明，瑞士申請者可參加該計畫 2027 年的提案邀請（已於 11 月 18 日公布，以加快行政作業），遴選出的專案自 2027 年下半年啟動；瑞士與英國都將自 2027 年 1 月 1 日起成為計畫參與國。\n\n瑞士端的程序：國民院 12 月 14 日以 122 票對 71 票、無棄權，通過 1 億 9,260 萬瑞郎的支付信用額度，其中義務分攤 1 億 7,680 萬瑞郎、國內配套（國家辦公室與輔助措施）1,580 萬瑞郎；上議院早在 10 月 1 日已以 23 對 19、2 棄權通過（瑞士議會、swissinfo）。反對來自瑞士人民黨，質疑金額過高且 2027 年後的財務不確定（Le Temps）。這是一樁預算表決，不是公民投票。\n\n法源與背景：此舉落實執委會與瑞士 2025 年 11 月 10 日在伯恩簽署的歐盟計畫參與協定（EUPA，屬雙邊協定 III 的一部分、自 2025 年 1 月 1 日臨時適用）。瑞士自 2014 年起不再參與 Erasmus+，其間由聯邦出資辦理替代性的「瑞士方案」，規模與範圍受限；目前除 27 個歐盟會員國外，參與該計畫的第三國為冰島、列支敦士登、北馬其頓、挪威、塞爾維亞與土耳其（執委會新聞稿、admin.ch）。\n\n雙方談話：執委會社會權利與技能執行副主席 Mînzatu 說：「這是對人的投資、對歐洲所需技能的投資，也是對更強的歐盟—瑞士夥伴關係的投資。」經濟部長 Parmelin 在國民院辯論時說「Erasmus+ 是投資」，並說將就 2027 年後的財務再提出訊息（Le Temps）。\n\n其他：Erasmus+ 專案網站指出，2027 年適逢該計畫 40 週年，瑞士機構此後可依國家辦公室 Movetia 的協助申請各類型專案。",
+      "body_en": "The European Commission welcomed on 16 December the Swiss parliament's vote to rejoin the Erasmus+ programme in 2027. Swiss applicants can take part in the programme's 2027 call for proposals, which was published on 18 November so that projects could start quickly, and selected projects will begin in the second half of 2027, the Commission said. Both Switzerland and the United Kingdom associate to Erasmus+ from 1 January 2027.\n\nOn the Swiss side, the National Council approved a credit of CHF 192.6 million on 14 December by 122 votes to 71 with no abstentions, following the Council of States' 23-19 approval with two abstentions on 1 October. The sum comprises a mandatory contribution of CHF 176.8 million plus CHF 15.8 million for national costs such as the Movetia national agency, according to the parliamentary bulletin and Le Temps. The Swiss People's Party opposed the credit, arguing the existing national solution is far cheaper and that funding beyond 2027 is uncertain.\n\nThe move implements the agreement on Switzerland's participation in EU programmes signed in Bern on 10 November 2025, part of the Bilateral III package that has been applied provisionally since 1 January 2025. Switzerland has been outside Erasmus+ since 2014 and has since funded its own, narrower \"Swiss solution\" for mobility.\n\n\"This is an investment in people, in the skills Europe needs and in a stronger partnership between the EU and Switzerland,\" said Commission executive vice-president Roxana Mînzatu. Economy minister Guy Parmelin told the National Council that Erasmus+ \"is an investment\", adding that the Federal Council would bring forward a new funding message for the years after 2027.",
+      "body_status": "以一手來源為主：歐盟執委會新聞室 12-16 新聞稿與 Erasmus+ 專案網站（皆實測 200）、瑞士議會（parlament.ch）表決通報（200）、瑞士聯邦行政資訊頁 admin.ch（實測 403，擋爬保留，其內容含表決日、信用額度拆分與 EUPA 法源）；並與 SWI swissinfo.ch（200）、Le Temps 英文版（200）、Times Higher Education（200）交叉核對。查證更正：記錄層寫「瑞士公民投票決定重返」，實查為聯邦議會兩院的預算表決（國民院 12-14、上議院 10-01），非公民投票，正文與小標均依實。Mînzatu 談話出自執委會端的新聞稿與媒體刊出；Parmelin 談話為 Le Temps 對國民院辯論的文字轉述。"
+    }
+  }
+}

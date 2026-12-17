@@ -1,0 +1,214 @@
+{
+  "_說明": "北美洲（含墨西哥、中美洲與加勒比海）補強檔 2026-12-17。本檔這輪只補 N-01、N-02、N-03。連結均取自實際搜尋結果，並逐條以 validate_links.py 的客戶端參數實測（403／429 標 blocked、401／402 標 restricted、404／410 剔除）。",
+  "day": "2026-12-17",
+  "stories": {
+    "N-01": {
+      "headline_zh": "加拿大安全情報局稱多倫多領事館與猶太機構槍擊帶有伊朗手法特徵",
+      "headline_en": "Canada's spy agency says Toronto shootings at US consulate and synagogues bear hallmarks of Iranian tradecraft",
+      "deck_zh": "CSIS 稱伊朗相關調查協調年增近 40%；總理卡尼要求德黑蘭立即停止並稱將追究責任",
+      "deck_en": "CSIS says co-ordination on Iran probes rose nearly 40% this year; Carney tells Tehran to 'cease and desist'",
+      "published": "2026-12-16",
+      "coverage": [
+        "加拿大安全情報局（CSIS）年度演說",
+        "多倫多警察局",
+        "AP",
+        "Reuters",
+        "BBC News",
+        "The Guardian",
+        "CTV News",
+        "France 24"
+      ],
+      "links": [
+        {
+          "outlet": "多倫多警察局（12-15 新增控罪新聞稿）",
+          "url": "https://tps.ca/media-centre/news-releases/two-individuals-previously-charged-in-us-consula/",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "加拿大網路安全中心（國家網路威脅評估 2027-2028，PDF）",
+          "url": "https://cyber.gc.ca/sites/default/files/national-cyber-threat-assessment-2027-2028.pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美國司法部紐約南區檢察署（11-10 補充起訴新聞稿）",
+          "url": "https://www.justice.gov/usao-sdny/pr/three-iranian-backed-operatives-indicted-their-roles-nearly-20-terrorist-attacks-and-0",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/canada-spy-chief-us-consulate-shootings-c6fefb7249f7239f359d621037f56e3f",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "CTV News",
+          "url": "https://www.ctvnews.ca/politics/article/head-of-canadas-spy-agency-links-iran-to-attacks-on-jewish-community-shooting-at-us-consulate/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "BBC News",
+          "url": "https://www.bbc.com/news/articles/c6lyw0ye0e1do",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "France 24（記錄層來源）",
+          "url": "https://www.france24.com/en/americas/20261216-canada-iran-attacks-us-consulate-jewish-sites",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "Global News（12-15 聯邦情報評估報導）",
+          "url": "https://globalnews.ca/news/11952212/iran-may-have-directed-recent-attacks-canada-intelligence-report/",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "加拿大安全情報局（CSIS）局長羅傑斯 12 月 16 日在渥太華發表年度威脅演說，談到今年多倫多猶太會堂、猶太商家與美國領事館接連遭自車內開火時說，這些攻擊「帶有伊朗情報手法的特徵，我們據此持續調查」（據美聯社、衛報報導）。BBC 指出，這是加拿大安全高層首次公開把案件指向伊朗，此前官方只說與「外國實體」有關。\n\n羅傑斯說，該局與皇家加拿大騎警在伊朗相關調查上的情資交換與行動協調，今年增加近 40%（據路透、衛報）；該局並查明 1 名受伊朗情報與安全部委託、涉嫌「疑似致命行動」的個人，已與合作夥伴將其逐出加拿大，未公開身分（據美聯社）。他說點名伊朗是權衡後的決定：「我能有信心地說的是，它們帶有伊朗情報手法的特徵，調查仍在進行；基於作業安全與調查未結，我不願多說。」（據 CTV 新聞）\n\n總理卡尼同日在渥太華年底記者會說，給伊朗的訊息是「立即停止」，加方會「盡一切所能起訴責任者，並追究伊朗與該政權的責任」，也將採取「一切必要作為」自我防衛（據 CTV 新聞、BBC）。\n\n多倫多警察局 12 月 15 日新聞稿寫道，已因 7 月 27 日領事館槍擊案被起訴的 20 歲男子賽德與 1 名 15 歲少年，因 7 月下旬兩間猶太人經營麵包店遭開火新增 36 項控罪、兩人合計 68 項，控罪均未經法院證明。美國司法部紐約南區檢察署 11 月 10 日新聞稿也指控 3 名人士為伊朗革命衛隊等組織效力、涉入近 20 起攻擊與未遂攻擊，控罪僅屬指控。\n\n加拿大網路安全中心《國家網路威脅評估 2027-2028》寫明，2013 年至 2026 年間 1 個為伊朗革命衛隊效力的網路團體涉嫌侵入全球 300 餘所大學（含加拿大大學）與 50 多家民間企業。演說也把俄羅斯與中國列為最大的外國干預威脅，稱加拿大是俄、伊、中的「合法目標」，未點名印度（據路透）；伊朗政府是否下達指令尚無調查結論。",
+      "body_en": "Canada's Security Intelligence Service director Dan Rogers said in his annual threat speech in Ottawa on 16 December that this year's drive-by shootings targeting Toronto synagogues, Jewish-owned businesses and the US consulate \"bear the hallmarks of Iranian tradecraft, and we continue to investigate accordingly\" (AP; The Guardian). The BBC reported it was the first time a Canadian security official had publicly pointed to Iran, after earlier references to \"a foreign entity\".\n\nRogers said information sharing and co-ordination with the RCMP on Iran-related investigations had risen by nearly 40 per cent this year, and that CSIS and partners had identified an individual working on behalf of Iran's Ministry of Intelligence and Security, suspected of \"lethal operations\", who was removed from Canada (AP). He said the wording was deliberate: \"I can say confidently that they bear the hallmarks of Iranian tradecraft ... I don't want to go further than that for reasons of operational security\" (CTV News).\n\nPrime Minister Mark Carney, at his year-end news conference the same day, said the message to Iran was to \"cease and desist\", promising to prosecute those responsible and \"hold Iran, the Islamic regime to account\" (CTV News; BBC).\n\nToronto police said on 15 December that Xen-Ul-Abdeen Syed, 20, and a 15-year-old already charged in the 27 July consulate shooting face 36 further charges over gunfire at two Jewish-owned bakeries, 68 in total; none has been proven in court. Canada's National Cyber Threat Assessment 2027-2028 says an Iranian group working for the Islamic Revolutionary Guard Corps compromised more than 300 universities, including in Canada, between 2013 and 2026.",
+      "body_status": "演說內容以多方報導交叉核對：美聯社（apnews.com，實測 403 擋爬，內容經《獨立報》《洛杉磯時報》等同稿核對）、CTV 新聞（ctvnews.ca，200）、BBC（bbc.com，200）、衛報（theguardian.com，200）、France 24（france24.com，403 擋爬，記錄層原列來源）。「近 40%」「逐出 1 名個人」經路透與衛報一致轉述。官方文件層：多倫多警察局 12-15 新聞稿（tps.ca，403 擋爬，控罪數字另經 Global News、CBC 交叉核對）、美國司法部紐約南區檢察署 11-10 新聞稿（justice.gov，200）、加拿大《國家網路威脅評估 2027-2028》PDF（cyber.gc.ca，200，伊朗章節已逐字讀取）。未驗證事項：伊朗政府下達攻擊指令乙節僅為「手法特徵」層級的歸因，尚無調查結論；演說全文未能取得（csis.ca 本次 DNS 連線失敗）；記錄層列出的 Le Monde 連結未能取得可達網址。",
+      "_連結備註": "Le Monde 那篇（記錄層列 12-16 23:34 CET）與 CSIS 官方頁在本次查證中找不到可達網址（lemonde.fr 的網址在搜尋結果即被截斷、csis.ca 連線失敗），屬「找過但未能取得」；改以美聯社、CTV、BBC、衛報與三份官方文件為出處。"
+    },
+    "N-02": {
+      "headline_zh": "卡尼稱加美臨時貿易協議自深圳會晤後未進未退 還需要幾個回合",
+      "headline_en": "Carney says Canada-US interim trade deal neither moved forward nor back since Shenzhen, more rounds needed",
+      "deck_zh": "美國貿易代表稱談判已到 5 碼線；川普揚言 1 月 1 日把加國汽車關稅提高到 50%，卡尼稱「沒有人能告訴我們該做什麼」",
+      "deck_en": "USTR's Greer puts talks \"at the five-yard line\" as Trump threatens 50% auto tariffs from 1 January",
+      "published": "2026-12-15",
+      "coverage": [
+        "CTV News",
+        "Reuters",
+        "Politico",
+        "CBC News",
+        "美國貿易代表辦公室",
+        "墨西哥外交部"
+      ],
+      "links": [
+        {
+          "outlet": "CTV News",
+          "url": "https://www.ctvnews.ca/politics/article/no-progress-in-trade-talks-with-united-states-since-november-carney-says/",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Reuters",
+          "url": "https://www.reuters.com/markets/us/carney-says-canada-us-will-have-talks-trade-deal-coming-days-2026-12-16/",
+          "status": "restricted",
+          "status_code": "401"
+        },
+        {
+          "outlet": "Politico",
+          "url": "https://www.politico.com/news/2026-12-15/carney-says-canada-us-trade-deal-will-take-a-few-more-rounds-of-talks-01211559",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "CBC News（12-15 汽車關稅談話）",
+          "url": "https://www.cbc.ca/news/politics/carney-trade-deal-trump-autos-9.7462175",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "CBC News（12-14 卡尼向川普列舉貿易協定）",
+          "url": "https://www.cbc.ca/news/politics/carney-trump-trade-deals-9.7461619",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美國貿易代表辦公室（7-01 USMCA 聯合複審聲明）",
+          "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "墨西哥外交部（12-15 墨西哥、巴西、加拿大領袖聯合聲明）",
+          "url": "https://www.gob.mx/sre/prensa/joint-statement-by-the-leaders-of-mexico-brazil-and-canada",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "加拿大總理卡尼 12 月 15 日在佛州多拉爾的 G20 場邊記者會說，自 11 月 18 日與川普在深圳 APEC 會場短暫雙邊會談以來，加美臨時貿易協議「既沒有前進，也沒有倒退，基本上跟深圳會後一樣」，還需要「幾個回合」才能定案（據 CTV 新聞報導）。\n\n12 月 16 日卡尼在渥太華年底記者會上說「目前沒有新的協議」，但加美貿易部長勒布朗與首席談判代表夏瑞特 12 月 15 日已與美國貿易代表葛瑞爾進行「詳細討論」，未來數日還會再談（據路透報導）。勒布朗向 CBC 廣播說，雙方會在本週晚些或下週初再聯繫（據路透）。\n\n美方立場方面，葛瑞爾 12 月 15 日對彭博電視表示「總統仍然願意成交」，形勢「在 5 碼線內」，只要跨過汽車、鋼與鋁的關卡「隨時可能定案」（據 CTV 新聞與路透轉述）。川普在峰會閉幕記者會說美國「大概會」與加拿大達成協議，但必須是「公平」的協議（據 CTV 新聞）。川普先前揚言自 1 月 1 日起把加拿大汽車與零件關稅提高到 50%；卡尼的回應是「我們不會為了避免美國汽車產業遭遇更糟的結果，去簽一個壞協議」（據 CTV 新聞、CBC 新聞）。\n\n卡尼 12 月 16 日也把談判與主權掛鉤：「我們正在強化主權，讓沒有人能告訴我們該做什麼；我們不會聽從美國或科技公司的指令。」他說政府已「大幅領先」在 10 年內讓非美國出口倍增的目標（據 BBC 報導）。\n\n背景：美國貿易代表辦公室 7 月 1 日聲明寫明，美方未同意以現行文本續約《加美墨協定》，協定在相關爭議解決或終止前仍然有效、改以年度複審進行（據 USTR 新聞稿）。同於 12 月 15 日，加拿大、巴西、墨西哥三國領袖公布「新合作架構」聯合聲明，列出 6 個面向並指示官員在 2027 年下次領袖會議前完成工作計畫（據墨西哥外交部公布的聲明原文）。",
+      "body_en": "Prime Minister Mark Carney told reporters at the G20 summit in Doral, Florida on 15 December that Canada and the United States had made no headway on an interim trade deal since his 18 November bilateral meeting with President Donald Trump at the APEC summit, saying the file \"has neither moved forward nor moved back. It's basically in the same position as it was coming out of Shenzhen\", and that it will take \"a few more rounds\" (CTV News).\n\nAt his year-end news conference in Ottawa on 16 December, Carney said \"there is no new agreement at this moment\", but that Trade Minister Dominic LeBlanc and chief negotiator Janice Charette had held \"detailed discussions\" with US Trade Representative Jamieson Greer the previous day and would keep talking in the coming days (Reuters). LeBlanc told CBC Radio the two sides would be in touch again later this week or early next week (Reuters).\n\nGreer told Bloomberg television that \"the president remains open to a deal\" and described the talks as \"being on the five-yard line\" (CTV News; Reuters). Trump said the United States would \"probably\" make a deal but only a fair one (CTV News). Carney said Canada would not sign \"a bad deal to avoid a worse outcome for the American auto industry\", as Washington threatens to raise auto tariffs to 50 per cent from 1 January (CBC News).\n\nThe trilateral framework announced the same day lists six areas of cooperation and tasks officials with a work plan before a 2027 leaders' meeting (Mexican foreign ministry text), while the USMCA remains in force under annual review after Washington declined on 1 July to renew it in its current form (USTR).",
+      "body_status": "卡尼 12-15（多拉爾）與 12-16（渥太華）兩場談話，分別以 CTV 新聞（ctvnews.ca，200，自報發布 12-15 05:41 EST、更新 12-15 22:16 EST，與記錄層時間戳一致）與路透（reuters.com，實測 401 屬付費牆／需登入）交叉核對，並以 CBC 新聞兩篇（200）與 Politico（2026-12-15，實測 403 擋爬）補強「幾個回合」「著陸區」等說法。葛瑞爾「5 碼線」談話出自彭博電視訪談，未見美國貿易代表辦公室公布的逐字稿，故依 CTV 與路透轉述並標明為轉述。USMCA 複審狀態以 USTR 7-01 新聞稿原文核對（200）；三國聯合聲明的 6 個面向以墨西哥外交部公布的英文原文逐項核對（200）。未採為出處者：總理府 pm.gc.ca 的 12-15 三國聲明、加巴談判聯合聲明與 12-10 情報戰略新聞稿網址實測皆 404；BNN Bloomberg 兩篇與紐約時報 12-14 那篇實測 404；紐約時報 12-17 00:08 UTC 該篇未能取得可達網址。",
+      "_連結備註": "「找過但已失效」：總理府 pm.gc.ca 的 12-15 三國領袖聲明、12-15 加巴談判聯合聲明與 12-10 情報戰略新聞稿，以及 BNN Bloomberg 的兩篇報導、紐約時報 12-14 分析稿，實測皆為 404（站方索引仍在、文章頁已搬移或下架），因此三國聲明的原文改以墨西哥外交部公布的同一份聯合聲明文本佐證。"
+    },
+    "N-03": {
+      "headline_zh": "謝恩鮑姆：與巴西、加拿大的合作架構不取代對美貿易關係，仍爭取臨時協議",
+      "headline_en": "Sheinbaum says Brazil-Canada framework will not replace US trade ties as Mexico seeks interim deal",
+      "deck_zh": "去年墨美雙邊貿易額創 8,720 億美元紀錄；她否認產能過剩指控，並指已對 1,400 餘項亞洲產品加徵 5% 至 50% 關稅",
+      "deck_en": "Bilateral trade hit a record $872 billion last year; she rejects overcapacity claims, citing 5%-50% tariffs on 1,400+ Asian products",
+      "published": "2026-12-16",
+      "coverage": [
+        "AP",
+        "The Independent",
+        "Los Angeles Times en Español",
+        "美國貿易代表辦公室",
+        "墨西哥外交部"
+      ],
+      "links": [
+        {
+          "outlet": "AP",
+          "url": "https://apnews.com/article/mexico-us-trade-agreement-canada-brazil-g20-068a3213cbbf67e131cac4195c55a33e",
+          "status": "blocked",
+          "status_code": "403"
+        },
+        {
+          "outlet": "美國貿易代表辦公室（12-11 第 301 條對墨西哥裁定）",
+          "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/december/ustr-makes-determinations-section-301-investigation-mexico-relating-structural-excess-capacity-and",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美國貿易代表辦公室（裁定通知聯邦公報預告版，PDF）",
+          "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/Structural%20Excess%20Capacity%20and%20Production%20301%20Mexico%20FRN%20(121126).pdf",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "美國貿易代表辦公室（第 301 條結構性過剩產能專案頁）",
+          "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-structural-excess-capacity-and-production-manufacturing-sectors",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "墨西哥外交部（12-15 墨西哥、巴西、加拿大領袖聯合聲明）",
+          "url": "https://www.gob.mx/sre/prensa/joint-statement-by-the-leaders-of-mexico-brazil-and-canada",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "The Independent（美聯社稿）",
+          "url": "https://www.independent.co.uk/news/world/americas/claudia-sheinbaum-mexico-brazil-canada-donald-trump-b3104177.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Independent Español（美聯社稿，西文）",
+          "url": "https://www.independentespanol.com/noticias/america-latina/mexico-insiste-en-llegar-a-un-acuerdo-comercial-provisional-con-eeuu-para-reducir-aranceles-b3104082.html",
+          "status": "ok",
+          "status_code": "200"
+        },
+        {
+          "outlet": "Los Angeles Times en Español（美聯社稿，西文）",
+          "url": "https://www.latimes.com/espanol/mexico/articulo/2026-12-16/mexico-insiste-en-llegar-un-acuerdo-comercial-provisional-con-eeuu-para-reducir-aranceles",
+          "status": "ok",
+          "status_code": "200"
+        }
+      ],
+      "body_zh": "墨西哥總統謝恩鮑姆 12 月 16 日在墨西哥城晨間記者會說，前一天在 G20 場邊與巴西、加拿大宣布的合作架構不會取代與美國的貿易關係，墨方仍將爭取與華府簽成臨時貿易協議；她表示「我們不打算取代與美國的貿易關係」，並認為雙方能化解關稅與製造實務上的歧見（據美聯社報導，《獨立報》刊出同稿）。美聯社指出，墨西哥已是美國最大貿易夥伴，去年雙邊貿易額創 8,720 億美元紀錄。\n\n摩擦點出現在 12 月 11 日：美國貿易代表辦公室依 1974 年貿易法第 301 條裁定，墨西哥與製造業「結構性過剩產能與產出」相關的作為、政策與做法「不合理」且加重或限制美國商業活動、屬可採取行動者，並說將在日後提出回應措施；代表葛瑞爾稱墨西哥「享有對美國最優惠的市場准入」（據 USTR 新聞稿）。該辦公室同日公布詳細報告與聯邦公報預告版，調查始於 3 月 11 日。\n\n謝恩鮑姆否認墨方有「產能過剩」或以較低成本生產的情形，認為這些議題不該放進關稅談判（據美聯社）。她說國會去年底已通過、自 2026 年 1 月起對 1,400 餘項亞洲產品調高關稅 5% 至 50%，並稱來自該區域的進口業已下降（據美聯社）。\n\n她的訴求是取消或下調美方對鋼鐵與鋁的 50% 關稅、汽車業的 25% 關稅，以及對不在《加美墨協定》範圍內墨西哥貨品課徵的 10% 關稅；該協定（墨方稱 T-MEC）在複審期間仍然有效，美方 7 月 1 日聲明寫明未同意以現行文本續約（據美聯社、USTR 新聞稿）。\n\n三國架構部分，墨西哥外交部公布的 12 月 15 日聯合聲明列出多邊貿易體制、關鍵礦產、糧食安全、環境與氣候、跨國有組織犯罪與民主人權 6 個面向，未觸及任何對美關稅，並指示官員在 2027 年領袖會議前完成工作計畫（據聲明原文）。她也說與巴西要談的是「互補性協議」而非自由貿易協定，因農業等部門會受衝擊（據美聯社）。",
+      "body_en": "Mexican President Claudia Sheinbaum said at her regular morning news conference on 16 December that the cooperation framework Mexico announced with Brazil and Canada the previous day would not replace the country's trade relationship with the United States, and that Mexico would keep pressing Washington for an interim deal. \"We do not intend to replace our trade relationship with the United States,\" she said (AP; The Independent). Two-way Mexico-US trade reached a record $872 billion last year, AP reported.\n\nThe friction dates from 11 December, when the Office of the US Trade Representative determined under Section 301 of the Trade Act of 1974 that Mexico's acts, policies and practices on structural excess capacity and production in manufacturing are \"unreasonable\" and burden or restrict US commerce, and are actionable, saying it would propose responsive action at a future date. Ambassador Jamieson Greer said Mexico's policies \"promote structural excess capacity and production, all while Mexico enjoys the most generous market access to the United States\" (USTR). The investigation opened on 11 March alongside 15 other economies.\n\nSheinbaum rejected the findings that Mexico has overcapacity or produces at lower cost and said the issue should be left out of the tariff negotiations (AP). She noted that Mexico's Congress approved a measure raising tariffs on more than 1,400 Asian products by 5 to 50 per cent, and said imports from the region had fallen (AP).\n\nMexico wants relief from the 50 per cent steel and aluminum tariffs, 25 per cent on autos and 10 per cent on goods outside the USMCA, which remains in force during its annual review after Washington declined in July to renew it in its current form (AP; USTR).",
+      "body_status": "美方裁定以美國貿易代表辦公室 12-11 新聞稿（ustr.gov，200）與同頁連結的聯邦公報預告版 PDF（ustr.gov，200）為依據，兩者已逐字讀取，裁定日期、301(b) 條據、調查起始日（3-11、另計 15 個經濟體）皆出自該等文件。墨方說法與數字以美聯社記者 Fabiola Sanchez 的記者會報導為主（apnews.com，實測 403 擋爬），並經 The Independent（200，12-16 21:21 GMT 刊出同稿）、Independent Español（200）與 Los Angeles Times en Español（200）三份同稿交叉核對。三國聯合聲明的 6 個面向以墨西哥外交部公布的英文原文逐項核對（200，自報日期 15 de diciembre de 2026）。8,720 億美元、1,400 餘項產品與 5% 至 50% 關稅、以及「亞洲進口已下降」均為美聯社引述墨方說法，本次未見墨西哥聯邦機關的公開統計佐證，故在內文明示出處。",
+      "_連結備註": "「找過但已失效」：聯邦公報（federalregister.gov）依其 API 回報的正式網址實測 404、CNN en Español 的報導網址亦實測 404，故裁定文件的出處改用美國貿易代表辦公室網站上的新聞稿與聯邦公報預告版 PDF（皆 200）。"
+    }
+  }
+}
