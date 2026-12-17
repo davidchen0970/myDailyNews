@@ -68,6 +68,12 @@
       at: (id, n, total) => `目前停在 ${id}・第 ${n} / ${total} 則`,
       resumeBtn: "續讀這一則",
       methodPending: "以下編務說明僅有中文，英文版本待補",
+      errataTitle: (n) => `本日修正 ${n} 處`,
+      errata: "勘誤", errataEmpty: "原先是空的", errataCleared: "已移除",
+      errataProof: "佐證", errataBad: "這則勘誤紀錄格式不完整",
+      errataChip: (n) => `已修正 ${n} 處`,
+      errataNote: (n) => `這一天的編務另有 ${n} 項全日等級修正，見編務說明`,
+      covPending: "待查", estSuffix: "約", noOrder: "無可排序時刻",
     },
     en: {
       prev: "Previous", next: "Next", indexTitle: "Day index", railTitle: "Day contents",
@@ -108,6 +114,12 @@
       at: (id, n, total) => `You stopped at ${id} ・ story ${n} / ${total}`,
       resumeBtn: "Continue reading",
       methodPending: "The method notes below are Chinese only; English pending",
+      errataTitle: (n) => `${n} correction${n === 1 ? "" : "s"} today`,
+      errata: "Corrections", errataEmpty: "was empty", errataCleared: "removed",
+      errataProof: "proof", errataBad: "This erratum is incomplete",
+      errataChip: (n) => `${n} corrected`,
+      errataNote: (n) => `${n} day-level correction(s) in the method notes`,
+      covPending: "unverified", estSuffix: "approx.", noOrder: "no sortable time",
     },
   };
   const t = (k) => (T[S.lang] || T.zh)[k];
@@ -142,6 +154,15 @@
     if (!it.has_exact_time) return it.day ? it.day.slice(5) : "—";
     const m = it.time_raw.match(/(\d{1,2}):(\d{2})\s*([A-Z]{2,5})?/);
     return m ? `${m[1].padStart(2, "0")}:${m[2]}${m[3] ? " " + m[3] : ""}` : it.time_raw.slice(11, 16);
+  }
+
+  const hasChinese = (s) => /\p{Script=Han}/u.test(String(s || ""));
+
+  function timeLine(it) {
+    if (!it.sort_iso) return `<span class="mono est">${esc(t("noOrder"))}</span>`;
+    const est = !!it.precision && it.precision !== "exact";
+    return `<span class="mono${est ? " est" : ""}">${est ? "≈" : "→"} ${esc(fmtUtc(it.sort_iso))}`
+         + (est ? ` ${esc(t("estSuffix"))}` : "") + "</span>";
   }
 
   const contOf = (k) => DATA.continents.find((c) => c.key === k) || { name: k, icon: "" };
@@ -225,21 +246,25 @@
 
     const rows = (it.coverage_named && it.coverage_named.length)
       ? it.coverage_named.slice()
-      : (it.coverage || []).map((c) => ({ raw: String(c), zh: "" }));
+      : (it.coverage || []).length
+        ? (it.coverage || []).map((c) => ({ raw: String(c), zh: "", verified: null }))
+        : (it.sources_named || []).slice();
     const key = (s) => String(s || "").trim().toLowerCase();
     it.links.forEach((l) => {
       if (!rows.some((c) => key(c.raw) === key(l.outlet))) {
         rows.push({ raw: l.outlet, zh: l.outlet_zh || "", verified: l.outlet_verified });
       }
     });
-    if (!rows.length) return `<p class="gap-note">${esc(t("noLink"))}</p>`;
+    if (!rows.length) return `<p class="gap-note">${esc(t("pendingLink"))}</p>`;
     const linkKeys = it.links.map((l) => key(l.outlet)).filter(Boolean);
     return '<div class="coverage">' + rows.map((c) => {
       const hit = linkKeys.some((k) => key(c.raw).includes(k));
       const unverified = c.verified === false ? " unverified" : "";
+      const pending = c.verified === false
+        ? ` <span class="cov-pending">${esc(t("covPending"))}</span>` : "";
 
       return `<span class="cov ${hit ? "yes" : "no"}${unverified}" title="${esc(c.raw)}">`
-           + `${esc(srcName(c.zh, c.raw))}</span>`;
+           + `${esc(srcName(c.zh, c.raw))}${pending}</span>`;
     }).join("") + "</div>";
   }
 
@@ -247,6 +272,79 @@
     const a = (zh || "").trim(), b = (raw || "").trim();
     if (a && b && a !== b) return `${a}（${b}）`;
     return a || b || t("srcUnnamed");
+  }
+
+  const FIELD_NAMES = {
+    headline_zh: ["中文大標", "Chinese headline"],
+    headline_en: ["英文大標", "English headline"],
+    deck_zh: ["中文小標", "Chinese deck"],
+    deck_en: ["英文小標", "English deck"],
+    body_zh: ["中文全文", "Chinese full text"],
+    body_en: ["英文全文", "English full text"],
+    body_status: ["全文出處說明", "full-text sourcing note"],
+    event: ["導語", "lead"],
+    coverage: ["跨源報導", "coverage"],
+    links: ["連結", "source links"],
+    link_note: ["連結備註", "link note"],
+    byline: ["作者", "byline"],
+    published: ["發布時間", "published time"],
+    place: ["地點", "place"],
+    time_raw: ["時間戳", "timestamp"],
+    grade: ["可信度分級", "credibility tier"],
+    sources: ["來源", "sources"],
+    summary: ["當日摘要", "day brief"],
+    method: ["搜集方法", "method notes"],
+    topics: ["跨洲主題", "cross-continent themes"],
+    title: ["當日標題", "day title"],
+  };
+
+  const FIELD_FALLBACK = ["其他欄位", "another field"];
+
+  const fieldName = (f) => {
+    const pair = FIELD_NAMES[String(f || "").trim()];
+    if (pair) return S.lang === "en" ? pair[1] : pair[0];
+    return S.lang === "en" ? FIELD_FALLBACK[1] : FIELD_FALLBACK[0];
+  };
+
+  const isUrl = (s) => /^https?:\/\/\S+$/i.test(String(s || "").trim());
+
+  function errataOne(e) {
+    const bits = [];
+    if (e.at) bits.push(`<span class="er-when mono">${esc(e.at)}</span>`);
+    bits.push(`<span class="er-field"${e.field ? ` title="${esc(e.field)}"` : ""}>`
+      + `${esc(fieldName(e.field))}</span>`);
+    const before = e.before == null ? "" : String(e.before);
+    const after = e.after == null ? "" : String(e.after);
+    if (!before && !after) {
+      bits.push(`<span class="er-bad">${esc(t("errataBad"))}</span>`);
+    } else {
+      bits.push(before ? `<s>${esc(before)}</s>`
+        : `<span class="er-empty">${esc(t("errataEmpty"))}</span>`);
+      if (before && after) bits.push('<span class="er-arrow" aria-hidden="true">→</span>');
+      bits.push(after ? `<ins>${esc(after)}</ins>`
+        : `<span class="er-empty">${esc(t("errataCleared"))}</span>`);
+    }
+    const reason = String(e.reason || "").trim();
+    const evidence = String(e.evidence || "").trim();
+    const proof = isUrl(evidence) ? evidence.trim() : (isUrl(reason) ? reason : "");
+    const why = isUrl(reason) ? "" : reason;
+    if (why) bits.push(`<span class="er-why">${esc(why)}</span>`);
+    if (proof) {
+      const cls = proof === reason ? "" : ' class="er-ev"';
+      bits.push(`<a${cls} href="${esc(proof)}" target="_blank" rel="noopener">`
+        + `${esc(t("errataProof"))}</a>`);
+    } else if (evidence) {
+      bits.push(`<span class="er-ev">${esc(evidence)}</span>`);
+    }
+    return bits.join("");
+  }
+
+  function errataHtml(entries) {
+    const rows = (entries || []).filter((e) => e && typeof e === "object");
+    if (!rows.length) return "";
+    return `<div class="errata"><h3 class="block-label">${esc(t("errata"))}`
+         + ` <span class="er-n">${esc(t("errataTitle")(rows.length))}</span></h3>`
+         + `<ul class="er-list">${rows.map((e) => `<li>${errataOne(e)}</li>`).join("")}</ul></div>`;
   }
 
   function linksHtml(it) {
@@ -281,7 +379,7 @@
     const deck = pick(it, "deck");
     const c = contOf(it.continent);
 
-    const leadIsZh = S.lang === "en" && !it.body_en;
+    const leadIsZh = hasChinese(it.event);
     const body = (S.lang === "zh" ? it.body_zh : it.body_en) || "";
 
     let html = `
@@ -306,11 +404,11 @@
       <div class="dateline">
         <span><b>${esc(it.place)}</b></span>
         <span class="mono">${esc(it.time_raw)}</span>
-        <span class="mono">→ ${esc(fmtUtc(it.sort_iso))}</span>
+        ${timeLine(it)}
       </div>
       <div class="lead"><p>${hl(it.event)}</p></div>`;
 
-    if (leadIsZh && S.lang === "en") html += `<p class="ft-note">${esc(t("leadNote"))}</p>`;
+    if (S.lang === "en" && leadIsZh) html += `<p class="ft-note">${esc(t("leadNote"))}</p>`;
 
     if (body) {
 
@@ -321,6 +419,8 @@
         <div class="fulltext${S.expanded ? "" : " folded"}" id="ftBody">${paras}</div>`;
       if (it.body_status) html += `<p class="ft-note">${esc(it.body_status)}</p>`;
     }
+
+    html += errataHtml(it.errata);
 
     html += `<h3 class="block-label">${esc(t("coverage"))}</h3>${coverageHtml(it)}`
          + `<h3 class="block-label">${esc(t("links"))}</h3>${linksHtml(it)}`
@@ -358,7 +458,10 @@
       html += `<div class="ix-row" data-pos="${i}">
         <span class="ix-when">${esc(clock(it))}</span>
         <span class="ix-title ${it.enriched ? "" : "pending"}">${hl(head)}${
-          it.enriched ? "" : `<span class="pending-tag">${esc(t("pendingHead"))}</span>`}</span>
+          it.enriched ? "" : `<span class="pending-tag">${esc(t("pendingHead"))}</span>`}${
+          (it.errata || []).length
+            ? `<span class="errata-chip">${esc(t("errataChip")((it.errata || []).length))}</span>`
+            : ""}</span>
         <span class="ix-g ${it.grade}">${it.grade}</span>
       </div>`;
     });
@@ -435,6 +538,17 @@
         <span class="cvx-first">${head ? hl(head) : esc(t("boxEmpty"))}</span>
         <span class="cvx-g">${g}</span></button>`;
     }).join("");
+
+    const dayErr = (d.errata || []).length;
+    const totalErr = typeof d.errata_count === "number" && !rec.isSubset
+      ? d.errata_count
+      : rows.reduce((n, i) => n + ((i.errata || []).length), 0) + dayErr;
+    const ce = el("cvErrata");
+    ce.hidden = totalErr === 0;
+    ce.innerHTML = totalErr
+      ? `${esc(t("errata"))}・${esc(t("errataTitle")(totalErr))}`
+        + (dayErr ? `・${esc(t("errataNote")(dayErr))}` : "")
+      : "";
 
     el("cvHint").textContent = (S.pos > 0 ? t("enterResume")(S.pos + 1) : t("enterFromFirst"))
       + "・" + t("coverBack");
@@ -727,7 +841,8 @@
       <h4>${esc(t("methodTitle"))}</h4>
       ${rec.isSubset ? `<p class="ft-note">${esc(t("newestNote")(d.day))}</p>` : ""}
       ${m.pending ? `<p class="ft-note">${esc(t("methodPending"))}</p>` : ""}
-      <ul>${m.rows.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>`;
+      <ul>${m.rows.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+      ${errataHtml(d.errata)}`;
   }
 
   function boot() {

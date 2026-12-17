@@ -518,6 +518,40 @@ p.deck {
 .coverage .cov.no::before { content: "○ "; color: var(--ink-3); font-size: 9px; vertical-align: 2px; }
 
 .coverage .cov.unverified { color: var(--ink-2); border-bottom: 1px dashed var(--gC); }
+.coverage .cov .cov-pending { color: var(--gC); font-size: 11px; margin-left: 4px; }
+
+.dateline .mono.est { color: var(--gB); }
+
+.errata {
+  font-family: var(--sans);
+  border-left: 2px solid var(--gB);
+  background: var(--paper-2);
+  padding: 0 14px 10px;
+  margin: 22px 0;
+}
+.errata .block-label { margin: 16px 0 8px; }
+.errata .er-n { color: var(--gB); letter-spacing: .04em; }
+ul.er-list { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+ul.er-list li { padding: 8px 0; border-top: 1px solid var(--hair); line-height: 1.7; }
+ul.er-list li:first-child { border-top: 0; }
+.errata .er-when { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); margin-right: 8px; }
+.errata .er-field { color: var(--ink-3); font-size: 11.5px; margin-right: 8px; }
+.errata s { color: var(--ink-3); margin-right: .35em; text-decoration-color: var(--gC); }
+.errata .er-arrow { color: var(--ink-3); margin-right: .35em; }
+.errata ins { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gA); }
+.errata .er-empty { color: var(--ink-3); font-style: italic; margin-right: 6px; }
+.errata .er-why { display: block; color: var(--ink-2); margin-top: 2px; }
+.errata .er-ev, .errata a { color: var(--accent); font-size: 12px; margin-left: 6px; }
+.errata .er-bad { color: var(--gC); font-weight: 600; }
+
+.cv-errata {
+  font-family: var(--sans); font-size: 12.5px; color: var(--gB);
+  border-left: 3px solid var(--gB); padding-left: 10px; margin: 12px 0 0;
+}
+.errata-chip {
+  font-family: var(--sans); font-size: 10.5px; color: var(--gB);
+  border: 1px solid var(--gB); border-radius: 2px; padding: 0 4px; margin-left: 6px;
+}
 
 ul.links { list-style: none; margin: 0; padding: 0; font-family: var(--sans); font-size: 13.5px; }
 ul.links li { padding: 6px 0; border-bottom: 1px solid var(--hair); }
@@ -752,6 +786,8 @@ kbd {
   .reader, .masthead, .colophon, .cover { max-width: none; }
   ul.links a { border: 0; }
   ul.links a::after { content: " (" attr(href) ")"; font-size: 8.5pt; color: #555; }
+  .errata a::after { content: " (" attr(href) ")"; font-size: 8.5pt; color: #555; }
+  .errata { border-left-color: #999; }
   .story { page-break-inside: avoid; }
 }
 
