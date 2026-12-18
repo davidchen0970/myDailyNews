@@ -306,7 +306,31 @@
     return S.lang === "en" ? FIELD_FALLBACK[1] : FIELD_FALLBACK[0];
   };
 
-  const isUrl = (s) => /^https?:\/\/\S+$/i.test(String(s || "").trim());
+  const PROOF_URL_RX = /https?:\/\/[^\s<>"'）)、，。；;]+/gi;
+
+  function proofHtml(text, linkCls, textCls) {
+    const raw = String(text || "").trim();
+    if (!raw) return "";
+    const attr = linkCls ? ` class="${linkCls}"` : "";
+    const link = (url) => `<a${attr} href="${esc(url)}" target="_blank" rel="noopener">`
+      + `${esc(t("errataProof"))}</a>`;
+    const rx = new RegExp(PROOF_URL_RX.source, "gi");
+    const segs = [];
+    let last = 0;
+    let hit;
+    while ((hit = rx.exec(raw))) {
+      const head = raw.slice(last, hit.index);
+      if (head.trim()) segs.push({ txt: head });
+      segs.push({ url: hit[0] });
+      last = hit.index + hit[0].length;
+    }
+    const tail = raw.slice(last);
+    if (tail.trim()) segs.push({ txt: tail });
+    if (!segs.length) return "";
+    if (segs.length === 1 && segs[0].url) return link(segs[0].url);
+    return `<span class="${textCls}">`
+      + segs.map((s) => (s.url ? link(s.url) : esc(s.txt))).join("") + "</span>";
+  }
 
   function errataOne(e) {
     const bits = [];
@@ -326,16 +350,10 @@
     }
     const reason = String(e.reason || "").trim();
     const evidence = String(e.evidence || "").trim();
-    const proof = isUrl(evidence) ? evidence.trim() : (isUrl(reason) ? reason : "");
-    const why = isUrl(reason) ? "" : reason;
-    if (why) bits.push(`<span class="er-why">${esc(why)}</span>`);
-    if (proof) {
-      const cls = proof === reason ? "" : ' class="er-ev"';
-      bits.push(`<a${cls} href="${esc(proof)}" target="_blank" rel="noopener">`
-        + `${esc(t("errataProof"))}</a>`);
-    } else if (evidence) {
-      bits.push(`<span class="er-ev">${esc(evidence)}</span>`);
-    }
+    const why = proofHtml(reason, "", "er-why");
+    if (why) bits.push(why);
+    const ev = proofHtml(evidence, "er-ev", "er-ev");
+    if (ev) bits.push(ev);
     return bits.join("");
   }
 
