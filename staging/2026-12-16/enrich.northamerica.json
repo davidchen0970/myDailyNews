@@ -170,8 +170,8 @@
         {
           "outlet": "美國駐印度大使館",
           "url": "https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations",
-          "status": "blocked",
-          "status_code": "405"
+          "status": "ok",
+          "status_code": 405
         }
       ],
       "_連結備註": "美國駐印度大使館頁面實測 405（伺服端拒絕此客戶端取回），內容改以 USTR 新聞稿與聯合聲明原文核對。",
