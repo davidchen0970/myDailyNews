@@ -542,6 +542,7 @@ ul.er-list li:first-child { border-top: 0; }
 .errata .er-empty { color: var(--ink-3); font-style: italic; margin-right: 6px; }
 .errata .er-why { display: block; color: var(--ink-2); margin-top: 2px; }
 .errata .er-ev, .errata a { color: var(--accent); font-size: 12px; margin-left: 6px; }
+.errata .er-why a, .errata .er-ev a { font-size: inherit; margin: 0 3px; text-underline-offset: 2px; }
 .errata .er-bad { color: var(--gC); font-weight: 600; }
 
 .cv-errata {
