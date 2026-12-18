@@ -308,7 +308,12 @@
 
   const PROOF_URL_RX = /https?:\/\/[^\s<>"'）)、，。；;]+/gi;
 
-  function proofHtml(text, linkCls, textCls) {
+  const droppedFrom = (items) => new Set((items || [])
+    .flatMap((it) => ((it && it.dropped_links) || []))
+    .map((l) => String((l && l.url) || "").trim())
+    .filter(Boolean));
+
+  function proofHtml(text, linkCls, textCls, blocked) {
     const raw = String(text || "").trim();
     if (!raw) return "";
     const attr = linkCls ? ` class="${linkCls}"` : "";
@@ -321,8 +326,9 @@
     while ((hit = rx.exec(raw))) {
       const head = raw.slice(last, hit.index);
       if (head.trim()) segs.push({ txt: head });
-      segs.push({ url: hit[0] });
-      last = hit.index + hit[0].length;
+      const url = hit[0];
+      segs.push(blocked && blocked.has(url) ? { txt: url } : { url });
+      last = hit.index + url.length;
     }
     const tail = raw.slice(last);
     if (tail.trim()) segs.push({ txt: tail });
@@ -332,7 +338,7 @@
       + segs.map((s) => (s.url ? link(s.url) : esc(s.txt))).join("") + "</span>";
   }
 
-  function errataOne(e) {
+  function errataOne(e, blocked) {
     const bits = [];
     if (e.at) bits.push(`<span class="er-when mono">${esc(e.at)}</span>`);
     bits.push(`<span class="er-field"${e.field ? ` title="${esc(e.field)}"` : ""}>`
@@ -350,19 +356,19 @@
     }
     const reason = String(e.reason || "").trim();
     const evidence = String(e.evidence || "").trim();
-    const why = proofHtml(reason, "", "er-why");
+    const why = proofHtml(reason, "", "er-why", blocked);
     if (why) bits.push(why);
-    const ev = proofHtml(evidence, "er-ev", "er-ev");
+    const ev = proofHtml(evidence, "er-ev", "er-ev", blocked);
     if (ev) bits.push(ev);
     return bits.join("");
   }
 
-  function errataHtml(entries) {
+  function errataHtml(entries, blocked) {
     const rows = (entries || []).filter((e) => e && typeof e === "object");
     if (!rows.length) return "";
     return `<div class="errata"><h3 class="block-label">${esc(t("errata"))}`
          + ` <span class="er-n">${esc(t("errataTitle")(rows.length))}</span></h3>`
-         + `<ul class="er-list">${rows.map((e) => `<li>${errataOne(e)}</li>`).join("")}</ul></div>`;
+         + `<ul class="er-list">${rows.map((e) => `<li>${errataOne(e, blocked)}</li>`).join("")}</ul></div>`;
   }
 
   function linksHtml(it) {
@@ -438,7 +444,7 @@
       if (it.body_status) html += `<p class="ft-note">${esc(it.body_status)}</p>`;
     }
 
-    html += errataHtml(it.errata);
+    html += errataHtml(it.errata, droppedFrom([it]));
 
     html += `<h3 class="block-label">${esc(t("coverage"))}</h3>${coverageHtml(it)}`
          + `<h3 class="block-label">${esc(t("links"))}</h3>${linksHtml(it)}`
@@ -860,7 +866,7 @@
       ${rec.isSubset ? `<p class="ft-note">${esc(t("newestNote")(d.day))}</p>` : ""}
       ${m.pending ? `<p class="ft-note">${esc(t("methodPending"))}</p>` : ""}
       <ul>${m.rows.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-      ${errataHtml(d.errata)}`;
+      ${errataHtml(d.errata, droppedFrom(d.items))}`;
   }
 
   function boot() {
