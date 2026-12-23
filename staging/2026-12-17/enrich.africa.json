@@ -2,252 +2,6 @@
   "_說明": "非洲補強檔。本檔於 2026-12-23 以空檔建立（stories 為空），內容一律由 news accept 自隔離區收納後寫入；進場方式比照 2026-12-16 的六個洲。",
   "day": "2026-12-17",
   "stories": {
-    "F-01": {
-      "body_en": "Envoys of the Group of Seven — Canada, France, Germany, Italy, Japan, the United Kingdom and the United States — together with the European Union and Sweden issued a joint statement on 16 December expressing deep concern over reports of fighters, military equipment and weaponry moving into the Ethiopia-Sudan border area, urging maximum restraint, an end to provocations on both sides of the frontier and urgent dialogue, while reaffirming commitment to the sovereignty, unity and territorial integrity of countries in the region, according to an AFP report carried by Türkiye Today. Ethiopian authorities did not immediately respond to requests for comment. The statement came a day after the foreign ministers of Egypt, Kuwait, Oman, Pakistan, Saudi Arabia, Somalia, Qatar and Türkiye issued a similar joint statement warning that further escalation could threaten regional peace and security and calling for civilian protection and unhindered humanitarian access, Radio Dabanga reported. Khartoum accuses Addis Ababa of giving the Rapid Support Forces military and logistical support and allowing operations toward Blue Nile state, while an adviser to Ethiopia's prime minister has warned that a border war would be a strategic mistake; neither account has been independently verified. The neighbours share a border of nearly 750 kilometres, expelled each other's diplomats in early November, and the International Organization for Migration says border tensions displaced 260 people in a week after 650 the week before.",
-      "body_status": "G7 使節與夥伴的聲明文本本輪未直接取得，發布時點與措辭（深切關切、最大節制、主權統一與領土完整）經 Türkiye Today 轉載的法新社稿（實測 200）與 ET Business View（實測 200）交叉確認；蘇丹論壇報與 Addis Standard 同題報導實測 403（站方擋爬，依政策保留）。8 國外長 12-15 聲明內容、雙方互控說法與國際移民組織 260 人、650 人流離數字出自 Radio Dabanga 12-15 報導（實測 200），屬單方管道，尚無獨立驗證；記錄層所述「聲明未點名任何一方」本輪未能自聲明原文覆核。",
-      "body_zh": "G7（加拿大、法國、德國、義大利、日本、英國、美國）常駐使節與歐盟、瑞典 12 月 16 日發布聯合聲明，對「武裝人員、軍事裝備與武器湧入蘇丹—衣索比亞邊境」的報導表達深切關切，要求各方最大節制、避免邊境兩側的挑釁行為並盡速展開對話，同時重申致力於區域國家主權、統一與領土完整；據經 Türkiye Today 轉載的法新社報導，衣索比亞軍方與總理辦公室未立即回應置評。前一日（12-15），埃及、科威特、阿曼、巴基斯坦、沙烏地阿拉伯、索馬利亞、卡塔爾與土耳其 8 國外長已發布內容相近的聯合聲明，警告進一步升級恐威脅區域和平，呼籲保護平民並確保人道物資送達（據 Radio Dabanga）。背景是雙方互控：喀土穆指控衣索比亞提供快速支援部隊（RSF）軍事與後勤支援、允許其人員經衣國領土在青尼羅州行動，並請非洲聯盟與聯合國施壓；衣國總理顧問則稱與蘇丹爆發邊境戰爭是戰略錯誤。雙方說法均屬單方指控，尚無獨立驗證。二國共享約 750 公里邊界，11 月初曾互逐外交人員；國際移民組織向 Radio Dabanga 表示，邊境緊張已導致一週內 260 人自奎里沙地區流離、前週另有 650 人自加拉巴特地區離開。",
-      "coverage": [
-        "Türkiye Today（法新社稿）",
-        "Radio Dabanga（英語版）",
-        "蘇丹論壇報（Sudan Tribune）",
-        "Addis Standard",
-        "ET Business View（衣索比亞）",
-        "英國政府 GOV.UK（蘇丹新聞清單頁）"
-      ],
-      "deck_en": "Envoys urge maximum restraint and dialogue on 16 December, a day after eight foreign ministers including Egypt, Saudi Arabia and Türkiye issued a similar call",
-      "deck_zh": "12 月 16 日聲明呼籲避免挑釁、盡速對話；前一日埃及、沙烏地阿拉伯、土耳其等 8 國外長已發布內容相近的聯合聲明",
-      "headline_en": "G7 Envoys, EU and Sweden Warn of Military Build-up on Sudan-Ethiopia Border",
-      "headline_zh": "G7 使節與歐盟、瑞典對蘇丹—衣索比亞邊境集結示警 要求最大節制",
-      "links": [
-        {
-          "outlet": "Radio Dabanga（英語版）：8 國外長警告蘇丹東部邊境軍事升級（12-15 發布）",
-          "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:54Z"
-        },
-        {
-          "outlet": "Türkiye Today（法新社稿）：G7、歐盟與瑞典對衣蘇邊境集結表達深切關切（12-16 發布）",
-          "url": "https://www.turkiyetoday.com/world/g7-eu-and-sweden-voice-deep-concern-over-military-build-up-on-ethiopia-sudan-border-3234682",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:58Z"
-        },
-        {
-          "outlet": "ET Business View（衣索比亞）：G7 與夥伴在雙方互控下對邊境集結示警（12-16 發布）",
-          "url": "https://etbusinessview.com/2026-12-16/g7-and-partners-raise-alarm-over-ethiopia-sudan-border-military-build-up-amid-mutual-accusations/",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:57Z"
-        },
-        {
-          "outlet": "蘇丹論壇報：G7 與夥伴對衣蘇邊境軍事集結表達深切關切（站方擋爬，連結通常可用）",
-          "url": "https://sudantribune.com/article/322441",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:58Z"
-        },
-        {
-          "outlet": "英國政府 GOV.UK：蘇丹新聞清單頁（G7 使節聲明經使館管道發布的查證入口）",
-          "url": "https://www.gov.uk/world/sudan/news",
-          "status": "ok",
-          "status_code": 200,
-          "checked_at": "2026-12-23T07:11:58Z"
-        }
-      ]
-    },
-    "F-02": {
-      "body_en": "Sudanese civil groups report that army drones and a landmine killed at least 33 civilians across West Kordofan and Blue Nile. The Emergency Lawyers Group said army drones hit two locations in En Nuhoud on 14 December, killing eight civilians, two at El Qaraya market where a combat vehicle was struck and six outside En Nuhoud Referral Hospital, and it condemned attacks on civilian areas, markets and health facilities. In Blue Nile, a landmine struck a three-wheeled vehicle carrying farmers to their fields in Geisan, killing sixteen people, fifteen of them women, and injuring four, according to local accounts relayed by Radio Dabanga; the Civil Society Initiative said most victims lived in a site for people displaced by 2022 communal violence and called for demining. The Kordofan Observatory said a drone on 14 December night hit a passenger and cargo vehicle travelling from El Ghubeish to Bilaila near Umm Hajlija, killing nine, with residents afraid to evacuate the wounded amid fear of further strikes. All casualty figures come from local groups through Radio Dabanga and are not independently verified, and the army made no confirmation. Citing United Nations data, Dabanga said drones killed more than 1,630 civilians between January and October 2026, and on 17 December reported at least sixteen more killed in two strikes near Wad Banda the previous day.",
-      "body_status": "死傷數字全數出自蘇丹地方團體（緊急法律人團體、科爾多凡觀察站）與公民社會人士對 Radio Dabanga 的說法，該台 2 篇報導（12-15 主報導與 12-17 後續報導）實測皆 200，屬同一管道的連續報導而非獨立驗證；軍方未證實攻擊。聯合國「1 至 10 月無人機奪逾 1,630 名平民生命」為 Radio Dabanga 引述，本輪聯合國原始文本未取得，尚無獨立驗證。",
-      "body_zh": "蘇丹地方團體通報，無人機與地雷在科爾多凡與青尼羅接連攻擊平民，合計至少 33 人喪生。緊急法律人團體稱 12 月 14 日軍方無人機襲擊西科爾多凡恩努胡德 2 處地點、造成 8 名平民死亡：1 枚擊中蓋拉亞市場內 1 輛戰鬥車輛、奪 2 命，另 1 枚落在恩努胡德轉介醫院外、奪 6 命；該團體譴責平民區、市場與醫療設施遭襲，要求獨立調查。青尼羅蓋桑馬迪姆街 13 日傳地雷擊中 1 輛載農友的三輪車，造成 16 死（其中 15 名為女性）、4 傷，傷者送埃德達馬津醫院；公民社會倡議組織書記哈喬向 Radio Dabanga 稱，死者多為 2022 年部族衝突後遷入 9 號營地的流離者，呼籲掃雷與調查。科爾多凡觀察站則稱 14 晚無人機擊中 1 輛自恩古比什前往比萊拉的客貨車、傳 9 死，地點在恩古比什東方約 50 公里的歐姆哈伊里賈附近，居民因擔憂無人機再襲而難以後送傷者。上述傷亡均出自地方團體經 Radio Dabanga 的說法，軍方未證實，尚無獨立驗證。該台引述聯合國統計稱，2026 年 1 至 10 月無人機攻擊在蘇丹奪逾 1,630 名平民生命；12-17 又報導 15 日軍方無人機在瓦德班達襲擊 2 輛民用車輛再傳至少 16 死。",
-      "coverage": [
-        "Radio Dabanga（英語版）",
-        "緊急法律人團體（Emergency Lawyers Group）",
-        "科爾多凡觀察站（Kordofan Observatory）",
-        "公民社會倡議組織（Civil Society Initiative）",
-        "聯合國無人機傷亡統計（經 Radio Dabanga 引述）"
-      ],
-      "deck_en": "Emergency Lawyers Group and local observatories report strikes on a market, a hospital and vehicles in West Kordofan and Blue Nile; figures not independently verified",
-      "deck_zh": "科爾多凡與青尼羅三起事件傷亡全數出自地方團體與觀察站通報，軍方未證實，尚無獨立驗證",
-      "headline_en": "Local Groups Report Army Drones and Landmines Kill at Least 33 Civilians Across Sudan",
-      "headline_zh": "蘇丹地方團體稱軍方無人機與地雷連環襲擊 三案至少 33 名平民喪生",
-      "links": [
-        {
-          "outlet": "Radio Dabanga（英語版）：西科爾多凡與青尼羅無人機攻擊與地雷爆炸至少奪 33 名平民生命（12-15 發布）",
-          "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:56Z"
-        },
-        {
-          "outlet": "Radio Dabanga（英語版）：後續報導，12-15 軍方無人機在瓦德班達襲擊民用車輛傳至少 16 死（12-17 發布）",
-          "url": "https://www.dabangasudan.org/en/all-news/article/saf-drone-strikes-kill-16-civilians-in-west-kordofan",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:57Z"
-        }
-      ]
-    },
-    "F-03": {
-      "body_en": "MSF said in a statement on 17 December that fighting between armed groups on Friday 11 December reached the grounds of its health post inside the Plaine Savo internally displaced camp in Djugu territory, Ituri, with explosive weapons damaging the pharmacy and a vaccination room and forcing patients and staff to flee. Clashes in and around the camp over the previous four days killed at least 18 people and injured 30, according to the group's provisional toll; no medical referrals were possible during that period and two patients died of their injuries because they could not reach a suitable facility. Some 76,000 displaced people live in the camp, where MSF has worked since February 2026 and is the sole supplier of safe water; its head in Ituri said shipments sustain only about two days of storage, the post's location is known to all armed groups in the area, and healthcare access has been durably affected. Fighting near Drodro on 12 December briefly suspended MSF activities there, and the violence also obstructs the Ebola response. UN agencies relayed the incident on 16 December; Congolese health authorities have counted more than 13,200 confirmed Ebola cases and nearly 6,600 deaths nationwide as of 12 December, a death toll that remains independently unverified, while MONUSCO reported five days later that more than 5,000 civilians had sought protection under its peacekeepers in the same wave of CODECO-linked attacks.",
-      "body_status": "醫療站受損、前四日 18 死 30 傷、2 名病患因無法後送身亡、7.6 萬名流離者與供水剩約 2 天等內容，取自無國界醫生英國分會 12-17 聲明全文（實測 200，含該會伊圖里任務負責人直接引語）。OCHA 與 MONUSCO 於 12-16 的通報文字本輪僅見於記錄層引述，聯合國新聞原文實測遭拒未取（狀態 blocked）。截至 12-12「逾 13,200 例確診、近 6,600 例死亡」出自剛果（金）官方統計（經記錄層轉述），本輪僅以聯合國新聞 12-11 標題「確診逾 1.3 萬例」部分佐證病例量級，死亡數尚無獨立驗證。MONUSCO 12-21 新聞稿（實測 200）屬同一波朱古攻擊的後續官方通報，發布於本則新聞收錄日之後，引用時已標明日期。",
-      "body_zh": "無國界醫生 12 月 17 日聲明，11 日（週五）武裝團體間的戰鬥蔓延到伊圖里省朱古地區 Plaine Savo 境內流離者營區內該會運營的醫療站院內，爆炸武器砸壞藥房與疫苗室，病患與醫護被迫逃離。聲明稱營區內外前後四日的衝突已造成至少 18 人死亡、30 人受傷（初步統計）；期間醫療轉診完全中斷，2 名病患因無法後送至合適醫療院所而傷重身亡。營內居住約 7.6 萬名境內流離者，該會自 2026 年 2 月進駐，是營內唯一負責供水的人道組織；其伊圖里任務負責人表示，每次運輸受阻，居民的安全飲水僅能再撐約 2 天，並譴責醫療站位置為各方武裝團體所皆知、攻擊使就醫管道長期受創。該會另稱 12 日德羅德羅郊區再起戰鬥、一度暫停當地作業，暴力也持續阻撓伊波拉疫情因應。聯合國人道協調廳與維和部隊 16 日就此發布通報（記錄層），聯合國新聞原文本輪遭站方擋爬、未能覆核。剛果（金）官方統計截至 12-12 全國累計確診逾 13,200 例、近 6,600 例死亡（記錄層引述；聯合國新聞 12-11 標題已稱確診破 1.3 萬例，死亡數本輪尚無獨立驗證）。維和部隊其後於 12-21 通報，同一波攻擊已讓逾 5,000 名平民轉入維和營地尋求保護。",
-      "coverage": [
-        "無國界醫生（MSF 英國分會聲明）",
-        "聯合國組織剛果（金）穩定特派團（MONUSCO）",
-        "聯合國新聞（news.un.org，本輪遭站方擋爬）",
-        "聯合國人道協調廳（OCHA，記錄層引述）",
-        "剛果（金）衛生部統計（記錄層引述）"
-      ],
-      "deck_en": "MSF says clashes entered its Plaine Savo health post on 11 December, damaging the pharmacy and vaccination room; two patients died after referrals were blocked",
-      "deck_zh": "無國界醫生稱 12-11 戰鬥闖入醫療站院內、藥房與疫苗室受損，前四日衝突至少 18 死 30 傷，2 名病患因無法後送身亡",
-      "headline_en": "Fighting Reaches MSF Health Post at DR Congo's Plaine Savo Camp, Hitting Care for 76,000",
-      "headline_zh": "剛果（金）伊圖里戰火波及難民營醫療站 逾 7.6 萬名流離者就醫受衝擊",
-      "links": [
-        {
-          "outlet": "無國界醫生英國分會：譴責 Plaine Savo 流離者營醫療站遇襲聲明（12-17 發布）",
-          "url": "https://msf.org.uk/article/drc-msf-condemns-attack-health-post-plaine-savo",
-          "status": "ok",
-          "status_code": 200,
-          "checked_at": "2026-12-23T07:11:57Z"
-        },
-        {
-          "outlet": "MONUSCO 新聞稿：伊圖里朱古遭 CODECO 攻擊後逾 5,000 名平民受維和部隊保護（12-21 發布之後續通報）",
-          "url": "https://monusco.unmissions.org/en/news/ituri-more-than-5000-civilians-protected-by-monusco-peacekeepers-following-armed-attacks-in-djugu",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:12:00Z"
-        },
-        {
-          "outlet": "聯合國新聞 12-14 國際快訊（含剛果（金）戰火打斷流離者醫療一節；站方擋爬，連結通常可用）",
-          "url": "https://news.un.org/en/story/2026-12-1169001",
-          "status": "timeout",
-          "status_code": null,
-          "checked_at": "2026-12-23T07:12:17Z"
-        },
-        {
-          "outlet": "聯合國新聞：剛果（金）伊波拉確診逾 1.3 萬例、戰火阻撓因應（12-11；站方擋爬，連結通常可用）",
-          "url": "https://news.un.org/en/story/2026-12-1168991",
-          "status": "timeout",
-          "status_code": null,
-          "checked_at": "2026-12-23T07:12:38Z"
-        }
-      ]
-    },
-    "F-04": {
-      "body_en": "Five people died and 23 were hospitalized after eating anthrax-contaminated hippo meat in coastal Kilifi County, Kenya, according to an Associated Press report dated 16 December. Villagers found a sick hippo in the Sabaki River on 1 December, killed it and shared the meat; laboratory tests on samples from the carcass and from patients confirmed anthrax. The first patients sought treatment on 7 December and the most recent death was reported on 13 December. Kilifi county health executive Peter Mwarogo said more than 1,000 residents of the affected villages are believed to have eaten the contaminated meat and are at risk of infection, while about 156 people are showing symptoms and being monitored; he told DW the exposed count includes people who interacted with those who ate the meat. Authorities opened two treatment centres, conducted door-to-door searches, began administering preventive antibiotics and discharged 13 patients on 16 December. Livestock official Agnetta Karembo said a mass livestock vaccination campaign is under consideration and urged residents not to slaughter animals at home over the holidays, as the county steps up meat inspection at abattoirs. All figures are official claims without independent medical verification; anthrax is endemic in Kenya, which records about ten animal-to-human outbreaks a year, DW reported.",
-      "body_status": "5 死、23 住院、156 人現症、逾 1,000 人可能接觸、12-1 發現河馬、12-7 首診、12-13 末例死亡、13 人出院與考慮為牲畜接種等內容，經美聯社原文（經 PBS NewsHour 與 CBS News 轉載，實測皆 200）及德國之聲對郡衛生官員的直接查證報導（實測 200）交叉確認；美聯社官網頁面實測 403（擋爬，依政策保留）。肯亞每日國家報「中央證實 5 死」報導本輪僅取得標題層（實測 403 擋爬）。傷亡與接觸人數出自肯亞地方當局說法，尚無獨立的醫療或法醫驗證。",
-      "body_zh": "據美聯社報導，肯亞沿海基利菲郡有人食用受炭疽污染的河馬肉後，5 人死亡、23 人住院。村民 12 月 1 日在薩巴基河發現患病飄浮的河馬後宰殺分食，動物與發病者的樣本經實驗室檢驗均檢出炭疽；首名患者 7 日在地方醫療院所就醫，最後 1 例死亡通報於 13 日。郡衛生官員穆瓦羅戈稱，受波及村落逾 1,000 名居民可能食用過污染肉品、有感染之虞，約 156 人出現症狀、正受監測；他向德國之聲補充，逾千人的數字含與食用者有接觸的親友。郡府已開設 2 處治療站、逐戶搜尋發病者、為可能接觸者投與預防性抗生素，16 日已有 13 人康復出院；牲畜業務官員卡雷姆博稱將考慮為牲畜大規模接種炭疽疫苗，並呼籲節慶期間勿在家私自屠宰，郡府同時加嚴屠宰場檢查。德國之聲指出，炭疽在肯亞屬本土性病害，平均每年記錄約 10 起動物傳人事件。上述傷亡與接觸人數均出自肯亞地方當局的說法，本輪尚無獨立的醫療查證。",
-      "coverage": [
-        "美聯社（AP，原文經 PBS、CBS 轉載）",
-        "PBS NewsHour",
-        "德國之聲（DW）",
-        "CBS News",
-        "每日國家報（Daily Nation，肯亞）"
-      ],
-      "deck_en": "Kilifi County officials say 156 people show symptoms and over 1,000 ate or touched contaminated meat as authorities open treatment centres and consider livestock vaccination",
-      "deck_zh": "基利菲郡衛生官員稱 156 人現症狀、逾千人可能食用或接觸；郡府已設治療站、投與預防性抗生素並考慮為牲畜大規模接種",
-      "headline_en": "Anthrax in Hippo Meat Kills Five in Coastal Kenya; More Than 1,000 Residents Deemed at Risk",
-      "headline_zh": "肯亞炭疽污染河馬肉傳 5 死 23 住院 逾千名居民列風險名單",
-      "links": [
-        {
-          "outlet": "PBS NewsHour（美聯社稿）：肯亞染炭疽河馬肉奪 5 命、23 人住院（12-16 發布）",
-          "url": "https://www.pbs.org/newshour/health/anthrax-infected-hippo-meat-kills-5-people-and-sends-23-others-to-hospital-in-kenya",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:57Z"
-        },
-        {
-          "outlet": "德國之聲（DW）：肯亞河馬肉炭疽污染奪 5 命、數十人染病（12-16 發布，含郡衛生官員直接確認）",
-          "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:56Z"
-        },
-        {
-          "outlet": "CBS News（美聯社稿）：肯亞食用染炭疽河馬肉傳 5 死（12-16 發布）",
-          "url": "https://www.cbsnews.com/news/hippo-meat-anthrax-kenya-human-deaths/",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:54Z"
-        },
-        {
-          "outlet": "美聯社：肯亞基利菲河馬肉炭疽污染案報導（官網擋爬，連結通常可用）",
-          "url": "https://apnews.com/article/kenya-hippo-anthrax-meat-contamination-kilifi-80f24fb9fd6dc58757b5387993d0d1f9",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:54Z"
-        },
-        {
-          "outlet": "每日國家報（肯亞）：中央證實基利菲炭疽疫情 5 死（站方擋爬，連結通常可用）",
-          "url": "https://nation.africa/kenya/counties/kilifi/state-confirms-five-deaths-in-suspected-kilifi-anthrax-outbreak-11251902",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:57Z"
-        }
-      ]
-    },
-    "F-05": {
-      "body_en": "Uganda's military said on 15 December that it had arrested retired Major General Gregory Mugisha Muntu, the former army chief who now leads the opposition Alliance for National Transformation. Spokesman Colonel Chris Magezi said Muntu would be presented and charged before a General Court Martial for involvement in subversive activities and other crimes against the state, while defence forces chief Muhoozi Kainerugaba, son of President Yoweri Museveni, said on X that he had personally ordered the arrest and that Muntu has committed many crimes, adding that the military will seek the death sentence, according to the BBC and Chimpreports. Muntu, 68, fought alongside Museveni in the guerrilla war that took power in 1986 and served as army chief for nine years before a falling-out; he came fourth in this year's presidential election with 0.5 per cent of the vote, the BBC reported. The arrest follows the detention of former deputy defence chief Peter Elwelu about a month earlier, and at least a dozen generals and senior officers have been detained over fifteen months amid succession politics around the 82-year-old president. No UPDF press release was obtainable, so the subversion allegations remain the military's account, still untested in any court record.",
-      "body_status": "逮捕事實、馬蓋齊上校聲明與凱內魯古巴「下令逮捕、尋求死刑」的直接引語，經英國廣播公司（實測 200）、Chimpreports（實測 200）、南非頻道非洲（實測 200）與阿拉伯新聞轉載的美聯社稿（實測 200）多家交叉確認。個人經歷、今年大選得票 0.5%、埃爾韋盧案與「近 15 個月至少十餘名將領被捕」出自英國廣播公司報導；Chimpreports「繼卡吉尼之後第 2 位因顛覆罪被捕的前參謀長」之說屬單方，尚無獨立驗證。記錄層來源法國 24 台與每日監督報頁面實測 403（擋爬，依政策保留，僅以標題層佐證）。烏干達人民防衛軍官方新聞稿本輪查無。",
-      "body_zh": "烏干達人民防衛軍 12 月 15 日宣布逮捕前陸軍參謀長、退役少將穆恩圖（Gregory Mugisha Muntu）。發言人馬蓋齊上校稱，穆恩圖因「涉入顛覆活動及對烏干達國家的其他罪行」將被訴至一般軍事法庭；武裝部隊總司令凱內魯古巴（總統穆塞維尼之子）同日在社群平台 X 表明是自己下令逮捕，並稱穆恩圖「犯下許多罪行」、「我們將為他追求死刑判決」。現年 68 歲的穆恩圖曾於 1986 年與穆塞維尼並肩打游擊、出任陸軍參謀長 9 年，交惡後從政，現領導反對黨「國家轉型聯盟」（ANT），並參選今年總統、以得票率 0.5% 排名第四。此次逮捕距前國防部副部長埃爾韋盧上將被拘押約 1 個月；英國廣播公司稱，近 15 個月來已有至少十餘名將領與高階軍官因涉嫌顛覆或政變企圖被捕，背景是穆塞維尼（82 歲）接班問題的政治緊張。截至本輪查證，烏干達人民防衛軍未發布可取得的官方新聞稿，顛覆控訴全屬軍方單方說法，尚無法院記錄可驗證。",
-      "coverage": [
-        "英國廣播公司（BBC）",
-        "Chimpreports",
-        "每日監督報（Daily Monitor，烏干達）",
-        "法國 24 台（France 24）",
-        "南非頻道非洲（Channel Africa）",
-        "阿拉伯新聞（Arab News，美聯社稿）"
-      ],
-      "deck_en": "Spokesman says the retired general will face a general court martial; defence forces chief Muhoozi Kainerugaba says he ordered the arrest and will seek the death sentence",
-      "deck_zh": "發言人稱將在一般軍事法庭起訴；武裝部隊總司令稱是自己下令逮捕，近 15 個月已有至少十餘名將領與高階軍官遭拘押",
-      "headline_en": "Uganda Arrests Former Army Chief Mugisha Muntu on Subversion Charges; Army Signals Death Penalty",
-      "headline_zh": "烏干達軍方以顛覆國家罪名逮捕前陸軍參謀長 揚言追訴極刑",
-      "links": [
-        {
-          "outlet": "英國廣播公司：烏干達逮捕前陸軍指揮官，涉嫌顛覆活動（含發言人與凱內魯古巴直接引語）",
-          "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go",
-          "status": "ok",
-          "status_code": 200,
-          "checked_at": "2026-12-23T07:11:55Z"
-        },
-        {
-          "outlet": "Chimpreports：軍方證實逮捕穆恩圖、將由一般軍事法庭審理（12-15 發布）",
-          "url": "https://chimpreports.com/gen-muntu-arrested-on-muhoozis-orders/",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:55Z"
-        },
-        {
-          "outlet": "南非頻道非洲（Channel Africa）：烏干達反對派領袖因涉嫌顛覆遭逮捕（12-16 發布）",
-          "url": "https://www.channelafrica.co.za/channelafrica/news/ugandan-opposition-leader-arrested-over-alleged-subversion/",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:55Z"
-        },
-        {
-          "outlet": "阿拉伯新聞（美聯社稿）：烏干達逮捕轉任反對派領袖的前軍方首長（12-15 發布）",
-          "url": "https://www.arabnews.com/world/uganda-arrests-former-military-chief-turned-opposition-leader-for-subversion-3016592",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:54Z"
-        },
-        {
-          "outlet": "每日監督報（烏干達）：軍方稱穆恩圖將受軍事法庭審理（站方擋爬，連結通常可用）",
-          "url": "https://www.monitor.co.ug/uganda/news/national/muntu-to-face-military-court-army-11251530",
-          "status": "blocked",
-          "status_code": 400,
-          "checked_at": "2026-12-23T07:11:56Z"
-        },
-        {
-          "outlet": "法國 24 台（影片）：烏干達逮捕前陸軍參謀長兼反對派領袖穆恩圖（站方擋爬，連結通常可用）",
-          "url": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
-          "status": "blocked",
-          "status_code": 403,
-          "checked_at": "2026-12-23T07:11:56Z"
-        }
-      ]
-    },
     "F-06": {
       "body_en": "Zimbabwe's Cabinet has approved a targeted food mitigation plan for early 2027. In a post-cabinet briefing, information minister Soda Zhemu said about 2,068,895 rural residents are expected to be food insecure between January and March 2027 and that 23 districts have been formally classified as cereal-deficit zones where local supplies cannot meet household demand, according to an AFP report and a Medafricatimes account, both fetched with HTTP 200 this round. The approved plan runs from January through April 2027, allocates ZiG 414 million and draws 56,520.14 metric tonnes from national reserves to supply roughly 1.9 million people in 44 rural districts at 7.5 kilograms per person per month, even though the country is projected to record a national cereal surplus. The two figures measure different things: the larger number is the official estimate of people needing help, the smaller one the population the approved distribution covers. Zimbabwe's finance ministry last month cut its 2027 growth forecast to 3.5 per cent from 5 per cent in 2026, citing an El Nino related agricultural drag. All quantities trace to the same post-cabinet briefing, so they remain the government's own claims without independent verification.",
       "body_status": "核心事實與全部數字（2,068,895 人、23 個短缺郡縣、ZiG 4.14 億、56,520.14 公噸、每人每月 7.5 公斤、44 個郡縣約 190 萬人、成長率 5% 下修至 3.5%）取自法新社稿（經 Egyptian Gazette 轉載，實測 200）與 Medafricatimes（實測 200）交叉比對，1.9 萬人的計畫對象口徑另經 Rio Times（實測 200）核對。以上全部溯源至同一場內閣會後新聞簡報，屬辛巴威政府單方數字，本輪無獨立驗證。一手來源缺口：辛巴威政府或資訊部的新聞稿頁面本輪查無可達網址；記錄層所引 Africanews 原文頁面實測 404（依規則視為失效，未收錄），改列該站辛巴威索引頁（實測 200）保留標題與 12-16 發布時間。財政部下修成長率僅見於法新社稿轉述，尚無官方統計頁面驗證。",
@@ -416,6 +170,521 @@
           "status": "blocked",
           "status_code": 403,
           "checked_at": "2026-12-23T07:44:30Z"
+        }
+      ]
+    },
+    "F-01": {
+      "body_en": "Ambassadors and envoys of the G7 states—Canada, France, Germany, Italy, Japan, the United Kingdom and the United States—together with the European Union and Sweden issued a joint statement on 16 December expressing deep concern at reports of a build-up of fighters, military equipment and weaponry along the Ethiopia-Sudan border, urging all parties to exercise maximum restraint, avoid provocations on either side of the border and urgently pursue dialogue to reduce tensions. The statement, quoted by AFP in a report carried by Hiiraan Online and by DNE Africa and Egypt Today, all fetched with HTTP 200 this round, reaffirmed commitment to the sovereignty, unity and territorial integrity of all states in the region and did not name any party or say which reports it was answering. Sudan's foreign ministry had said on 14 December that Rapid Support Forces fighters were concentrating in Ethiopia opposite Gedaref state, while three residents told Reuters that RSF fighters were present there; Ethiopia denies backing the RSF and accuses Khartoum of supporting rebel groups. A senior adviser to Sudan's government said the statement did not go far enough, while Addis Ababa and the RSF did not respond to requests for comment. The statement followed a similar eight-country declaration issued the previous day by Egypt, Kuwait, Oman, Pakistan, Saudi Arabia, Somalia, Qatar and Turkiye. No mediation process, border-monitoring mission or penalty has been announced.",
+      "body_status": "聲明全文措辭、簽署範圍（G7＋歐盟＋瑞典）與不點名特徵，經 AFP 稿（Hiiraan Online 轉載，實測 200）、DNE Africa（實測 200）與 Egypt Today（實測 200）三處交叉一致；記錄層所引 Sudan Tribune（實測 403，站方擋取用）與 Addis Standard（實測 403，站方擋取用）為原始報導來源，連結依規則保留。8 國 12-15 聲明的名單與訴求另經 Radio Dabanga（實測 200）核對。蘇丹外交部指控 RSF 集結、居民向路透社證實等細節僅見於路透一線報導，屬單方消息；蘇丹政府顧問「力道不足」的評語出自 AFP 單一轉述。G7 聲明原文未見於各國官方網頁：本輪在 gov.uk 檢索未命中該聲明頁面，記錄層所稱英國大使館發布僅能間接確認，此為本輪一手來源缺口。",
+      "body_zh": "七國集團加拿大、法國、德國、義大利、日本、英國、美國與歐盟、瑞典的使節 12 月 16 日發表聯合聲明，對蘇丹—衣索比亞邊境出現武裝人員、軍事裝備與武器集結的報導表達深切關切，呼籲各方節制、避免邊境兩側的挑釁行為、儘速透過對話降溫，並重申尊重區域各國主權、統一與領土完整。AFP 報導（經 Hiiraan Online 轉載，本輪實測 200）指出，聲明未說明回應哪些報導，也未點名任何一方；衣索比亞政府與快速支援部隊（RSF）發言人都未回應追訪，蘇丹军方顧問則在社群媒體稱聲明力道不足。此前蘇丹外交部 12 月 14 日聲稱 RSF 武裝人員正在與加達雷夫州接壤的衣索比亞境內集結，3 名地方居民向路透社表示埃境確有 RSF 人員；衣索比亞長期否認支持 RSF，並反指蘇丹軍方支持邊境武裝組織。DNE Africa（實測 200）報導指出，這份聲明發布的前一天，埃及、科威特、阿曼、巴基斯坦、沙烏地阿拉伯、索馬利亞、卡塔爾與土耳其 8 國外長才發表類似聯合聲明。截至目前尚無國家提出調解機制、邊境監督或懲處作為。",
+      "coverage": [
+        "G7 使節與歐盟、瑞典（12-16 聯合聲明，經通訊社與媒體引述全文措辭）",
+        "蘇丹外交部（12-14 對 RSF 集結的指控）",
+        "埃及、科威特、阿曼、巴基斯坦、沙烏地阿拉伯、索馬利亞、卡塔爾、土耳其 8 國外長（12-15 聯合聲明）",
+        "法新社（AFP，經 Hiiraan Online 轉載）",
+        "Sudan Tribune",
+        "Addis Standard",
+        "DNE Africa",
+        "Egypt Today",
+        "Radio Dabanga",
+        "Ahram Online"
+      ],
+      "deck_en": "Ambassadors and envoys cite reports of a build-up of fighters, equipment and weaponry; the statement names no party, a day after eight states issued a similar declaration",
+      "deck_zh": "12-16 聯合聲明對武裝人員、裝備與武器朝邊境集結的報導表達深切關切，未點名任何一方；前一日 8 國已有類似宣示",
+      "headline_en": "G7, EU and Sweden Urge Maximum Restraint After Reports of Arms Build-Up on Sudan-Ethiopia Border",
+      "headline_zh": "G7 與歐盟、瑞典就蘇丹—衣索比亞邊境集結發布聯合聲明，要求最大節制",
+      "links": [
+        {
+          "outlet": "Sudan Tribune：G7 與夥伴就蘇丹—衣索比亞邊境武裝集結表達深切關切（12-16 發布，記錄層所引來源；本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://sudantribune.com/article/322441",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "Addis Standard：G7 與夥伴警告邊境軍事集結、呼籲節制（12-16 快訊，記錄層所引來源；本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://addisstandard.com/news-alert-g7-partners-warn-of-military-build-up-along-ethiopia-sudan-border-urge-restraint/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:38:57Z"
+        },
+        {
+          "outlet": "Ahram Online：G7 就衣索比亞—蘇丹邊境傳出部隊集結呼籲降溫（12-16；本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://english.ahram.org.eg/News/586069.aspx",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:38:57Z"
+        },
+        {
+          "outlet": "DNE Africa：蘇丹—衣索比亞邊境情勢解析，含 G7＋歐盟＋瑞典聲明全文措辭與 8 國前一日聲明的對應（12-16，本輪實測 200）",
+          "url": "https://africa.dailynewsegypt.com/sudan-ethiopia-border-g7/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "Egypt Today：G7、歐盟對邊境武裝集結報導表達深切關切（12-16，本輪實測 200）",
+          "url": "https://www.egypttoday.com/Article/1/151158/G7-EU-express-deep-concern-over-reported-military-buildup-along",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "Radio Dabanga：8 國就蘇丹東部邊境軍事升級發出警告（12-15，背景來源，本輪實測 200）",
+          "url": "https://www.dabangasudan.org/en/all-news/article/eight-countries-warn-against-military-escalation-on-sudans-eastern-borders",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:38:59Z"
+        }
+      ]
+    },
+    "F-02": {
+      "body_en": "Three incidents across West Kordofan and Blue Nile states killed at least 33 civilians, Radio Dabanga reported on 15 December in an article fetched with HTTP 200 this round. Sudan's Emergency Lawyers Group said military drones struck two locations in En Nuhoud, hitting a combat vehicle inside El Qaraya market, killing two, and attacking outside En Nuhoud referral hospital, killing six; the group condemned strikes on civilian areas, markets and health facilities and demanded an independent investigation. Local accounts said a landmine explosion on Madim Street in Geisan on 13 December killed 16 people travelling by three-wheeled vehicle to their farms, 15 of them women, and injured four, who were taken to Ed Damazin hospital; the secretary-general of a local civil society initiative said most victims had been displaced after 2022 tribal clashes and called for demining. The Kordofan Observatory said a drone struck a passenger-and-cargo vehicle travelling from El Ghubeish to Bilaila on the night of 14 December near Umm Hajlija, about 50 kilometres east of town, killing nine, with residents fearing further strikes and hesitating to evacuate the wounded. All casualty figures come from local groups and civil monitoring rooms and have not been independently verified. Dabanga noted that the UN had verified more than 1,630 drone-related civilian deaths out of 2,230 deaths recorded in Sudan between January and October 2026.",
+      "body_status": "本則三起事件的死傷細節全部溯源於 Radio Dabanga 12-15 彙整報導（實測 200）所引三個地方管道：緊急法律人團體（恩努德 8 死）、地方說法與公民社會倡議秘書長阿利哈祖（蓋桑 16 死、15 女性）、科爾多凡觀察站（客貨車 9 死）；Dabanga 標題加計至少 33 死，與記錄層一致。恩努德事件另有 Sudan Tribune 12-14 報導佐證同一團體說法（實測 403 擋取用，連結保留），未取得分區原始聲明全文。無人機致 1,630 死與地雷傷亡背景為 Dabanga 引述聯合國核計數字，本輪未取得聯合國原始頁面。緊急法律人團體、科爾多凡觀察站的組織頁面查無可達網址，屬來源身分缺口。",
+      "body_zh": "據 Radio Dabanga 12 月 15 日彙整報導（本輪實測 200），西科爾多凡州與青尼羅州三起事件至少造成 33 名平民死亡。蘇丹緊急法律人團體稱，軍方無人機襲擊恩努德兩處地點：一架命中卡萊亞市場內的戰鬥車輛，造成 2 死，另一架在恩努德轉診醫院外攻擊，造成 6 死；該團體譴責攻擊平民區、市場與醫療設施，要求獨立調查。地方說法指出，12 月 13 日蓋桑馬迪姆路一枚地雷爆炸，一輛載著農戶前往田裡的三輪車上 16 人死亡，其中 15 名為女性，另有 4 人受傷送到達馬津醫院；地方民間組織「公民社會倡議」秘書長阿利哈祖稱，多數死者是 2022 年部族衝突後避難至第 9 區的流離居民，呼籲掃雷與調查。科爾多凡觀察站稱，12 月 14 日夜間一架無人機襲擊一輛從恩古比什開往比萊拉的客貨車，地點在鎮東約 50 公里的哈吉拉附近，傳有 9 人喪生，居民因擔憂再度空襲而不敢搬運傷者。上述傷亡數字均出自地方團體與民間觀察站，尚無獨立驗證。Dabanga 另引述聯合國統計指出，2026 年 1 至 10 月蘇丹經核實的 2,230 名平民死亡中，超過 1,630 人死於無人機攻擊。",
+      "coverage": [
+        "蘇丹緊急法律人團體（Emergency Lawyers Group，經 Radio Dabanga 引述）",
+        "科爾多凡觀察站（Kordofan Observatory，經 Radio Dabanga 引述）",
+        "公民社會倡議秘書長阿利哈祖（向 Radio Dabanga 表示）",
+        "Radio Dabanga",
+        "Sudan Tribune",
+        "聯合國蘇丹傷亡核計與雷患統計（經 Radio Dabanga 引述）"
+      ],
+      "deck_en": "The Emergency Lawyers Group, the Kordofan Observatory and local accounts report 33 civilian deaths in three incidents; Radio Dabanga says the tolls remain unverified independently",
+      "deck_zh": "地方團體稱恩努德兩處遇襲 8 死、恩古比什客貨車傳 9 死、蓋桑地雷爆炸 16 死其中 15 名女性；傷亡數字尚無獨立驗證",
+      "headline_en": "Drones and Landmines Kill at Least 33 Civilians Across West Kordofan and Blue Nile, Local Monitors Report",
+      "headline_zh": "蘇丹西科爾多凡與青尼羅連傳無人機襲擊與地雷爆炸，至少 33 名平民喪生",
+      "links": [
+        {
+          "outlet": "Radio Dabanga：西科爾多凡與青尼羅無人機攻擊與地雷爆炸傳致至少 33 名平民死亡（12-15 發布，含 3 起事件細節；本輪實測 200）",
+          "url": "https://www.dabangasudan.org/en/all-news/article/at-least-33-civilians-killed-in-drone-attacks-and-landmine-explosions-across-west-kordofan-and-blue-nile",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "Sudan Tribune：軍方無人機在阿努德（恩努德）擊斃 8 名平民，人權團體稱（12-14，本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://sudantribune.com/article/322359",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:39:03Z"
+        }
+      ]
+    },
+    "F-03": {
+      "body_en": "Fighting between armed groups in Djugu territory, Ituri province, reached the grounds of a Medecins Sans Frontieres health post inside the Plaine Savo displacement camp on 11 December, forcing patients and staff to flee and damaging the pharmacy and a vaccination room with explosive weapons, according to an MSF press release fetched with HTTP 200 this round. A provisional toll put at least 18 people dead and 30 injured from four days of clashes around the site, during which no medical referrals were possible and two patients died of their injuries because they could not be transferred. Some 76,000 displaced people live in the camp, where MSF, present since February 2026, is the only supplier of safe drinking water; head of mission Frederic Lai Manantsoa said reserves would last only two days without MSF convoys. Clashes near Drodro on 12 December forced a temporary suspension of activities there and are hampering the Ebola response. Congo's national news agency ACP reported on 15 December that MONUSCO escorted about 380 civilians to the Plaine Savo area in November at residents' request. An Africa CDC update published 13 December, verified through a Premium Times report, put Bundibugyo-strain Ebola cases in DR Congo at 13,210 confirmed with 6,598 deaths as of 12 December, roughly half of the 13,241 cases and 6,602 deaths recorded across five countries, leaving DR Congo the only country with active transmission.",
+      "body_status": "醫療站遇襲經過、4 日衝突 18 死 30 傷暫計、2 名患者死於無法後送、約 7.6 萬人營區與飲水 2 天說詞，全數出自無國界醫生 12-13 聲明（msf.org，實測 200；美國分部Doctors Without Borders 轉載頁實測 200），屬單一組織的現場統計；ACP 剛果國家通訊社 12-15 布尼亞報導（實測 200）独立複述多數關鍵數字，並補入 MONUSCO 11 月護送約 380 名平民的細節。伊波拉累計數字採 Africa CDC 12-13 更新（數據截至 12-12）：剛果（金）13,210 確診、6,598 死亡，經 Premium Times（實測 200）與報導交叉核對，與記錄層「逾 13,200、近 6,600」一致；原始發布頁本輪未取達。記錄層所引聯合國新聞簡報對應的 UN News 稿頁（news.un.org/en/story/2026-12-1169001）本輪實測 406 拒絕請求、連結依規則保留；聯合國人道協調廳（OCHA）與 MONUSCO 官方頁面本輪均無法以直接請求驗證，其通報內容暫以 UN News 轉載版本與 ACP 報導佐證。",
+      "body_zh": "無國界醫生（MSF）12 月 13 日聲明（本輪實測 200）指出，伊圖里省朱古地區武裝團體間的戰鬥 12 月 11 日蔓延至普萊恩薩沃難民營內的 MSF 醫療站，患者與醫務人員被迫逃離，爆炸物損毀藥房與接種室；此前 4 日營區內外衝突已造成至少 18 死 30 傷（暫計），期間醫療轉診全面中止，2 名患者因無法及時後送而傷重身亡。約 7.6 萬名境內流離失所者居住在該營區，MSF 自 2026 年 2 月進駐，是營區唯一供應安全飲水的組織；任務負責人萊·馬南索瓦表示，一旦車隊受困，營內飲水僅夠維持 2 天。聲明並稱 12 月 12 日德洛德羅鎮外再傳戰鬥，MSF 暫停當地作業，該省伊波拉應變工作同受阻礙。剛果國家通訊社 ACP 12 月 15 日布尼亞報導（實測 200）提及，11 月聯合國剛果（金）穩定特派團（MONUSCO）曾應居民請求護送約 380 名平民前往普萊恩薩沃一帶。非洲疾病預防控制中心（Africa CDC）12 月 13 日疫情更新（數據截至 12-12，經 Premium Times 核對轉載，實測 200）顯示，剛果（金）_bundle 株伊波拉疫情累計確診 13,210 例、死亡 6,598 例，病死率約 49.9％；5 國合計確診 13,241 例、死亡 6,602 例，剛果（金）為目前唯一仍有持續本土傳播的國家。",
+      "coverage": [
+        "無國界醫生（MSF）12-13 聲明與任務負責人萊·馬南索瓦",
+        "無國界醫生美國分部（轉載 12-14）",
+        "剛果國家通訊社 ACP（12-15 布尼亞電）",
+        "聯合國剛果（金）穩定特派團 MONUSCO（護送數字經 ACP 與 UN News 報導引述）",
+        "聯合國新聞（World News in Brief，連結本輪實測 406）",
+        "非洲疾病預防控制中心 Africa CDC（12-13 疫情更新，數據截至 12-12）",
+        "Premium Times Nigeria（Africa CDC 數字轉載）"
+      ],
+      "deck_en": "MSF says explosive weapons hit its Djugu health post on 11 December as patient referrals stopped; Africa CDC puts DRC Ebola cases at 13,210 and deaths at 6,598 as of 12 December",
+      "deck_zh": "無國界醫生稱 12-11 普萊恩薩沃醫療站受損、前 4 日交火至少 18 死 30 傷、轉診中止；伊波拉疫情截至 12-12 剛果（金）累計 13,210 例確診",
+      "headline_en": "Fighting Damages MSF Health Post at DR Congo's Plaine Savo Camp, Threatening Care for 76,000 Displaced",
+      "headline_zh": "剛果（金）伊圖里難民營醫療站遭戰火波及，7.6 萬名境內流離者醫療與供水告急",
+      "links": [
+        {
+          "outlet": "無國界醫生總部聲明：剛果（金）MSF 譴責擊中普萊恩薩沃流離營醫療站的攻擊（12-13 發布，一手來源；本輪實測 200）",
+          "url": "https://www.msf.org/drc-msf-condemns-attack-struck-our-health-post-plaine-savo-displacement-camp",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "剛果國家通訊社 ACP（英文版）：伊圖里 MSF 行動受限威脅 7.6 萬名流離失所者飲水供應（12-15，含 MONUSCO 11 月護送細節；本輪實測 200）",
+          "url": "https://acp.cd/anglais/ituri-restrictions-on-msf-threaten-drinking-water-supply-for-76000-displaced-people/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:38:59Z"
+        },
+        {
+          "outlet": "聯合國新聞 World News in Brief：剛果（金）戰事打斷流離失所者醫療照護（12-14 簡報稿；本輪實測 406 拒絕請求，連結通常可用）",
+          "url": "https://news.un.org/en/story/2026-12-1169001",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T08:39:19Z"
+        },
+        {
+          "outlet": "無國界醫生美國分部：剛果（金）伊圖里省醫療站遇襲（12-14，與總部聲明交叉；本輪實測 200）",
+          "url": "https://www.doctorswithoutborders.org/latest/msf-health-post-attacked-ituri-province-dr-congo",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:00Z"
+        },
+        {
+          "outlet": "Premium Times Nigeria：伊波拉 5 國累計確診破 1.3 萬例、死亡 6,602 例（12-15，轉述 Africa CDC 截至 12-12 數據；本輪實測 200）",
+          "url": "https://www.premiumtimesng.com/health/health-news/932638-ebola-cases-surpass-13000-deaths-hit-6602-across-five-countries.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:03Z"
+        }
+      ]
+    },
+    "F-04": {
+      "body_en": "At least five people, including a 12-year-old girl, have died and 23 have been hospitalized in Kilifi County after eating meat from a hippopotamus that died of anthrax, according to AFP and AP reports whose original pages returned HTTP 403 to this round's checks, with the AFP text verified through a CNA republication and the BBC and DW articles all fetched with HTTP 200. The carcass was found on the bank of the Sabaki River on 1 December and villagers from several settlements ate the meat before laboratory tests confirmed anthrax, a bacterial disease that commonly afflicts grazing livestock and wildlife. County health executive Peter Mwarogo said in a video posted on X that several communities along the river were affected; officials say roughly 156 people have developed symptoms and are being monitored, while the BBC reported 1,456 people considered potentially exposed, and 13 of the 23 hospitalized patients were discharged on 16 December. The county government urged residents not to eat animals found dead and to avoid home slaughter of goats, sheep and cattle over the holidays, stepped down inspections at slaughterhouses and is weighing quarantine measures and a mass livestock vaccination campaign, said livestock development officer Agnetta Karembo. The outbreak follows earlier Kenyan anthrax episodes, including more than 100 people seeking care in Meru County in April after eating infected beef, and Kenya's wildlife service has asked residents to report sick animals.",
+      "body_status": "核心事實（5 死、23 住院、12-1 薩巴基河發現河馬遺體、實驗室確診炭疽）由法新社稿（本輪 afp.com 原文頁實測 403 擋取用，連結依規則保留；經 CNA 轉載頁實測 200 核對內容）、BBC（實測 200）、DW（實測 200）交叉一致。出現症狀人數 DW 為約 156 人、BBC 為逾 150 人，兩口徑相容；可能暴露人數則 BBC 記 1,456 人、DW 引述姆瓦羅戈稱逾 1,000 人、AFP 稿稱逾 1,400 人，三說均出自郡府單方統計，本輪無獨立驗證，故本文以「逾 1,400 人」呈現。郡政府聲明发布于 X 與 Facebook，原始貼文頁面本輪查無可達網址；記錄層所引 Channels Television 稿本輪檢索未命中，未能實測。DW 版本於 12-22 更正炭疽為細菌而非病毒，本文已採正確表述。",
+      "body_zh": "肯亞沿海基利菲郡傳出 5 人食用染炭疽桿菌的河馬肉後死亡、23 人住院，死者包括一名 12 歲女童。據法新社報導（原文頁本輪實測 403 擋取用；經星國新加坡新聞網 CNA 轉載，實測 200）與美聯社報導（原文頁實測 403 擋取用），這頭河馬 12 月 1 日被發現陳屍薩巴基河畔，沿岸多個村莊的居民分食其肉，後續經實驗室檢驗確定animal死於炭疽。郡衛生主管彼得·姆瓦羅戈在 X 平台以影片說明疫情波及薩巴基河沿岸多個社區（DW 12-16 報導引述，本輪實測 200）；官方文件顯示累計約 156 人出現症狀並已監測，BBC（實測 200）報導列出的潜在暴露者達 1,456 人，住院 23 人中已有 13 人於 12 月 16 日康復出院。郡政府公告籲請民眾勿食用死因異常的動物、節慶期間避免自行宰殺家畜，並加強屠宰場稽查；畜牧主管凱倫博表示，正評估劃設檢疫區並進行家畜大規模接種。據 BBC 報導，此並非肯亞短期內唯一炭疽事件：今年 4 月梅魯郡就有超過 100 人因食用染病牛肉就醫，維希加郡也曾傳出確診與死亡病例。肯尼亚 Wildlife Service 呼籲民眾通報異常動物，避免疫情擴散至野生動物族群。",
+      "coverage": [
+        "肯亞基利菲郡政府衛生部門（衛生主管姆瓦羅戈聲明與 X 影片、郡政府公告）",
+        "基利菲郡畜牧發展主管凱倫博",
+        "法新社（AFP）",
+        "美聯社（AP）",
+        "BBC",
+        "德國之聲（DW）",
+        "新加坡新聞網 CNA（轉載 AFP 稿）"
+      ],
+      "deck_en": "Cases traced to a hippo carcass found on the Sabaki River on 1 December; about 156 people have symptoms and over 1,400 are monitored, county officials say",
+      "deck_zh": "基利菲郡薩巴基河沿岸村莊分食 12-1 發現的河馬遺體；官方稱逾 1,400 人可能暴露，郡府考慮檢疫與牲畜大規模接種",
+      "headline_en": "Anthrax-Infected Hippo Meat Kills Five and Hospitalizes 23 in Coastal Kenya as Authorities Trace Contacts",
+      "headline_zh": "肯亞食用染炭疽河馬肉傳 5 死 23 人住院，地方啟動疫調與牲畜管制",
+      "links": [
+        {
+          "outlet": "德國之聲英文版：肯亞炭疽污染河馬肉致 5 死、數十人染病（12-16 發布，記錄層所引來源；本輪實測 200）",
+          "url": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "BBC News：炭疽疫情——肯亞 5 人食用受感染河馬肉後死亡（12-16，含 1,456 人潛在暴露與梅魯郡背景；本輪實測 200）",
+          "url": "https://www.bbc.com/news/articles/c6205rz9np0ro",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:00Z"
+        },
+        {
+          "outlet": "法新社：肯亞 5 人食用染炭疽河馬肉後死亡（12-16 原文頁；本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://www.afp.com/en/five-die-kenya-after-eating-anthrax-infected-hippo-meat",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:38:57Z"
+        },
+        {
+          "outlet": "美聯社：肯亞沿海炭疽污染河馬肉擊 5 死 23 人住院（12-17 電；本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://apnews.com/article/kenya-hippo-anthrax-meat-contamination-kilifi-80f24fb9fd6dc58757b5387993d0d1f9",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:38:58Z"
+        },
+        {
+          "outlet": "新加坡新聞網 CNA（轉載 AFP 稿）：肯亞 5 死、逾 1,400 人潛在暴露的炭疽群聚（12-16；本輪實測 200）",
+          "url": "https://www.channelnewsasia.com/world/hippo-meat-infection-anthrax-kenya-five-died-6721441",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:38:59Z"
+        }
+      ]
+    },
+    "F-05": {
+      "body_en": "Uganda's military announced on 15 December that retired Major-General Gregory Mugisha Muntu, the country's longest-serving army commander and now an opposition leader, had been arrested on allegations of subversive activities and other crimes against the state and would be arraigned before the General Court Martial, according to a UPDF statement by acting defence information chief Colonel Deo Magezi carried by the Kampala Independent via allAfrica and fetched with HTTP 200 this round. The statement gave no details of the charges, the circumstances of the arrest, the place of detention or access to lawyers. Chief of Defence Forces General Muhoozi Kainerugaba, President Yoweri Museveni's son, said on X that he had personally ordered the arrest and that the military would seek the death sentence, adding that Kizza Besigye had been arrested before and there would be more. Muntu, 68, fought with Museveni's National Resistance Army before serving as army commander from 1989 to 1998, founded the Alliance for National Transformation in 2019 and came fourth in January's presidential election with 0.5 per cent of the vote. The BBC, also fetched with HTTP 200, reported that former deputy defence chief Peter Elwelu was detained about a month earlier and that at least a dozen generals and senior officers have been arrested over the past 15 months amid succession tensions around the 82-year-old president. Kainerugaba had signalled on 14 December that he would stand the arrest down, a reversal within two days; a 2026 amendment to the UPDF Act again permits military trials of civilians under certain conditions after a January 2025 Supreme Court ruling had barred them.",
+      "body_status": "逮捕事實、罪名與交普通軍事法庭處置，由烏干達人民防衛軍 12-15 聲明（經坎帕拉獨立報全文转载、allAfrica 實測 200）、BBC（實測 200）、法新社稿（經 Modern Ghana 轉載，實測 200）三家以上交叉一致；凱伊內加巴 X 原文頁面本輪無法實測，引述內容以三家媒體各自引用比對。12-14「接受勸說收手」再反轉的细节僅見於獨立報稿單一來源，尚未見其他媒體複述。過去 15 個月十餘名將官被捕的統計出自 BBC 彙整，本輪未取得逐案原始連結。記錄層所引 France 24（12-16 21:33 GMT 影音稿）本輪實測 403 擋取用，連結依規則保留；記錄層稱「前陸軍參謀長」，各通訊社與軍方聲明一致稱其為前陸軍司令（Army Commander），已按原始頭稱表述。ANT 黨方截至本輪查證未見具名回應，屬當事方說法缺口。",
+      "body_zh": "烏干達人民防衛軍（UPDF）12 月 15 日由代理公共資訊主任馬蓋茲上校發表聲明證實，前陸軍司令蒙圖（Gregory Mugisha Muntu）退役少將因涉嫌「顛覆 activity 及其他危害國家罪」被捕，將送交普通軍事法庭（General Court Martial）審理；聲明未說明具體案情、羈押地點、首次開庭日，也未確認其是否取得律師協助（坎帕拉獨立報稿經 allAfrica 轉載，本輪實測 200）。總統穆塞韋尼之子、武裝部隊參謀長凱伊內加巴上將則在 X 平台稱由他親自下令逮捕，並將為求處死刑，寫道「我們抓了貝西傑，現在又抓了蒙圖，後面還有人」（BBC 與法新社報導引述，兩站本輪均實測 200）。蒙圖現任反對黨「國家轉型聯盟」（ANT）領袖，早年曾隨穆塞韋尼游擊奪權，1989 至 1998 年出任陸軍司令，今年年初總統大選以 0.5 ％得票排行第四。據 BBC 報導，前國防部副部長、總統顧問埃爾韋魯退役中將也在約 1 個月前因涉嫌顛覆活動被查辦；過去 15 個月來至少十餘名將級或高階軍官陸續被捕，令高齡 82 歲、預計執政至 2031 年的穆塞韋尼接班人問題更受國際關注。獨立報補充，凱伊內加巴 12 月 14 日曾發文稱接受退役將領圖穆昆德勸說、同意放過蒙圖，唯不到 2 天態度反轉；2025 年 1 月最高法院曾裁定軍事法庭無權審判平民，2026 年 11 月完成立法的 UPDF 修正條例又在特定條件下恢復軍法管轄，本案因此兼具指標意義（本段屬媒體報導脈絡的陳述）。",
+      "coverage": [
+        "烏干達人民防衛軍（UPDF）12-15 聲明（代理公共資訊主任馬蓋茲上校）",
+        "武裝部隊參謀長凱伊內加巴上將（X 平台發文，經媒體引述）",
+        "坎帕拉獨立報（Independent，經 allAfrica 轉載）",
+        "BBC",
+        "法新社（AFP，經 Modern Ghana 轉載）",
+        "France 24",
+        "國家轉型聯盟（ANT，當事反對黨，本輪未見其具名聲明）"
+      ],
+      "deck_en": "UPDF confirms the arrest of retired Maj-Gen Mugisha Muntu; CDF Muhoozi Kainerugaba says he ordered it and will seek the death sentence",
+      "deck_zh": "國防軍 12-15 聲明證實羈押並揚言求處死刑；防務參謀長凱伊內加巴稱親下令逮捕，近 15 個月已有十餘名將官被查辦",
+      "headline_en": "Uganda's Military Arrests Ex-Army Commander Mugisha Muntu on Subversion Charges",
+      "headline_zh": "烏干達軍方逮捕前陸軍司令蒙圖，以顛覆罪名送交軍事法庭",
+      "links": [
+        {
+          "outlet": "allAfrica（轉載坎帕拉獨立報）：烏干達軍方稱已逮捕前陸軍司令蒙圖（12-16 刊出，含 UPDF 聲明全文要點；本輪實測 200）",
+          "url": "https://allafrica.com/stories/202612160120.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:38:58Z"
+        },
+        {
+          "outlet": "BBC News：烏干達逮捕前陸軍司令，涉「顛覆活動」（12-15，含 Elwelu 案與將官被捕統計；本輪實測 200）",
+          "url": "https://www.bbc.com/news/articles/c6zxvj0npl0go",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:39:04Z"
+        },
+        {
+          "outlet": "France 24：烏干達逮捕前陸軍司令兼反對黨領袖蒙圖，軍方稱（記錄層所引來源；本輪實測 403 擋取用，連結通常可用）",
+          "url": "https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:39:01Z"
+        },
+        {
+          "outlet": "Modern Ghana（轉載法新社稿）：烏干達反對黨領袖蒙圖被捕，軍方稱（12-16；本輪實測 200）",
+          "url": "https://www.modernghana.com/news/1553977/uganda-opposition-leader-mugisha-muntu-arrested.html",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:39:01Z"
+        }
+      ]
+    },
+    "F-10": {
+      "body_en": "Lawyers for Mohamed Bazoum, the ousted constitutionally elected president of Niger, have written to the European Union and to Senegal's president Bassirou Diomaye Faye as current chair of ECOWAS, asking that the immediate and unconditional release of Mr Bazoum and his wife Hadiza be made an explicit, public condition of any renewed cooperation with Niamey's junta, an AFP report carried by Belga and Africa Radio shows. Copies of the two letters, dated 15 December obtained by Jeune Afrique, address the EU side to Jozef Sikela, the commissioner for international partnerships. The couple has been held in a wing of the presidential palace in Niamey since the coup of 26 July 2023, has never been brought before a judge, and according to the lawyers has contact with the outside world only through a doctor's visits and a fortnightly phone call from their children; that account is the defence's claim and remains without independent verification. An ECOWAS court ordered their release on 15 December 2023 without effect. Lead counsel Mohamed Seydou Diagne warned that normalising ties without enforcing that ruling would legitimise hostage-taking as a political tool. The letters arrive as several European governments press for re-engagement with the Sahel and EU foreign-policy chief Kaja Kallas defends a tailor-made approach, AFP reports. Niger left ECOWAS in 2025 after joining the Alliance of Sahel States with Burkina Faso and Mali.",
+      "body_status": "核心事實、2 封函件的日期（12-15）與直接引語，取自法新社稿並經 Belga（DH 網，實測 200）與 Africa Radio（實測 200）交叉核對；收件人為歐盟委員西克拉、函件副本細節出自 Jeune Afrique（實測 200，全文在付費牆後，僅取得可辨識開頭段落）。「未見過法官、醫師探視、每 2 週 1 次與子女通話」為律師團單方主張，尚無獨立驗證；卡拉斯「量身定制」表述僅見於法新社稿轉述，未查得歐盟官方頁面。「若與尼阿美關係正常化將使判決形同具文」係迪亞涅函中論述。RFI 12-16 英文報導頁實測 403（站方擋爬，連結通常可用）；記錄層所引 Africanews 原文頁實測 406（伺服器拒絕交談，非文章移除），照實保留。律師團致函的原始公開網址本輪查無，函件內容以通訊社查獲版本為準。",
+      "body_zh": "遭軍方罷黜的尼日爾民選總統巴祖姆的律師團，12 月中旬分別致函歐盟與西非國家經濟共同體（西共體、ECOWAS），要求把立即、無條件釋放巴祖姆及其夫人哈迪札，列為任何恢復與尼日爾軍政府合作的明確且公開條件。法新社稿（經比時 Belga 與 Africa Radio 轉載，2 站實測 200）全文引述律師協調人迪亞涅（Mohamed Seydou Diagne）的函件：「我們懇請貴方將立即無條件釋放巴祖姆總統與夫人，作為任何恢復與尼日爾當局合作的明確公開條件。」Jeune Afrique（實測 200）取得 2 封日期 12-15 的函件副本，指出歐盟層級收件對象包括負責夥伴關係的歐盟委員西克拉（Jozef Síkela），另 1 封致西共體輪值主席、塞內加爾總統法耶（Bassirou Diomaye Faye）。法新社報導寫明，巴祖姆夫婦自 2023 年 7 月 26 日政變後被扣押在尼阿美總統府側翼，從未出庭見法官，對外聯繫僅有醫師探視與每 2 週 1 次同子女的電話；此項說法出自律師團主張，尚無獨立驗證。律師函並提醒，西共體法院 2023 年 12 月 15 日已下令釋放 2 人、至今未獲執行，迪亞涅稱在未要求落實判決下與尼阿美關係正常化，等於默認判決不具效力、讓綁架成為可獲利的政治工具。時序背景上，多名歐盟會員國主張重新接觸薩赫爾地區，歐盟外交與安全政策高級代表卡拉斯 12 月初曾為對尼日爾「量身定制」的接觸方式辯護（法新社稿，尚無歐盟官方文件佐證）；尼日爾已因與布基納法索、馬利組成薩赫爾國家聯盟，於 2025 年退出西共體。",
+      "coverage": [
+        "巴祖姆律師團（12-15 函件）",
+        "歐盟（函件收件方）",
+        "西共體與塞內加爾總統法耶（函件收件方）",
+        "法新社（AFP，經 Belga、Africa Radio 轉載）",
+        "Jeune Afrique",
+        "法國國際廣播電台（RFI，實測 403 擋爬）",
+        "Africanews（實測 406 連線遭拒）"
+      ],
+      "deck_en": "Two letters dated 15 December to the EU and to Senegal's president as ECOWAS chair seek release first; as EU states edge back toward engaging Niamey, the defence warns that normalising ties without enforcing the 2023 ECOWAS court ruling would legitimise hostage politics",
+      "deck_zh": "2 封函件日期為 12-15，分送歐盟與輪值主席、塞內加爾總統法耶；律師稱巴祖姆夫婦自 2023 年 7 月政變後未見過法官，僅能會見醫師、每 2 週與子女通話 1 次",
+      "headline_en": "Bazoum's Lawyers Ask EU and ECOWAS to Make 'Immediate, Unconditional Release' a Condition of Any Renewed Ties with Niger's Junta",
+      "headline_zh": "巴祖姆律師團致函歐盟與西共體 要求把無條件釋放列為恢復與尼日爾合作的前提",
+      "links": [
+        {
+          "outlet": "法新社稿（經比時 Belga／DH 轉載）：律師團函件全文要點與直接引語，12-16 發布",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026-12-16/les-avocats-de-mohamed-bazoum-exhortent-lue-et-la-cedeao-a-exiger-sa-liberation-FPLYVNUBZVBAVKOLIY4FZ2AI2U/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:24Z"
+        },
+        {
+          "outlet": "Africa Radio（法新社稿轉載）：含迪亞涅引語、卡拉斯 12 月初表態與西共體法院判決背景",
+          "url": "https://www.africaradio.com/actualite-117869-niger-les-avocats-de-mohamed-bazoum-demandent-a-l-ue-et-a-la-cedeao-de-conditionner-tout-dialogue-a-sa-liberation",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:22Z"
+        },
+        {
+          "outlet": "Jeune Afrique：取得 12-15 兩封函件副本，含收件人與聯合國工作意見書援引",
+          "url": "https://www.jeuneafrique.com/1871639/politique/niger-les-avocats-de-mohamed-bazoum-appellent-bassirou-diomaye-faye-a-faire-pression-sur-abdourahamane-tiani-au-nom-de-la-cedeao/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:25Z"
+        },
+        {
+          "outlet": "法國國際廣播電台（RFI，英文版）：歐盟被呼籲先要求釋放再與軍政府接觸（12-16 發布；站方擋爬，連結通常可用）",
+          "url": "https://www.rfi.fr/en/africa/20261216-eu-urged-to-demand-release-of-ousted-niger-leader-before-engaging-with-junta",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:58:30Z"
+        },
+        {
+          "outlet": "Africanews（英文版，記錄層引用來源）：律師促歐盟與西共體要求釋放巴祖姆（本機實測 406，伺服器拒絕交談，非移除）",
+          "url": "https://www.africanews.com/2026-12-16/niger-lawyers-urge-eu-ecowas-to-demand-bazoums-release/",
+          "status": "blocked",
+          "status_code": 406,
+          "checked_at": "2026-12-23T08:58:20Z"
+        }
+      ]
+    },
+    "F-11": {
+      "body_en": "Heavy fighting has erupted in South Sudan's east, where armed youths believed to have come from Ayod county in Jonglei State overran Gumuruk town in the Greater Pibor Administrative Area on 15 December, Radio Tamazuj reported, quoting information minister Jacob Werchum Jouk, who said unidentified forces allied with the Nuer-linked White Army seized the county headquarters and displaced the population. On 16 December Jouk said government forces recaptured the town, that about 48 bodies had been recovered, most believed to be attackers, and that one government-side fighter was killed and three wounded, according to Sudans Post, which cited his remarks to Eye Radio. Displacement figures conflict even within Jouk's own statements: more than 30,000 civilians, more than 35,000 families, and thousands, as quoted by Radio Tamazuj, Sudans Post and an AFP report carried by Hindustan Times; none of the counts has been independently verified, and the opposition armed groups have not commented. The UNMISS press release of 14 December, fetched live from the mission's own site, had already condemned attacks, child abductions, cattle raiding and displacement in Jonglei and Greater Pibor, urged an immediate halt and accountability, and called on leaders to stop mobilisation. Jonglei's security adviser blamed a self-proclaimed prophet, Makuach Tut. National context: elections are scheduled for February 2027, the 2018 peace deal has collapsed, and intercommunal violence in October killed at least 72 in Warrap-Unity border areas.",
+      "body_status": "時間線由 Radio Tamazuj（12-15，實測 200）與 Sudans Post（12-16，實測 200）交叉核對一致；UNMISS 新聞稿取自維和部隊官網（實測 200，一手來源），其譴責與呼籲內容可直接引用。約 48 具遺體、1 死 3 傷僅出自大皮博爾資訊廳長朱克單方說法（經 Eye Radio、Sudans Post、Rio Times 轉述），反對武裝未置評，無獨立驗證；流離失所人數在同 1 名官員的 3 個場合出現 3 種版本（3 萬人、3.5 萬家庭、數千人），本批一律標註為單方數字。「馬夸奇·圖特動員」說出自瓊萊州安全顧問，屬政府單方歸因。Le Monde（記錄層引用來源）12-17 報導頁實測 402（付費牆，依政策保留，僅取得標題）。12-22 另有大皮博爾以外族群衝突致 25 死之報導，屬後續不同事件，未納入本則。",
+      "body_zh": "據南蘇丹地方電台 Radio Tamazuj 12 月 15 日報導（實測 200），來自瓊萊州阿約德郡的武裝青年與當地部隊交火後，占領大皮博爾行政區（GPAA）古穆魯克郡政府所在地；大皮博爾資訊廳長朱克（Jacob Werchum Jouk）說「不明部隊與白軍一起攻擊並占領了郡部」，民眾或逃入灌木叢、或朝皮博爾鎮方向避難。Sudans Post 12 月 16 日報導（實測 200）引述朱克稱，政府軍 12-16 早晨收復郡部，現場回收約 48 具遺體、多數相信屬於白軍成員，另有 1 名地方部隊成員死亡、3 人受傷；朱克這些說法係對 Eye Radio 表示，屬單方訊息，反對武裝未公開置評。流離失所規模依場合出現不同版本：朱克對 Radio Tamazuj 稱逾 3 萬名平民離開家園，對 Eye Radio 又稱逾 3.5 萬個家庭，法新社稿（經 Hindustan Times 轉載，實測 200）則引述他稱數千人，皆尚無獨立驗證；法新社同稿引述地方行政長官博約伊（Joseph Boyoi Ngare）稱「我們這邊有大量死傷、當地遭嚴重破壞」，完整傷亡統計有待後續公布。一手來源方面，聯合國南蘇丹維和部隊（UNMISS）12 月 14 日新聞稿（官網實測 200）已對瓊萊州與大皮博爾的攻擊與武裝青年動員表達關注，譴責近期暴力造成喪生、綁架兒童、搶奪牛隻與財物破壞，呼籲立即停止攻擊、以和平對話解決分歧並調查究責。瓊萊州安全顧問加特科爾將動員歸因於自稱先知的馬夸奇·圖特（Makuach Tut）及其追隨者。背景：南蘇丹預定 2027 年 2 月舉行獨立後首輪大選，2018 年權力分享協議數月前破裂；10 月瓦拉普州與統一州邊界衝突至少奪走 72 條人命；Le Monde 12-17 以「戰鬥釀多人死亡與人口移動」為題報導（付費牆）。",
+      "coverage": [
+        "聯合國南蘇丹維和部隊（UNMISS，12-14 新聞稿）",
+        "Radio Tamazuj",
+        "Sudans Post",
+        "法新社（AFP，經 Hindustan Times 轉載）",
+        "大皮博爾行政區政府官員（朱克、博約伊）",
+        "瓊萊州政府（安全顧問加特科爾）",
+        "Le Monde（付費牆，僅標題層）"
+      ],
+      "deck_en": "UNMISS warned on 14 December about armed youth mobilisation in Jonglei and Greater Pibor; the GPAA information minister claims about 48 bodies were recovered after Gumuruk county headquarters was retaken, with displacement figures varying between his own statements and no independent count",
+      "deck_zh": "維和部隊 12-14 已就瓊萊州與大皮博爾情勢籲止暴；地方官員稱 12-15 武裝青年與白軍占領古穆魯克、12-16 晨收復，傷亡與流離數字皆出自單一方，尚無獨立驗證",
+      "headline_en": "Armed Youth Seize Gumuruk in Eastern South Sudan, Retaken a Day Later; Officials Cite About 48 Bodies and Tens of Thousands Displaced",
+      "headline_zh": "南蘇丹東部古穆魯克鎮遭武裝青年占領次日收復 地方官員稱回收約 48 具遺體、逾 3 萬人流離",
+      "links": [
+        {
+          "outlet": "聯合國南蘇丹維和部隊（UNMISS）新聞稿：呼籲瓊萊州與大皮博爾止暴（12-14 發布，一手來源）",
+          "url": "https://unmiss.unmissions.org/en/press-releases/press-release-unmiss-calls-for-de-escalation-amid-tensions-in-jonglei-state-and-the-greater-pibor-administrative-area",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:32Z"
+        },
+        {
+          "outlet": "Radio Tamazuj：武裝青年占領古穆魯克鎮經過與朱克直接引語（12-15）",
+          "url": "https://www.radiotamazuj.org/en/news/article/armed-youth-overrun-gumuruk-town-following-fighting",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:31Z"
+        },
+        {
+          "outlet": "Sudans Post：政府軍收復古穆魯克、回收約 48 具遺體（12-16）",
+          "url": "https://www.sudanspost.com/dozens-of-bodies-recovered-as-govt-forces-regain-control-of-gumuruk/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:32Z"
+        },
+        {
+          "outlet": "法新社稿（經 Hindustan Times 轉載）：東部激战、地方官員稱死傷众多（12-16）",
+          "url": "https://www.hindustantimes.com/world-news/us-news/heavy-clashes-in-eastern-south-sudan-local-officials-101797454642396.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:23Z"
+        },
+        {
+          "outlet": "Le Monde：南蘇丹戰鬥釀多人死亡與人口移動（12-17；付費牆，僅取得標題層）",
+          "url": "https://www.lemonde.fr/afrique/article/2026-12-17/au-soudan-du-sud-des-combats-violents-font-plusieurs-morts-et-provoquent-des-deplacements-de-population_6822292_3212.html",
+          "status": "restricted",
+          "status_code": 402,
+          "checked_at": "2026-12-23T08:58:26Z"
+        }
+      ]
+    },
+    "F-12": {
+      "body_en": "Algeria has put the legacy of France's Sahara nuclear tests back on the bilateral agenda. State news agency APS, quoting the presidency, reported on 16 December that President Abdelmadjid Tebboune called compensation for victims 'inevitable', saying the radioactive fallout from tests carried out in southern Algeria during the colonial era persists, and invoking the proverb that a right is never lost as long as someone keeps claiming it. In a televised interview with Algerian media carried by AFP, Mr Tebboune said France 'must pay, whether it likes it or not, and clean up' the test sites, adding that the nuclear dossier was Algeria's only financial claim: 'apart from that we will not ask for a single cent.' His remarks followed a procedural clash in Paris: after the French parliament gave final adoption in early December to a law removing the radiation-exposure threshold and extending compensation to victims' relatives, the government referred the text to the Constitutional Council, arguing it could reward illnesses unrelated to the tests. Anadolu reported that Algiers said it stood ready to work with any French president while insisting on victims' rights. Between 1960 and 1966 France detonated 17 devices in the Algerian Sahara; declassified documents published in 2013 confirmed fallout reaching West Africa and southern Europe. A March 2026 Algerian law criminalising colonisation ultimately preserved financial claims only for nuclear-test victims.",
+      "body_status": "特本 3 段直接引語（權利不會遺失、必須賠償並清理、不索一毛錢）出自同一法新社稿（經 20 Minutes 轉載，實測 200），為單一口徑但與 APS（總統府類目，實測 200）發稿「賠償無可避免」交叉一致；APS 引語與法新社引語措辭不同源、含義相近。「法國政府將法律送憲法法院審查」「17 次核試（1960-1966）」「2013 年解密文件」等事實由法新社稿提供，本輪未取得法國政府官方頁面驗證。「3 月殖民專法除核試外刪除賠償條款」亦同。願與任何法國總統合作之表述出自安那杜（實測 200）。Le Monde（記錄層引用來源）頁面實測 402（付費牆，依政策保留），僅取得標題。法國憲法法院裁決時程本輪查無官方網址，未寫入正文。",
+      "body_zh": "阿爾及利亞官營通訊社 APS（總統府新聞類目，12 月 16 日發稿，實測 200）報導，總統特本（Abdelmadjid Tebboune）表示，法國殖民時期在阿爾及利亞南部進行的核試所遺留的輻射沉降持續存在，賠償無可避免，並引述諺語「有人主張，權利就不會遺失」。據法新社稿（經 20 Minutes 轉載，實測 200），特本是在國營電視台轉播、接受阿國媒體聯訪時說：「這是個不會遺失的權利，賠償的時刻終將到來。」他強調法國「必須賠償，無論其願與不願，而且要清理場址」，並說核試是阿爾及利亞唯一要求賠償的議題，「除此之外我們連一毛錢都不要」。法新社指出，此話的觸發點是法國政府的程序動作：國會 12 月初三讀通過一件擴大核試受害者賠償的法律，取消接觸輻射的劑量門檻、並把賠償對象擴展至受害者親屬，法國政府則認為該法可能讓與核試無關的疾病也列入理賠，已送請憲法法院審查，阿國總統府對巴黎的程序表示不滿。安那杜通訊社報導（實測 200），阿爾及利亞同時表態願意與任何一位法國總統共事，但核試受害者權利不容交易。背景數字：法國 1960 至 1966 年間在撒哈拉沙漠進行 17 次核試，2013 年解密文件證實輻射沉降範圍遠及西非與南歐（法新社稿）；阿爾及利亞國會 3 月通過將殖民歷史入罪的專法，最初一併設想財政賠償，最終除核試受害者外悉數刪除。記錄層引用的 Le Monde 12-17 報導（實測 402，付費牆）標題與檢得事實一致。",
+      "coverage": [
+        "阿爾及利亞總統府（經官營通訊社 APS 發稿）",
+        "總統特本（受訪人）",
+        "法新社（AFP，經 20 Minutes 轉載）",
+        "安那杜通訊社（Anadolu）",
+        "Le Monde（付費牆，僅取得標題）",
+        "法國憲法法院（程序對象）"
+      ],
+      "deck_en": "Speaking on state television on 16 December, President Tebboune called compensation 'inevitable' days after Paris referred a law widening victim payouts to the Constitutional Council; Algiers says the nuclear tests are its only financial claim",
+      "deck_zh": "法國 12 月初國會最終通過擴大核試受害者賠償範圍的法律後，政府把它送請憲法法院審查；特本 12-16 晚間受訪稱「權利不會遺失」，並表明僅就核試問題索賠",
+      "headline_en": "Algeria Renews Demand for Compensation over France's Sahara Nuclear Tests; Tebboune Says Paris 'Must Pay and Clean Up'",
+      "headline_zh": "阿爾及利亞重提撒哈拉核試賠償 特本稱法國「必須賠償並清理場址」",
+      "links": [
+        {
+          "outlet": "阿爾及利亞官營通訊社 APS（總統府新聞類目）：特本稱核試賠償無可避免（12-16 發稿，一手來源）",
+          "url": "https://www.aps.dz/en/presidency-news/mxqooqw9-compensation-for-french-colonial-nuclear-tests-in-southern-algeria-inevitable",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:22Z"
+        },
+        {
+          "outlet": "法新社稿（經 20 Minutes 轉載）：特本引語全文與法國送憲法法院審查背景",
+          "url": "https://www.20minutes.fr/monde/4270587-20261217-tebboune-exige-france-indemnise-algerie-essais-nucleaires",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:21Z"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu）：阿國稱願與任何法國總統合作、堅持核試受害者權利（12-17）",
+          "url": "https://www.aa.com.tr/en/europe/algeria-says-it-will-work-with-any-french-president-insists-on-rights-of-nuclear-test-victims-/4162816",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:27Z"
+        },
+        {
+          "outlet": "Le Monde：阿爾及利亞總統就核試受害者賠償向巴黎再施壓（12-17；付費牆，僅取得標題層）",
+          "url": "https://www.lemonde.fr/afrique/article/2026-12-17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html",
+          "status": "restricted",
+          "status_code": 402,
+          "checked_at": "2026-12-23T08:58:28Z"
+        }
+      ]
+    },
+    "F-13": {
+      "body_en": "At the trial of Vincent Bolloré over alleged corruption in Togo, France's financial prosecutor (PNF) on 16 December sought a four-year suspended prison sentence, a five-year ban from managing or administering companies and a record 375,000-euro fine against the 74-year-old tycoon, demanding that the management ban and loss of civil rights carry provisional execution so they would apply immediately even under appeal, La Croix and Lome-based Icilome report. Former group vice managing director Gilles Alix faces a three-year suspended request, executive Jean-Philippe Dorent one year for complicity in breach of trust. The prosecution says the Bolloré group paid roughly 300,000 euros of communications consulting for President Faure Gnassingbe's 2010 re-election campaign and gave a sinecure to a half-brother of the Togolese president, in exchange for the extension, enlargement and tax breaks on its Lome port concessions - a corruption pact the defendant denies. Prosecutor Celine Guillet said the first victim was 'democracy and the hopes of democracy in Togo', adding that France's own image had been tarnished. The defence pleaded acquittal on 17 December and judgment is expected within months. Togo's main opposition figure Jean-Pierre Fabre had on 14 December demanded a full inquiry into the president's role. The trial opened 7 December, when a man slapped Mr Bolloré outside the courtroom.",
+      "body_status": "求刑內容（4 年緩刑、5 年經營禁令附暫行執行、37.5 萬歐元罰金、剝奪公民權）由 La Croix（實測 200）與 Icilome（實測 200）交叉核對一致；檢察官姓名與法庭引語出自 Icilome。30 萬歐元傳播費與掛名雇用為起訴主張，被告否認，非已確定事實。宣判日期「數月後／3 月底」查得 2 種表述，正文採法院自行表述之保守說法。記錄層時序與事實有 3 處需人工留意（本批未更動記錄層）：(1) 受訴法院為巴黎刑事法院，「洛美」為涉案港務所在地，非開庭地點；(2) 審判開始日為 12-07，12-16 是檢察官結案求刑日；(3)「當地記者與律師在法庭上指稱領導階層辜負公共信任」未能溯源，記錄層引用的 Africanews 原文頁（12-16 19:28 UTC）未尋得原始網址，未能驗證亦未否證。RFI 12-16 報導頁實測 403（擋爬，照實保留）、Le Monde 12-17 報導實測 402（付費牆）。",
+      "body_zh": "巴黎刑事法院審理的波洛雷（Vincent Bolloré）涉多哥貪瀆案，12 月 7 日開庭、12 月 16 日由國家金融檢察署（PNF）結案求刑：對 74 歲的波洛雷求處 4 年徒刑緩刑、5 年禁止經營或管理企業、剝奪公民權 5 年，及 37.5 萬歐元頂格罰金，並要求經營禁令與公權剝奪附暫行執行，也就是即使上訴立即生效（據 La Croix 與洛美媒體 Icilome 報導，2 站實測 200）。同案前集團副總裁阿利克斯（Gilles Alix）被求刑 3 年緩刑，高階主管多朗（Jean-Philippe Dorent）因共謀背信被求刑 1 年緩刑。指控核心是波洛雷集團透過子公司支付約 30 萬歐元，為多哥總統福雷·納辛貝（Faure Gnassingbé）2010 年連任選舉提供傳播顧問服務，並掛名雇用總統的同母異父兄弟，以換取洛美港貨櫃與物流特許權的展期、擴張與稅務優惠；檢察官瓜耶（Céline Guillet）稱「此案第一個受害者是民主，以及多哥境內對民主的希望」，並指法國形象同受案中惡行玷污。波洛雷否認有任何貪瀆協議，並否認由集團支付選戰費用。多哥反對派全國變革聯盟主席法貝（Jean-Pierre Fabre）12-14 已公開要求徹查總統在案中的角色。辯方 12-17 辯護求為無罪判決，法院預計數月後宣判。需說明：本案審理地點為巴黎而非洛美；記錄層所述「當地記者與律師在法庭上指稱領導階層辜負公共信任」，本輪未能自記錄層引用的 Africanews 稿取得原文，查得的最接近陳述是檢察官與民間團體原告律師的前開言論。",
+      "coverage": [
+        "巴黎刑事法院（12-07 起審理）",
+        "國家金融檢察署（PNF，求刑方）",
+        "波洛雷及其辯護律師（否認指控）",
+        "多哥總統福雷·納辛貝（被指控收買方）",
+        "多哥反對派全國變革聯盟主席法貝",
+        "La Croix",
+        "Icilome（洛美媒體）"
+      ],
+      "deck_en": "In the trial opened 7 December at the Paris criminal court, prosecutor Celine Guillet said the first victim was democracy and the hope of democracy in Togo; defence pleaded acquittal on 17 December with judgment expected within months",
+      "deck_zh": "國家金融檢察署 12-16 在巴黎求刑並要求禁令暫行執行；案指集團支付約 30 萬歐元總統選舉傳播費用、安插總統親屬，換取洛美港特許權展期與稅務優惠；波洛雷否認指控",
+      "headline_en": "French Prosecutors Seek Four-Year Suspended Sentence, Five-Year Management Ban and EUR 375,000 Fine for Bolloré over Lome Port Graft",
+      "headline_zh": "法國檢方就洛美港貪瀆案對波洛雷求刑 4 年緩刑、5 年經營禁令與 37.5 萬歐元罰款",
+      "links": [
+        {
+          "outlet": "La Croix：波洛雷被求刑 4 年緩刑，罪名為多哥貪瀆（12-16）",
+          "url": "https://www.la-croix.com/societe/proces-de-vincent-bollore-quatre-ans-de-prison-avec-sursis-requis-pour-corruption-au-togo-20261216",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:34Z"
+        },
+        {
+          "outlet": "Icilome（洛美媒體）：PNF 求刑詳情、檢察官瓜耶法庭言論與原告律師陳述（12-16）",
+          "url": "https://icilome.com/2026/12/proces-bollore-le-parquet-vise-la-tete-de-lempire/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:25Z"
+        },
+        {
+          "outlet": "法國國際廣播電台（RFI）：Procès Bolloré：對該名富豪求刑 4 年緩刑（12-16；站方擋爬，連結通常可用）",
+          "url": "https://www.rfi.fr/fr/france/20261216-proc%C3%A8s-bollor%C3%A9-quatre-ans-de-prison-avec-sursis-requis-contre-le-milliardaire-pour-corruption-au-togo",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T08:58:32Z"
+        },
+        {
+          "outlet": "Le Monde：國家金融檢察署對因多哥貪瀆受審的波洛雷的沉重控訴（12-17；付費牆，僅取得標題層）",
+          "url": "https://www.lemonde.fr/societe/article/2026-12-17/la-lourde-charge-du-parquet-national-financier-contre-vincent-bollore-juge-pour-corruption-au-togo_6822358_3224.html",
+          "status": "restricted",
+          "status_code": 402,
+          "checked_at": "2026-12-23T08:58:30Z"
+        }
+      ]
+    },
+    "F-14": {
+      "body_en": "Tunisia's press environment is deteriorating sharply, with censorship, judicial harassment, obstruction of public information and financial pressure compounding one another, Reporters Without Borders said in statements reported on 16 and 17 December. Its North Africa director, Oussama Bouagila, told Channel Africa the situation was 'grave and deteriorating rapidly', describing a 'multi-layered lockdown' and warning it pushes newsrooms towards self-censorship. He said authorities increasingly prosecute journalists under counter-terrorism and money-laundering statutes, Article 86 of the telecommunications code and decree-law 54 on cybercrime, rather than the 2011 press law, which carries no prison terms for publication offences. RSF demanded the release of four detained journalists - Zied El Heni, Mourad Zeghidi, Borhen Bsaies and Mohamed Yousfi - and noted that one of them faces a new court appearance on 18 December. Tunisia placed 137th of 180 in the RSF 2026 World Press Freedom Index, eight places below its 2025 ranking. In a parallel report published 17 December, Human Rights Watch said El Heni, a well-known radio commentator arrested on 24 April 2026, had already received two prison terms this year and that at least three journalists convicted in 2026 had left the country and cannot return without risk of imprisonment. On 17 December the European Parliament adopted an emergency resolution condemning the crackdown and calling for the reporters' release, which RSF welcomed on its website.",
+      "body_status": "記錄層僅稱「突尼西亞媒體觀察組織」，未具名；經比對 Africanews 英法兩文標題（英文版標題以 NGO 稱之、法文版直指 RSF）與 RSF 北非區主任受訪內容，判定該組織為無國界記者（RSF）。Africanews 原文頁與 HRW 報告原頁在本機環境分別回 406 與 TLS／代理連線失敗（皆非移除回應），依政策保留；HRW 報告內容經 The North Africa Post（實測 200）與 AllAfrica 法文轉載雙重查證。「4 名在押記者」為 RSF 口徑，HRW 口徑為「赫尼之外另有 4 人在押」、歐洲議會決議口徑為「釋放含 4 名記者在內的 5 名被拘者」，3 種計數並存，正文已標示各方說法。「至少 3 名定罪記者出境」僅出自 HRW 報告，尚無獨立驗證。突尼西亞政府未見公開回應，本輪查無官方管道。RSF 官網 12-17 歡迎歐洲議會決議之聲明屬翌日發展，正文已標明日期。",
+      "body_zh": "無國界記者（RSF）12 月 16 日對外表示，突尼西亞記者的工作條件持續惡化、司法騷擾增加，Africanews 當日以「非政府組織批評突尼西亞記者工作條件惡化」為題報導（記錄層自報時間 18:54 UTC；原文頁實測 406 連線遭拒）。RSF 北非區主任布瓦吉拉（Oussama Bouagila）12-17 接受 Channel Africa 專訪（實測 200）時形容局勢「嚴重且快速惡化」：「現在看到的是多層封鎖，直接審查疊加司法騷擾、對公共消息來源的系統性阻擋，以及嚴峻的經濟壓力。」他指出，當局不再適用 2011 年革命後通過、對新聞行為不設徒刑的《新聞出版法》，而改用反恐法、洗錢指控、電信法第 86 條及第 54 號網路刑事法令辦記者，結果是「迫使編輯室走向自我審查的恐懼氣氛」。RSF 點名 4 名因工作遭羈押的記者：政論主持人赫尼（Zied El Heni）、茲吉迪（Mourad Zeghidi）、布賽斯（Borhen Bsaies）與優素菲（Mohamed Yousfi），並呼籲釋放；赫尼 12-18 另有一案將開庭。數據面，突尼西亞在 RSF 2026 年世界新聞自由指數列 180 國中的第 137 名，較 2025 年的 129 名下跌 8 位（Channel Africa 與人權觀察報告兩邊可交叉）。人權觀察（HRW）12-17 發布報告指稱，赫尼 4 月因批評司法遭羈押、5 月依電信法第 86 條被判 1 年，今年已收下 2 份徒刑；至少 3 名本季被定罪記者已出境、不敢回國（經 The North Africa Post 轉載查證，實測 200；HRW 原頁本機連線失敗）。歐洲議會 12-17 表決通過緊急決議，譴責對新聞界的打壓並要求釋放上述記者，RSF 官網 12-17 發文歡迎（實測 200）。政府方回應本輪查無。",
+      "coverage": [
+        "無國界記者（RSF）",
+        "Africanews（實測 406 連線遭拒）",
+        "Channel Africa（RSF 專訪）",
+        "人權觀察（HRW，12-17 報告）",
+        "The North Africa Post（HRW 報告轉載）",
+        "歐洲議會（12-17 決議）"
+      ],
+      "deck_en": "RSF's North Africa chief describes a multi-layered lockdown - censorship, judicial harassment, blocked sources, economic pressure; HRW separately reports convicted journalists in exile; a new trial for detained commentator Zied El Heni is set for 18 December",
+      "deck_zh": "RSF 稱直接審查、司法騷擾、阻擋公共消息與經濟壓力並行；突尼西亞 2026 年世界新聞自由指數列 137 名、跌 8 位；歐洲議會 12-17 通過決議要求釋放 4 名在押記者",
+      "headline_en": "Reporters Without Borders Flags 'Alarming' Deterioration for Tunisia's Journalists as Court Cases Multiply",
+      "headline_zh": "無國界記者指突尼西亞記者工作條件嚴重惡化 司法偵辦迫使編輯室自我審查",
+      "links": [
+        {
+          "outlet": "無國界記者（RSF）官網：突尼西亞聲明標題即點名要求釋放赫尼、茲吉迪、布賽斯與優素菲（12-17 發布，一手來源）",
+          "url": "https://rsf.org/fr/tunisie-rsf-salue-la-r%C3%A9solution-du-parlement-europ%C3%A9en-qui-condamne-la-r%C3%A9pression-des-journalistes",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:32Z"
+        },
+        {
+          "outlet": "Channel Africa：RSF 稱突尼西亞動用反恐法噤聲記者、新聞自由下滑（12-17 專訪）",
+          "url": "https://www.channelafrica.co.za/channelafrica/news/tunisia-accused-of-using-anti-terror-laws-to-silence-journalists-as-press-freedom-declines/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:25Z"
+        },
+        {
+          "outlet": "The North Africa Post：人權觀察報告全文重點（12-17）",
+          "url": "https://northafricapost.com/102374-tunisia-hrw-denounces-growing-attacks-on-media-freedom.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T08:58:30Z"
+        },
+        {
+          "outlet": "人權觀察（HRW）：突尼西亞新聞自由加緊打壓（12-17 報告原文；本機環境 TLS／代理連線失敗，非連結移除）",
+          "url": "https://www.hrw.org/news/2026-12-17/tunisia-escalated-crackdown-in-media-freedom",
+          "status": "unreachable",
+          "status_code": null,
+          "checked_at": "2026-12-23T08:58:26Z"
+        },
+        {
+          "outlet": "Africanews（英文版，記錄層引用來源）：非政府組織批評突尼西亞記者工作條件惡化（12-16；本機實測 406，伺服器拒絕交談，非移除）",
+          "url": "https://www.africanews.com/2026-12-16/ngo-criticizes-deteriorating-tunisian-journalists-working-conditions/",
+          "status": "blocked",
+          "status_code": 406,
+          "checked_at": "2026-12-23T08:58:22Z"
         }
       ]
     }
