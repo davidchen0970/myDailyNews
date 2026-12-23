@@ -758,6 +758,156 @@
           "checked_at": "2026-12-23T12:25:04Z"
         }
       ]
+    },
+    "N-05": {
+      "_連結備註": "congress.gov（含猜測的 bill 路徑）與 slotkin.senate.gov、energyandcommerce.house.gov 的新聞稿頁，本輪實測為 403 擋爬或連不到，無法驗證確切官方網址與法案編號，依「不得存放未經查證網址」原則未收入任何猜測連結；官方動作改由參眾兩院通過事實的多來源報導呈現。SCMP 網址對爬蟲用戶端回 403，但文章內容可正常取回（記錄層來源），依政策保留。The Hill 回 403（擋爬）、USA Today 回 402（需付費／授權）、路透回 401，均為站方拒絕取用而非文章不存在，全數保留。",
+      "body_en": "The US Senate unanimously passed the Connected Vehicle Security Act of 2026 on the night of 16 December in Washington, banning the import, sale and manufacture of Chinese-made connected vehicles in the United States until at least 2042. Reuters, whose dispatch was carried by the South China Morning Post, noted the vote came hours after President Xi Jinping left the United States following a long dinner with President Trump. Senator Elissa Slotkin, a Michigan Democrat, said subsidised Chinese vehicles would be an \"extinction-level event\" for the industry. The Senate amended ownership thresholds in the House-passed bill, raising the caps that trigger the ban by five percentage points to more than 25 per cent through 2029 and more than 20 per cent from 1 January 2030, a change CNBC linked to Mercedes-Benz's just-under-20 per cent Chinese stakes held by BAIC Group and Geely chairman Li Shufu. Senator Rand Paul of Kentucky, who had held up the bill under a unanimous-consent process, did not object after the amendment. The House approved the amended version 405-7 on the morning of 17 December, above the two-thirds threshold required, and sent it to President Trump. CBS News reported that vehicles from Russia, Iran and North Korea are also barred for at least 15 years, while the commerce department retains waiver authority. Industry groups, the United Auto Workers and Mercedes-Benz backed the original bill; critics called it anti-free-market. Trump has not said whether he will sign.",
+      "body_status": "參院 16 日晚間一致通過，經路透稿（SCMP 刊出）、CNBC 與 Car and Driver 三家一致。405 對 7 表決、三分之二門檻與持股門檻（參院版 25%／20%、眾院原版 20%／15%）取自 CNBC 12-17 報導，與 Car and Driver 敘述一致；「至少 15 年」與俄、伊朗、北韓條款出自 CBS News。史洛金引語出自路透稿免費段落；穆勒納爾引語出自 CBS News 引述其聲明；UAW 與賓士的立場出自 CNBC。出口約 1,170 萬輛與市占成長近 70% 為媒體轉引 Dunne Insights 與 GlobalData，尚無獨立驗證。官方層：congress.gov 與美國參議院官網本輪實測 403 擋爬，未能取得法案編號與表決紀錄頁，以多家媒體一致報導交叉核對。",
+      "body_zh": "美國參議院 12 月 16 日晚間一致通過「2026 年聯網車輛安全法」，禁止中國製車輛進口、銷售或在美國製造，禁令至少延續至 2042 年。路透社稿指出，表決距中國國家主席習近平結束訪美、與總統川普共進晚宴僅數小時；密西根州民主黨參議員史洛金（Elissa Slotkin）說，若受補貼的中國車進入美國，對汽車產業「將是滅絕等級事件」（據路透稿，經 SCMP 刊出）。\n\n參院通過的是修訂版：眾議院 12 月 9 日先通過原版本，禁止門檻為中資持股超過 20%（至 2029 年）、超過 15%（2030 年起）；參院版把兩道門檻各上調 5 個百分點，為 2029 年底前不得超過 25%、2030 年 1 月 1 日起不得超過 20%（據 CNBC）。德國車商賓士的中資持股接近但低於 20%，其中北汽集團與吉利董事長李書福各持股近 10%；CNBC 與 Car and Driver 均報導，門檻修正化解了先前以快速議程程序封殺法案的肯塔基州共和黨參議員保羅（Rand Paul）的反對。眾議院 17 日上午以 405 對 7 通過參院修訂版，超過所需的三分之二門檻；該法並禁止俄羅斯、伊朗與北韓車輛在美銷售至少 15 年，法案隨後送交總統（據 CBS News、CNBC）。\n\n支持與反對並陳：據 CNBC 報導，汽車工會 UAW、供應商與經銷商遊說團體以及賓士支持原法案；據 CBS News，眾院中國問題特別委員會主席穆勒納爾稱法案「亟需通過，以保護國家安全、美國製造業的未來與美國人的隱私」。批評者則指法案違反自由市場、恐限縮創新。市場面上，GlobalData 估計中國品牌全球市占 2020 至 2025 年成長近 70%，Dunne Insights 估計中國汽車今年出口約 1,170 萬輛、遠超 2020 年的 96 萬輛（數據由媒體轉引，尚無獨立驗證）。川普過去曾表示歡迎中國車商赴美設廠，對是否簽署尚無公開說法。",
+      "coverage": [
+        "路透社（經 SCMP 刊出）",
+        "CNBC",
+        "CBS News",
+        "Car and Driver",
+        "USA Today",
+        "The Hill",
+        "美國參議院"
+      ],
+      "deck_en": "Senate version lifts Chinese-ownership thresholds by 5 points; House approves amended bill 405-7 on 17 December, sending it to Trump",
+      "deck_zh": "參院版將中資持股門檻上調 5 個百分點；眾議院 17 日以 405 對 7 通過修訂版，法案送總統決定簽署",
+      "headline_en": "US Senate unanimously passes bill banning Chinese-made connected vehicles until at least 2042",
+      "headline_zh": "美參議院一致通過禁止中國製聯網車輛法案　至少禁止至 2042 年",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "SCMP（記錄層來源，引路透社稿）",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378388/us-senate-passes-chinese-car-ban-through-least-2042",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T12:45:05Z"
+        },
+        {
+          "outlet": "路透社（12-17 眾院通過版）",
+          "url": "https://www.reuters.com/world/us-house-votes-overwhelmingly-approve-chinese-car-ban-2026-12-17/",
+          "status": "restricted",
+          "status_code": 401,
+          "checked_at": "2026-12-23T12:45:04Z"
+        },
+        {
+          "outlet": "CNBC（12-16 參院通過報導）",
+          "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:45:00Z"
+        },
+        {
+          "outlet": "CNBC（12-17 表決與門檻細節）",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:45:03Z"
+        },
+        {
+          "outlet": "CBS News",
+          "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:44:59Z"
+        },
+        {
+          "outlet": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6288384-congress-bans-chinese-cars/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T12:45:05Z"
+        },
+        {
+          "outlet": "USA Today",
+          "url": "https://www.usatoday.com/story/cars/news/2026/12/17/congress-chinese-car-ban-trump-2042/93278902007/",
+          "status": "restricted",
+          "status_code": 402,
+          "checked_at": "2026-12-23T12:45:06Z"
+        },
+        {
+          "outlet": "Car and Driver",
+          "url": "https://www.caranddriver.com/news/a74734197/congress-passes-chinese-car-ban/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:44:59Z"
+        }
+      ]
+    },
+    "N-15": {
+      "_來源查證": "記錄層 N-15 事件欄轉為由棄權或未出席轉為贊成的清單含「馬爾代夫」；經查大赦國際新聞稿原文為「Marshall Islands」（馬紹爾群島），ECPM 逐國分析與 Onu Italia（「Isole Marshall」）相同，未見任何來源列馬爾代夫。本檔內文一律採「馬紹爾群島」，記錄層文字未動，留由人工裁定修正。",
+      "_連結備註": "amnesty.org 與 worldcoalition.org 的新聞稿網址本輪多次請求均為網路層連線失敗（HTTP 000，非 404），依政策不得存放未經確認可達的新增連結，故以可達之轉載與分析來源取代並在此留痕；amnestyusa.org 同網域族亦連不到。聯合國大會全會的新聞稿編號未能查證（press.un.org 全數回驗證頁），故僅列已自搜尋索引核對標題的第三委員會階段公報連結，並老實標註其內容未能解析。",
+      "body_en": "The UN General Assembly adopted its eleventh resolution calling for a global moratorium on executions on 16 December in New York by 131 votes in favour to 36 against, with 18 abstentions and 8 states not taking part, one vote more in support than the tenth resolution drew in 2024 (130-32-22). The tally was confirmed independently by an Amnesty International press release, a country-by-country analysis published by the ECPM coalition, and reporting by Onu Italia; the UN press service returned only an anti-bot challenge page to this round's checks. The resolution is non-binding. It was tabled by the delegations of Mexico and Switzerland on behalf of an Inter-Regional Task Force of member states and had 58 co-sponsors. Amnesty and ECPM recorded six states moving from abstention or absence in 2024 to a yes vote: the Bahamas, the Central African Republic, the Marshall Islands, Niger, Nigeria and Zimbabwe. Belize and Mauritania moved from against to abstention, while South Sudan and Syria moved from absence to abstention. Burkina Faso and the Solomon Islands switched from favour to against, Burundi, the Comoros and Lesotho moved from abstention to against, Algeria to abstention, and Israel, a backer of every previous text, did not take part. Italian foreign minister Antonio Tajani said the death penalty \"no longer has a place in our societies\". Amnesty also noted Lebanon's full abolition from 20 August 2026, making it the 114th fully abolitionist country.",
+      "body_status": "票數與提案結構以三個可解析來源交叉核對：大赦國際新聞稿（allAfrica 轉載，實測 200；amnesty.org 原站本輪連線失敗 HTTP 000，屬連不上而非失效）、ECPM 全會表決分析 PDF（實測 200，已下載比對全文）、Onu Italia 12-16 報導（實測 200，與記錄層來源對應）。義大利外交部新聞稿（esteri.it，實測 200）為政府官方來源，提供塔亞尼引語。「馬爾代夫」疑為記錄層誤植，原始清單為 Marshall Islands（馬紹爾群島），見 _來源查證。聯合國官網公報回 200 但內容為反爬驗證頁，未能解析；ICDP 回 429 擋取用；世界廢死聯盟（worldcoalition.org）站點本輪連不到。",
+      "body_zh": "聯合國大會 12 月 16 日在紐約全會表決，通過第 11 次呼籲各國暫停執行死刑、朝向廢除的決議，結果為 131 票贊成、36 票反對、18 票棄權、8 國未參與投票；贊成票較 2024 年第 10 次決議（130 贊成、32 反對、22 棄權）多 1 票，為歷次最高，決議不具法律拘束力（票數經大赦國際新聞稿、廢死組織 ECPM 表決分析與 Onu Italia 報導三方一致）。\n\n本案由墨西哥與瑞士兩國團以「跨區域工作組」（Inter-Regional Task Force）成員名義提案，58 國共同提案（大赦國際新聞稿背景說明）。與 2024 年比較，6 國由棄權或未出席轉為贊成：巴哈馬、中非共和國、馬紹爾群島、尼日爾、奈及利亞與辛巴威；貝里斯與茅利塔尼亞由反對轉為棄權；南蘇丹與敘利亞由未出席轉為棄權（大赦國際統計，與 ECPM 逐國分析一致）。反向變動包括：布吉納法索與索羅門群島由贊成轉為反對，蒲隆地、葛摩與賴索托由棄權轉為反對，阿爾及利亞轉為棄權，歷次均投贊成的以色列未參與本次表決（ECPM 分析）。義大利外長塔亞尼（Antonio Tajani）在外交部新聞稿說「死刑在我們的社會已沒有位置」，並強調義大利在跨區域工作組中的參與。\n\n大赦國際並指出，黎巴嫩國會 8 月 11 日通過全面廢死並改判所有死刑定讞案件、8 月 20 日生效，成為第 114 個全面廢死國家；印尼則屆滿 10 年未執行死刑（屬大赦國際單方統計，尚無獨立驗證）。此決議自 2007 年首度表決後，採每兩年一届的節奏推進，贊成票歷次緩步增加。",
+      "coverage": [
+        "聯合國大會表決（大會公報擋取用）",
+        "Amnesty International 新聞稿",
+        "廢死組織 ECPM 表決分析",
+        "義大利外交部新聞稿",
+        "Onu Italia",
+        "la Repubblica",
+        "世界廢死聯盟"
+      ],
+      "deck_en": "Adopted 16 December by 131 votes to 36 with 18 abstentions; tabled by Mexico and Switzerland for an inter-regional task force, with 58 co-sponsors",
+      "deck_zh": "36 票反對、18 票棄權、8 國未參與表決；由墨西哥與瑞士代表跨區域工作組提案、58 國共同提案，決議不具拘束力",
+      "headline_en": "UN General Assembly adopts 11th death-penalty moratorium resolution with a record 131 votes in favour",
+      "headline_zh": "聯大第 11 次通過死刑執行禁令決議　131 票贊成創歷次新高",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "ECPM（第 11 次決議全會表決分析，PDF）",
+          "url": "https://www.ecpm.org/app/uploads/2026/12/Analyse_Resolution-moratoire_Vote-pleniere-2026_EN.pdf",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:45:01Z"
+        },
+        {
+          "outlet": "Amnesty International 新聞稿（allAfrica 轉載全文）",
+          "url": "https://allafrica.com/stories/202612170074.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:45:00Z"
+        },
+        {
+          "outlet": "義大利外交部新聞稿",
+          "url": "https://www.esteri.it/it/sala_stampa/archivionotizie/comunicati/2026/12/record-di-voti-a-favore-in-assemblea-generale-onu-per-l11esima-risoluzione-per-la-moratoria-della-pena-di-morte-tajani-e-un-segnale-chiaro-la-pena-di-morte-non-ha-piu-spa/",
+          "status": "unreachable",
+          "status_code": null,
+          "checked_at": "2026-12-23T12:45:05Z"
+        },
+        {
+          "outlet": "Onu Italia（記錄層來源）",
+          "url": "https://onuitalia.com/2026/12/16/pena-di-morte-record-di-si-in-assemblea-generale-sulla-moratoria-delle-esecuzioni/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:45:03Z"
+        },
+        {
+          "outlet": "聯合國第三委員會新聞稿（11 月草案過委員會階段）",
+          "url": "https://press.un.org/en/2026/gashc4458.doc.htm",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T12:45:23Z"
+        },
+        {
+          "outlet": "國際反對死刑組織 ICDP 聲明",
+          "url": "https://icomdp.org/icdp-welcomes-the-adoption-of-the-2026-unga-resolution-on-a-moratorium-on-the-use-of-the-death-penalty-by-a-record-131-countries/",
+          "status": "blocked",
+          "status_code": 429,
+          "checked_at": "2026-12-23T12:45:06Z"
+        },
+        {
+          "outlet": "la Repubblica（英文版）",
+          "url": "https://www.repubblica.it/en/global-development/human-rights/2026/12/20/news/death_penalty_the_un_approves_a_universal_moratorium_on_executions_global_consensus_is_growing-425813313/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:45:03Z"
+        }
+      ]
     }
   }
 }
