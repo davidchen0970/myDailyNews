@@ -190,6 +190,98 @@
           "checked_at": "2026-12-23T10:12:53Z"
         }
       ]
+    },
+    "O-06": {
+      "_連結備註": "州政府自有入口未列入：premier.tas.gov.au、service.tas.gov.au 本輪實測 403（擋爬，非失效），nret.tas.gov.au 連線失敗（網路層失敗，不得記為已消失）；部長聲明以 ABC News 與 Pulse Tasmania 刊出版為準。",
+      "body_en": "Multiple Tasmanian government websites were unavailable on the morning of 17 December. Science and Digital Economy Minister Felix Ellis said cyber security software detected suspicious activity on the Natural Resources and Environment Tasmania (NRET) and Treasury websites, which were taken offline as a precaution; the affected entries included the Tasmanian Parks and Wildlife Service, which sits within NRET. Ellis said investigations had concluded and there was no evidence of compromise of departmental systems or unauthorised access to data, and that agencies would keep monitoring systems, addressing vulnerabilities and strengthening protections, ABC News reported. Pulse Tasmania reported the sites showed an \"unexpected error\" message during the morning and that the Treasury and Parks websites were back online by 10:45am, hours after the outage began, with the cause unconfirmed at the time; minister Bridget Archer said the government was not yet aware the outage was another hacking attempt. The incident followed the isolation of an internal state IT system after an attack the previous Friday night, which the government said held no personal information, and the precautionary shutdown of Tasmania Legal Aid's online lodgement system on 14 December after unauthorised access attempts. ABC News said the federal Attorney-General's Department and Queensland's Justice Department had also been hit in the national wave of attacks; Premier Jeremy Rockliff called for a coordinated response and Prime Minister Anthony Albanese was to convene a virtual National Cabinet on cyber security and artificial intelligence the following week. Ellis urged Tasmanians to be alert to scammers invoking the incidents.",
+      "body_status": "資料綜合自ABC News 12月17日報導（11:13 AEDT發布、14:55更新自報；部長聲明引語、關聯事件與內閣會議）與Pulse Tasmania 12月17日報導（10:05發布，10:45與14:25更新：錯誤訊息畫面、網站恢復時點、阿徹與文森發言）。州政府未見自行發布的新聞稿網頁可附：premier.tas.gov.au與service.tas.gov.au本輪實測回403（擋爬），nret.tas.gov.au連線失敗（非失效），因此部長聲明一律標明經媒體刊出，未附該府自-link。中斷的確切起訖時刻未獲官方公布，正文僅採來源自報的更新時間軸；「中斷約歷數小時」依Pulse Tasmania 10:45更新與上午故障畫面的時間差推得，屬單一來源時間軸，未另見官方統計。",
+      "body_zh": "塔斯馬尼亞州多個政府網站12月17日上午無法使用。據ABC News報導，州科學與數位經濟部長艾利斯（Felix Ellis）表示，資安軟體在自然資源環境廳（NRET）與財政部的網站偵測到可疑活動，州政府基於預防把相關網站下線，受影響入口包括該廳所屬的塔斯馬尼亞公園與野生生物服務處；他說調查業已結束，未見部門系統遭入侵或資料遭未授權取用的證據，各機構將持續監測系統、修補弱點並強化防護。Pulse Tasmania報導顯示，相關網站上午顯示「發生意外錯誤」訊息，財政部與公園網站最遲於當日上午10時45分前恢復，中斷約歷數小時，起因當時未獲證實；該報導另引述部長阿徹（Bridget Archer）說，政府當時尚不知悉這是否又是針對州政府系統的攻擊。本次中斷之前，州內部IT系統上週五夜間遭攻擊後被隔離，州政府稱該系統不含個人資料；塔斯馬尼亞法律援助署則於12月14日偵測到未授權存取嘗試後預防性關閉線上送件系統。ABC News並報導，聯邦檢察總長部門與昆士蘭州司法部門近日也遭本輪攻擊潮波及；州長羅克里夫（Jeremy Rockliff）呼籲全國協調應對，總理阿爾巴尼斯將於下週召開網路安全與人工智慧議題的虛擬內閣會議。艾利斯並提醒民眾提防不肖業者藉資安事件名義主動聯絡的詐騙。",
+      "coverage": [
+        "塔斯馬尼亞州政府（科學與數位經濟部長 Felix Ellis 聲明，經 ABC News 與 Pulse Tasmania 刊出）",
+        "ABC News",
+        "Pulse Tasmania"
+      ],
+      "deck_en": "Cyber security software detected suspicious activity on the Natural Resources and Environment Tasmania and Treasury websites; Minister Felix Ellis said investigations concluded with no evidence of unauthorised data access",
+      "deck_zh": "資安軟體在自然資源環境廳與財政部網站偵測到可疑活動，州政府預防性下線包括公園與野生生物服務處在內的多個入口；部長艾利斯稱調查已結束，未見資料遭未授權取用",
+      "headline_en": "Tasmania takes parks and treasury websites offline after suspicious activity; minister says no evidence of data compromise",
+      "headline_zh": "塔斯馬尼亞州偵測可疑活動暫停多個政府網站　部長稱未見資料外洩證據",
+      "links": [
+        {
+          "outlet": "ABC News：塔州多政府網站因偵測可疑活動下線報導（12-17 11:13 AEDT 發布、14:55 更新自報）",
+          "url": "https://www.abc.net.au/news/2026-12-17/tasmanian-government-websites-outage-parks-treasury/107510636",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:35Z"
+        },
+        {
+          "outlet": "Pulse Tasmania：財政部與公園網站中斷報導（12-17 10:05 AEDT 發布，10:45 與 14:25 更新）",
+          "url": "https://pulsetasmania.com.au/news/tasmanian-treasury-and-parks-websites-offline-days-after-government-cyber-attacks/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:36Z"
+        },
+        {
+          "outlet": "ABC News：塔斯馬尼亞法律援助署線上系統因駭客攻擊嘗試關閉（12-14 背景報導）",
+          "url": "https://www.abc.net.au/news/2026-12-14/tas-legal-aid-online-service-taken-down-amid-suspicious-activity/107496862",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:37Z"
+        }
+      ]
+    },
+    "O-07": {
+      "_連結備註": "Stuff 連結的網址路徑仍為17日较早的起訴稿 slug，頁面已就地更新為認罪報導（實測 dateModified 12-17 14:24 NZDT），非另一篇文章。",
+      "body_en": "WorkSafe New Zealand said in a media release on 17 December that it had filed three charges following its investigation into the 22 January 2026 landslide at the Mount Maunganui Beachside Holiday Park that killed six people, alleging breaches of sections 36(1)(a), 36(2), 48(1) and 48(2)(c) of the Health and Safety at Work Act 2015, each carrying a maximum fine of NZ$1.5 million. The release initially withheld the defendant's name because it could seek suppression when the case is first called at Tauranga District Court on 12 February 2027, and was updated at 4:40pm to confirm guilty pleas had been entered. Tauranga City Council said in a statement on its Newsbeat site the same day that it was the named defendant and had pleaded guilty to all three charges, acknowledging it failed to meet its obligations under the Act. Mayor Mahé Drysdale said that as owner and operator of the holiday park the council had a duty to keep people safe, failed to meet that duty and took full responsibility; he and the councillors sincerely apologised for the organisation's failings and said pleading guilty immediately was the right thing to do, noting the charges echo findings of the Davison review released in August. WorkSafe central regional manager Nigel Formosa said landslides can be sudden but their risks are not unforeseeable, that everyone who stayed at the park had a right to expect they were safe, and that the investigation is finished with no further charges. RNZ reported that the six people who died include two aged 15, that the August review found the council knew of a high risk to life beside the campsite, and that the risk was received, filed, discussed and forwarded before being left unmanaged; council chief executive Marty Grenfell resigned the month after the review was released. Sentencing is expected from the court in 2027.",
+      "body_status": "資料綜合自工作安全局12月17日新聞稿（實測可達；3項控訴、4款法條、每項150萬紐元上限、2027年2月12日首次開庭與下午4時40分更新均已逐項比對原文）、塔烏朗阿市議會12月17日Newsbeat聲明（市長引語逐字核對）、RNZ 12月17日報導（死者名單年齡、檢視報告引語、執行長請辭）、Stuff與1News同日報導。工作安全局新聞稿未逐項描述各控訴對應情節，正文不另加推測；量刑日期僅有來源自報的「2027年」，未有更精確日期。",
+      "body_zh": "紐西蘭工作安全局12月17日新聞稿宣布，就2026年1月22日芒格努伊山沙灘渡假營地滑坡致6死案的調查提出3項控訴，指該機構違反2015年健康與安全工作法第36(1)(a)、36(2)、48(1)與48(2)(c)條，每項控訴最高可處150萬紐元罰款。新聞稿原本以被告有權在2027年2月12日案件於塔烏朗阿地區法院首次開庭時申請匿名為由未公布其名稱，並在當日下午4時40分更新的聲明中確認已接獲認罪答辯。市議會同日於官方Newsbeat網站發表聲明，承認被告即市議會本身，已對3項控訴全數認罪，並承認未能履行健康與安全工作法義務。市長德里代爾（Mahé Drysdale）說，市議會身為營地的擁有與營運者「有責任確保人員安全而未盡職，並負起全部責任」，他與議員代表市議會對組織缺失鄭重道歉，並認為立即認罪是正確之舉；他說控訴內容與8月公布的戴維森檢視報告多項發現一致。工作安全局中部區域經理弗摩薩（Nigel Formosa）表示，滑坡雖屬突發，其風險並非不可預見，入住營地的每個人都有權預期自身安全；調查已經結束，不會再提出其他控訴。據RNZ報導，6名死者含兩名15歲少年，8月檢視報告認定市議會已知悉營地旁存在危害生命的高風險，風險「被接收、歸檔、討論、轉呈，然後不了了之」，報告公布後次月市議會執行長格連菲爾（Marty Grenfell）請辭。量刑將於2027年由法院進行。",
+      "coverage": [
+        "紐西蘭工作安全局（WorkSafe New Zealand，官方新聞稿）",
+        "塔烏朗阿市議會（Newsbeat 官方聲明）",
+        "RNZ",
+        "Stuff",
+        "1News"
+      ],
+      "deck_en": "WorkSafe filed three charges under sections 36(1)(a), 36(2), 48(1) and 48(2)(c) of the Health and Safety at Work Act, each carrying a maximum fine of NZ$1.5 million; the council named itself as the defendant and pleaded guilty, with sentencing expected in 2027",
+      "deck_zh": "工作安全局依2015年健康與安全工作法第36(1)(a)、36(2)、48(1)、48(2)(c)條提出3項控訴，每項最高罰款150萬紐元；市議會承認其為被告並全數認罪，案件2027年2月12日首次開庭、同年量刑",
+      "headline_en": "Tauranga City Council pleads guilty to all three WorkSafe charges over Mount Maunganui landslide that killed six",
+      "headline_zh": "芒格努伊山營地滑坡6死案　塔烏朗阿市議會對工作安全局3項控訴全數認罪",
+      "links": [
+        {
+          "outlet": "紐西蘭工作安全局新聞稿：就芒格努伊山滑坡調查提出控訴（12-17 發布，15:40 NZDT 更新承認認罪）",
+          "url": "https://www.worksafe.govt.nz/about-us/news-and-media/worksafe-files-charges-following-mount-maunganui-landslide-investigation/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:35Z"
+        },
+        {
+          "outlet": "塔烏朗阿市議會 Newsbeat 聲明：市議會承認被告身分並對3項控訴全數認罪（12-17）",
+          "url": "https://newsbeat.tauranga.govt.nz/news-article/artmid/24836/articleid/16409/tauranga-city-council-pleads-guilty-to-worksafe-charges",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:37Z"
+        },
+        {
+          "outlet": "RNZ：市議會對3項控訴認罪報導（12-17 17:21 NZDT 自報，含死者名單與檢視報告脈絡）",
+          "url": "https://www.rnz.co.nz/news/crime-and-justice/3248844/mount-maunganui-landslide-tauranga-city-council-pleads-guilty-to-three-charges",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:36Z"
+        },
+        {
+          "outlet": "Stuff：認罪報導（頁面原為起訴稿、就地更新；12-17 14:24 NZDT 自報）",
+          "url": "https://www.stuff.co.nz/nz-news/361072046/worksafe-files-three-charges-over-fatal-holiday-park-landslide-killed-six",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:36Z"
+        },
+        {
+          "outlet": "1News：市議會認罪報導（12-17 12:01 NZDT 自報）",
+          "url": "https://www.1news.co.nz/2026/12/17/tauranga-city-council-pleads-guilty-to-charges-over-fatal-mauao-landslide/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T13:12:36Z"
+        }
+      ]
     }
   }
 }
