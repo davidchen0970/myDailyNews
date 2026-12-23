@@ -469,6 +469,230 @@
           "checked_at": "2026-12-23T09:41:35Z"
         }
       ]
+    },
+    "N-09": {
+      "_連結備註": "「找過但未能取得」：聯合國新聞的海地主題頁與追蹤頁本輪實測 404（該路徑不存在），非報導移除；改以 12-16 單篇報導與 ReliefWeb 快訊（含 PDF）為出處。",
+      "body_en": "The United Nations said on 16 December that more than 30,000 people have fled gang and security-force violence in the Port-au-Prince area since 30 November, a preliminary count that had nearly doubled from the close to 17,000 reported on 13 December, with most staying in the coastal commune of Carrefour (UN News; IOM partial count cited in OCHA's Flash Update No. 2). The UN integrated office in Haiti says the 2-10 December anti-gang operation by Haitian police, with Salvadoran soldiers, left 297 people dead and 150 injured, a toll the UN says is likely understated; armed groups had controlled the commune of some 500,000 people for over two years. On 15 December the UN high commissioner for human rights, Volker Turk, condemned the high death toll and gang abuses and called for an independent investigation (OHCHR). Humanitarian services are strained: Diquini Adventist hospital has been shut since 11 December after running out of fuel and oxygen, only maternity and emergency units remain open at Raoul Pierre-Louis hospital, about 90 per cent of Carrefour's schools are closed leaving some 127,000 children out of class, WFP says a cup of rice has jumped from about $0.76 to $2.29 at some traders, and GOAL, Medecins Sans Frontieres and MOFAVIDA have suspended work around Carrefour. The government is organising sea and road transports to neighbouring communes, while IOM counts a record 1.5 million displaced across Haiti and the UN estimates 6.4 million people need assistance.",
+      "body_status": "資料綜合自聯合國新聞 12-16 報導（news.un.org，本輪實測 200，全文逐字讀取）與 OCHA《Flash Update No. 2（統計至 12-15）》（reliefweb.int，頁面與附件 PDF 本輪實測皆 200，重點摘錄已讀取）。297 死、150 傷為 BINUH 數字、經聯合國新聞轉述，聯合國自註「實際傷亡可能更高」，本輪無非聯合國的第二統計可校核，屬單方來源；3 萬與 1.7 萬人流離失所皆為聯合國機構初步清點（IOM 部分統計），同屬單方。圖克 12-15 聲明以人權高專辦新聞稿網址佐證，本輪實測 403 擋爬、內容未能直接讀取，改以聯合國新聞正文交叉確認。醫院、學校、米價等服務數據分屬教育分組與 WFP，均由 OCHA 快訊彙總。",
+      "body_zh": "聯合國 12 月 16 日通報，海地太子港一帶自 11 月 30 日起因幫派與安全部隊的暴力已有超過 3 萬人流離失所，這項初步統計較 12 月 13 日傳出的約 1.7 萬人幾乎翻倍，多數人滯留鄰近的卡富爾（Carrefour）（據聯合國新聞）。聯合國人道主義事務協調廳（OCHA）第 2 號快訊寫明，3 萬人出自國際移民組織的初步清點；海地民政保護總局正安排把流離失所者送往西部省其他公社與南部省，並包船把卡富爾滯留民眾海運至 Miragoâne 等沿海城鎮（據 OCHA 快訊、聯合國新聞）。\n\n傷亡方面，聯合國新聞引述聯合國整合海地辦事處（BINUH）表示，12 月 2 日至 10 日海地國家警察聯同薩爾瓦多軍人在卡富爾掃蕩，造成 297 人死亡、150 人傷，聯合國並稱實際傷亡可能更高；這座約 50 萬人的公社由武裝團體控制超過兩年。12 月 15 日，聯合國人權高專圖克（Volker Türk）譴責行動造成的高死亡人數與幫派濫權，要求獨立調查（據人權高專辦新聞稿，經聯合國新聞交叉確認）。\n\n人道服務同步吃緊：迪基尼（Diquini）復臨會醫院自 12 月 11 日燃料與氧氣耗盡後停診，Raoul Pierre-Louis 醫院僅剩產科與急診運作；GOAL、無國界醫生與 MOFAVIDA 已暫停卡富爾周邊作業。教育分組估計卡富爾約 9 成學校停課、約 12.7 萬名學童失學，超過 4,200 名教職員受影響；世界糧食計劃署說部分攤商 1 杯米飯價格已自約 0.76 美元漲到 2.29 美元（據快訊與聯合國新聞）。\n\n背景數字：國際移民組織 12 月初通報海地境內流離失所者約 150 萬人、創歷史新高；聯合國估全國近 640 萬人需要人道協助，590 萬人面臨急性糧食不安全、其中約 190 萬人已達緊急等級（據聯合國新聞）。OCHA 呼籲武裝團體保護平民並允許其撤離。",
+      "coverage": [
+        "聯合國新聞（UN News）",
+        "聯合國人權高專辦（OHCHR）",
+        "聯合國整合海地辦事處（BINUH，數字經聯合國新聞轉述）",
+        "聯合國人道主義事務協調廳（OCHA，ReliefWeb 快訊）",
+        "國際移民組織（IOM）",
+        "世界糧食計劃署（WFP）"
+      ],
+      "deck_en": "Preliminary count tops 30,000 since 30 November, nearly double the 17,000 reported days earlier; UN office says the 9-day Carrefour operation killed 297",
+      "deck_zh": "初步統計自 11 月 30 日起逾 3 萬人流離失所、數日內近乎翻倍；聯合國稱卡富爾 9 天行動 297 死 150 傷、實際傷亡恐更高；人權高專要求獨立調查",
+      "headline_en": "UN says over 30,000 displaced in two weeks as violence grips the Port-au-Prince area",
+      "headline_zh": "聯合國：太子港一帶掃蕩行動兩週釀逾3萬人流離失所",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "聯合國新聞 12-16：海地太子港一帶暴力兩週逾 3 萬人流離失所（本輪實測 200，全文讀取）",
+          "url": "https://news.un.org/en/story/2026-12-1169018",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T11:56:07Z"
+        },
+        {
+          "outlet": "聯合國人權高專辦 12-15 新聞稿：圖克譴責掃蕩行動高死亡人數與幫派濫權、要求獨立調查（本輪實測 403 擋爬，連結通常可用）",
+          "url": "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T11:55:45Z"
+        },
+        {
+          "outlet": "OCHA 快訊第 2 號（統計至 12-15、12-16 發布）：太子港與卡富爾的暴力與流離失所（本輪實測 200，重點摘錄已讀取）",
+          "url": "https://reliefweb.int/report/haiti/haiti-violence-and-displacement-communes-port-au-prince-and-carrefour-flash-update-no-2-15-december-2026",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:46Z"
+        },
+        {
+          "outlet": "OCHA 快訊第 2 號原文 PDF（本輪實測 200，回應為 PDF 檔案格式）",
+          "url": "https://reliefweb.int/attachments/d56a354f-9da0-4e9c-9040-3cacc16acbbe/Haiti%20-%20Violence%20and%20displacement%20Carrefour%20Port-au-Prince%20-%20Flash%20Update%202%20EN.pdf",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:48Z"
+        }
+      ]
+    },
+    "N-10": {
+      "_連結備註": "「找過但未連線成功」：華盛頓郵報頁面本輪以 HTTP/2 連線被封流、改走 HTTP/1.1 則逾時無回應，屬連不上而非失效，依政策保留並如實標示。amnesty.org、amnestyusa.org、war.gov 與韓聯社英文版回 403，均屬擋爬，連結在瀏覽器通常可用。",
+      "body_en": "Amnesty International said on 16 December that the US military most likely violated international humanitarian law, and the Pentagon's own Law of War Manual, by moving several thousand personnel off Gulf bases into hotels, residential towers and offices across Bahrain, Kuwait, Oman, Qatar, Saudi Arabia and the United Arab Emirates shortly before and after the war on Iran began on 28 February, in a dispersal doctrine US officers described as 'hiding among the clutter' (briefing; reported by The Washington Post, The Intercept and Military.com). The study rests on 39 interviews with current and former service members, Pentagon officials and aid workers. Travel-reimbursement guidance issued by the US Navy's Fifth Fleet, reviewed by Amnesty, even describes how personnel claim costs when they must switch hotels after an attack, with bookings made through platforms such as Airbnb. Defense Secretary Pete Hegseth said on 4 March that over 90 per cent of troops had been moved out of Iranian range, and a Central Command spokesman said protecting people over buildings had worked. Iranian strikes in early March hit the Crowne Plaza hotel and the Era View residential tower in Bahrain, injuring two Department of War personnel, and the Burj Al Arab and Fairmont The Palm hotels in Dubai, wounding civilians; Amnesty says there is significant evidence some forces stayed on after Iran identified the sites. Amnesty stopped short of finding the specific war crime of using human shields, saying intent cannot be established while the US refuses to say whether troops remained at civilian sites after being located, and urged Congress to examine the doctrine. The Pentagon declined to comment; a bill to rebuild civilian-protection capacity was introduced in the Senate on 10 December.",
+      "body_status": "本則的事件主體是國際特赦組織 12-16 公布的調查簡報《Hiding Among the Clutter》，不是美國政府單位的監督報告；記錄層寫「據美國軍方監督報告」與一手資料不符，內文已改正（美國國防部監察長另有 12 月上旬關於戰爭成本與基地損耗的報告，屬另一事件，未混入本則）。簡報原文兩處網址（amnesty.org 與 amnestyusa.org）本輪實測皆 403 擋爬、內容未能直接讀取；事實經 The Intercept（200，全文讀取）、Military.com（200，全文讀取，含方法學與卡斯特納書面回覆）與華盛頓郵報（記錄層來源，本輪連線逾時）三家交叉。赫格塞斯「逾 9 成」出自官方逐字稿（war.gov，403）經兩家轉述。單方或未驗證事項：飯店攻擊日期與「2 名戰爭部人員受傷」出自 The Intercept 引述簡報，未見美方證實；「部分部隊在被查明後仍留駐」為特赦組織判斷；散駐人數僅有「數千人」「逾 9 成移出基地」等口徑，無官方明細；伊朗外長與美方前官員言論均以報導轉述呈現；中央司令部發言人談話未取得逐字稿原文。",
+      "body_zh": "國際特赦組織 12-16 簡報說，美軍在 2 月 28 日對伊朗開戰（代號「史詩怒火」）前後，把數千名人員從中東基地移出，寄宿於巴林、科威特、阿曼、卡達、沙烏地阿拉伯與阿聯六國飯店、住宅與辦公樓，此舉「很可能違反國際人道法，也與五角大廈《武裝衝突法手冊》牴觸」（據華盛頓郵報、The Intercept 與 Military.com）。簡報以 39 次訪談為基礎，1 名美方軍官稱這套策略為「藏進雜物堆」。\n\n戰爭部長赫格塞斯 3 月 4 日說，已把逾 9 成部署在基地的人員移出伊朗火力範圍（據官方逐字稿）；中央司令部當時稱「先把人保護好、再顧設施」策略奏效（據 The Intercept）。第五艦隊差旅報銷指引還寫明受襲後改住他館的報銷程序，訂房經 Airbnb 等平台完成（據 The Intercept、Military.com）。\n\n風險並非假設。The Intercept 引述簡報報導，伊朗 3 月初攻擊巴林的 Era View 住宅大樓與 Crowne Plaza 飯店，2 名戰爭部人員受傷；杜拜的 Burj Al Arab 等飯店也遭襲、有平民傷亡。特赦組織稱有「大量證據」顯示部分部隊被伊朗查明後仍留駐；伊朗外長 3 月即指控美軍「躲進飯店與辦公室，把海灣國家公民當作人盾」（據 The Intercept）。\n\n法律定性要保留：特赦組織明確說，證據不足以認定美軍「故意」構成使用人盾的戰爭罪，因為美方不肯說明被查獲後是否仍留駐，該組織主張由國會查清。資深顧問卡斯特納（Brian Castner）說，「買下整間飯店或禁止平民進入，等同宣告美軍在場，分散目的就破功」。五角大廈以不評論外部報告為由拒絕回應；12 月 10 日，民主黨參議員華倫與奧索夫提出法案，要求重建平民保護能量並由監察長報告合規（據華盛頓郵報、半島電視台、Military.com）。",
+      "coverage": [
+        "國際特赦組織（Amnesty International）",
+        "華盛頓郵報（Washington Post）",
+        "The Intercept",
+        "Military.com",
+        "美國戰爭部（記者會逐字稿）",
+        "伊朗外交部（外長公開言論，經報導轉述）"
+      ],
+      "deck_en": "Its 16 December briefing says 'hiding among the clutter' moved thousands off bases into hotels and offices during Operation Epic Fury; the Pentagon declined to comment",
+      "deck_zh": "12-16 簡報稱美軍在「史詩怒火」行動期間把數千人從基地移入飯店與辦公樓；策略被軍方官員稱為「藏進雜物堆」；五角大廈拒絕評論，國會現有法案未直接規範此戰術",
+      "headline_en": "Amnesty says housing US troops in Gulf hotels during the Iran war likely broke the laws of war",
+      "headline_zh": "特赦組織：伊朗戰爭期間美軍散駐海灣民用飯店 使平民承險「很可能違法」",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "華盛頓郵報（記錄層來源）：伊朗戰爭期間美軍把部隊安置飯店使平民陷險，報告如此說（本輪兩次連線逾時，屬連不上而非連結移除）",
+          "url": "https://www.washingtonpost.com/national-security/2026-12-16/us-endangered-civilians-by-sending-troops-hotels-amid-iran-war-report-says/",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T11:56:07Z"
+        },
+        {
+          "outlet": "國際特赦組織 12-16 新聞稿：史詩怒火行動期間美軍進駐飯店置平民於險（本輪實測 403 擋爬，連結通常可用）",
+          "url": "https://www.amnesty.org/en/latest/news/2026/12/us-military-personnel-moved-to-hotels-during-operation-epic-fury-put-civilian-lives-at-risk-new-briefing/",
+          "status": "unreachable",
+          "status_code": null,
+          "checked_at": "2026-12-23T11:55:37Z"
+        },
+        {
+          "outlet": "特赦組織報告原文頁《Hiding Among the Clutter》（本輪實測 403 擋爬）",
+          "url": "https://www.amnestyusa.org/reports/hiding-among-the-clutter-the-unlawful-positioning-of-u-s-forces-in-gulf-states-during-operation-epic-fury/",
+          "status": "unreachable",
+          "status_code": null,
+          "checked_at": "2026-12-23T11:55:37Z"
+        },
+        {
+          "outlet": "The Intercept 12-16：美軍或於伊朗戰爭期間把平民用作人盾（本輪實測 200，全文讀取）",
+          "url": "https://theintercept.com/2026-12-16/iran-us-military-civilian-human-shields/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:48Z"
+        },
+        {
+          "outlet": "Military.com：特赦組織稱美軍進駐海灣飯店很可能違反戰爭法（含 39 次訪談方法學與卡斯特納書面回覆）（本輪實測 200，全文讀取）",
+          "url": "https://www.military.com/amnesty-international-us-military-move-into-gulf-hotels-likely-broke-laws-of-war-iran",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:45Z"
+        },
+        {
+          "outlet": "美國戰爭部 3-04 記者會逐字稿：部長稱逾 9 成基地人員移出伊朗火力範圍（本輪實測 403 擋爬，內容經兩家媒體引述）",
+          "url": "https://www.war.gov/News/Transcripts/Transcript/Article/4421037/secretary-of-war-pete-hegseth-and-chairman-of-the-joint-chiefs-of-staff-gen-dan/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T11:55:49Z"
+        },
+        {
+          "outlet": "韓聯社英文版 12-17：報導稱美軍使平民置身風險、可能違反國際法（本輪實測 403 擋爬，連結通常可用）",
+          "url": "https://www.news1.kr/en/world/1000022429",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T11:55:45Z"
+        }
+      ]
+    },
+    "N-12": {
+      "_連結備註": "「找過但已失效」：紐約時報 12-15 同主題報導的網址經換算後導向 archive.nytimes.com、實測 404，屬明確無法取回，未收錄；Politico EU 報導實測 403，內容與 BBC、CBS 重複，未另列。",
+      "body_en": "The British government said it is investigating the leak of an advisory memo in which Sir Christian Turner, the UK ambassador in Washington, told Prime Minister Andy Burnham that the president's 'friendship' with Vladimir Putin - and his personal animus towards Iran given the assassination threats - 'remain blockers to finding a way forward' on ending the war in Ukraine. The memo, written ahead of the G20 summit in Miami and reported first by The Times on 15 December, describes Trump's team as defensive over stalemates in Iran and Ukraine and argues this gives London 'a degree of leverage' (BBC; The Washington Post; CBS News). On the president after November's bruising midterms, Turner reportedly wrote that he was 'surprised, but not particularly chastened', that Stephen Miller's appointment as White House chief of staff reflected 'a tight inner team that will double down rather than back down', and framed the moment as 'more angry bird than lame duck', wording the BBC traced to a recent headline in The Economist. Mr Burnham's spokesman, at the summit, called the leak 'regrettable', that ambassadors must be able to advise 'securely', and that the prime minister maintained full confidence in Sir Christian; Foreign Secretary Ed Miliband called the leak 'deeply concerning', said the government would examine 'as a matter of urgency' how it happened, but insisted the ambassador - in post since December 2025 - was 'an excellent ambassador' who was 'not going to quit'. Sir Kim Darroch resigned as ambassador in 2019 after his emails calling the first Trump administration 'clumsy and inept' leaked; Trump then called him 'a very stupid guy'. The memo has not been published, so its contents stand as media reporting rather than government confirmation.",
+      "body_status": "引語與各方談話以 BBC（200，本輪全文讀取）為主，經 CBS News（200，標題驗證）與安納杜魯（200，標題驗證）交叉確認調查啟動與談話方向；華盛頓郵報為記錄層來源，本輪連線逾時（非移除），依政策保留。泰晤士報首報頁回應 200 但取回的是裝置驗證畫面、本文讀不到，其首報地位與引文經 BBC 內文與連結確認，按擋爬處理。需保留的不確定點：備忘錄全文未公布，所有引語均為媒體轉述、未經英國官方證實；「怒鳥」措辭出自泰晤士報引述，BBC 並指出其與《經濟學人》標題相呼應，屬媒體間的相互引用。未取得：白宮或英國政府對備忘錄真偽的正式聲明、調查的主管機關與期程。",
+      "body_zh": "英國政府針對駐美大使特納（Sir Christian Turner）在 G20 峰會前提交給首相伯納姆（Andy Burnham）的建議備忘錄外洩一事宣布展開調查；內容由泰晤士報 12 月 15 日首報，華盛頓郵報、BBC 等於 12 月 16 日跟進（據 BBC、華盛頓郵報、CBS News）。備忘錄寫道，「總統個人對伊朗的敵意（鑑於刺殺威脅）與他和普丁的『友誼』，仍是找出前路的阻礙」；文中並稱總統團隊對伊朗與烏克蘭兩戰的僵局態度防衛，而「這給了我們某種程度的槓桿」（據 BBC 引述）。\n\n對中期選舉受挫後的川普，備忘錄寫他「驚訝，但不特別收斂」，且史提芬·米勒出任白宮幕僚長顯示核心班底「將加倍下注、而非退讓」，並用「『怒鳥』多於『跛鴨』」一語定調；BBC 指出這句框架呼應《經濟學人》近期刊頭（據 BBC）。\n\n首相辦公室的發言人就在邁阿密 G20 場邊說，外洩「令人遺憾」，大使應該能在「安全」的環境下提供建議，並強調「我們極重視外洩」、「首相繼續信任這位大使」。外交大臣米利班德說事件「令人深感憂慮」、政府將「儘速」查明外洩如何發生，同時肯定特納是「卓越的大使」、「不會請辭」，並稱英美是「最緊密的盟友」（據 BBC）。特納自 2025 年 12 月起出任駐美大使，曾任外交與聯邦事務部政治司司長、駐巴基斯坦高級專員；今年 4 月，1 段他說「美國唯一的特殊關係大概是以色列」的錄音外流給金融時報（據 BBC）。\n\n駐美大使文件外洩在英國有先例：2019 時任大使達羅克（Sir Kim Darroch）因文件稱川普政府「笨拙又不稱職」外洩而請辭，川普當時稱他「非常愚蠢的人」並拒絕再與其往來（據 BBC）。必須保留的是：備忘錄全文未公布，上述引語都是媒體轉述，英國政府除「正在調查」外未證實文件內容。",
+      "coverage": [
+        "泰晤士報（The Times，首報）",
+        "BBC News",
+        "華盛頓郵報（Washington Post）",
+        "CBS News",
+        "安納杜魯新聞社（Anadolu）",
+        "英國首相辦公室發言人與英國外交大臣（談話經報導轉述）"
+      ],
+      "deck_en": "Sir Christian Turner's pre-G20 note called Trump's 'friendship' with Putin a blocker; No 10 takes leaks 'incredibly seriously', Miliband says the ambassador will not quit",
+      "deck_zh": "備忘錄稱川普與普丁的「友誼」與對伊朗的敵意阻礙終戰、其班底「將加倍下注而非退讓」；首相辦公室稱極重視外洩、外交大臣：大使不會請辭",
+      "headline_en": "UK government opens inquiry into leak of ambassador's 'angry bird' memo on Trump",
+      "headline_zh": "英國政府調查駐美大使備忘錄外洩 文中評川普「怒鳥多於跛鴨」",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "華盛頓郵報（記錄層來源）：英國調查大使「怒鳥」川普備忘錄外洩（本輪兩次連線逾時，屬連不上而非連結移除）",
+          "url": "https://www.washingtonpost.com/world/2026-12-16/uk-investigating-leak-ambassadors-angry-bird-trump-memo/",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T11:56:26Z"
+        },
+        {
+          "outlet": "BBC News：外洩的駐美大使川普備忘錄引發英國調查（本輪實測 200，全文讀取）",
+          "url": "https://www.bbc.com/news/articles/cmwy943w1dryo",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:36Z"
+        },
+        {
+          "outlet": "泰晤士報首報：駐美大使評川普與普丁「友誼」（本輪回應 200 但取回的是裝置驗證頁、讀不到本文，以擋爬看待）",
+          "url": "https://www.thetimes.com/uk/politics/article/us-ambassador-trump-putin-friendship-5z5dnjm78",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:49Z"
+        },
+        {
+          "outlet": "CBS News：英國當局就大使評「川普與普丁友誼」的備忘錄外洩展開調查（本輪實測 200，標題驗證）",
+          "url": "https://www.cbsnews.com/news/uk-authorities-investigate-leak-ambassador-christian-turner-trump-putin-friendship/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:37Z"
+        },
+        {
+          "outlet": "安納杜魯新聞社：英國就外洩的駐美大使備忘錄啟動調查（本輪實測 200，標題驗證）",
+          "url": "https://www.aa.com.tr/en/world/uk-government-launches-inquiry-into-leaked-ambassadors-memo-on-trump-putin-relationship/4160285",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:43Z"
+        }
+      ]
+    },
+    "N-13": {
+      "_連結備註": "「找過但未能取得」：華盛頓郵報頁面本輪連線逾時（HTTP/2 封流、HTTP/1.1 無回應），屬連不上而非失效，依政策保留；韓聯社英文版同網址報導經查屬 Amnesty 事件（N-10），已移至該則連結清單；Newsweek 12-22 的後續獨家報導屬本則新聞時窗之外的進展，未收錄。",
+      "body_en": "The Washington Post reported on 16 December that reviewed procurement records show China's People's Liberation Army sought export-restricted Nvidia chips for a highly secretive air force installation: Malan, a desert base in Xinjiang long associated with testing experimental aircraft and informally compared with the US 'Area 51'. Follow-up reporting by the International Business Times placed requests for Hopper H100 GPUs in October 2024 and April 2025 tied to Hoxud county, where the base sits, with one document carrying the same procurement code and a delivery address associated with the installation; both outlets stress the records show attempts, not deliveries or end use. The underlying dataset comes from risk-intelligence firm Strider Technologies, whose analysis of Chinese procurement notices found the PLA and linked institutions sought Nvidia hardware in 304 procurements between June 2023 and September 2026, 64 of them requesting products already under US export restrictions (report first shared with CBS News, which also detailed a March 2025 tender for an 'intelligent target extraction' system to read satellite imagery around the northern Philippines, specifying two A100 80GB boards banned for China since August 2022, and a November 2024 image-geolocation project worth USD 374,000 seeking at least eight A100s and eight RTX 4090s). Strider's chief executive said demand from the Chinese military 'has not let up' despite controls; Nvidia said it opposes 'use of our products by any adverse military'. Senator Elissa Slotkin cited the records on 16 December to demand a pause in sales of the largest US AI chips to China. How the chips entered China remains unexplained; neither Strider nor the reporting alleges that Nvidia knowingly broke the law.",
+      "body_status": "馬蘭基地的指向與紀錄細節以華盛頓郵報（記錄層來源，本輪連線逾時；標題與網址經 Google News 索引確認存在）與其跟進報導國際商業時報（200，全文讀取）交叉；304 件、64 件已禁運品項、2023 年 6 月至 2026 年 9 月的統計區間、菲律賓北部衛星影像標案與 37.4 萬美元影像定標案，由 CBS News 12-15 獨家稿（200，全文逐字讀取）取得，國際商業時報同口徑，屬兩家媒體交叉。Strider 報告頁（200，標題驗證）為資料方法的一手說明。Nvidia 聲明經 CBS 與國際商業時報同文兩家確認。單方或未驗證：H100 的兩筆需求與送貨地址關聯主要出自國際商業時報對紀錄的描述，華盛頓郵報本文因連線逾時未能直接讀取，原始紀錄本輪亦無法獨立判讀；紀錄屬中國公開採購平台經第三方彙整，並非美國政府查獲文件，記錄層「美國取得的紀錄文件」與一手資料不符，內文已改正呈現；另有摘要站使用「79 次」等不同口徑數字，因與本組統計不一致且來源不可解析，未採用。",
+      "body_zh": "華盛頓郵報 12 月 16 日獨家報導根據查核過的紀錄指出，中國人民解放軍曾為新疆保密的馬蘭空軍基地尋求遭出口管制的 Nvidia 晶片；該基地據稱用於測試實驗性軍機，常被外媒與美國「51 區」相提並論。國際商業時報跟進寫明，2024 年 10 月與 2025 年 4 月出現 H100 需求、與基地所在的和碩縣（Hoxud County）相連，另有同編碼文件載有基地關聯送貨地址；兩家都強調這只證明「尋求」，未證明交付或使用。\n\n資料出自風險情報公司 Strider 對中國採購紀錄的分析：2023 年 6 月至 2026 年 9 月，中國軍方與相關機構 304 件採購尋求 Nvidia 硬體，其中 64 件在請求時已屬禁運品項（據 CBS News 12-15 獨家報導，國際商業時報同口徑）。同批紀錄包括 2025 年 3 月招標、指定兩張禁運 A100 的衛星影像智慧目標抽取系統，以及 2024 年 11 月預算 37.4 萬美元的影像定標案（據 CBS News）。\n\nStrider 執行長說，「對 Nvidia 晶片的需求來自中國軍方，且儘管有出口管制、需求未減」（據 CBS News）。Nvidia 回應「反對任何敵對軍方使用我們的產品，並支持防止流向與濫用的努力」（CBS News、國際商業時報同文）。參議員 Slotkin 於 12 月 16 日引用這批紀錄，主張暫停對中國出口最高容量級距的 AI 晶片（據國際商業時報）。\n\n需保留的界線：記錄層寫「美國取得的紀錄文件」，本輪查證所見為中國採購平台的公開紀錄，經 Strider 彙整、媒體查核，未見美國政府查獲或扣押文件的證據；晶片如何進入中國尚無查證答案，CBS News 與 Strider 均未指控 Nvidia 明知並參與違法輸出（據 CBS News）。",
+      "coverage": [
+        "華盛頓郵報（Washington Post，記錄層來源）",
+        "CBS News（取得並讀取 Strider 報告內容）",
+        "International Business Times UK",
+        "Strider Technologies（風險情報顧問公司報告）",
+        "Nvidia（發言人聲明）",
+        "美國參議員 Slotkin（公開談話，經報導轉述）"
+      ],
+      "deck_en": "H100 requests logged in October 2024 and April 2025 tie to Xinjiang's Malan base; Strider counts 304 PLA-linked bids since June 2023, 64 already restricted; no proof of delivery",
+      "deck_zh": "採購紀錄可見 2024 年 10 月與 2025 年 4 月的 H100 需求指向新疆馬蘭基地；風險情報公司統計 3 年 304 件軍方相關需求、其中 64 件涉及已禁運品項；紀錄只能證明尋求、無法證明交付",
+      "headline_en": "China's military sought banned Nvidia chips for shadowy air base, records show",
+      "headline_zh": "紀錄文件顯示中國軍方曾為保密空軍基地尋求遭禁運的 Nvidia 晶片",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "華盛頓郵報 12-16 獨家：中國軍方為保密空軍基地尋求遭禁運的 Nvidia 晶片（本輪兩次連線逾時，屬連不上而非連結移除）",
+          "url": "https://www.washingtonpost.com/world/2026-12-16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T11:56:36Z"
+        },
+        {
+          "outlet": "CBS News 12-15 獨家：中國軍方自 2023 年起在逾 300 件採購中尋求 Nvidia 晶片（Strider 報告內容經其逐字讀取）",
+          "url": "https://www.cbsnews.com/news/nvidia-ai-chips-china-military/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:39Z"
+        },
+        {
+          "outlet": "International Business Times UK 12-16：紀錄顯示軍方需求指向馬蘭基地、參議員 Slotkin 主張凍銷（本輪實測 200，全文讀取）",
+          "url": "https://www.ibtimes.co.uk/elissa-slotkin-nvidia-chip-sales-pause-china-malan-area-51-1839219",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T11:55:44Z"
+        },
+        {
+          "outlet": "Strider Technologies 報告頁《The Alice Huang Network, PRC State Funding, and the PLA》（本輪實測 200，標題驗證）",
+          "url": "https://striderintel.com/resources/the-alice-huang-network-report",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T11:55:46Z"
+        }
+      ]
     }
   }
 }
