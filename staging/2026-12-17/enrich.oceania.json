@@ -1,5 +1,195 @@
 {
   "_說明": "大洋洲補強檔。本檔於 2026-12-23 以空檔建立（stories 為空），內容一律由 news accept 自隔離區收納後寫入；進場方式比照 2026-12-16 的六個洲。",
   "day": "2026-12-17",
-  "stories": {}
+  "stories": {
+    "O-01": {
+      "body_en": "Australia's headline unemployment rate eased from 4.9% in October to 4.8% in November on a seasonally adjusted basis, while the number of unemployed people fell by 4,200 to 747,800, the Australian Bureau of Statistics said when it released the November Labour Force Survey on 17 December at 11:30 AEDT. Employment rose by 17,900 people to 14.73 million, halting a two-month decline, but every job gain was in part-time work: full-time employment dropped by 41,800 to 10.17 million while part-time rose by 59,700 to 4.57 million. Total monthly hours worked fell 0.2% to 1.997 billion, the underemployment rate ticked up 0.1 points to 6.3%, and the youth unemployment rate eased to 11.2%. The participation rate and the employment-to-population ratio held at 66.5% and 63.3%, and the trend unemployment rate stayed at 4.8%, which ABC News noted is the highest reading of the post-pandemic era. The ABS said it reweighted about 1,380 Victorian respondents in the month's sample and cautioned against reading too much into short-term movements. ABC News reported that 88,000 jobs were lost across September and October combined, and quoted Indeed Asia-Pacific economist Callum Pickering calling the release an ugly report with few bright spots, with 201,000 people retrenched over the past three months - about 1.4% of the workforce and the highest share since February 2016 excluding the pandemic, figures supplied by Indeed rather than official statistics.",
+      "body_status": "數據綜合自澳洲統計局12月17日11:30 AEDT發布之11月勞動力統計官方頁面（實測可達，關鍵數字逐項比對一致）與ABC News同日报道。青年失業率的年增幅度與新增失業青年數量出自原始記錄所引來源，本輪僅能驗證至11.2%的月度水位，故正文僅採來源自報值；裁減與流失估算已標明出自 Indeed 與 ABC，未另見官方統計獨立驗證。",
+      "body_zh": "澳洲統計局12月17日11時30分發布11月勞動力統計：季節調整後失業率由10月的4.9%微降至4.8%，失業人數減少4,200人至74.78萬人；就業人口增加17,900人至1,473.11萬人，終止9、10月連續2個月下滑。但結構顯示全職就業減少41,800人至1,016.55萬人，部分工時增加59,700人至456.56萬人，當月總工時下降500萬小時（0.2%）至19.97億小時；未充分就業率上升0.1個百分點至6.3%，青年失業率微降至11.2%，勞動參與率與就業人口比持平於66.5%與63.3%。澳洲統計局同時說明，已對維多利亞州約1,380名受訪者加權調整，並提醒短期數據變動宜審慎解讀。另據ABC News報導，9、10兩個月合計流失88,000個工作，本季就業僅由部分工時支撐；Indeed亞太區經濟學家Pickering稱之為「難看且亮點寥寥」的報告，並估算過去3個月有201,000人遭裁減、占勞動力1.4%，為2016年2月以來最高（不含疫情期間），該裁減數字出自Indeed推算，未見官方統計佐證。",
+      "coverage": [
+        "澳洲統計局（ABS）",
+        "ABC News"
+      ],
+      "deck_en": "ABS says employment rose 17,900 in November with all of the gain in part-time jobs, while full-time employment fell 41,800 and hours worked dropped 0.2%; the trend unemployment rate held at a post-pandemic high of 4.8%",
+      "deck_zh": "澳洲統計局：11月就業增加17,900人、終止連續2個月下滑，但全職減少41,800人、部分工時增加59,700人，工時總量月減0.2%；趨勢失業率維持4.8%",
+      "headline_en": "Australia's unemployment rate slips to 4.8% in November as all job gains come from part-time work",
+      "headline_zh": "澳洲11月失業率微降至4.8%，就業增量全數來自部分工時",
+      "links": [
+        {
+          "outlet": "澳洲統計局（ABS）11月勞工統計發布頁",
+          "url": "https://www.abs.gov.au/statistics/labour/employment-and-unemployment/labour-force-australia/nov-2026",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:46Z"
+        },
+        {
+          "outlet": "ABC News 報導",
+          "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:45Z"
+        }
+      ]
+    },
+    "O-02": {
+      "_連結備註": "CPSU 原聲明頁（cpsu.org.au/CPSU/Content/Info_pages/Cyber_incident_affecting_the_CPSU.aspx）實測回 404，且該站根目錄與 robots.txt 亦全站 404，故不列入連結，改附轉載全文之 Mirage News 頁；衛報連結實測 403 屬擋爬，瀏覽器通常可用。",
+      "body_en": "The Community and Public Sector Union said in a statement on 16 December that an unauthorised party accessed a limited part of its internal systems between 8 and 11 December, exploiting a breach at an external technology provider whose tool connects some of the union's information systems. The CPSU said the incident forms part of a wider cyber incident affecting several unions across Australia, that it had activated its cyber security response plan, engaged external specialists and written to all members, while the exact scope of the information involved was still under investigation. Separately, STEM union Professionals Australia emailed members warning that an unauthorised third party had accessed its internal Microsoft 365 environment used to store documents, Cyber Daily reported in an exclusive on 17 December, adding that the membership database was unaffected and that some files may have been downloaded; the full article sits behind a paywall. A Guardian roundup updated on 17 December said the wave of attacks had already hit more than 60 Australian businesses and several government agencies, listing the Media, Entertainment and Arts Alliance and the National Tertiary Education Union among the affected unions. Neither union has published a complete inventory of the data taken, and membership impact claims remain unverified by an independent audit.",
+      "body_status": "資料綜合自 CPSU 12月16日聲明全文（Mirage News 轉載；CPSU 官方網站於查證日全站回傳 Page Not Found，無法附該會自-link）、Cyber Daily 12月17日獨家報導（付費牆，僅取得開頭段落，其餘以導語所述「會員資料庫安全、部分檔案可能被下載」為準）與衛報12月17日整理頁（站方擋爬，內容經另一管線取證）。原始記錄所指紐西蘭媒體報導最大工會（約9.5萬名會員）遭外洩乙節，本輪經新聞索引與公開搜尋均未能取得該篇原文，未採入正文。",
+      "body_zh": "澳洲服務業工會（CPSU）12月16日发表聲明，證實遭到與本輪攻擊浪潮相連的網路入侵：其外部技術供應商的工具遭人利用，未授權人士於12月8日至11日間存取 CPSU 内部系統的一部分；聲明強調該事件屬澳洲多數工會共同遭遇的連環資安事件之一部分，工會已啟動資安應變計畫、聘請外部廠商調查，並已去函全體會員，確切資料涉及範圍仍有待釐清。另據科技安全媒體 Cyber Daily 12月17日獨家報導，工程與科技族群工會 Professionals Australia 已以電郵通知會員，內部用於存放文件的 Microsoft 365 環境遭未授權第三人存取，報導並稱會員資料庫未受影響、「部分檔案可能已被下載」，全文因付費牆僅取得開頭段落。衛報12月17日更新的整理報導指出，本輪攻擊已波及逾60家澳洲企業與多個政府機關，affected 工會還包括演藝人員工會（MEAA）與高等教育工會（NTEU）。兩工會均未公布遭竄資料的完整清單，受影響會員規模亦無獨立驗證。",
+      "coverage": [
+        "CPSU（官方聲明，經 Mirage News 轉載全文）",
+        "Cyber Daily",
+        "衛報（The Guardian）"
+      ],
+      "deck_en": "CPSU says an intruder used a third-party provider's tool to reach internal systems between 8 and 11 December; Professionals Australia says some files may have been downloaded from its Microsoft 365 environment while the member database was untouched",
+      "deck_zh": "CPSU 稱外部技術供應商工具連接的內部系統於12月8日至11日遭存取，屬跨工會連環攻擊之一部分；Professionals Australia 稱 Microsoft 365 文件環境被存取、會員資料庫未受影響",
+      "headline_en": "Australian public service union confirms unauthorised system access as STEM union warns files may have been downloaded",
+      "headline_zh": "澳洲公務員工會證實内部系統上月遭未授權存取，技師工會文件現外洩跡象",
+      "links": [
+        {
+          "outlet": "CPSU 聲明「Cyber Incident Affecting CPSU」（Mirage News 轉載全文，12-16 18:00 AEDT）",
+          "url": "https://www.miragenews.com/cyber-incident-affecting-cpsu-1795538/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:49Z"
+        },
+        {
+          "outlet": "Cyber Daily 獨家報導（正文付費牆，僅取得開頭段落）",
+          "url": "https://www.cyberdaily.au/security/14603-exclusive-stem-union-professionals-australia-informs-members-of-data-breach",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:49Z"
+        },
+        {
+          "outlet": "衛報本輪攻擊浪潮整理頁（12-17 更新）",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T10:12:49Z"
+        }
+      ]
+    },
+    "O-03": {
+      "body_en": "As the retail cyberattack crisis entered its third week, Home Affairs and Cyber Security Minister Tony Burke urged Australians on 17 December to buy only what they need, warning that panic-buying food or scrambling to open extra bank accounts could create the very shortages the government is trying to avoid, after gaps appeared in parts of Queensland, Sydney and Melbourne. The Albanese government pointedly declined to follow New Zealand, whose government issued its first-ever preparedness advisory on 14 December telling residents to keep at least three days of food, water and toilet paper on hand, and whose central bank has advised people to hold accounts with more than one provider (CNA reported); Britain's Be Ready campaign likewise suggests a three-day buffer, ABC News noted. In the opposition, Liberal senator James Paterson said on 17 December it was highly likely Woolworths executives would be called to appear before a parliamentary hearing, arguing that systemically important businesses owe obligations to society and the economy, according to a Reuters report carried by CNA and other outlets. Woolworths chief executive Amanda Bardwell said online shopping would not return until 2027, with the company aiming to restore service as quickly as possible and ideally before Easter (CNA). The chain disclosed on 4 December that data on as many as 14 million customers was compromised, and shut its website after a second attack on 8 December, the Guardian's running explainer said.",
+      "body_status": "資料綜合自 ABC News 12月17日報導（伯克談話、英國 Be Ready 內容）、CNA 12月17日紐西蘭儲備建議報導與12月16日 Woolworths 網購延至2027年報導、路透社12月17日稿（帕特森傳喚言論；因 CNA 同稿原文網址未能定位，全文以轉載頁 Cyprus Mail 比對）。衛報整理頁提供背景脈絡，站方擋爬、內容經另一管線取證。各來源時間戳皆保留自報值。",
+      "body_zh": "零售資安攻擊進入第3週，澳洲內政與網路安全部長伯克（Tony Burke）12月17日在坎培拉呼籲民眾「只買需要的」，勿搶囤食物、勿另開銀行帳戶，並稱昆士蘭、雪梨與墨爾本部分區域出現缺貨，但貨源正自其他地區調度；與此同時，紐西蘭政府12月14日发布首道因應網路事件的基本物資建議，籲民眾準備至少3天的食物、飲水與衛生紙，紐西蘭準備銀行並建議維持2家不同銀行的帳戶（據 CNA 報導），英國「Be Ready」運動亦建議儲備3天民生物資（據 ABC News），聯邦政府明確表態不跟進。在野自由黨參議員帕特森（James Paterson）12月17日稱，極可能邀請 Woolworths 高管到國會聽證說明，強調這類企業對社會與經濟負有義務（據路透社報導，同一稿件由新加坡 CNA 於12月17日9時43分（SGT）刊出）。Woolworths 執行長巴德威爾（Amanda Bardwell）表示網購服務要到2027年才能恢復，目標「越快越好，最好復活节前」（據 CNA）；該公司12月4日披露多達1,400萬名客戶個資外洩，12月8日二度遭攻後關閉線上服務（據衛報整理）。",
+      "coverage": [
+        "CNA",
+        "ABC News",
+        "路透社（Reuters，經多家媒體刊載）",
+        "衛報（The Guardian）"
+      ],
+      "deck_en": "Cyber security minister Tony Burke told shoppers to buy only what they need while New Zealand advises a three-day stockpile; Liberal senator James Paterson said it is highly likely Woolworths executives will be summoned to a parliamentary hearing",
+      "deck_zh": "資安部長伯克12月17日稱「只買需要的」，聯邦政府不採用紐西蘭的3天儲備建議；路透社報導，自由黨參議員帕特森稱極可能邀請 Woolworths 高管赴國會備詢",
+      "headline_en": "Australia urges shoppers to carry on as opposition moves to summon Woolworths executives over cyberattacks",
+      "headline_zh": "澳洲官方籲民眾照常購物勿搶囤，在野黨擬傳喚 Woolworths 高層",
+      "links": [
+        {
+          "outlet": "ABC News：政府拒絕呼籲儲備報導",
+          "url": "https://www.abc.net.au/news/2026-12-17/labor-resists-urging-citizens-to-stockpile-cyber-attacks/107509882",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:48Z"
+        },
+        {
+          "outlet": "CNA：紐西蘭籲民眾儲備民生物資",
+          "url": "https://www.channelnewsasia.com/world/new-zealand-stockpile-essentials-amid-cyberattacks-6722006",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:47Z"
+        },
+        {
+          "outlet": "CNA：Woolworths 網購暫停至2027年",
+          "url": "https://www.channelnewsasia.com/world/australia-woolworths-online-shopping-delays-cyberattacks-6719796",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:48Z"
+        },
+        {
+          "outlet": "路透社同一報導全文（Cyprus Mail 轉載；CNA 同稿原文網址未能定位）",
+          "url": "https://cyprus-mail.com/2026/12/17/australia-warns-against-panic-buying-as-woolworths-cyberattack-disrupts-christmas-supplies",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:49Z"
+        }
+      ]
+    },
+    "O-04": {
+      "_連結備註": "justice.gov 搜尋與新聞頁實測回 403／驗證牆，無法定位原新聞稿連結；衛報連結 403 屬擋爬，內容已另經非瀏覽器管線驗證全文存在。",
+      "body_en": "Former United States Marine fighter pilot Daniel Duggan was flown from Australia to the United States on 17 December to face long-standing US charges that he helped train Chinese military pilots. His family said he was moved from Macquarie Correctional Centre in New South Wales to Sydney and then placed on a plane, ABC News reported. Duggan, who became an Australian citizen in 2012, was arrested in 2022 in a supermarket car park in Orange and has been in custody since, losing a Federal Court bid against extradition in April. In a statement reported by Agence France-Presse, the US Justice Department said Duggan was indicted in September 2017 for allegedly providing defence services to Chinese military pilots without authorisation, in violation of the International Traffic in Arms Regulations and the Arms Export Control Act, and for conspiring to engage in international money laundering. Prosecutors allege that from at least 2010 to 2012 he conspired with pilots from the United States and Britain and nationals from South Africa and China to train Chinese military aviators in carrier-arrested landings, receiving payments in 2011 and 2012 from a test-flight academy based in South Africa with a presence in China. His removal was approved by the then attorney-general in December 2024 after last-ditch Australian court challenges failed. The Justice Department said he will appear in a Washington court as early as Friday and faces up to 65 years in prison, while noting an indictment is merely an allegation; Duggan denies the charges, which have not been tested in court.",
+      "body_status": "資料綜合自 ABC News 12月17日報導（羈押地點、家屬聲明、2022年逮捕情形）與衛報12月17日 AFP 稿（美國司法部聲明全文要點、起訴書內容、2024年核准引渡、庭期與最重刑期）。美國司法部原稿因 justice.gov 設人工驗證牆無法取得網址與原文，相關引語均經媒體轉述核對；65年與60年兩種刑期寫法出同一衛報報導前後段，屬單方未定稿，兩說並存並標明。",
+      "body_zh": "前美國海軍陸戰隊戰機飛官杜根（Daniel Duggan）12月17日由澳洲引渡赴美。據 ABC News 報導，其家屬表示杜根自新南威爾士州麥考瑞矯正中心轉往雪梨後於當日凌晨赴美；杜根為2012年入籍的澳洲公民，2022年在雪梨以西歐倫治市一處賣場停車場被捕，涉嫌於2012年非法協助訓練中國軍機飛行員，此後一直在押，今年4月向聯邦法院提出的引渡挑戰敗訴。衛報依 AFP 報導，美國司法部聲明指杜根2017年9月即遭起訴，罪名為未經核准對中國軍機飛行員提供防務服務，違反國際軍品貿易規定與軍品出口管制法，並涉跨國洗銭合謀；起訴書稱其2010年至2012年間與美英飛官及南非、中國籍人士合謀，訓練中國飛行員演練航母著艦等科目，並在2011、2012年自一家設於南非、營運據點涵蓋中國的試飛學校收取報酬。引渡案由前司法部長德雷福斯於2024年12月核准；杜根律師12月4日曾於当事人押送雪梨機場途中取得暫時禁令，隨後撤回上訴。司法部稱其最快18日在華盛頓特區出庭，最重可處65年徒刑（衛報同稿末段另有60年寫法，兩說並存）；聯邦檢察官皮羅稱此為「深刻的背叛」。指控尚未經法院審理，杜根否認犯罪，司法部亦註明起訴僅屬指控。澳洲現任司法部長與司法部長級部門均不對進行中的引渡個案評論。",
+      "coverage": [
+        "ABC News",
+        "衛報（The Guardian，依 AFP）",
+        "BBC",
+        "Al Jazeera",
+        "路透社（Reuters）"
+      ],
+      "deck_en": "The US Justice Department says the Australian citizen, arrested in 2022, was indicted in 2017 over training Chinese military pilots in carrier landings and money-laundering conspiracy; he denies the charges and faces up to 65 years",
+      "deck_zh": "美國司法部稱其2017年即遭起訴，涉未經核准對中國軍機飛行員提供防務服務與洗銭合謀，若罪成最高面临65年；杜根否認指控， allegations 未經法院檢驗",
+      "headline_en": "Ex-US Marine fighter pilot Daniel Duggan extradited from Australia to face US charges over Chinese pilot training",
+      "headline_zh": "前美海軍陸戰隊戰機飛官杜根由澳洲引渡赴美，被控協助訓練中國軍機飛行員",
+      "links": [
+        {
+          "outlet": "ABC News：杜根引渡啟程報導（12-17 01:46 UTC 自報）",
+          "url": "https://www.abc.net.au/news/2026-12-17/former-fighter-pilot-daniel-duggan-us-extradition/107511556",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:50Z"
+        },
+        {
+          "outlet": "衛報報導（AFP 稿，含美國司法部、檢調與家屬聲明）",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T10:12:51Z"
+        }
+      ]
+    },
+    "O-05": {
+      "body_en": "Preference distributions concluded on the morning of 17 December and Victoria's Legislative Council is complete: the Liberal National Coalition kept 16 of the 40 seats and now needs five more votes from any other grouping to pass legislation, while the Greens and One Nation each grew to nine crossbench members and Labor was left with just six, ABC News reported after the Victorian Electoral Commission finalised the count. Under Victorian rules a party must hold at least 11 members across both houses to be recognised as a third party with extra resources such as a whip; Labor will have nine, cementing the worst upper-house outcome of its 12-year state run. Premier Jess Wilson, whose government opens the 61st parliament on Monday, said the result spoke volumes about voters' verdict on Labor and said the government had three pathways - the Greens, One Nation or Labor - to be negotiated bill by bill. Former treasurer Jaclyn Symes and former finance minister Enver Erdogan both lost their seats to the Greens in Northern Victoria and Eastern Victoria, with Erdogan conceding that Victorians had made clear they want change. Greens leader Ellen Sandell called the result the biggest in the party's history anywhere in Australia, and the Greens will serve as the state's formal opposition; Labor's new upper house leader was due to be chosen the next day.",
+      "body_status": "資料綜合自 ABC News 12月17日州政治記者報導（席次分配、第三黨門檻、人物引語）、維多利亞州選舉委員會網站之2026州選結果專區（實測可達）與衛報12月17日報導（擋爬，內容另管線驗證）。原始記錄所稱「無黨派議員的關鍵少數」與本輪查證結果不符：依 ABC 與 VEC 當日報導，關鍵少數由綠黨、一國黨與工黨等黨團構成，未見無黨派議員角色，此點建議人工複核記錄層。",
+      "body_zh": "維多利亞州選舉委員會12月17日上午完成複雜偏好票分配，立法會（上院）最後席次底定。據 ABC News 報導，40個席位中聯盟黨保住了预期中的16席，通過法案只需再取得5席支持；綠黨與一國黨各自成長至9席，工黨僅剩6席。依維多利亞州法制，一個政黨須在兩院合計至少11名議員始得認定為「第三黨」並領取黨鞭等額外資源，工黨目前兩院合計僅9席，確定無法取得。新任州長威爾森（Jess Wilson）表示結果反映選民對工黨長達12年執政的看法，政府握有綠黨、一國黨與工黨3條立法路徑，將逐案溝通。前財政厅长兼司法部長塞姆斯（Jaclyn Symes）與前财政厅部長埃爾多安（Enver Erdogan）分別在北維多利亞與東維多利亞選區敗給綠黨；埃爾多安坦承「維多利亞人已經表明要改變」。綠黨領袖桑德爾（Ellen Sandell）稱這是澳洲綠黨歷來最佳選績，綠黨將正式出任該州反对党；第61届議會於星期一開議，工黨12月18日選出新的州議會領袖。",
+      "coverage": [
+        "ABC News",
+        "維多利亞州選舉委員會（VEC）",
+        "衛報（The Guardian）"
+      ],
+      "deck_en": "The Coalition holds 16 of 40 Legislative Council seats with the Greens and One Nation on nine apiece and Labor on six, leaving Wilson three workable pathways to majority and the Greens as formal opposition",
+      "deck_zh": "州選舉委員會完成偏好票計算：40席中聯盟黨16席、綠黨與一國黨各9席、工黨6席；聯盟通過法案只需再獲5席支持，第61屆議會星期一開議",
+      "headline_en": "Labor denied third-party status as final Victorian upper house seats are settled",
+      "headline_zh": "維多利亞州上院席次底定，工黨未能取得第三黨地位",
+      "links": [
+        {
+          "outlet": "ABC News：上院最終席次報導（12-17 00:07 UTC 自報）",
+          "url": "https://www.abc.net.au/news/2026-12-17/victoria-upper-house-results-labor-liberal/107510504",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:53Z"
+        },
+        {
+          "outlet": "維多利亞州選舉委員會 2026 州選結果入口",
+          "url": "https://www.vec.vic.gov.au/results/2026-results",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:52Z"
+        },
+        {
+          "outlet": "維多利亞州選舉委員會 2026 州選專區",
+          "url": "https://www.vec.vic.gov.au/voting/2026-state-election",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:12:53Z"
+        },
+        {
+          "outlet": "衛報：工黨敗選後領導emannancing安排報導",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/17/victorian-labor-election-defeat-new-leadership-vote-uncontested",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T10:12:53Z"
+        }
+      ]
+    }
+  }
 }

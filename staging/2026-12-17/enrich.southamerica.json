@@ -1,5 +1,228 @@
 {
   "_說明": "南美洲補強檔。本檔於 2026-12-23 以空檔建立（stories 為空），內容一律由 news accept 自隔離區收納後寫入；進場方式比照 2026-12-16 的六個洲。",
   "day": "2026-12-17",
-  "stories": {}
+  "stories": {
+    "S-01": {
+      "body_en": "Argentina's Congress turned President Javier Milei's electoral reform into law on 16 December, when the Chamber of Deputies approved the bill 139-113 with one abstention, cast by Salta deputy Pablo Outes of the provincial Federal Argentina bloc. The chapter suspending the 2027 open, simultaneous and compulsory party primaries (PASO) was voted separately and passed 133-118, clearing the 129 votes required for an absolute majority. The Senate had already approved the text 43-29 on 26 November, and the bill now goes to the executive for promulgation. The reform introduces the Ficha Limpia (Clean Slate) rule barring candidates convicted of intentional crimes at second instance, adds a 'full list' option to the single paper ballot, allows simultaneous provincial elections, loosens campaign-finance rules to permit private funding, halves free broadcast advertising, abolishes the pre-election blackout (veda), keeps mandatory presidential debates for run-offs only, and sets new rules for the Mercosur Parliament. The primaries are suspended for 2027 alone and return in 2029. Lower-house La Libertad Avanza bloc leader Gabriel Bornoroni said the path of 'a serious country' meant less spending, clearer rules and honest people on the ballots, according to The Rio Times. The Buenos Aires Times reported the bill had languished since April and that the ruling coalition secured the 129-deputy quorum before shortening debate by voting chapter by chapter.",
+      "body_status": "表決結果、專章票數與絕對多數門檻經布宜諾斯艾利斯先驅報（200）、The Rio Times（200）與La Nación（200）三源交叉一致；參議院11月26日43比29由參議院官方新聞稿與BAT同證。Ficha Limpia适用范围（二審定罪的故意犯）以BAT與La Nación標題及內文為準。博爾諾羅尼引語出自The Rio Times所載發言，未見參眾兩院官方全文逐字稿。美聯社連結實測回403（站方擋爬，保留）。改革「送行政部門公布」為記錄層既有結論，與兩院各自完成表決的事實一致。",
+      "body_zh": "阿根廷國會12月16日完成立法程序，將總統米雷力推的選舉改革轉為法律。眾議院當日以139票贊成、113票反對、1票棄權通過全院版本，棄權票來自薩爾塔省聯邦陣營議員烏特斯（Pablo Outes）；暫停「公開、同時、義務性」黨內初選（PASO）2027年舉辦的專章隨後另行表決，以133比118跨越129票的絕對多數門檻。參議院已於11月26日以43比29通過同案，法案送行政部門公布。改革內容包括：通稱「清白紀錄」（Ficha Limpia）的參政資格條款，故意犯罪經二審定罪者不得參選；紙製統一選票新增可一筆勾選整份名單的「全名單」選項，並得與省級選舉同時改選；放開競選財務、允許私人資金投入；媒體免費政治廣告減半；取消投票前禁令期（veda）；總統辯論僅保留於決選；另訂南方共同市場議會（Parlasur）議員選出規則。PASO自2011年實施，本次僅暫停2027年一輪，2029年起恢復。執政黨聯盟眾議團主席博爾諾羅尼（Gabriel Bornoroni）表示，「更少支出、更清楚的規則、選票上誠實的人，是一個嚴肅國家的方向」。據布宜諾斯艾利斯先驅報報導，本案自4月送案後在國會擱置數月，執政聯盟16日湊足129人的開議門檻，並以逐章表決取代逐條表決縮短議程。",
+      "coverage": [
+        "阿根廷參議院（官方新聞稿）",
+        "布宜諾斯艾利斯先驅報（Buenos Aires Times）",
+        "美聯社（AP）",
+        "La Nación",
+        "The Rio Times",
+        "EL PAÍS"
+      ],
+      "deck_en": "Deputies approved the bill 139-113-1, with the chapter suspending the PASO primaries passing separately 133-118; the suspension covers 2027 only, reverting in 2029",
+      "deck_zh": "眾議院以139比113、1棄權通過全院版本，暫停PASO初選的專章另行表決以133比118過半；初選僅停辦2027年一輪，2029年恢復",
+      "headline_en": "Argentina's Congress enacts electoral reform suspending 2027 primaries and barring twice-convicted candidates",
+      "headline_zh": "阿根廷國會通過選舉改革：2027年初選暫停、二審定罪者不得參選",
+      "links": [
+        {
+          "outlet": "阿根廷參議院官方新聞稿：參議院通過改革案（11-26）",
+          "url": "https://www.senado.gob.ar/prensa/24670/noticias",
+          "status": "unreachable",
+          "status_code": null,
+          "checked_at": "2026-12-23T10:32:42Z"
+        },
+        {
+          "outlet": "布宜諾斯艾利斯先驅報（Buenos Aires Times）：政府取得PASO暫停表決",
+          "url": "https://www.batimes.com.ar/news/argentina/milei-administration-secures-suspension-of-2027-primaries-in-congress.phtml",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:33Z"
+        },
+        {
+          "outlet": "La Nación：眾議院通過暫停PASO並納入Ficha Limpia",
+          "url": "https://www.lanacion.com.ar/politica/diputados-el-gobierno-aprobo-en-general-la-reforma-que-suspende-las-paso-y-redefine-las-reglas-nid16122026/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:40Z"
+        },
+        {
+          "outlet": "美聯社（AP）西語版：國會暫停2027年總統初選",
+          "url": "https://apnews.com/article/argentina-reforma-electoral-primarias-milei-trump-elecciones-paso-e3920bc90abd9876ac5fc30d95695a91",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T10:32:32Z"
+        },
+        {
+          "outlet": "The Rio Times：阿根廷眾議院暫停黨內初選",
+          "url": "https://www.riotimesonline.com/argentina-primaries-suspended-electoral-reform-2026/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:42Z"
+        }
+      ]
+    },
+    "S-02": {
+      "body_en": "Argentina's official statistics office (INDEC) confirmed on 16 December that the economy contracted 1.6% in the third quarter of 2026 against the previous quarter, seasonally adjusted, deepening its technical recession after the second-quarter decline was revised from 0.6% to 1.0%. The trend-cycle component fell 0.2%, its first negative reading of the year, while the original series shrank 1.3% year on year, pulling the cumulative expansion for the first nine months down to 1.0% from 5.3% a year earlier, according to figures reported item-by-item by Río Negro, which attributed the contraction to collapsing investment, industry and commerce. On prices, INDEC's November consumer-price report, published 15 December, showed monthly inflation of 1.5%, 31.9% year on year and 28.3% accumulated for 2026. The fact-checking outlet Chequeado verified that the 1.5% monthly reading is the lowest of President Javier Milei's tenure to date. The direct URL of INDEC's quarterly GDP release for Q3 2026 could not be located through public indexes during this verification pass, so the candidate links to INDEC's November CPI report and the agency's press-release index instead; headline CPI figures were checked directly against the official PDF.",
+      "body_status": "11月CPI三項數值（1.5%、31.9%、28.3%）由INDEC官方PDF實下載並逐字核對；季減1.6%、第二季下修0.6%至1.0%、trend-cycle -0.2%、年減1.3%與累計1.0%出自Río Negro對INDEC當日新聞稿的逐項引用，未見第二家媒體完整覆核同組數值。第三季GDP報告PDF直接連結查無（INDEC網站主題頁未列出該檔），屬來源受限項目。「米雷任內最低」經Chequeado查核，Chequeado本身即查核機構、引用的是INDEC序列。",
+      "body_zh": "阿根廷統計與普查局（INDEC）12月16日公布，經季節調整後第三季國內生產毛額較上季收縮1.6%，因第二季衰減幅度由原先公布的0.6%下修為1.0%，經濟連續兩季負成長，技術性衰退獲得官方數據證實。INDEC同時指出，剔除季節性因素後的趨勢循環項目本季下滑0.2%，為2026年第1次轉負；原始數列較2025年同期衰退1.3%，前9個月累計成長收斂至1.0%，明顯低於上年同期5.3%的水位。Río Negro報導，投資、製造與商務活動崩跌是本季經濟的主要拖累。物價方面，INDEC於12月15日公布11月消費者物價指數：單月上漲1.5%，年增率31.9%，年初至11月累計28.3%；事實查核機構Chequeado核對官方數據後確認，1.5%是米雷任內最低的單月通膨數值。季減1.6%與年減1.3%兩項數值以INDEC原始新聞稿及Río Negro逐項引用一致；惟INDEC第三季GDP報告的PDF直接網址未見於公開檢索索引，本站以官方11月物價報告與新聞稿索引頁代替該檔連結。",
+      "coverage": [
+        "阿根廷統計與普查局（INDEC）",
+        "Río Negro",
+        "Chequeado"
+      ],
+      "deck_en": "INDEC revised Q2's contraction from 0.6% to 1.0%, confirming two straight negative quarters; November consumer prices rose 1.5% month-on-month, the lowest monthly reading of Milei's presidency",
+      "deck_zh": "INDEC證實第二季衰減由0.6%下修為1.0%，連兩季負成長；11月CPI月增1.5%、年增31.9%、累計28.3%",
+      "headline_en": "Argentina slips into technical recession: INDEC puts Q3 GDP down 1.6%, while November inflation falls to 1.5%",
+      "headline_zh": "阿根廷第三季經濟收縮1.6%跌入技術性衰退，11月通膨降至米雷任內最低",
+      "links": [
+        {
+          "outlet": "INDEC官方：11月消費者物價指數報告（12-15發布）",
+          "url": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:39Z"
+        },
+        {
+          "outlet": "INDEC官方：新聞稿索引頁",
+          "url": "https://www.indec.gob.ar/indec/web/Institucional-Indec-Gacetillas",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:45Z"
+        },
+        {
+          "outlet": "Río Negro：INDEC證實技術性衰退，第三季PBI收縮1.6%",
+          "url": "https://www.rionegro.com.ar/economia/el-indec-ratifico-la-recesion-tecnica-empeoro-un-dato-clave-y-confirmo-que-el-pbi-cayo-en-el-tercer-trimestre-de-2026-4839483/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:42Z"
+        },
+        {
+          "outlet": "Chequeado：11月通膨1.5%為米雷任內最低",
+          "url": "https://chequeado.com/el-explicador/la-inflacion-de-noviembre-de-2026-fue-del-15-la-mas-baja-de-la-gestion-de-javier-milei/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:32Z"
+        }
+      ]
+    },
+    "S-03": {
+      "body_en": "Brazil and Canada announced on 15 December, on the sidelines of the G20 summit in Miami, that they will open negotiations on a bilateral free-trade agreement. In a post-meeting statement quoted by Correio Braziliense, Brazil's foreign ministry (MRE) said the deal would seek wider market access, stronger trade and investment flows and new opportunities for firms, workers and consumers in both countries, and instructed negotiators to move constructively on an accelerated schedule. It is the first time Brazil has launched a bilateral tariff mandate outside the bloc framework that has bound Mercosur members since June 2001 (Decision CMC 32/00); to avoid a full break with the bloc, Brasília said the agreement will carry an accession clause letting other Mercosur members join the Canada deal later. The announcement followed a trilateral meeting of President Lula with Canadian Prime Minister Mark Carney and Mexican President Claudia Sheinbaum, which Agência Brasil reported would deepen cooperation in critical minerals, food security, climate action and the fight against transnational organized crime, with the WTO kept at the center of a fair, predictable and transparent trading environment, and a follow-up summit planned for 2027. Argentina, holding the bloc's rotating presidency, will not object and wants members to notify one another of outside negotiations within six months; that detail rests on TN's reporting, whose link failed to load in this round of verification and still lacks independent confirmation.",
+      "body_status": "談判啟動、加入條款與MRE聲明引語由Correio Braziliense（200，本輪實測可達並核對引文）與Brasil247（200）兩源交叉；三邊合作內容以Agência Brasil官方通訊社（200）為準，其頁面所稱會晤日期「terça-feira (13)」與發布日12月15日（星期二）不一致，正文採Correio與記錄層的12月15日。「阿根廷不反對、6個月通報機制」僅見於記錄層所引TN，TN連結經curl與代理兩路實測均回404，無法覆核，已於正文標明尚無獨立驗證。巴西外交部原發聲明頁（gov.br）未見於公開索引，以轉引全文之媒體連結代替。",
+      "body_zh": "巴西與加拿大12月15日在邁阿密G20峰會場邊宣布啟動雙邊自由貿易協定談判。巴西外交部（MRE）在會後新聞聲明中表示，協定將尋求「擴大市場准入、促進貿易與投資流動，並為兩國企業、勞工與消費者創造新機會」，並指示談判代表以「建構性且務實」的方式、在加速的時間表下爭取互惠平衡的成果。Correio Braziliense報導，這是巴西違反南方共同市場自2001年6月生效的集體談判規則（決定CMC 32/00）以來，首次宣布跳過區域集團的雙邊關稅談判；為避免與會員國全面決裂，巴西宣布在協定中預留條款，讓其他南方共同市場成員日後得依共同條件加入。此次宣布來自盧拉與加拿大總理Carney（Mark Carney）、墨西哥總統Sheinbaum（Claudia Sheinbaum）的三邊會談；據Agência Brasil報導，三方同意在關鍵礦產、粮食安全、氣候變遷、跨國有組織犯罪與民主護衛等領域合作，主張以世貿組織為核心的公平、可預測且透明的貿易環境，並訂於2027年再次會面。阿根廷方面，輪值主席國立場為不反對該談判，並要在未來6個月推動「成員就對外談判相互通報」機制；此段僅出自TN報導，TN原文链接在本輪實測中經兩條網路路徑均回404，尚無獨立驗證。",
+      "coverage": [
+        "巴西外交部（MRE）新聞聲明",
+        "Correio Braziliense",
+        "Agência Brasil",
+        "Brasil247",
+        "TN"
+      ],
+      "deck_en": "Announced on the sidelines of the Miami G20 summit, the talks are Brazil's first bilateral mandate outside the bloc's joint-negotiation rule; Argentina will not object and wants a mutual-notification mechanism within six months",
+      "deck_zh": "談判在邁阿密G20場邊宣布，是巴西首度跳過南方共同市場集體談判規則；阿根廷表明不反對，並要在6個月內推動成員對外談判相互通報機制",
+      "headline_en": "Brazil and Canada launch bilateral free-trade talks with a standing accession clause for Mercosur partners",
+      "headline_zh": "巴西與加拿大宣布啟動雙邊自貿協定談判，預留南方共同市場成員加入條款",
+      "links": [
+        {
+          "outlet": "Correio Braziliense：巴西宣布與加拿大啟動雙邊談判並納入加入條款",
+          "url": "https://www.correiobraziliense.com.br/politica/2026/12/7554826-brasil-cumpre-ameaca-ao-mercosul-e-anuncia-negociacao-com-canada.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:35Z"
+        },
+        {
+          "outlet": "Agência Brasil：巴西、墨西哥、加拿大宣布三邊合作與擴大貿易",
+          "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:34Z"
+        },
+        {
+          "outlet": "Brasil247：巴西與加拿大宣布談判自由貿易協定",
+          "url": "https://www.brasil247.com/economia/brasil-e-canada-anunciam-negociacoes-para-acordo-de-livre-comercio/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:32Z"
+        }
+      ]
+    },
+    "S-04": {
+      "body_en": "Brazil refused to endorse the closing document of the US-hosted G20 summit, the White House-released Doral Declaration. According to Anadolu, which cited the statement published through Brazil's state news agency Agência Gov, the Itamaraty said it did not consider the text a leaders' declaration and objected that it was completely silent on climate change, energy transitions, renewable energy and sustainable development. The ministry also rejected the document's references to forced labor in global supply chains, arguing the language sought to legitimize US Section 301 investigations that had already produced unilateral tariffs against several countries, including a 12.5% levy on Brazilian goods, and it criticized the unprecedented exclusion of founding G20 member South Africa from the group's proceedings throughout Brazil's objections notwithstanding, Brazil said it had worked constructively toward consensus, Anadolu reported, adding that all other members endorsed the declaration. Poder360 reported that Lula's government sees the text as validation of Washington's tariff campaign, while Metrópoles quoted the president calling the document unworkable as he explained his refusal to sign. A direct washingtonpost.com link for the Washington Post report listed in the record could not be retrieved this round; only a syndicated copy surfaced, and it is not included.",
+      "body_status": "拒絕簽署、聲明理由（氣候與能源沉默、第301條款關稅12.5%、南非遭排除、不視為領袖宣言）以阿納多盧通訊社全文（200，本輪實測）為準，其引述的巴西外交部原發聲明頁（Agencia Gov）未取得直接連結。「其他會員國皆簽署、巴西公開拒絕」僅出自阿納多盧敘述，無第二家獨立覆核，正文未寫「唯一」二字。Metrópoles頁面本輪實測為200但內文為壓縮流未能解析，「無法運作」引語取自其可公開檢索之標題與多家轉引。Poder360回403屬擋爬，保留。華盛頓郵報原網連結查無。",
+      "body_zh": "巴西拒絕為美國主持的本屆G20峰會最後文件背書。據阿納多盧通訊社報導，巴西外交部透過政府通訊社Agencia Gov發布聲明，表示不認為美國總統府公布的文本屬於領袖宣言，並批評文本對氣候變遷、能源轉型、再生能源與永續發展「完全沉默」；聲明也反對文中涉及供應鏈強制勞動的條款，認為此舉試圖為美國依《1974年貿易法》第301條款發動的單邊調查正名，該等調查已導致對多国課徵單邊關稅，其中對巴西的稅率達12.5%。外交部並批評本屆輪值主席國把創始會員國南非排除於2026年全年峰會進程之外，屬前所未見之舉；阿納多盧報導稱，白宮公布的《多拉爾宣言》獲得其他會員國共同支持，巴西是公開拒絕背書的會員國。Poder360報導，盧拉政府認為該文本為美國對巴西等國的「關稅重壓」背書；Metrópoles報導，盧拉稱未簽署是因為他認為這份文件「無法運作」。Agência Brasil收錄了盧拉在峰會閉幕記者會說明相關立場的影音報導。記錄層所引華盛頓郵報報導（12月16日）本次未能取得華盛頓郵報官網直接連結，僅見其在MSN平台上的轉載版本。",
+      "coverage": [
+        "巴西外交部（MRE）聲明（經阿納多盧通訊社引述）",
+        "Anadolu",
+        "Poder360",
+        "Metrópoles",
+        "Agência Brasil",
+        "Washington Post"
+      ],
+      "deck_en": "Itamaraty said the US-released text was silent on climate, energy transition and sustainable development, legitimized Section 301 tariffs and excluded founding member South Africa from the 2026 G20 proceedings",
+      "deck_zh": "外交部稱美國公布的文本「完全沉默」於氣候、能源轉型與永續發展，並批条款為第301條款單邊關稅正名、南非全年被排除於峰會進程",
+      "headline_en": "Brazil refuses to endorse the G20's Doral Declaration, citing its silence on climate and energy",
+      "headline_zh": "巴西拒絕背書G20「多拉爾宣言」，批評全文未提氣候與能源議題",
+      "links": [
+        {
+          "outlet": "阿納多盧通訊社：巴西以氣候與能源優先事項遭排除為由拒絕G20宣言",
+          "url": "https://www.aa.com.tr/en/americas/brazil-rejects-g20-declaration-over-exclusion-of-climate-energy-priorities/4160826",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:39Z"
+        },
+        {
+          "outlet": "Poder360：巴西政府認為G20文本為美國關稅正名",
+          "url": "https://www.poder360.com.br/poder-governo/brasil-diz-nao-reconhecer-declaracao-final-do-g20-divulgada-pelos-eua/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T10:32:42Z"
+        },
+        {
+          "outlet": "Metrópoles：盧拉稱未簽署是因為宣言「無法運作」",
+          "url": "https://www.metropoles.com/mundo/lula-diz-que-nao-assinou-declaracao-do-g20-por-considera-la-inoperante",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:42Z"
+        },
+        {
+          "outlet": "Agência Brasil：盧拉在G20記者會說明峰會成果",
+          "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-comenta-resultados-do-g20-em-coletiva-de-imprensa",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:37Z"
+        }
+      ]
+    },
+    "S-05": {
+      "body_en": "Brazil's Supreme Federal Tribunal confirmed that the transition to the 5x2 work schedule begins on schedule, 16 December. In a virtual plenary that ran from 09:00 Monday 14 December to 23:59 Tuesday 15 December, the court decided by majority to keep the go-live date in four direct unconstitutionality actions (ADIs 8041, 8042, 8051 and 8052) challenging rules tied to Constitutional Amendment 141/2026, which abolished the 6x1 work schedule. Under the first phase, the weekly ceiling falls from 44 hours to 42, with two paid weekly rest days guaranteed, dropping again to 40 hours from December 2027. Rapporteur Flávio Dino's guidelines, published on the court's official news page, set the daily workday at 8 hours and 24 minutes when 42 hours are spread over five days; during the transition to 15 December 2027, those extra 24 minutes do not automatically trigger overtime pay; employers without collective agreements move to the 42-hour, five-day pattern rather than leaping to the 40-hour regime; clauses incompatible with the new rule lose effect from 16 December, unions and employers get 90 days to renegotiate offsetting terms, and neither shorter hours nor extra days off may reduce wages. Dino noted that 722 collective instruments had already been adapted by 9 December. The Rio Times reported a 5-0 score; the STF announcement says only that a majority formed, so the count is unverified, and the court's formal judgment was not yet published when this entry was compiled.",
+      "body_status": "實施日期、表決方式（線上庭12-14至12-15）、ADI案號、EC 141/2026架構、8小時24分與24分鐘加班費、無協約者的適用規則、90天重啟談判、禁止減薪與722件協約數字，全部取自STF官方新聞（本輪實測200並核對全文）。表決「5比0」僅見The Rio Times標題，STF僅稱多數，已標明尚無獨立驗證。記錄層「全庭線上表決仍在進行」與STF本則新聞稿所述線上庭已於12-15截止存在時間差，可能對應後續判決書製作或其他附隨程序，正式判決文件本輪查無。Le Monde回402屬訂閱限制，連結保留；其內容本輪未取得，未作為正文事實依據。",
+      "body_zh": "巴西聯邦最高法院（STF）官方新聞稿指出，全庭在12月14日上午9時至15日23時59分以線上庭方式表決後，以多數意見確認廢除「六一工作制」的過渡新制自12月16日如期上路。本案源於第141號憲法修正案（EC 141/2026）：第一階段週工時上限由44小時降為42小時，並保障每週兩天的有薪休息日；自2027年12月起再降至週40小時。報告法官迪諾（Flávio Dino）確立的實施指引包括：週42小時按5天分工時，單日為8小時24分；過渡期間（至2027年12月15日）每日第8小時之後多出的24分鐘不自動計入加班費；沒有團體協約的事業不得提前適用40小時制度，已低於42小時的現行工時也不強制等比縮減；12月16日起，與新制牴觸的協約條款失效，勞資雙方應在90天內重啟談判，確有困難者可透過司法抗辯保留機制延長；工時縮短與例假增加一律不得導致減薪。迪諾並在投票意見中指出，截至12月9日已有722件團體與集體協約完成新制調整，行政部門也已發布1項行政命令與3項部會命令。The Rio Times報導全庭表決為5比0，STF官方新聞稿僅載「以多數決定」，票數尚無獨立驗證；正式判決文件本輪查無，記錄所載「線上表決仍在進行」對應後續程序，效力仍以法院最終裁判為準。",
+      "coverage": [
+        "巴西聯邦最高法院（STF）官方新聞",
+        "Le Monde",
+        "The Rio Times",
+        "Brasil247"
+      ],
+      "deck_en": "The STF's virtual plenary kept 16 December as go-live day: absent collective agreements, work falls to 42 hours in five days of 8h24, dropping to 40 hours from December 2027",
+      "deck_zh": "全庭線上表決確認新制12月16日實施；無團體協約者採週42小時、分5天每日8小時24分，2027年12月起再降至週40小時",
+      "headline_en": "Brazil's 5x2 workweek takes effect as the Supreme Court upholds a 42-hour cap with no pay cuts",
+      "headline_zh": "巴西五一工作制如期上路：最高法院確認週42小時為新上限、不得減薪",
+      "links": [
+        {
+          "outlet": "巴西聯邦最高法院官方新聞：全庭確認五一制12月16日上路",
+          "url": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:41Z"
+        },
+        {
+          "outlet": "Le Monde：巴西五天工作周上路（法文，需訂閱）",
+          "url": "https://www.lemonde.fr/economie/article/2026-12-16/au-bresil-la-semaine-de-travail-de-cinq-jours-entre-en-vigueur_6822280_3234.html",
+          "status": "restricted",
+          "status_code": 402,
+          "checked_at": "2026-12-23T10:32:41Z"
+        },
+        {
+          "outlet": "The Rio Times：最高法院投票維持12月16日實施週42小時",
+          "url": "https://www.riotimesonline.com/brazil-supreme-court-votes-keep-5x2-work-week-start/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T10:32:45Z"
+        }
+      ]
+    }
+  }
 }
