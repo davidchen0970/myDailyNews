@@ -693,6 +693,71 @@
           "checked_at": "2026-12-23T11:55:46Z"
         }
       ]
+    },
+    "N-11": {
+      "body_en": "The Federal Trade Commission said on 16 December that Google agreed to pay USD 1 billion to settle charges that it switched the Gemini chatbot and a Gemini-powered conversational feature inside Search on by default for children under 13 without adequately notifying parents or obtaining their consent. BBC, CBS and ABC all report it as the largest penalty ever imposed under the Children's Online Privacy Protection Act; BBC notes the previous record was set against TikTok last summer. The settlement contains no admission of wrongdoing (ABC).\n\nAccording to the complaint as quoted by The Register, Google rolled the teenage 13-17 version of Gemini out to younger children in May 2025 with no added safeguards against internal advice to wait; an April 2025 update of the statutory parental notice mentioned generative AI only in oblique terms behind 'show more' buttons, and parents of existing child accounts received a single email that never said the service would default to on. The Commission says Google knew children could surface guidance on vaping and sexual content, and that while the standalone Gemini chatbot can be disabled by parents, the Gemini integration inside Search cannot (Register). Under the settlement Google must give parents and schools a version of Search without AI Overviews, AI Mode or Lens (BBC; CBS), provide controls letting parents switch Gemini on and off (ABC), and delete personal information collected from children through Gemini unless a parent consents to its retention (ABC). Christopher Mufarrige, director of the FTC's Bureau of Consumer Protection, said: 'Parents, not technology companies, get to decide when and how their children interact with powerful new technologies' (quoted identically by BBC and ABC).\n\nIn a blog post, Google vice president and education general manager Chris Phillips said that over the coming months K-12 administrators worldwide could choose a search version without AI features and that parents would be able to restrict Gemini at home (CBS; BBC). Google's announcement last month that schools disabling AI would lose access to Search had drawn backlash from schools, parents and staff; BBC reported that roughly 1,000 Google employees signed a petition for a chatbot-free search option, and that Los Angeles Unified School District had already restricted AI use. Two corrections to the intake record: this is an FTC enforcement settlement, not a class action, and the terms and filings are public documents. Per The Register the stipulated order still requires a federal district judge's approval; no public record of that approval was found in this 23 December round.",
+      "body_status": "一手文件取用情形：聯邦貿易委員會的新聞稿、告訴狀 PDF 與合意命令 PDF 三條 ftc.gov 網址，本輪晨間初步實測均 200（兩份 PDF 回應類型為 application/pdf），但同日下午複測時 ftc.gov 全站所有路徑（含首頁）一併回報 404，研判為站體對本線路的差異回應，並非文件移除；依「存放前先確認可達」的原則，本輪連結清單不收 ftc.gov 網域，告訴狀內容改以 The Register 逐字引述與 ABC News 對公告的轉述為據，金額、義務與日期另經 BBC、CBS 交叉。記錄層兩處需更正：本案為聯邦貿易委員會執法和解，未見任何集體訴訟文件，非「集體訴訟」；和解條件與文件均已公開，並非「未見公開文件」。單方數字：員工連署約 1,000 人僅 BBC 記載；前紀錄為去年 TikTok 案僅 BBC 記載，均已註明出處。上一輪草稿引述的「委員會以 2 比 0 授權提訴」本輪無法驗證，已自內文移除。Fortune 同主題說明稿本輪前經實測 404，未採用。France 24（記錄層來源）403 擋爬、路透社 401 需取用權限，兩者僅確認標題與主題，依政策保留。法院核准進度截至 12-23 本輪查證無公開紀錄。",
+      "body_zh": "美國聯邦貿易委員會 12 月 16 日宣布，Google 同意支付 10 億美元和解，處理「未充分告知父母或取得同意，就為 13 歲以下兒童預設開啟 Gemini 與搜尋對話功能」的指控；這是《兒童網路隱私保護法》歷來最高裁罰，前紀錄為去年夏天的 TikTok 案（BBC、CBS）；和解不含承認犯行（ABC）。\n\nThe Register 引述告訴狀，Google 無視內部延後建議，2025 年 5 月把 13 至 17 歲版 Gemini 直接套給兒童、未加保護；4 月法定通知更新只用模糊字句提及生成式 AI，藏在「顯示更多」摺疊區後，既有帳號父母僅收到 1 封未寫明預設開啟的電郵；委員會稱 Google 明知兒童可取得電子菸與性相關內容，仍刻意把父母排除在決定外（同前）。獨立 Gemini 可由父母關閉，搜尋內整合版本則無法由父母或學校關閉（The Register）。和解義務：提供不含 AI Overviews、AI Mode 與 Lens 的搜尋選項給父母與學校（BBC、CBS）；提供可開關 Gemini 的家長控制（ABC）；刪除未經父母同意、透過 Gemini 向兒童蒐集的個人資料（ABC）。消費者保護局局長 Mufarrige：「父母，而不是科技公司，決定孩子何時、如何與強力的新科技互動。」（BBC、ABC 同文）\n\nGoogle 教育業務副總裁 Phillips 在部落格說，未來幾個月各國 K-12 學校可選用不含 AI 的搜尋版本，家長可限制 Gemini（CBS、BBC）。上月 Google 宣布禁用 AI 的學校將失去搜尋權，約 1,000 名員工連署要求保留不帶 AI 搜尋（BBC）。需更正記錄層兩處：本案是執法和解而非集體訴訟，和解條件與文件均已公開。合意命令仍須聯邦法官核准始生效力（The Register）；截至 12 月 23 日未見法院核准的公開報導。",
+      "coverage": [
+        "美國聯邦貿易委員會（公告、告訴狀與合意命令；本輪一度取得，見查證說明）",
+        "France 24（記錄層來源，法新社稿；本輪擋爬）",
+        "路透社（本輪實測需取用權限）",
+        "BBC News",
+        "CBS News",
+        "ABC News",
+        "The Register（逐段引用告訴狀與聲明原文）",
+        "Google（教育業務副總裁 Phillips 部落格聲明）",
+        "聯邦貿易委員會消費者保護局局長 Mufarrige（聲明，經 BBC 與 ABC 同文引述）"
+      ],
+      "deck_en": "The largest penalty yet under the children's privacy rule; Google must offer a chatbot-free search option and parental controls without admitting wrongdoing, pending a federal judge's approval",
+      "deck_zh": "為兒童網路隱私保護法規下歷來最大裁罰；Google 須提供不含 AI 功能的搜尋選項與家長開關，且未承認犯行；和解仍待聯邦法官核准，屬執法程序而非集體訴訟",
+      "headline_en": "Google pays $1 billion to settle FTC charges over turning Gemini on by default for children",
+      "headline_zh": "Google 就向兒童預設開啟 Gemini 支付 10 億美元與美國聯邦貿易委員會和解",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "France 24（記錄層來源，法新社稿）：Google 就 AI 搜尋兒童隱私和解 10 億美元（本輪實測擋爬，連結通常可用）",
+          "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T12:24:59Z"
+        },
+        {
+          "outlet": "路透社 12-16：Google 支付 10 億美元並讓學校退出 AI 模式（本輪實測需取用權限，僅確認標題與主題）",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "status": "restricted",
+          "status_code": 401,
+          "checked_at": "2026-12-23T12:25:00Z"
+        },
+        {
+          "outlet": "BBC News 12-16：Google 因把 AI 工具推給兒童與學校付出創紀錄的 10 億美元罰款（本輪實測並全文讀取；含前紀錄對照、員工連署與學區背景）",
+          "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:24:57Z"
+        },
+        {
+          "outlet": "CBS News 12-17：Google 同意紀錄性 10 億美元和解、讓學校退出 AI 搜尋（本輪實測並全文讀取；含不含 AI Overviews、AI Mode 與 Lens 的版本細節）",
+          "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:24:59Z"
+        },
+        {
+          "outlet": "ABC News 12-16：和解義務、刪除個資與不承認犯行（本輪實測並全文讀取；含委員會聲明以 SI 稱人工智慧）",
+          "url": "https://abcnews.com/Business/google-pay-1-billion-schools-opt-ai-settlement/story?id=138983911",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:24:57Z"
+        },
+        {
+          "outlet": "The Register 12-17：逐段引述告訴狀與 FTC 聲明（本輪實測並全文讀取；告訴狀細節的主要依據，含法院核准門檻）",
+          "url": "https://www.theregister.com/legal/2026-12-17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T12:25:04Z"
+        }
+      ]
     }
   }
 }
