@@ -209,6 +209,266 @@
       "body_en": "Mexican President Claudia Sheinbaum said at her regular morning news conference on 16 December that the cooperation framework Mexico announced with Brazil and Canada the previous day would not replace the country's trade relationship with the United States, and that Mexico would keep pressing Washington for an interim deal. \"We do not intend to replace our trade relationship with the United States,\" she said (AP; The Independent). Two-way Mexico-US trade reached a record $872 billion last year, AP reported.\n\nThe friction dates from 11 December, when the Office of the US Trade Representative determined under Section 301 of the Trade Act of 1974 that Mexico's acts, policies and practices on structural excess capacity and production in manufacturing are \"unreasonable\" and burden or restrict US commerce, and are actionable, saying it would propose responsive action at a future date. Ambassador Jamieson Greer said Mexico's policies \"promote structural excess capacity and production, all while Mexico enjoys the most generous market access to the United States\" (USTR). The investigation opened on 11 March alongside 15 other economies.\n\nSheinbaum rejected the findings that Mexico has overcapacity or produces at lower cost and said the issue should be left out of the tariff negotiations (AP). She noted that Mexico's Congress approved a measure raising tariffs on more than 1,400 Asian products by 5 to 50 per cent, and said imports from the region had fallen (AP).\n\nMexico wants relief from the 50 per cent steel and aluminum tariffs, 25 per cent on autos and 10 per cent on goods outside the USMCA, which remains in force during its annual review after Washington declined in July to renew it in its current form (AP; USTR).",
       "body_status": "美方裁定以美國貿易代表辦公室 12-11 新聞稿（ustr.gov，200）與同頁連結的聯邦公報預告版 PDF（ustr.gov，200）為依據，兩者已逐字讀取，裁定日期、301(b) 條據、調查起始日（3-11、另計 15 個經濟體）皆出自該等文件。墨方說法與數字以美聯社記者 Fabiola Sanchez 的記者會報導為主（apnews.com，實測 403 擋爬），並經 The Independent（200，12-16 21:21 GMT 刊出同稿）、Independent Español（200）與 Los Angeles Times en Español（200）三份同稿交叉核對。三國聯合聲明的 6 個面向以墨西哥外交部公布的英文原文逐項核對（200，自報日期 15 de diciembre de 2026）。8,720 億美元、1,400 餘項產品與 5% 至 50% 關稅、以及「亞洲進口已下降」均為美聯社引述墨方說法，本次未見墨西哥聯邦機關的公開統計佐證，故在內文明示出處。",
       "_連結備註": "「找過但已失效」：聯邦公報（federalregister.gov）依其 API 回報的正式網址實測 404、CNN en Español 的報導網址亦實測 404，故裁定文件的出處改用美國貿易代表辦公室網站上的新聞稿與聯邦公報預告版 PDF（皆 200）。"
+    },
+    "N-04": {
+      "body_en": "Banco de Mexico's Governing Board decided on 17 December to keep the target for the overnight interbank interest rate at 6.25%, a move the central bank's monetary policy statement described as a majority decision taken with all five members present. Victoria Rodriguez, Galia Borja, Gabriel Cuadra and Omar Mejia voted to hold, while Jonathan Heath voted for a 25 basis point increase to 6.50 per cent, the statement shows. The meeting was the first since the board cut rates by 25 basis points on 5 November.\n\nThe statement said headline inflation rose from 3.62 per cent in the first half of October to 3.88 per cent in November, driven by non-core prices, while core inflation eased from 3.78 to 3.65 per cent. Banxico raised its headline forecast for the fourth quarter of 2026 to 4.0 per cent from 3.7 per cent, left the core path unchanged and repeated that headline inflation should converge on the 3 per cent target by the end of 2027, adding that the balance of risks remains biased to the upside.\n\nThe board judged that the disinflation process continues, that no generalised price pressures are visible and that peso pass-through to consumer prices would stay limited given prevailing slack. It said keeping the reference rate at the current level for an extended period would support convergence and help absorb external macroeconomic challenges. Since the previous decision the peso has depreciated, short-term local government bond yields have fallen while medium and long yields rose, and the Federal Reserve lifted its target range by 25 basis points in December, the statement added. Banxico's statement carries no publication time; the 13:00 figure in the records layer is the bank's usual announcement slot.",
+      "body_status": "資料綜合自墨西哥央行 12 月 17 日《Anuncio de Política Monetaria》西文官方公告（banxico.org.mx，本輪實測 200，含利率決定、表決分工與通膨預測表，已逐字讀取）與央行員工譯製的英文版（200，央行註明以西文原文為正式文件）、墨西哥商業新聞（mexicobusiness.news，200，4 比 1 表決與 11 月 5 日降息脈絡）、彭博（bloomberg.com，403 擋爬，內容未能讀取，僅標題可供對照）、路透社（reuters.com，401 需權限，未能取文，故不引用其內容）。記錄層原列的 The Rio Times 行事頁本輪查無可達網址。未驗證事項：市場預期乙節無可達來源；公告未自報發布時刻與時區。",
+      "body_zh": "墨西哥央行 12 月 17 日公布貨幣政策公告，利率決策委員會決定把隔夜同業拆借利率目標維持在 6.25%。公告寫道，委員會在 5 名成員全員出席下以多數決做出這項決定，投票支持維持不變的是 Victoria Rodríguez、Galia Borja、Gabriel Cuadra 與 Omar Mejía，Jonathan Heath 則主張上調 25 個基點到 6.50%（據央行公告）。這是央行 11 月 5 日降息 25 個基點後的首次會議（據墨西哥商業新聞、彭博）。\n\n公告指出，自 10 月上半月到 11 月，整體通膨率由 3.62% 升至 3.88%，來自非核心項目價格上揚；核心通膨由 3.78% 降至 3.65%。央行把 2026 年第 4 季整體通膨預測自 3.7% 上修為 4.0%，核心通膨預測維持 3.7%，仍預計整體通膨在 2027 年底回到 3% 目標，並說預測期內的風險平衡仍偏向上行。\n\n央行評估「去通膨進程持續」，未見全面性通膨壓力，匯率波動對消費價格的轉嫁在經濟剩餘條件下有限，現行的貨幣緊縮程度仍在發揮作用；展望來看，把參考利率維持在目前水準「一段較長時間」將有助通膨收斂到目標，也足以因應外部總經環境的挑戰。公告提到，自上次決策以來披索貶值、短期公債利率下降而中長期上升，美國聯準會並在 12 月會議把聯邦資金利率目標區間上調 25 個基點。\n\n記錄層原述的「市場預期按兵不動」，本輪未取得可達且內容可解析的預期調查來源，因此不復述為既成事實；央行公告未載明發布時刻，記錄層的 13:00 是央行一貫的例行公布時間，非文件自報。",
+      "coverage": [
+        "墨西哥央行（Banxico）貨幣政策公告",
+        "墨西哥商業新聞（Mexico Business News）",
+        "彭博（Bloomberg）",
+        "路透社（Reuters）"
+      ],
+      "deck_en": "Banxico's Governing Board, with all five members present, holds the overnight rate at 6.25% by four votes to one as November headline inflation rose to 3.88%",
+      "deck_zh": "利率決策委員會 5 人全員出席、以 4 比 1 決定按兵不動；11 月整體通膨升至 3.88%，央行稱現行利率維持「一段較長時間」有利回到 3% 目標",
+      "headline_en": "Mexico's central bank holds the benchmark rate at 6.25% with one member voting for a hike",
+      "headline_zh": "墨西哥央行維持基準利率 6.25% 僅 1 名理事主張加息",
+      "published": "2026-12-17",
+      "links": [
+        {
+          "outlet": "墨西哥央行（Banxico）12-17 貨幣政策公告（西文官方 PDF；本輪實測 200）",
+          "url": "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:35Z"
+        },
+        {
+          "outlet": "墨西哥央行 12-17 公告英文譯本（Monetary policy statement，PDF；本輪實測 200）",
+          "url": "https://www.banxico.org.mx/publications-and-press/announcements-of-monetary-policy-decisions/%7B2954585B-EE9C-3D26-2139-0C732DF119DE%7D.pdf",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:37Z"
+        },
+        {
+          "outlet": "墨西哥商業新聞（Mexico Business News）：央行維持基準利率於 6.25%",
+          "url": "https://mexicobusiness.news/finance/news/banxico-holds-benchmark-interest-rate-625",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:38Z"
+        },
+        {
+          "outlet": "路透社（Reuters）：央行維持利率於 6.25% 並預告利率將維持穩定（本輪實測 401 需權限，站方擋取用，連結通常可用）",
+          "url": "https://www.reuters.com/world/americas/mexico-central-bank-holds-rate-625-suggests-rates-will-remain-steady-2026-12-17/",
+          "status": "restricted",
+          "status_code": 401,
+          "checked_at": "2026-12-23T09:41:38Z"
+        },
+        {
+          "outlet": "彭博（Bloomberg）：11 月意外降息後央行按兵不動（本輪實測 403 擋爬）",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/banxico-holds-key-interest-rate-at-6-25-after-surprise-cut",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T09:41:35Z"
+        }
+      ]
+    },
+    "N-06": {
+      "body_en": "The Supreme Court agreed on 16 December to hear the Trump administration's appeal in the defamation suit brought by writer E. Jean Carroll, granting the government's petition in United States v. Carroll, docket number 26-142, which the court's online record marks as granted that day. The question is whether the United States may be substituted for President Trump as defendant. The Justice Department moved in April 2025 to recertify that Trump made the statements in his official role, but the Second Circuit refused, holding that the Westfall Act required certification before his 2024 trial. Acting Solicitor General Hashim Mooppan called that reading \"illogical\" and wrote that substitution \"would dispose of the entire suit\", because federal law does not waive immunity for defamation, according to SCOTUSblog.\n\nCarroll sued in 2019, alleging that Trump sexually assaulted her in 1996 and later defamed her by denying the accusation. A jury awarded her $83.3m in January 2024, the Second Circuit affirmed and the full court declined to rehear the case on 29 April 2026, the docket shows. A parallel petition filed by Trump himself, number 26-141, raising presidential immunity, was not acted on and is likely to await the outcome of the government's case. No argument date has been set, DW reported.\n\nCarroll urged the justices to deny both petitions, arguing that Trump had earlier said he was not seeking to \"escape accountability\" and that she could pursue the action after he left office. If the court accepts the government's position the award could be vacated, but that is the department's contention rather than a judicial conclusion. DW reported separately that the department has opened a criminal inquiry into whether Carroll committed perjury in the civil cases, a claim not corroborated elsewhere in this round. The court rejected Trump's appeal in the earlier $5m Carroll judgment in June, SCOTUSblog reported.",
+      "body_status": "一手紀錄：最高法院官網 26-142 號（United States v. E. Jean Carroll, et al.）與 26-141 號（Donald J. Trump v. E. Jean Carroll）案號頁（supremecourt.gov，本輪實測 200，已逐字讀取下級審案號 24-644、再審駁回日 2026 年 4 月 29 日、12 月 16 日核准狀態與雙方律師名單）。SCOTUSblog 12-16 報導（200，含書狀引語，最後更新 12-18）。記錄層原列的德國之聲稿件（dw.com，200，引 AFP／Reuters／dpa；該頁原始碼內含「page not found」字樣，屬版型字串，內文確為本次查證之報導，非軟失效）。路透社同主題稿（reuters.com，401 需權限）未能取文，未引用其內容；由 Google News 換算出的 CNN 網址本輪實測 404，屬明確移除，未收錄。未確定事項：辯論與判決日期、26-141 號案的後續處理；司法部對卡羅爾的刑事偵查僅見於德國之聲。",
+      "body_zh": "美國聯邦最高法院 12 月 16 日公布一紙命令清單，批准司法部就作家卡羅爾（E. Jean Carroll）誹謗案提出的上訴，受理案號 26-142 的「美國訴卡羅爾案」，法院官網紀錄在 12 月 16 日把它標為核准。爭點是時任司法部長 Pamela Jo Bondi 在 2025 年 4 月提出的重新認證，她認為川普發言屬於職務行為，應由聯邦政府取代他成為被告；第二巡迴上訴法院拒絕，理由是《韋斯特法爾法》要求認證必須在 2024 年審判前完成。代理訟務副總長 Hashim Mooppan 稱這個見解「不合邏輯」，並主張若政府取代川普，由於聯邦法律並未就誹謗放棄豁免，全案將一舉了結（據 SCOTUSblog 引述書狀）。\n\n卡羅爾 2019 年提告，指稱 1996 年遭川普性侵，之後又因公開指控而遭川普否認與質疑誠信；2024 年 1 月陪審團裁決 8,330 萬美元賠償，第二巡迴上訴法院維持判決，全院在 2026 年 4 月 29 日拒絕再審（據法院官網紀錄與 SCOTUSblog）。川普另自行提起 26-141 號案，主張總統豁免權，大法官本輪未處理，可能等 26-142 號案結果（據 SCOTUSblog）；法院尚未為本案排定辯論日期（據德國之聲）。\n\n卡羅爾方面主張，川普早先並未在訴訟中主張豁免，還曾表示他不尋求「逃脫責任」，並說她可以在他卸任後繼續訴訟（據 SCOTUSblog 引述答辯書）。需說明的是，若最高法院認定政府可取代川普為被告，這 8,330 萬美元評決可能被撤銷；這是對司法部主張的轉述與推論，不是法院見解。德國之聲並報導，司法部已對卡羅爾展開刑事偵查，檢視她在兩件民事訴訟的證詞是否涉及偽證；該節僅見於這一家報導，尚無獨立驗證。最高法院今年 6 月曾在另一件 500 萬美元的卡羅爾勝訴案中拒絕川普上訴（據 SCOTUSblog）。",
+      "coverage": [
+        "美國聯邦最高法院（26-142、26-141 案號紀錄）",
+        "SCOTUSblog",
+        "德國之聲（DW）",
+        "路透社（Reuters）"
+      ],
+      "deck_en": "The justices on 16 December granted the Justice Department's petition in United States v. Carroll, No. 26-142, over the $83.3m defamation award",
+      "deck_zh": "大法官 12-16 批准司法部就 26-142 號案提出的上訴，審查《韋斯特法爾法》下的重新認證；8,330 萬美元誹謗評決能否確定隨之暫擱",
+      "headline_en": "Supreme Court takes up whether the federal government can replace Trump as defendant in Carroll suit",
+      "headline_zh": "聯邦最高法院准審卡羅爾案上訴 爭政府能否取代川普被訴",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "美國聯邦最高法院 26-142 號案號紀錄（United States v. Carroll；12-16 載明 Petition GRANTED）",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-142.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:40Z"
+        },
+        {
+          "outlet": "美國聯邦最高法院 26-141 號案號紀錄（Trump 自行提起的豁免權上訴，本輪未處理）",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-141.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:42Z"
+        },
+        {
+          "outlet": "SCOTUSblog：法院同意審理川普政府在上訴卡羅爾案（12-16）",
+          "url": "https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:39Z"
+        },
+        {
+          "outlet": "德國之聲（DW，記錄層原列來源）：最高法院將審理川普在卡羅爾案的上訴",
+          "url": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:38Z"
+        },
+        {
+          "outlet": "路透社（Reuters）：最高法院受理司法部就卡羅爾案的上訴（本輪實測 401 需權限，連結通常可用）",
+          "url": "https://www.reuters.com/world/supreme-court-takes-up-justice-department-appeal-trump-loss-e-jean-carroll-2026-12-16/",
+          "status": "restricted",
+          "status_code": 401,
+          "checked_at": "2026-12-23T09:41:40Z"
+        }
+      ]
+    },
+    "N-07": {
+      "body_en": "The Justice Department said on 16 December that Alen Zheng, 20, of Land O'Lakes, Florida, charged with planting an explosive device at MacDill Air Force Base in March, had been arrested by the FBI and had appeared in federal court in Tampa. The Office of Public Affairs release says he placed an improvised explosive device outside the base's visitor centre on 10 March, lit the fuse and drove away, and that the device failed to detonate. He was indicted on 25 March and fled to China, was later expelled by China, arrested by the FBI on 11 December and taken before a US magistrate in Guam on 12 December. The indictment published by the US attorney's office for the Middle District of Florida lists three counts - attempted damage to government property by fire or explosion, unlawful making of a destructive device and possession of an unregistered destructive device - and seeks forfeiture; the charges carry up to 40 years if all are proven.\n\nAttorney general Todd Blanche said \"you can run, but you cannot escape accountability for any act of terrorism on US soil\". FBI director Kash Patel said Zheng had fled to China attempting to evade justice. US attorney Gregory W. Kehoe said the device was placed where visitors, staff and service members could have been harmed. The release notes that an indictment is only an allegation and that a defendant is presumed innocent until proven beyond a reasonable doubt.\n\nDetails reported by local and partisan outlets remain single-sourced. WTSP, citing a detention motion filed on 15 December, reported that the device was found six days later and that Zheng flew to China on a one-way ticket two days after the incident, and that his sister, Ann Mary Zheng, has been charged in a separate indictment and is in custody. Fox News reported that he was born in the United States to Chinese parents who have since been deported, and that he claimed responsibility in a 911 call under the name \"New Weatherman Underground\". The Air Force Office of Special Investigations posted an article headed \"China expels MacDill AFB bombing suspect, advancing AFOSI, FBI investigation\", but the site refused automated retrieval in this round and its text was not used.",
+      "body_status": "一手來源：司法部公眾事務辦公室 12-16 新聞稿「MacDill Air Force Base Bomber Arrested」（justice.gov，本輪實測 200，含 4 位官員具名談話、逮捕與到庭日期、罪名與最高刑期，全文讀取，新聞稿編號 26-1496）；3 月 25 日起訴書 PDF（justice.gov 附件，200，案號 8:26-cr-00102、3 項罪名與法條已逐字核對）。空軍特別調查處稿件（osi.af.mil，403 擋爬，僅標題經 Google News 索引確認，未以其內容作為事實依據）。記錄層原列來源：The Washington Post（washingtonpost.com，本輪實測逾時，屬未能連達而非連結移除）、南華早報（403 擋爬）。其他：WTSP（200，引述羈押聲請）、FOX News（200）、The Washington Times（403 擋爬）。單一來源事項：「父母已被遣返」「New Weatherman Underground」「黑色休旅車」「裝置 6 天後才被尋獲」僅見於媒體引述法院文件，未取得司法部層級的第二驗證；起訴書與新聞稿對逃離時序的用語不同，本文並陳。",
+      "body_zh": "美國司法部 12 月 16 日新聞稿寫道，被控在佛州麥克迪爾空軍基地放置炸彈的 20 歲男子 Alen Zheng 已由聯邦調查局逮捕，並在坦帕聯邦法院出庭。新聞稿指出，他今年 3 月 10 日在基地訪客中心外放置簡易爆炸裝置、點燃引信後駛離，裝置未爆；他 3 月 25 日遭起訴後逃往中國，之後由中國逐出，12 月 11 日被逮捕，12 月 12 日先在關島向聯邦治安法官到庭。司法部公開的起訴書顯示，本案案號為 8:26-cr-00102，3 項指控分別是企圖以火或炸藥損毀政府財產、非法製造破壞性裝置、持有未登記破壞性裝置，若全數成立最重可判 40 年，檢方並請求沒收。\n\n司法部長 Todd Blanche 在新聞稿說：「你跑得掉，但跑不掉在美國土地上任何恐怖主義行為的責任。」聯邦調查局局長 Kash Patel 稱，Zheng 案發後逃往中國意圖規避正義，經該局反恐任務小組與夥伴把他人帶回。佛州中間區聯邦檢察官 Gregory W. Kehoe 說，他故意在可能有訪客、職員與服役人員的軍事基地放置危險炸彈。新聞稿也提醒，起訴僅屬指控，被告未經法院證明前推定無罪。\n\n媒體補充的細節尚未全數取得驗證。WTSP 引述 12 月 15 日羈押聲請報導，監視器畫面顯示他駕黑色休旅車抵達、提袋走向訪客中心，裝置在 6 天後才被尋獲，他事發 2 天後以單程機票飛往中國；其姐 Ann Mary Zheng 另案起訴且在押。福克斯新聞報導他出生在美國、父母為中國籍且近期已被遣返，並稱他在 911 報案電話中以「New Weatherman Underground」名義出面犯案；這些情節未取得第二來源驗證。\n\n美國空軍特別調查處 12 月 17 日官網發布標題為「中國驅逐麥克迪爾基地炸彈嫌犯」的文章，但該站本輪擋爬、內容未能讀取；中國官方對逐出境一事尚無可查證的公開說明。",
+      "coverage": [
+        "美國司法部公眾事務辦公室（新聞稿 26-1496）",
+        "聯邦中佛羅里達區檢察署（3 月起訴書）",
+        "聯邦調查局（FBI）",
+        "美國空軍特別調查處（AFOSI）",
+        "The Washington Post",
+        "南華早報（SCMP）",
+        "FOX News",
+        "WTSP 10 Tampa Bay"
+      ],
+      "deck_en": "The Justice Department says Alen Zheng, 20, was expelled by China, arrested on 11 December and faces three charges carrying up to 40 years",
+      "deck_zh": "司法部：Alen Zheng 今年 3 月在麥克迪爾基地訪客中心外點燃引信但未爆，12 月 11 日被捕；3 項指控最重可判 40 年",
+      "headline_en": "Suspect in MacDill Air Force Base bomb attempt expelled by China and arrested by the FBI",
+      "headline_zh": "空軍基地炸彈未遂嫌犯自中國被逐出境 返美後由調查局逮捕",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "美國司法部公眾事務辦公室：麥克迪爾空軍基地炸彈嫌犯被捕（12-16，新聞稿 26-1496）",
+          "url": "https://www.justice.gov/opa/pr/macdill-air-force-base-bomber-arrested",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:36Z"
+        },
+        {
+          "outlet": "聯邦中佛羅里達區檢察署：3 月 25 日起訴書 PDF（案號 8:26-cr-00102）",
+          "url": "https://www.justice.gov/usao-mdfl/media/1432851/dl?inline",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:38Z"
+        },
+        {
+          "outlet": "WTSP 10 Tampa Bay：麥克迪爾基地炸彈嫌犯經中國逐出後歸案（引 12-15 羈押聲請）",
+          "url": "https://www.wtsp.com/article/news/national/military-news/macdill-bomb-suspect-in-custody-expelled-from-china/67-acfa9a61-67f9-4b48-a1d0-160332fa33f7",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:44Z"
+        },
+        {
+          "outlet": "FOX News：被控鎖定美軍基地的嫌疑人面臨數十年刑期",
+          "url": "https://www.foxnews.com/us/child-chinese-illegal-immigrants-us-custody-connection-attempted-bombing-air-force-base",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:36Z"
+        },
+        {
+          "outlet": "美國空軍特別調查處（AFOSI）：中國驅逐麥克迪爾空軍基地炸彈嫌犯（12-17；本輪實測 403 擋爬）",
+          "url": "https://www.osi.af.mil/News/Article-Display/Article/4681120/china-expels-macdill-afb-bombing-suspect-advancing-afosi-fbi-investigation/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T09:41:34Z"
+        },
+        {
+          "outlet": "The Washington Post（記錄層原列來源；本輪實測逾時，非連結移除）",
+          "url": "https://www.washingtonpost.com/national-security/2026-12-16/suspect-air-force-base-bombing-attempt-expelled-china-arrested-by-fbi/",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T09:42:18Z"
+        },
+        {
+          "outlet": "南華早報（SCMP，記錄層原列來源；本輪實測 403 擋爬）",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3378385/alen-zheng-accused-planting-bomb-us-base-arrested-after-china-kicks-him-out",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T09:41:40Z"
+        },
+        {
+          "outlet": "The Washington Times：出生美國籍的嫌犯因軍基地炸彈案被捕（本輪實測 403 擋爬）",
+          "url": "https://www.washingtontimes.com/news/2026/dec/16/birthright-baby-arrested-fbi-connection-bombing-plot-us-military-base/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T09:41:42Z"
+        }
+      ]
+    },
+    "N-08": {
+      "body_en": "A federal court in the Northern District of New York ordered on 10 December that about $3.27m in frozen funds linked to North Korea be handed to the parents of Otto Warmbier, Fred and Cindy Warmbier, according to the court document described by Yonhap News Agency, Voice of America and NK News. The money belongs to Iran's Bank Sepah and is held by the New York State Comptroller's office; it has been blocked by the US Treasury under North Korea sanctions regulations since about January 1995. The court found that the bank \"was an agency or instrumentality of North Korea under TRIA at the time the funds were blocked\", referring to the Terrorism Risk Insurance Act of 2002, and recorded that neither North Korea nor Bank Sepah had appeared or responded. The comptroller must transfer the funds, plus accrued interest, to the family's lawyers within 10 business days.\n\nThe ruling came about a month after the couple filed a motion on 3 November seeking a turnover order and final judgment, and VOA named Lawrence Kahn as the judge who issued it. Warmbier entered North Korea in late 2015, was sentenced in 2016 to 15 years of hard labour for allegedly trying to take a propaganda poster, was returned to the United States in a coma in June 2017 and died days later. Pyongyang denies mistreating him, saying he fell into a coma after contracting botulism and taking a sleeping pill. A US court awarded the family about $501m against North Korea in December 2018.\n\nVOA reported that a court had also authorised the transfer of about $17.13m linked to the proliferation network of Pakistani nuclear scientist A. Q. Khan in June 2026, bringing authorised transfers to the family this year to about $20.4m, and said it was unclear whether that earlier sum had been received. Those figures were not corroborated by a second outlet in this round, and the text of the December order could not be retrieved for comparison.",
+      "body_status": "資料綜合自聯合新聞通訊社（en.yna.co.kr，200，該社自述取得法院文件，裁定要旨與引語出自該文）、美國之音（voanews.com，200，含裁定日 12-10、法官 Lawrence Kahn、11-3 聲請與歷年追繳金額）、NK News（200）、WCPO 9（200，辛辛那提地方報導）、Korea Herald（200，轉載聯合新聞稿）、USA Today（402 需付費或登入，未能取文）、The Washington Post（記錄層原列來源，本輪實測逾時）、Channels Television（記錄層原列來源，403 擋爬）。裁判原文未能取得：CourtListener 查詢本輪逾時、其 API 回 401 需認證，PACER 需登入，因此裁定全文與附表未經原文核對，金額與日期以報導為準。判賠總額三家口徑不同（聯合新聞 501 億美元、NK News 5 億美元、美國之音約 5.01 億美元），本文採含利息精算的美國之音口徑並註明差異。",
+      "body_zh": "紐約北區聯邦法院 12 月 10 日裁定，將一筆約 327 萬美元與北韓相關的遭凍結款項交付華姆比爾（Otto Warmbier）的父母 Fred 與 Cindy，並命紐約州主計處在 10 個營業日內把款項連同累計利息匯給他們的代理律師（據聯合新聞取得之法院文件、美國之音、NK News）。這筆資金屬於伊朗塞帕銀行（Bank Sepah），由紐約州主計處保管，自 1995 年 1 月前後依美國財政部對北韓的制裁規定被凍結。裁定認定，在款項被凍結的當時，塞帕銀行「屬於《2002 年恐怖主義風險保險法》下的北韓機構或工具」，並記載北韓與塞帕銀行均未出庭或提出回應（同上）。\n\n程序上，華姆比爾夫婦在 11 月 3 日提出移轉命令與最終判決的聲請，約 1 個月後裁定作出，承審者為法官 Lawrence Kahn（據美國之音）。華姆比爾 2015 年底進入北韓、2016 年因被控企圖竊取宣傳標語被判 15 年苦役，2017 年 6 月以昏迷狀態返美、返國後 6 天去世；北韓否認虐待，稱他是感染肉毒桿菌並服用安眠藥後昏迷（據美國之音、聯合新聞）。2018 年 12 月，美國法院就其死亡對北韓判給約 5.01 億美元，認定北韓當局涉及「酷刑、擄人與法外處決」（據美國之音；聯合新聞寫 501 億美元、NK News 寫 5 億美元，本文以 5.01 億美元為準）。\n\n追繳進度方面，美國之音報導，今年 6 月另有法院裁准把與巴基斯坦核科學家 A. Q. Khan 擴散網絡相關的約 1,713 萬美元移轉給華姆比爾父母，加上本次，2026 年經法院授權移轉的資產約 2,040 萬美元；該報導並說尚不清楚家屬是否已收到前筆款項。這幾項金額僅見於美國之音一家報導，本輪未取得第二家獨立驗證，也未取得裁定原文可比對。",
+      "coverage": [
+        "美國紐約北區聯邦法院裁定（原文未能取得）",
+        "聯合新聞通訊社（Yonhap）",
+        "美國之音（VOA）",
+        "WCPO 9 Cincinnati",
+        "NK News",
+        "The Washington Post"
+      ],
+      "deck_en": "A federal court in New York ruled on 10 December that a Bank Sepah account frozen since 1995 was an instrumentality of North Korea and ordered $3.27m transferred",
+      "deck_zh": "紐約北區聯邦法院 12-10 認定伊朗塞帕銀行帳戶在 1995 年被凍時屬北韓的機構或工具，命州主計處 10 個營業日內移轉；2018 年判賠 5.01 億美元、至今絕大部分未獲清償",
+      "headline_en": "US court lets Warmbier's parents collect $3.27m in frozen funds linked to North Korea",
+      "headline_zh": "美法院裁准華姆比爾父母執行遭凍結的北韓相關資產 327 萬美元",
+      "published": "2026-12-16",
+      "links": [
+        {
+          "outlet": "聯合新聞通訊社（Yonhap，自述取得法院文件）：美法院裁准 327 萬美元北韓相關資產交付華姆比爾家屬",
+          "url": "https://en.yna.co.kr/view/AEN20261215011100315",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:44Z"
+        },
+        {
+          "outlet": "美國之音（VOA）：法院命令移轉 327 萬美元凍結款項給華姆比爾家屬",
+          "url": "https://www.voanews.com/a/us-court-orders-transfer-of-3-27-million-in-frozen-north-korea-linked-funds-to-family-of-former-detainee/8236776.html",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:41Z"
+        },
+        {
+          "outlet": "WCPO 9 Cincinnati：法官命支付 327 萬美元給華姆比爾父母",
+          "url": "https://www.wcpo.com/news/local-news/hamilton-county/cincinnati/judge-orders-3-27m-paid-to-parents-of-otto-warmbier-who-died-after-north-korea-detention",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:43Z"
+        },
+        {
+          "outlet": "NK News：華姆比爾家屬再取得 327 萬美元與北韓相關資金",
+          "url": "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:38Z"
+        },
+        {
+          "outlet": "Korea Herald：美法院命令移轉 327 萬美元北韓相關資產",
+          "url": "https://www.koreaherald.com/article/10970554",
+          "status": "ok",
+          "status_code": 200,
+          "checked_at": "2026-12-23T09:41:37Z"
+        },
+        {
+          "outlet": "USA Today：華姆比爾家屬獲准執行遭凍結的北韓相關資產（本輪實測 402 需付費或登入）",
+          "url": "https://www.usatoday.com/story/news/nation/2026-12-15/otto-warmbier-family-awarded-frozen-north-korean-assets/93249256007/",
+          "status": "restricted",
+          "status_code": 402,
+          "checked_at": "2026-12-23T09:41:40Z"
+        },
+        {
+          "outlet": "The Washington Post（記錄層原列來源；本輪實測逾時，非連結移除）",
+          "url": "https://www.washingtonpost.com/world/2026-12-16/otto-warmbier-parents-awarded-327m-frozen-north-korean-funds/",
+          "status": "timeout",
+          "status_code": null,
+          "checked_at": "2026-12-23T09:42:08Z"
+        },
+        {
+          "outlet": "Channels Television（記錄層原列來源；本輪實測 403 擋爬）",
+          "url": "https://www.channelstv.com/2026-12-16/us-court-awards-over-3m-to-parents-of-student-who-died-after-n-korea-detention/",
+          "status": "blocked",
+          "status_code": 403,
+          "checked_at": "2026-12-23T09:41:35Z"
+        }
+      ]
     }
   }
 }
