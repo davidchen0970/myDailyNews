@@ -131,6 +131,31 @@
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
+  const DISCLOSURE = DATA.disclosure || {};
+
+  const disclosureText = (slot) => {
+    const one = (DISCLOSURE.texts || {})[slot];
+    if (!one) return "";
+    const line = S.lang === "en" ? one.en : one.zh;
+    return typeof line === "string" ? line : "";
+  };
+
+  const bylineSlot = (it) => {
+    const states = DISCLOSURE.byline_states || {};
+    return it && it.enriched ? states.enriched : states.plain;
+  };
+
+  function renderDisclosure() {
+    const mounts = DISCLOSURE.mounts || {};
+    Object.keys(mounts).forEach((place) => {
+      const node = el(mounts[place]);
+      if (!node) return;
+      const line = disclosureText(place);
+      node.hidden = !line;
+      node.textContent = line;
+    });
+  }
+
   function hl(text) {
     const safe = esc(text);
     const term = S.q.trim();
@@ -421,8 +446,13 @@
         S.lang === "en" ? t("pendingTrans") : t("pendingHead"))}</p>`;
 
     if (deck) html += `<p class="deck">${hl(deck)}</p>`;
-    if (it.byline) html += `<p class="byline">${esc(it.byline)}${
-      it.published ? "・" + esc(it.published) : ""}</p>`;
+    if (it.byline || it.published || disclosureText(bylineSlot(it))) {
+      html += `<p class="byline">`
+        + (it.byline ? esc(it.byline) : "")
+        + (it.byline && it.published ? "・" : "")
+        + (it.published ? esc(it.published) : "")
+        + `<span class="byline-ai">${esc(disclosureText(bylineSlot(it)))}</span></p>`;
+    }
 
     html += `
       <div class="dateline">
@@ -717,6 +747,7 @@
 
     renderStory();
     syncViews();
+    renderDisclosure();
     el("themeBtn").textContent = themeLabel();
     const d = DATA.days.find((x) => x.day === S.day);
     el("mhDate").textContent = S.day === "*" ? (T[S.lang].indexTitle) : (S.day || "—");
