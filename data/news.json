@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:22:28Z",
+ "generated_at": "2026-12-24T10:18:58Z",
  "source_dirs": [
   "staging"
  ],
@@ -41213,7 +41213,7 @@
  ],
  "build": {
   "version": "wp10-1",
-  "fingerprint": "e130c35262c55966e5459be025f64f0ad0f1b0eb6cc9b716a91738f504b65fc3",
+  "fingerprint": "c60e042ea2344fa8d109bb94f27b4352eda38ddf4ad03651b62086c538431b51",
   "inputs": {
    "staging/2026-12-15/國際重大新聞分洲彙整.md": "37e9759ef7c50c6a",
    "staging/2026-12-16/enrich.africa.json": "f9a2fea87443eed7",
@@ -41232,9 +41232,10 @@
    "staging/2026-12-17/enrich.southamerica.json": "a46e5199d818c51b",
    "staging/2026-12-17/tasks.json": "216a00b9c06a071a",
    "staging/2026-12-17/國際重大新聞分洲彙整.md": "b6bfffcef4e4ab44",
+   "staging/2026-12-24/國際重大新聞分洲彙整.md": "49ca50bcb317dccc",
    "data/sources-zh.json": "9d71ee064aca3efd",
-   "tools/inventory.toml": "265fcba3e90a4583",
-   "tools/tz_tables.toml": "114ded45b2e0c142"
+   "tools/rules/inventory.toml": "265fcba3e90a4583",
+   "tools/rules/tz_tables.toml": "114ded45b2e0c142"
   },
   "rules": 161
  }
