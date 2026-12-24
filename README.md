@@ -17,6 +17,21 @@ python3 -m http.server 8080      # http://localhost:8080
 直接雙擊 `index.html` 也能跑，資料以 `data/news.js` 注入，`file://` 下正常。
 `data/` 是建置產物，倉庫裡已附一份現成的，所以 clone 下來不跑建置也能直接開啟。
 
+## 開始新的一天
+
+新的一天不必手工建檔，一行起步：
+
+```bash
+tools/scripts/run_day.sh --dry-run     # 只印將做什麼，不動任何檔案
+tools/scripts/run_day.sh               # 建今天的檔，然後把本機管理介面開在背景
+```
+
+它依序跑環境自檢、建立當日骨架、回報當日還差什麼，最後把管理介面留在背景。
+要它連派工一起跑，加 `--dispatch`：每批 1、2、3 或 5 則，同一大洲不並行，
+一批跑完才派下一批。它不推送，也不代人決定哪一天上站。
+完整的七個步驟與做錯後的挽回，寫在
+[`tools/docs/OPERATIONS.md`](tools/docs/OPERATIONS.md)。
+
 ## 兩層資料架構
 
 介面要顯示大標、小標、全文與連結，但每日手寫的報告只有一句式中肯描述。
@@ -40,6 +55,13 @@ python3 -m http.server 8080      # http://localhost:8080
 
 兩層以表格編號（`A-01`）對應。沒有補強過的項目照樣上線，
 介面會明確標示「大標與小標待補」，不會用別的語言的內容冒充。
+
+兩層的檔都要**先在場**，內容才可以後續補：工具只改既有檔案，不會由收納這一步建立新檔。
+缺記錄層骨架時第一批收不進去，缺補強檔時那一洲的事後補抓同樣被擋在隔離區、產出原地保留。
+所以一天進場時要有記錄層的 6 個洲標題與 6 欄表頭（兩者都是解析契約，表頭同時是派工編號的起點），
+以及補強層的 6 份 `stories` 為空的 JSON，這一步 `tools/scripts/run_day.sh` 會一次做齊。
+封面用的「一分鐘摘要」與「搜集方法與時間基準」兩節由編輯者補寫，
+且摘要自報的則數必須等於實際可解析的則數，不符會攔截發布。
 
 補強檔的頂層 `day_en` 放**這一天報告層的英文**，供封面使用：
 
@@ -172,6 +194,10 @@ staging/                  記錄層（Markdown）與補強層（JSON）
 data/news.json            建置產出，供 http:// 服務使用
 data/news.js              同一份資料的 js 包裝，讓 file:// 直接開啟也能讀
 data/sources-zh.json      來源中文名對照表
+tools/                    產製流程工具（Git submodule）
+tools/news                命令面唯一入口
+tools/scripts/run_day.sh  一行起步：自檢 → 當日骨架 → 狀態 → 本機管理介面
+tools/docs/OPERATIONS.md  維運手冊：七個步驟、挽回、界線
 tools/build_data.py       Markdown + 補強檔 → data/
 tools/tz_resolve.py       時區縮寫解析（build_data.py 的相依）
 ```
