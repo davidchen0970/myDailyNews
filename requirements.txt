@@ -1,3 +1,6 @@
-pytest>=8.0.0
-pytest-cov>=5.0.0
-ruff>=0.3.0
+# Test and lint toolchain for Tools CI. Kept identical to tools/requirements.txt
+# so both repos resolve the same ruff rule set. Pinned to stop a new release
+# from changing the enforced rules under CI; bump deliberately.
+pytest==9.2.0
+pytest-cov==7.1.0
+ruff==0.17.8
