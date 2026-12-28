@@ -21,11 +21,20 @@ jobs:
   test-and-build:
     runs-on: ubuntu-latest
 
+    permissions:
+      contents: read
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           submodules: recursive
+          # The tools submodule is a private repo and the default GITHUB_TOKEN
+          # cannot read another repository. Add a fine-grained PAT with
+          # Contents: Read-only on myDailyNews-tools as SUBMODULE_READ_TOKEN and
+          # this step picks it up with no further edit; while the secret is
+          # absent it falls back to the default token.
+          token: ${{ secrets.SUBMODULE_READ_TOKEN || github.token }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
