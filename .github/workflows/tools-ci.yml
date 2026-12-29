@@ -61,8 +61,21 @@ jobs:
 
       - name: Test build pipeline
         run: |
-          # Verify the main build script runs
-          python3 tools/build_data.py
+          # A rebuild must equal what the site is serving. `.news/` is this repo's own runtime
+          # state and is not checked in, so the publish day set is taken from the committed
+          # product itself: the question this step asks is "does rebuilding data/news.json
+          # change it?", and that question can only be asked against the file on disk.
+          python3 - <<'EOF'
+          import json, pathlib
+          product = json.load(open("data/news.json", encoding="utf-8"))
+          days = sorted({item["day"] for item in product["items"]})
+          folder = pathlib.Path(".news/state")
+          folder.mkdir(parents=True, exist_ok=True)
+          (folder / "publish_days.json").write_text(
+              json.dumps({"days": days}, ensure_ascii=False), encoding="utf-8")
+          print("發布日期:", days, "｜站上筆數:", len(product["items"]))
+          EOF
+          python3 tools/build_data.py --check
 
       - name: Verify build artifacts
         run: |
