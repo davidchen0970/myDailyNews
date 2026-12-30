@@ -48,10 +48,23 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
+      - name: Install CJK fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-wqy-zenhei
+          fc-cache -f
+          fc-list :lang=zh-tw | head -n 3
+
       - name: Lint and formatting check
         run: |
-          # Check syntax errors and code style
-          ruff check tools/newslib tools/tests tools/build_data.py
+          # Check syntax errors, style and formatting on the maintained tool files
+          ruff check tools/newslib tools/news_server tools/tests tools/build_data.py tools/scripts/check_product.py
+          ruff format --check tools/scripts/check_product.py tools/newslib/alerts.py tools/newslib/janitor.py tools/newslib/sources/candidates.py tools/news_server/notify.py
+
+      - name: Check policy fingerprints
+        working-directory: tools
+        run: |
+          python3 -m newslib.policy
 
       - name: Run unit tests
         working-directory: tools
@@ -79,8 +92,8 @@ jobs:
 
       - name: Verify build artifacts
         run: |
-          # Verify the data build artifacts exist and are not empty
-          test -s data/news.json || { echo "data/news.json is missing or empty"; exit 1; }
+          # Validate the product as JSON and contract, not only that it is non-empty
+          python3 tools/scripts/check_product.py data/news.json
           test -s data/news.js || { echo "data/news.js is missing or empty"; exit 1; }
           
           # Verify the artifact permission is 0644 (-rw-r--r--)

@@ -177,5 +177,6 @@ data/news.js              同一份資料的 js 包裝，讓 file:// 直接開�
 data/sources-zh.json      來源中文名對照表
 tools/                    產製流程工具與維運手冊（Git submodule）
 tools/build_data.py       Markdown + 補強檔 → data/
-tools/tz_resolve.py       時區縮寫解析（build_data.py 的相依）
+tools/newslib/timezone/resolver.py  時區縮寫解析（build_data.py 的相依）
+tools/docs/OPERATIONS.md  維運手冊（每日流水線、自動發布、監控與維護）
 ```

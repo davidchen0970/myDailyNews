@@ -37,6 +37,45 @@ jobs:
 
           echo "Required website files exist."
 
+      - name: Validate product data
+        run: |
+          set -e
+          python3 - <<'PY'
+          import json, pathlib, sys
+          path = pathlib.Path("data/news.json")
+          if not path.is_file():
+              print(f"✗ 找不到產物：{path}", file=sys.stderr)
+              sys.exit(1)
+          try:
+              data = json.loads(path.read_text(encoding="utf-8"))
+          except (OSError, UnicodeDecodeError, json.JSONDecodeError) as err:
+              print(f"✗ 無法解析 data/news.json：{err}", file=sys.stderr)
+              sys.exit(1)
+          if not isinstance(data, dict):
+              print("✗ data/news.json 頂層不是物件", file=sys.stderr)
+              sys.exit(1)
+          required = ("generated_at", "source_dirs", "continents", "grades",
+                      "disclosure", "days", "items", "build")
+          missing = [key for key in required if key not in data]
+          failures = []
+          if missing:
+              failures.append("缺少頂層鍵：" + "、".join(missing))
+          for key in ("days", "continents", "source_dirs"):
+              if not isinstance(data.get(key), list) or not data.get(key):
+                  failures.append(f"{key} 必須是非空陣列")
+          if not isinstance(data.get("generated_at"), str) or not data["generated_at"].strip():
+              failures.append("generated_at 必須是非空字串")
+          items = data.get("items")
+          if not isinstance(items, list) or not items:
+              failures.append("items 必須是非空陣列（至少 1 則）")
+          if failures:
+              print("✗ 產物驗證失敗：data/news.json", file=sys.stderr)
+              for failure in failures:
+                  print(f"  - {failure}", file=sys.stderr)
+              sys.exit(1)
+          print(f"✓ 產物驗證通過：data/news.json（{len(items)} 則）")
+          PY
+
       - name: Validate JavaScript
         run: |
           set -e
