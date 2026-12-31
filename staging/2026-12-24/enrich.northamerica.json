@@ -1,0 +1,583 @@
+{
+  "stories": {
+    "N-01": {
+      "headline_zh": "川普表明將簽署收緊對華先進晶片出口的國會法案",
+      "headline_en": "Trump says he will sign a bill tightening exports of advanced AI chips to China",
+      "deck_zh": "《2026 年出口管制現代化法》（案號 S. 6088）由參議院 12 月 20 日以一致同意通過、眾議院 12 月 21 日以 331 票對 0 票通過，當天送交總統。川普 12 月 24 日以電話受訪說會簽署，中國外交部發言人與中國駐美使館同日警告將「堅決反制」。本輪實查白宮官方發布頁，未見 12 月 24 日完成簽署的紀錄；多家報導依憲法「10 天、星期日除外」的規定，把決定期限寫為 1 月 1 日。",
+      "deck_en": "The Senate cleared S. 6088 by unanimous consent on 20 December and the House passed it 331-0 on 21 December, presenting it to the president the same day. Trump told NBC News by telephone on 24 December that he would sign it, while China's foreign ministry spokesman and its Washington embassy warned the same day of resolute countermeasures. A check of the White House releases page found no record of a signature on 24 December, and news reports count the constitutional 10-day window, Sundays excepted, as ending on 1 January.",
+      "body_zh": "美國總統川普 12 月 24 日在佛州以電話受訪時告訴全國廣播公司（NBC News），他將簽署國會這一周一致通過、收緊先進人工智慧晶片與晶片製造設備對中國出口的《2026 年出口管制現代化法》（Export Controls Modernization Act of 2026，案號 S. 6088）。「I think it's a bill that can cause lots of problems but I'm going to sign it」與「I'm not going to do a veto」是他給全國廣播公司的兩句話，簽署時點他說成「soon, as it gets sent to me」。據路透社 12 月 24 日駐華盛頓電稿（記者 Courtney Rozen、Anhata Rooprai 等；本輪以《環球郵報》與 Yahoo 財經的全文轉載版本核對，路透社原站回應 401），川普在接受全國廣播公司專訪之後，晚間在佛州棕櫚灘的海湖俱樂部再次表示會先讀法案再簽署。全國廣播公司寫道，他當場對著記者說「we want to guard our elite chips, but other chips we want to sell」，把較屬標準規格的晶片列入可外銷項目，並說「that's what the bill says」。\n\n這個立場在 48 小時之內轉變。全國廣播公司與路透社同一電稿都提到，川普 12 月 22 日被問到是否簽署時只回答「We'll see」；12 月 23 日凌晨他以簡訊告訴《華爾街日報》，「The chip market is crashing!」，並認為新管制「would likely cause a large-scale trade war, and worse」。全國廣播公司把不與國會正面衝突的原因，歸於民主黨在 11 月中期選舉後將於明年 1 月收回眾參兩院多數、白宮因此釋放出在某些議題上與民主黨合作的訊號；此屬該媒體的政治解讀，白宮未公開回應。同一篇報導另引述一位知情人士說，白宮近來曾代川普向國會議員表示，他認為新的出口管制可能引發「第三次世界大戰」，指的是中國對台灣的企圖；這個說法只有單一方消息來源，尚無獨立驗證。哥倫比亞廣播公司則報導，川普在 12 月 23 日那則簡訊裡本來就寫道「Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?」，該簡訊最早由 Axios 報導；白宮轉述與川普本人簡訊是兩件事，此處並陳。12 月 27 日川普改口說不簽署、但也不否決，讓法案自動生效（全國廣播公司與哥倫比亞廣播公司報導，屬本日之後的發展，日期如實標註）。\n\n法案本身的內容以美國政府出版局收錄的國會通過版本全文為依據（本輪實際下載 31 萬位元組並做文字擷取核對）。該法的正式名稱是「要求商務部工業與安全副部長就特定積體電路的出口、再出口或境內移轉核發許可，以及其他目的」的法案，第 1 條訂定簡稱為《2026 年出口管制現代化法》。條文重點有 5 項：其一，對「受管制積體電路」與「限制級積體電路」出口到「關注國家」境內的實體、或最終母公司設於該國的企業，一律要求許可，且不得以一般許可（general license）取代；其二，核准「受管制」層級的許可之前，至少要提前 15 天把申請書與擬核發許可送交國會主管委員會，內容須揭露晶片的出口管制分類編號與技術參數、最終收貨人或使用者等資訊；其三，「限制級積體電路」出口到關注國家境內實體、或被列名為中國軍力公司的企業及其母子公司，應一律否准；其四，其餘情形一律以「否准推定」（presumption of denial）審查；其五，法案要求生效後 60 天內就「遠端存取」晶片運算發布管制規則、180 天內向國會提出「美國人工智慧勝利戰略」，並在 90 到 150 天內完成與盟友同步管制晶圓製造設備的規範與報告，條文另設一次性的期限豁免。「晶片安全」章節把位置驗證、定期實地稽核與清點、由美國總部企業或其子公司提出的定期申報等列為可採的安全機制，並要求評估附帶安全機制的可行性，其中明文把「kill switch 或地理圍欄」這類可能妨礙產品功能的設計列為需審慎評估的選項。\n\n技術門檻同樣寫在通過版本裡。「限制級」定義在單一或多個數位處理單元的總處理效能達 21,000 以上、或總 DRAM 頻寬達 6,500 GB/s 以上；「受管制」的範圍對齊出口管制分類編號 3A090 或 4A090（含功能相當或實質相似者），以及總處理效能 4,800 以上、或 2,400 以上搭配性能密度 1.6 以上、或 1,600 以上搭配性能密度 3.2 以上等參數組合，DRAM 頻寬與互連頻寬亦另設門檻。條文把「關注國家」指向出口管理條例國別組 D:5 所列國家與全面武器禁運對象，並明列香港與澳門特別行政區；非資料中心用途的產品、以及非圖形處理器類的中央處理器被排除在外。工業與安全副部長在法案生效 18 個月之後，得經聯邦公報公告並通報國會的程序調整上述技術參數。半島電視台把法案寫成「對輝達 Blackwell 等級與同等效能晶片對華出口禁止至少 18 個月」；本輪逐條讀過的通過版本中，18 個月是技術參數可開始調整的時點，條文並未以「18 個月」作為禁止期限，兩家說法不同此處並陳。中國商務部 12 月 22 日答記者問則把法案拆解為《硬體技術控制多邊協同法案》（MATCH 法案）、《人工智慧監管法案》、《晶片安全法案》、《阻止美國人工智慧被竊取法案》與《2018 年出口管制改革法》修訂法案等內容的合計；這份清單出自中方對美國法案的描述，與本輪讀過的通過版本在「盟友設備管制、晶片位置驗證、遠端存取」3 個面向一致。\n\n立法歷程有兩份一手文件可互相比對。美國政府出版局收錄的《國會紀錄》2026 年 12 月 21 日眾院頁面寫明，表決以電子投票進行，結果為贊成 331 票、反對 0 票、未投票 101 票（第 382 號唱名表決，逐字紀錄見第 H8153 到 H8154 頁）；參議院在 12 月 20 日以一致同意通過同一版本，眾院通過當天即送交總統。全國廣播公司說，依國會官網的送達紀錄，川普必須在 1 月 1 日之前簽署或否決，否則法案自動成為法律；哥倫比亞廣播公司說明憲法第 1 條第 7 節給總統 10 天、星期日除外，並寫出新屆國會 1 月 3 日開議前議員仍可表決推翻否決。本輪對國會官網的請求回應 403 擋爬，條文與表決紀錄改以政府出版局的通過版本與國會紀錄頁面核對。眾議院外交委員會主席馬斯（Brian Mast）與中國問題特別委員會主席穆勒納（John Moolenaar）都在 12 月 21 日發表聲明支持該案；後者的聲明寫道，這條文「打擊像 Megaspeed 這類晶片走私」。\n\n北京在同一天給出多層回應。中國駐美使館 12 月 24 日給路透社的書面聲明說：「China once again calls on the US to stop politicizing and weaponizing trade and tech issues and halt the legislation process」，並說「Otherwise, China will respond with resolute countermeasures.」。外交部發言人郭嘉昆 12 月 24 日在例行記者會回應法國新聞社提問，外交部官網的英文逐字稿寫道，該立法「is a serious departure from the common understanding between the two presidents and the arrangement agreed at the China-U.S. economic and trade consultations」，若付諸實施「will seriously jeopardize the international economic and trade order, destabilize global semiconductor industrial and supply chains」，又說「Nobody, not even the U.S. itself, stands to gain from such a regressive move」。新華社 12 月 24 日英文電以同一立場發稿。更早的 12 月 22 日，中國商務部發言人已在答記者問中以「泛化國家安全」「長臂管轄」「嚴重損害他國主權」定性美國立法，並說「如美方一意孤行，中方必將堅決采取措施予以反制」（本輪取得的是簡體原文頁面，此處轉寫為繁體）。12 月 25 日商務部再度以答記者問說「中方必將堅決反制」、人民日報同日發表社論稱外部壓力將成為中國技術突破的墊腳石；這 2 節屬 12 月 24 日之後的發展，日期如實標註。\n\n產業與盟友端的說法來自報導與分析師評論，屬觀點而非官方立場。路透社說，法案要求荷蘭與日本等晶圓製造設備供應國收緊對中國的出口，否則面臨美方單方管制，可能波及超微半導體（AMD）、博通（Broadcom）與 ASML 的銷售；該社並寫道，日本與荷蘭駐美大使館當時未回應置評請求。Moor Insights and Strategy 分析師 Anshel Sag 對路透社說，法案「definitely impede sales abroad」；Seaport Research Partners 分析師 Jay Goldberg 說美國晶片公司「very adept at negotiating loopholes in these laws」。DGA Group 合夥人保羅·特里奧羅（Paul Triolo）就中國可能以稀土反制的情報評論說，那會「dramatically raise the stakes」並讓華府與盟友的自家產業受到波及。事件背景是輝達（Nvidia）與通路商 Megaspeed 相關的晶片分流風波：路透社報導，關於輝達執行長 Jensen Huang 的婚外情報導流出後，國會對該公司對華交易的審查轉趨嚴格，其中有美方官員指稱一名當事人與中國情報單位有關，中方否認該項指控，路透社則說未能聯繫到當事人本人。\n\n尚未查證到的部分有 3 項。第一，12 月 24 日當天是否完成簽署：本輪實查白宮「簡報與聲明」索引頁（12 月 31 日取回），12 月 24 日只列「國會法案 H.R. 11270 簽署成法」與耶誕文告，未見本法案的簽署新聞稿，白宮也未公布簽署紀錄。第二，中國可能反制的項目與時間表官方未說明，「全面禁止稀土出口」僅見於路透社 12 月 23 日的獨家報導（本輪原站回應 401，內容以亞洲新聞台與 Yahoo 財經的全文轉載核對，兩家刊載的是同一路透社稿，未見第二家獨立採訪），該稿自己也寫「路透社無法確定北京是否已決定實施」。第三，白宮向國會傳達「第三次世界大戰」疑慮一說出自全國廣播公司引述一位知情人士。",
+      "body_en": "President Donald Trump told NBC News by telephone from Florida on 24 December that he would sign the Export Controls Modernization Act of 2026 (S. 6088), the bill both chambers of Congress passed unanimously this week to tighten restrictions on exports of advanced artificial-intelligence chips and chipmaking equipment to China. \"I think it's a bill that can cause lots of problems but I'm going to sign it,\" he said. \"I'm not going to do a veto.\" He put the timing as \"soon, as it gets sent to me\". According to Reuters' Washington dateline of 24 December, checked in the full reprints published by The Globe and Mail and Yahoo Finance (Reuters itself returned HTTP 401 to this batch), Trump restated the intention later that evening at his Mar-a-Lago club in Palm Beach. NBC News reported him telling reporters there: \"we want to guard our elite chips, but other chips we want to sell\", adding \"that's what the bill says\".\n\nThe position had shifted within 48 hours. NBC News and the Reuters dispatch both record that on 22 December Trump answered a question about signing with \"We'll see\", and that in the early hours of 23 December he told The Wall Street Journal by text message that \"The chip market is crashing!\" and that the new controls \"would likely cause a large-scale trade war, and worse\". NBC News attributed his decision not to fight Congress to the Democrats' takeover of both chambers in January after November's midterm elections; that is the outlet's political reading and the White House did not respond to it publicly. The same report, quoting one person familiar, said the White House had told members of Congress on Trump's behalf that he believed the controls could trigger \"World War III\" with reference to China's ambitions toward Taiwan; this claim rests on a single source and has not been independently verified. CBS News reported that Trump's own 23 December text already asked \"Why do we want to pick a fight with China, a fight that could end up, literally, in World War III?\", a message first reported by Axios; the White House account and the president's own text are separate items and are presented here side by side. On 27 December Trump said he would neither sign nor veto, letting the bill become law without his signature (NBC News and CBS News; a development after 24 December, dated as such).\n\nThe text of the law is taken from the enrolled version published by the Government Publishing Office, which this batch downloaded (314,201 bytes) and parsed. Its formal title is an act requiring the Under Secretary of Commerce for Industry and Security to require a licence for the export, reexport or in-country transfer of certain integrated circuits, and section 1 gives it the short title Export Controls Modernization Act of 2026. Five elements stand out. First, a licence is required for exporting \"covered\" and \"restricted\" integrated circuits to entities located in, or whose ultimate parent is headquartered in, a country of concern, and a general licence may not be used instead. Second, before approving a covered-circuit licence the Under Secretary must send the application and the proposed licence to the appropriate congressional committees at least 15 days in advance, disclosing the export control classification number, technical parameters and ultimate consignee or end user. Third, licences for restricted integrated circuits to entities in a country of concern, or to firms identified as Chinese military companies and their parents or subsidiaries, must be denied. Fourth, all other applications are reviewed under a presumption of denial. Fifth, the law sets deadlines: final rules on remote access to chip compute within 60 days, an \"American Artificial Intelligence Victory Strategy\" to Congress within 180 days, and regulations and reports on aligning controls on semiconductor manufacturing equipment with allied supplier countries within 90 to 150 days, with a one-time waiver. The chip-security section lists location verification, periodic on-site audits and inventories and periodic attestations by US-headquartered firms as acceptable mechanisms, and treats options such as a kill switch or geofencing that may hinder functionality as items requiring careful assessment.\n\nThe thresholds are in the same text. A \"restricted integrated circuit\" is one with total processing performance of 21,000 or more, or total DRAM bandwidth of 6,500 gigabytes per second or more. \"Covered\" aligns with export control classification numbers 3A090 or 4A090, or functionally equivalent products, and with parameter combinations such as total processing performance of 4,800 or more, 2,400 with performance density 1.6, or 1,600 with density 3.2, plus DRAM and interconnect bandwidth tests. \"Country of concern\" points to Country Group D:5 of the Export Administration Regulations and comprehensively arms-embargoed destinations, and expressly includes the Hong Kong and Macau special administrative regions; products not designed or marketed for data centres, and central processing units that are not graphics processors, are excluded. Eighteen months after enactment the Under Secretary may adjust those parameters by Federal Register notice with congressional notification. Al Jazeera described the bill as keeping a ban on Nvidia Blackwell-class and similarly powerful processors out of China \"for at least 18 months\"; in the enrolled text the 18-month marker is when parameter updates may begin, not a stated duration of the ban, and the two descriptions are set side by side. China's commerce ministry, in a 22 December answer to a reporter's question, described the act as a package of the MATCH Act, an AI oversight bill, a chip security act, a bill to block theft of American AI, and amendments to the Export Control Reform Act of 2018; that list is Beijing's characterisation, and it matches the enrolled text on allied equipment controls, chip location verification and remote access.\n\nTwo primary records document the legislative path. The Congressional Record for the House on 21 December, published by the Government Publishing Office, records an electronic vote of 331 yeas to 0 nays with 101 members not voting (roll call 382, pages H8153-H8154); the Senate had passed the identical text by unanimous consent on 20 December and it was presented to the president the day the House approved it. NBC News, citing the congressional record, says Trump must sign or veto by 1 January or the bill becomes law automatically; CBS News explains the 10-day, Sundays-excepted rule in Article I, Section 7 and notes Congress could vote to override a veto before the new Congress convenes on 3 January. Requests to congress.gov returned HTTP 403 to this batch, so the text and the vote were checked against the Government Publishing Office versions instead. Chairman Brian Mast of the House Foreign Affairs Committee and Chairman John Moolenaar of the select committee on China both issued statements on 21 December supporting the bill; Moolenaar's statement says the text \"cracks down on chip smuggling efforts like the Megaspeed scandal\".\n\nBeijing answered on several levels the same day. China's embassy in Washington told Reuters on 24 December: \"China once again calls on the US to stop politicizing and weaponizing trade and tech issues and halt the legislation process\", adding \"Otherwise, China will respond with resolute countermeasures.\" At that day's regular briefing, foreign ministry spokesman Guo Jiakun answered a question from Agence France-Presse; the ministry's own English transcript says the legislation \"is a serious departure from the common understanding between the two presidents and the arrangement agreed at the China-U.S. economic and trade consultations\", that if enacted it \"will seriously jeopardize the international economic and trade order, destabilize global semiconductor industrial and supply chains\", and that \"Nobody, not even the U.S. itself, stands to gain from such a regressive move\". Xinhua filed the same position on 24 December. A day earlier, on 22 December, a commerce ministry spokesman had already called the bill an over-broad invocation of national security and long-arm jurisdiction that seriously harms other countries' sovereignty, and warned that if the United States \"insists on its course\" China would take resolute countermeasures (the page retrieved by this batch is in simplified Chinese and is rendered here in traditional characters). The ministry repeated the warning on 25 December and the People's Daily ran a commentary the same day; those are developments after 24 December and are dated as such.\n\nIndustry and ally-side comments are views rather than official positions. Reuters says the bill pressures the Netherlands and Japan, home to major chipmaking equipment suppliers, to tighten sales to China or face unilateral US curbs, and that sales at Advanced Micro Devices, Broadcom and ASML could suffer; the agency also reported that the Japanese and Dutch embassies in Washington did not immediately respond to requests for comment. Anshel Sag of Moor Insights and Strategy said the bill would \"definitely impede sales abroad\", and Jay Goldberg of Seaport Research Partners said US chip companies have become \"very adept at negotiating loopholes in these laws\". Paul Triolo, a partner at the DGA Group, said Chinese retaliation in rare earths would \"dramatically raise the stakes\" for the equipment provisions and could undermine the industry of Washington and its allies. The background is the chip diversion controversy around Nvidia and the distributor Megaspeed: Reuters reported that congressional scrutiny intensified after reports of an affair involving Nvidia chief executive Jensen Huang, with some US officials accusing a person involved of ties to Chinese intelligence - an allegation China denies, and one whom Reuters said it had been unable to reach.\n\nThree things remain unverified. Whether the bill was actually signed on 24 December: this batch re-checked the White House briefings and statements index on 31 December, which lists only the signing of H.R. 11270 and a Christmas message for 24 December, with no statement on this bill. Which countermeasures China would take and when: the official line gives no list, and the report of a possible outright rare-earth export ban rests on a Reuters exclusive of 23 December (the original page returned HTTP 401; the text was checked in reprints by CNA and Yahoo Finance, which carry the same single Reuters report, and no second independent report was found - the wire itself said it could not determine whether Beijing had decided on any measure). And the claim that the White House conveyed \"World War III\" concerns to Congress, which comes from one NBC News source.",
+      "coverage": [
+        "美國政府出版局（Government Publishing Office）：S. 6088 國會通過版本全文（一手 PDF，本輪實際下載並做文字擷取）",
+        "美國政府出版局：《國會紀錄》2026 年 12 月 21 日眾院頁面（一手，第 382 號唱名表決 331 票對 0 票、未投票 101 票）",
+        "美國眾議院外交委員會主席馬斯聲明（一手，2026 年 12 月 21 日）、中國問題特別委員會主席穆勒納聲明（一手，同日）",
+        "美國眾議院本週議事規則文件（一手，含法案文本）；國會官網立法歷程頁（一手，本輪回 403 擋爬）",
+        "白宮「簡報與聲明」索引頁（一手，本輪實查未見 12 月 24 日簽署本法案的發布）",
+        "全國廣播公司 NBC News（專訪方，12 月 24 日與 12 月 27 日兩篇）與哥倫比亞廣播公司 News（12 月 27 日；並轉述 Axios 首先報導的川普簡訊）",
+        "路透社（駐華盛頓電稿全文，經《環球郵報》與 Yahoo 財經轉載核對；原站回 401；稀土獨家報導另以亞洲新聞台轉載核對）",
+        "中國外交部官網發言人郭嘉昆 12 月 24 日例行記者會紀錄（官方英文逐字稿）、中國商務部 12 月 22 日與 12 月 25 日答記者問、新華社英文網 12 月 22 日與 12 月 24 日電（一手）",
+        "半島電視台（使館聲明引語、Blackwell 18 個月的說法、中國商務部世界貿易組織合規報告）、安納杜盧社（郭嘉昆談話與票數交叉）"
+      ],
+      "links": [
+        {
+          "outlet": "美國政府出版局：S. 6088 國會通過版本全文（PDF，一手）",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "一手來源。本輪實際下載 314,201 位元組並做文字擷取核對：簡稱條款、許可義務與不得以一般許可取代、15 天國會通報、限制級一律否准與否准推定、遠端存取 60 天規則、180 天「美國人工智慧勝利戰略」、盟友設備管制 90 到 150 天時程與一次性豁免、受管制與限制級的效能門檻、關注國家定義含香港與澳門、晶片安全機制與位置驗證條文均出於此頁"
+        },
+        {
+          "outlet": "美國政府出版局：《國會紀錄》2026 年 12 月 21 日眾院頁面（一手）",
+          "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-21/html/CREC-2026-12-21-pt1-PgH8153-3.htm",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:42+00:00",
+          "note": "一手來源。電子投票結果贊成 331、反對 0、未投票 101，第 382 號唱名表決，頁面標示日期為 2026 年 12 月 21 日"
+        },
+        {
+          "outlet": "國會官網：S. 6088 立法歷程頁（一手）",
+          "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088/all-actions",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "本輪回應 403 擋爬（取回的是驗證頁、無內容）。「參議院 12 月 20 日一致同意通過、眾院 12 月 21 日通過後當天送交總統」改以政府出版局的國會紀錄頁、兩院委員會聲明與全國廣播公司引述國會官網的說法交叉核對"
+        },
+        {
+          "outlet": "美國眾議院：本週議事規則文件（含法案文本，一手）",
+          "url": "https://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "一手來源。眾院就表決本案所採規則與法案文本，頁面日期為 2026 年 12 月 21 日"
+        },
+        {
+          "outlet": "美國眾議院外交委員會：主席馬斯聲明（一手）",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-house-passage-of-the-export-controls-modernization-act-of-2026",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "一手來源，頁面自報發布 2026 年 12 月 21 日 16:02（美東時間）。把該案定位為國會史上範圍最廣的一包出口管制立法，並點名 OVERWATCH 條款把輝達 Blackwell 等級晶片留在美國、對 H200 等級設安全條件與國會審查，另有遠端存取安全條款"
+        },
+        {
+          "outlet": "美國眾議院中國問題特別委員會：聲明（一手）",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "一手來源，頁面自報發布 2026 年 12 月 21 日 17:14（美東時間）。條文重點寫成晶片位置驗證、美國企業優先取得最佳晶片、與盟友的半導體設備出口管制對齊；主席穆勒納「打擊像 Megaspeed 這類晶片走私」的談話出於此頁"
+        },
+        {
+          "outlet": "白宮：簡報與聲明索引頁（一手）",
+          "url": "https://www.whitehouse.gov/briefing-room/statements-releases/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:35+00:00",
+          "note": "本輪實查用的負面查證依據。索引列到 12 月 30 日為止的發布，12 月 24 日僅見「國會法案 H.R. 11270 簽署成法」與耶誕文告等，未見本法案的簽署新聞稿或聲明"
+        },
+        {
+          "outlet": "全國廣播公司 NBC News：川普儘管有疑慮仍將簽署出口管制法",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "川普談話的主來源（專訪方；本輪實際取回頁面）。「我會簽署」「不會否決」「soon, as it gets sent to me」、給《華爾街日報》的簡訊「The chip market is crashing!」與「likely cause a large-scale trade war, and worse」、12 月 24 日晚間在海湖俱樂部「we want to guard our elite chips…」的談話、民主黨中期選舉後收回兩院的政情分析、以及「白宮向議員表示可能引發第三次世界大戰」（引述一位知情人士）均出於此頁；頁面自報發布 2026-12-24T17:38Z、後續更新 12 月 25 日 00:25Z"
+        },
+        {
+          "outlet": "《環球郵報》：路透社電稿全文轉載",
+          "url": "https://www.theglobeandmail.com/world/article-trump-to-sign-ai-chip-crackdown-bill/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:35+00:00",
+          "note": "記錄層所引的那一頁（本輪實際取回）。頁面自報發布 2026-12-24T19:26:06Z、修訂 12 月 25 日 12:42Z，與記錄層記的時間戳一致；法案收緊先進晶片與製程設備管制、中國駐美使館聲明、北京警告反制等節出於此頁"
+        },
+        {
+          "outlet": "路透社（經 Yahoo 財經全文轉載）：川普將簽署法案、北京警告反制",
+          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "路透社 12 月 24 日駐華盛頓電稿全文（記者 Courtney Rozen、Anhata Rooprai、David Lawder、Ismail Shakil 等；本輪實際取回）。中國駐美使館聲明原文、對荷蘭與日本以及 AMD、博通、ASML 的影響、輝達與 Megaspeed 風波背景（含 Jensen Huang 婚外情報導、美方官員對當事人的指控與中方否認、路透社未能聯繫當事人）、分析師 Anshel Sag 與 Jay Goldberg 談話均出於此頁；頁面自報更新 2026-12-25T12:29:29Z，內含 12 月 25 日新增的人民日報社論與商務部談話 2 節（本稿已按日期標註區分）"
+        },
+        {
+          "outlet": "路透社：川普對本法案說過什麼（解說稿）",
+          "url": "https://www.reuters.com/legal/government/what-has-trump-said-bill-passed-by-congress-restrict-chinas-access-ai-chips-2026-12-25",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "本輪回應 401 擋爬、未取得內容。搜尋摘要顯示該稿寫「國會紀錄顯示川普 12 月 21 日收到法案，決定簽署或否決的期限是 1 月 1 日」；此節改以全國廣播公司引述國會官網送達紀錄、哥倫比亞廣播公司的憲法 10 日說明交叉核對"
+        },
+        {
+          "outlet": "中國外交部：發言人郭嘉昆 2026 年 12 月 24 日例行記者會紀錄（英文版，一手）",
+          "url": "https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261224_12085881.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "一手來源。郭嘉昆回應法國新聞社關於晶片法案與貿易休戰的提問，官方英文逐字稿含「a serious departure from the common understanding between the two presidents」「Nobody, not even the U.S. itself, stands to gain from such a regressive move」「Otherwise China will respond with resolute countermeasures」"
+        },
+        {
+          "outlet": "中國商務部：發言人就美國會審議通過《2026 年出口管制現代化法案》答記者問（一手）",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_a9a02d7d0315477ea8d2fe44b020cdc5.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "一手來源，頁面自報 2026 年 12 月 22 日 13:10。把法案拆解為 MATCH 法案、人工智慧監管法案、晶片安全法案、阻止美國人工智慧被竊取法案與《2018 年出口管制改革法》修訂法案的清單出於此頁；「泛化國家安全」「長臂管轄」「如美方一意孤行，中方必將堅決采取措施予以反制」亦為該頁原文（頁面為簡體，本稿轉寫為繁體）"
+        },
+        {
+          "outlet": "中國商務部：發言人就美擬簽署《2026 年出口管制現代化法案》答記者問（一手）",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "一手來源，但發布時間為 2026 年 12 月 25 日 19:51，屬 12 月 24 日宣布之後的回應。提問文字寫明「美東時間 12 月 24 日，川普接受媒體採訪表示儘管擔憂但仍將簽署」，答復說「中方必將堅決反制」並稱美方應承擔「全部責任」"
+        },
+        {
+          "outlet": "新華社英文網：北京敦促美方停止損害雙邊合作的做法（北京 12 月 24 日電）",
+          "url": "https://english.news.cn/20261224/23cf89f233f149a4abcd1551f18bfaf1/c.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "自報 2026 年 12 月 24 日 19:48。以新華社電核對郭嘉昆同日談話的措辭，以及「休戰延長」與「晶片法案」並陳的框架"
+        },
+        {
+          "outlet": "新華社英文網：中國在美國國會通過出口管制立法後揚言反制（北京 12 月 22 日電）",
+          "url": "https://english.news.cn/20261222/3c320eae18c7490fbd6ea9cdb9fcfcb8/c.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "自報 2026 年 12 月 22 日 15:48。與商務部 12 月 22 日答記者問相互核對，確認反制警告在 12 月 24 日之前已發出"
+        },
+        {
+          "outlet": "半島電視台：川普將簽署晶片法案、中國指控美國將貿易武器化",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:25+00:00",
+          "note": "自報發布 2026-12-25T04:52:42Z。交叉核對駐美使館聲明引語、「法案對 Blackwell 等級與同等效能晶片對華出口禁止至少 18 個月」的說法、晶片流向追蹤要求、中國商務部年度世界貿易組織合規報告（12 月 24 日公布）與人民幣走勢"
+        },
+        {
+          "outlet": "安納杜盧社（Anadolu Agency）：中國敦促美方停止晶片出口管制立法",
+          "url": "https://www.aa.com.tr/en/asia-pacific/china-urges-us-to-halt-chip-export-controls-bill-implementation/4169867",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:46+00:00",
+          "note": "自報 2026-12-24T14:03Z。第三家獨立具名媒體核對郭嘉昆談話引語、參議院一致通過與眾院 331 票對 0 票的票數，以及「12 月 24 日北京同時證實貿易休戰延長」的時間序"
+        },
+        {
+          "outlet": "全國廣播公司：川普 12 月 27 日改口不簽署但讓法案自動生效（屬後續發展）",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:42+00:00",
+          "note": "自報 2026-12-27T22:03Z（記者 Steve Kopack、Julie Tsirkin）。「I am not going to sign the Export Controls Modernization Act of 2026 because it is not necessary, and does serious damage to our relationship with China」與「I will allow this misguided Legislation to move forward」兩段引語、依國會官網送達日期推得的 1 月 1 日期限，以及白宮向國會議員傳達「第三次世界大戰」疑慮（引述一位知情人士）均出於此頁"
+        },
+        {
+          "outlet": "哥倫比亞廣播公司 News：川普表明不簽署晶片出口管制法案",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:42+00:00",
+          "note": "自報 2026-12-27T17:22（美東時間）。以第二家獨立具名媒體核對「不簽署但讓其自動生效」與憲法「10 天、星期日除外」的說明；該社並報導川普 12 月 23 日簡訊中「第三次世界大戰」的原話（最早由 Axios 報導），以及新屆國會 1 月 3 日開議前仍可表決推翻否決"
+        },
+        {
+          "outlet": "川普的社群原貼文（12 月 27 日，屬後續發展）",
+          "url": "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+          "status": "blocked",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:42+00:00",
+          "note": "本輪取回的是需要啟用 JavaScript 的提示頁、未取得貼文原文，故標示擋爬而非可達；貼文文字以全國廣播公司與哥倫比亞廣播公司的全文引述交叉核對"
+        },
+        {
+          "outlet": "亞洲新聞台 CNA（路透社稿）：中國評估擴大稀土出口管制",
+          "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:42+00:00",
+          "note": "自報 2026-12-23T18:29（新加坡時間）。路透社獨家稿的轉載版本，含「2 名知情人士」「可能全面禁止」「路透社無法確定北京是否已決定實施」等關鍵限定語，以及 DGA Group 保羅·特里奧羅的評論，用以說明該項僅屬單一來源報導"
+        },
+        {
+          "outlet": "路透社獨家：中國評估更寬的稀土出口管制（原站）",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "本輪回應 401 擋爬。內容以亞洲新聞台與 Yahoo 財經的全文轉載核對，兩者刊載的是同一路透社稿（記者 Laurie Chen、Alexandra Alper、Fanny Potkin），未見第二家獨立採訪"
+        }
+      ],
+      "body_status": "交叉比對：法案條文、技術門檻與各章節目錄，以美國政府出版局的國會通過版本全文（實際下載 31 萬位元組後做文字擷取）與《國會紀錄》12 月 21 日表決頁為主，另以眾議院外交委員會、中國問題特別委員會聲明與眾院議事規則文件交叉；川普的談話以專訪方全國廣播公司原文為主，並與路透社 12 月 24 日電稿（以《環球郵報》、Yahoo 財經全文轉載版本核對）、半島電視台、安納杜盧社交叉；中方立場以中國外交部官網 12 月 24 日記者會官方英文逐字稿、中國商務部 12 月 22 日與 12 月 25 日答記者問、新華社 12 月 22 日與 12 月 24 日英文電交叉。12 月 24 日是否完成簽署，以白宮「簡報與聲明」索引頁實查為依據（該頁 12 月 24 日只列 H.R. 11270 簽署與耶誕文告，未見本法案簽署稿），並以 12 月 27 日全國廣播公司與哥倫比亞廣播公司兩家報導記錄其後立場翻轉；憲法「10 天、星期日除外」與 1 月 1 日期限，由上述兩家分別說明，屬第二手推算而非官方公告。3 項未驗證已寫進內文：中國反制項目與時間表無官方清單；「全面禁止稀土出口」出自路透社 12 月 23 日獨家（原站 401，僅兩家轉載同一稿，無第二家獨立採訪，路透社自己也寫無法確定是否已決定實施）；「白宮向國會傳達可能引發第三次世界大戰」僅出自全國廣播公司引述一位知情人士。半島電視台「Blackwell 對華出口禁止至少 18 個月」的說法與本輪讀過的通過版本條文不一致，內文已並陳。本輪取不到內容的來源：國會官網（403 擋爬）、路透社（401 擋爬）、美國全國公共廣播電台頁面（403 擋爬）、川普社群原貼文（需啟用 JavaScript，未取得原文）；美國有線電視新聞網與 CNBC 的搜尋結果網址本輪回應 404，未納入取材。"
+    },
+    "N-02": {
+      "headline_zh": "美方宣布美中貿易休戰延長 6 個月，中國商務部 12 月 24 日證實",
+      "headline_en": "US announces a six-month extension of the trade truce; China's commerce ministry confirms on 24 December",
+      "deck_zh": "財政部長貝森特（Scott Bessent）與貿易代表葛里爾（Jamieson Greer）12 月 23 日以社群平台貼文宣布，「The U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027」，原到期日是 2027 年 1 月 10 日。中國商務部 12 月 24 日說，延長的是《中美吉隆坡經貿磋商聯合安排》的相關安排，雙方將依各自國內程序適時公布。本輪實查財政部與美國貿易代表署的新聞稿索引頁，未見這份聯合聲明的官網版本。",
+      "deck_en": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on social media on 23 December that \"the U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027\", moving back a deadline of 10 January 2027. China's Ministry of Commerce confirmed on 24 December that the arrangements under the Kuala Lumpur joint arrangement had been extended, with implementing notices to follow under each side's domestic procedures. This batch checked both the Treasury and USTR press-release indexes and found no official web version of the joint statement.",
+      "body_zh": "美國時間 12 月 23 日下午，財政部長貝森特與貿易代表葛里爾以共同貼文宣布，美國與中國同意把以「釜山協議」為基礎的貿易休戰延長 6 個月，到期日由 2027 年 1 月 10 日推到 2027 年 7 月 10 日。貼文寫道「The U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027」，並說此舉「avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries」，又說美方將「continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the U.S., while safeguarding our national security」。半島電視台引述的同一份聲明還有一句：「Our priority will always remain the security of the United States, the resilience of our supply chains and the economic prosperity of our citizens, which are advanced by ensuring strategic stability, balance and fairness in the US-China relationship.」貝森特另說與北京的關係是「the strongest it has ever been」，並把這次進展歸因於這一年與中國國家主席習近平的 4 次會晤（英國廣播公司報導）。本輪對該貼文的請求取回的是需要登入與啟用 JavaScript 的提示頁，未取得貼文原文；貼文文字依美聯社、Politico、英國廣播公司、路透社電稿全文轉載等 4 家以上的逐字引述交叉。本輪也實查了美國財政部與美國貿易代表署的新聞稿索引頁，兩處都未見這份聯合聲明的官網版本。\n\n中國商務部在 12 月 24 日中午證實。官網 12 月 24 日 12:24 的發布標題是「中美就吉隆坡經貿磋商聯合安排延期達成共識」，寫明「同意延長雙方元首 2025 年 10 月釜山會晤所確認的《中美吉隆坡經貿磋商聯合安排》相關安排，由 2027 年 1 月 10 日延長至 2027 年 7 月 10 日」，並說「雙方將根據各自國內程序，適時公布落實延期的相關公告」（本輪取得的是簡體原文頁面，此處轉寫為繁體）。13:00 的「新聞發言人談話」再說，本次延期「將為中美經貿合作與世界經濟注入更多確定性和穩定性」，並稱雙方將繼續通過中美經貿磋商機制保持建設性溝通；發言人黃玲同日在例行記者會上重複同一說法（中國日報報導）。新華社英文電 13:09 發稿、中國政府網英文網 15:47 轉發，把這次延期定位在「兩國元首邁阿密會晤重要共識的戰略引領下」由經貿團隊磋商達成。路透社說，中方同時表明會公布落實延期的公告（電稿以歐洲金融新聞通訊社 Euronext 與多家轉載版本核對，路透社原站回應 401）。\n\n這次的對象是什麼。「釜山協議」是 2025 年 10 月川普與習近平在南韓釜山會晤時確認的一休戰安排，其內容源自 2025 年 10 月兩國經貿團隊在馬來西亞吉隆坡達成的聯合安排；路透社說它「cap 關稅、並維持中國對美國的關鍵礦產供應」，英國廣播公司則寫它讓雙方大幅降低關稅、並撤除一度威脅全球經濟增長的出口管制。2026 年 9 月，雙方已把原本 11 月到期的安排先延長 2 個月到 1 月 10 日（日本放送協會 NHK 報導、Supply Chain Dive 同一時序），這次是第 2 度展期、也是最長的一次。至於哪些具體措施同步延到 7 月 10 日，美方未公布清單，中方公告只寫「相關安排」，官方未說明。Supply Chain Dive 對 2025 年原協定的整理寫道，美方把與芬太尼相關的關稅由 20% 降到 10%、暫停對中國船舶的港口費措施，中方則暫停出口管制；該刊同時指出中國商務部的確認「未提供細節」，因此上述稅率與措施對應關係本輪未取得美方或中方公告原文佐證，尚無獨立驗證。\n\n川普本人 12 月 23 日在佛州海湖俱樂部簽署農業法案的活動上談到這次延期。他說延期能讓美國「avoid further escalation」、也允許部分美方關稅上調（路透社電稿）；英國廣播公司引述他說「good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before」；法國新聞社報導他說這是出於與習近平的「strong relationship」。路透社同一電稿寫道，川普在談到晶片法案時說美國會「exporting chips at a little bit lower level」，並說「We're going to keep the most advanced chips like the (Nvidia) Blackwell, etc., for ourselves while exporting other very good chips all throughout the world.」\n\n休戰與晶片法案在同一天並陳，是這次宣布最敏感的地方。路透社引述一位不具名的美國高層官員說，晶片立法並非這次延期的考量，並重申釜山安排範圍狹窄、不含出口管制；這位官員又說，美方預期中國關鍵礦產在協定下持續輸出，將就相關技術事務與中方接觸，也承認美國企業從中國取得足夠數量的礦產仍有困難（以上均為路透社引述美方單方說法，尚無獨立驗證）。路透社 12 月 23 日另以獨家報導說，中國正評估把稀土出口管制大幅擴大、包含全面禁止出口的可能，甚至考慮把管制延伸到含中國稀土的外國製晶片製造設備；本輪對該稿原站的請求回應 401，內容以亞洲新聞台與 Yahoo 財經的全文轉載核對，兩家刊載的是同一路透社稿（記者 Laurie Chen、Alexandra Alper、Fanny Potkin），未見第二家獨立採訪，且該稿自己寫「路透社無法確定北京是否已決定實施任何一項措施」，因此本項屬單一來源報導。英國廣播公司訪問的 2 位美方前官員則把延期解讀為「向市場保證現狀不被打亂」：前助理美國貿易代表（中國事務）孟恩（Jeff Moon）認為，國會剛通過晶片管制法案的背景下延長休戰對雙方都有利；川普第一任期前貿易官員比曼（Michael Beeman）說政府「appears eager to provide assurance to markets」，而雙方未說明的是現狀之外是否有進展。這些是分析觀點，非官方立場。\n\n市場端的即時反應來自券商與財經媒體的盤勢備註：芝加哥期貨研究機構 ADM Investor Services 在 12 月 24 日的日報寫道，在中國確認延長休戰後，3 月 S&P 500 期貨上漲 0.22% 到 7,458 點，但晶片出口管制仍未定；同一份備註也寫美股當因耶誕假期提前收盤。另據全國廣播公司 12 月 27 日的報導（屬本日之後的發展，日期如實標註），海關數據顯示中國對美稀土出口截至目前才剛回到 2025 年初的水準。\n\n尚未查證到的部分有 4 項。第一，美方是否另有書面聲明：本輪實查財政部與美國貿易代表署新聞稿索引，未見聯合聲明的官網版本，聲明文字全部來自各家對社群貼文的引述。第二，延長適用於哪些具體措施、以及中國承諾增購美國農產品的數量與執行情形，雙方公告均未列，本輪未取得清單。第三，「全面禁止稀土出口」屬路透社獨家，未見第二家獨立採訪。第四，中國商務部的「相關安排」與美方「Busan Agreement」的對應範圍，兩邊用詞不同（中方指《中美吉隆坡經貿磋商聯合安排》的相關安排），官方未說明兩者是否完全重疊。",
+      "body_en": "On the afternoon of 23 December US time, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced in a joint social-media post that the United States and China had agreed to extend the truce built on the \"Busan Agreement\" by six months, moving the expiry from 10 January 2027 to 10 July 2027. \"The U.S. and China have agreed to a six-month extension of the Busan Agreement to July 10, 2027,\" the post reads. \"This avoids unnecessary disruption to the economy, while we intensify our efforts to restore critical industries.\" It added that Washington would \"continue to work with our Chinese counterparts to deliver a trading relationship that brings more production back to the U.S., while safeguarding our national security\". Al Jazeera quoted one further line of the statement: \"Our priority will always remain the security of the United States, the resilience of our supply chains and the economic prosperity of our citizens, which are advanced by ensuring strategic stability, balance and fairness in the US-China relationship.\" Bessent separately described the relationship as \"the strongest it has ever been\" and credited four meetings with Chinese President Xi Jinping this year (BBC News). This batch's request for the post returned a login-and-JavaScript wall, so the text was cross-checked in verbatim quotations by the Associated Press, Politico, BBC News and full reprints of the Reuters dispatch; requests to the Treasury and USTR press-release indexes found no official web version of the joint statement.\n\nBeijing confirmed the next day. A 12:24 notice on the Ministry of Commerce website, titled \"China and the US reach consensus on extending the Kuala Lumpur economic and trade consultation joint arrangement\", says the two sides agreed to extend the relevant arrangements confirmed by their leaders at the Busan summit in October 2025 \"from 10 January 2027 to 10 July 2027\", and that both sides \"will issue relevant announcements on implementing the extension in due course in accordance with their respective domestic procedures\" (the page retrieved by this batch is in simplified Chinese and is rendered here in traditional characters). A 13:00 spokesman's statement said the extension \"will inject greater certainty and stability into China-US economic and trade cooperation and the world economy\"; spokeswoman Huang Ling repeated the position at that day's regular briefing (China Daily). Xinhua filed in English at 13:09 and the State Council's English portal re-ran the report at 15:47, framing the deal as consensus reached by the two trade teams under the strategic guidance of the leaders' Miami meeting.\n\nWhat was extended is the one-year truce endorsed by Trump and Xi in Busan, South Korea, in October 2025, whose content came out of the Kuala Lumpur consultations held by the two trade teams that month. Reuters describes it as capping tariffs and maintaining Chinese supplies of critical minerals to the United States; BBC News notes it produced a large reduction in tariffs and removed export controls that had threatened world growth. In September 2026 the two sides had already extended the arrangement by two months, to 10 January (NHK, with the same sequence in Supply Chain Dive), making this the second and longest rollover. Which specific measures now run to 10 July is not stated: Washington published no list and Beijing's notice refers only to \"relevant arrangements\". Supply Chain Dive's summary of the original October 2025 deal says the United States cut its fentanyl-related tariff on Chinese goods from 20 per cent to 10 per cent and suspended port-fee measures on Chinese vessels while China suspended its export controls; the same article notes China's ministry \"did not provide details\", and this batch found no official schedule tying each measure to the new date, so those correspondences are unverified.\n\nTrump spoke about the extension on 23 December while signing the farm bill at Mar-a-Lago. He said it would help \"avoid further escalation\" and would allow some US tariffs to rise (Reuters), and BBC News quoted him saying the deal was \"good for China, and it's good for us because China's our number one buyer, and they're going to buy now more than they've ever bought before\"; Agence France-Presse reported him attributing it to his \"strong relationship with President Xi\". In the same Reuters dispatch, Trump said on the chip bill that the United States would be \"exporting chips at a little bit lower level\" and would keep \"the most advanced chips like the (Nvidia) Blackwell\" at home \"while exporting other very good chips all throughout the world\".\n\nThe truce and the chip bill were announced the same day, which is the sensitive part of this story. A senior Trump administration official told Reuters that the chip legislation was not a factor in the extension and reiterated that the Busan agreement is narrowly focused and does not cover export controls; the same official said the administration expects Chinese critical minerals to keep flowing and would engage Beijing on technical matters, while conceding that US companies have struggled to receive sufficient quantities. Those are US-side statements reported by one outlet and are not independently verified. Reuters also reported exclusively on 23 December that China is weighing much broader rare-earth export controls, including a possible outright ban, and controls on foreign-made chipmaking equipment containing Chinese rare earths. Requests to the original page returned HTTP 401; the text was checked in reprints carried by CNA and Yahoo Finance, which publish the same single Reuters report (by Laurie Chen, Alexandra Alper and Fanny Potkin), and the wire itself said it could not determine whether Beijing had decided on any measure, so this remains a single-source report. Two former US trade officials interviewed by BBC News read the extension as reassurance: Jeff Moon, a former assistant US trade representative for China, said the rollover benefits both sides given this week's chip legislation, and Michael Beeman, a former trade official in Trump's first term, said the administration \"appears eager to provide assurance to markets that the status quo with China will not be disrupted for now\", adding that what went unsaid was whether either side had moved beyond the status quo. These are analyses, not official positions.\n\nMarket reaction came from brokerage and financial-media notes. ADM Investor Services wrote in its 24 December daily that March S&P 500 futures rose 0.22 per cent to 7,458 after China confirmed the extension, with semiconductor export restrictions still unresolved, and that US markets were closing early for the Christmas holiday. NBC News reported on 27 December - a development after 24 December, dated as such - that customs data showed rare-earth shipments to the United States had only just recovered to early-2025 levels.\n\nFour gaps remain. There is no official US web version of the joint statement: this batch's checks of the Treasury and USTR press-release indexes found none, and the wording is known only through quotations of the social-media post. Neither side published which measures the extension covers, nor the terms of China's pledged additional purchases of US farm products. The possible outright rare-earth ban rests on one Reuters exclusive with no second independent report. And the two governments describe the object of the extension differently - Beijing refers to relevant arrangements under the China-US Kuala Lumpur joint arrangement, Washington to the Busan Agreement - without explaining whether the scopes are identical.",
+      "coverage": [
+        "美國財政部長貝森特與美國貿易代表葛里爾的聯合社群貼文（一手，12 月 23 日；本輪取回的是需登入頁面，文字以各家逐字引述交叉）",
+        "美國財政部新聞稿索引頁、美國貿易代表署新聞稿索引頁（一手入口，本輪實查未見該聯合聲明的官網版本）",
+        "中國商務部官網「中美就吉隆坡經貿磋商聯合安排延期達成共識」（一手，2026 年 12 月 24 日 12:24）與「新聞發言人談話」（一手，同日 13:00）",
+        "新華社英文網 12 月 24 日電、中國政府網英文網轉發（同日 15:47）、中國日報網（含商務部發言人黃玲 12 月 24 日例行記者會說法）",
+        "路透社（記者 David Lawder、Ismail Shakil、Bhargav Acharya 等；原站回 401，全文以歐洲金融新聞通訊社 Euronext 轉載版本核對）",
+        "英國廣播公司 BBC（Business 組 Osmond Chia、Jonathan Josephs；含前貿易官員 Jeff Moon、Michael Beeman 與知情人士談話）",
+        "美聯社（原站回 403 擋爬）、Politico（回 403）、《衛報》（回 403）、Axios（回 403）、《日本時報》系轉載（回 202 無內容）等記錄層與搜尋結果所見版本",
+        "半島電視台（聲明第 4 段引語與中方談話英譯）、法國新聞社（川普海湖俱樂部談話，經其官網與各家轉述）、NHK（2026 年 9 月第 1 次展期的時序）",
+        "Supply Chain Dive（2025 年 10 月原協定內容整理）、《財新》（中方確認的英文報導，僅取得免費段落）、Caixin 訂閱限制",
+        "ADM Investor Services（12 月 24 日盤勢備註，期貨與收盤時點）；全國廣播公司（12 月 27 日稀土對美出口數據的回溯報導）"
+      ],
+      "links": [
+        {
+          "outlet": "美國財政部長貝森特的社群貼文（聯合聲明原文，一手）",
+          "url": "https://x.com/SecScottBessent/status/2135840599979045340",
+          "status": "restricted",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "本輪取回的是需要登入與啟用 JavaScript 的提示頁（HTTP 200、內文 324 字元的擋購訊息），未取得貼文原文，因此標為需登入而非可達；貼文文字以美聯社、Politico、英國廣播公司、路透社電稿轉載等逐字引述交叉"
+        },
+        {
+          "outlet": "美國財政部：新聞稿索引頁（一手）",
+          "url": "https://home.treasury.gov/news/press-releases",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:06+00:00",
+          "note": "本輪實查用的負面查證依據（頁面列到 12 月 30 日）。12 月 23 日該站的發布與中國休戰延期無關，未見貝森特與葛里爾聯合聲明的官網版本"
+        },
+        {
+          "outlet": "美國貿易代表署：新聞稿索引頁（一手）",
+          "url": "https://ustr.gov/about-us/policy-offices/press-office/press-releases",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:06+00:00",
+          "note": "本輪實查用的負面查證依據。索引最後一筆中國相關條目為 12 月 16 日的哥倫比亞框架協議與 G20 聲明等，未見 12 月 23 日休戰延期的聲明頁"
+        },
+        {
+          "outlet": "路透社（經歐洲金融新聞通訊社 Euronext 全文轉載）：美中延長休戰 6 個月、晶片法陰影仍在",
+          "url": "https://live.euronext.com/en/financial-news/us-china-agree-extend-trade-truce-six-months-despite-chip-tensions",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "路透社 12 月 23 日電稿全文（記者 David Lawder、Ismail Shakil、Bhargav Acharya；本輪實際取回）。聯合聲明引語、「cap 關稅並維持中國關鍵礦產供應」、中方 24 日證實與「雙方將適時公布落實公告」、高層官員「晶片立法不是延期考量／釜山安排不含出口管制」、美國企業取得礦產有困難、川普 23 日「avoid further escalation」與 Blackwell 談話、12 月 23 日路透社稀土獨家報導的引用均出於此頁；頁面自報 2026-12-24T18:22:47Z"
+        },
+        {
+          "outlet": "英國廣播公司：美中貿易休戰延長 6 個月",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "自報發布 2026-12-23T23:38Z、更新 12 月 24 日 14:25Z（記者 Osmond Chia、Jonathan Josephs）。貝森特「the strongest it has ever been」與 4 次會晤、川普海湖俱樂部「China's our number one buyer」談話、中國精煉全球約 90% 稀土、前助理貿易代表孟恩與前貿易官員比曼的評論、知情人士「延期來自今年 4 次川習會的成功」均出於此頁"
+        },
+        {
+          "outlet": "中國商務部：中美就吉隆坡經貿磋商聯合安排延期達成共識（一手）",
+          "url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_ad459360529c4a17ac03431e17383c3c.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "一手來源，頁面自報 2026 年 12 月 24 日 12:24。中方證實延期的原文：延長的是「雙方元首 2025 年 10 月釜山會晤所確認的《中美吉隆坡經貿磋商聯合安排》相關安排，由 2027 年 1 月 10 日延長至 2027 年 7 月 10 日」，「雙方將根據各自國內程序，適時公布落實延期的相關公告」（本輪取得的頁面為簡體原文）"
+        },
+        {
+          "outlet": "中國商務部：新聞發言人就中美同意吉隆坡經貿磋商聯合安排延期發表談話（一手）",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "一手來源，頁面自報 2026 年 12 月 24 日 13:00。「2026 年是中美關係歷史性、標識性的一年」「為中美經貿合作與世界經濟注入更多確定性和穩定性」「通過中美經貿磋商機制保持建設性溝通」等原文出於此頁"
+        },
+        {
+          "outlet": "中國政府網英文網（新華社電）：中美同意把吉隆坡經貿安排延到 2027 年 7 月",
+          "url": "https://english.www.gov.cn/news/202612/24/content_WS6b2cce2ac6d00ca5f9a0f182.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "自報 2026 年 12 月 24 日 15:47。以中方官方英語版本核對「由 2027 年 1 月 10 日延到 7 月 10 日」「依各自國內程序適時公布」的措辭"
+        },
+        {
+          "outlet": "中國日報網：中美延長貿易條款（含商務部發言人黃玲說法）",
+          "url": "https://www.chinadaily.com.cn/a/202612/24/WS6b2d3ecee4b03ebf851a4465.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "自報 2026 年 12 月 24 日 23:48（記者 Zhong Nan、Zhang Chenxu）。黃玲在例行記者會說延期「符合兩國人民期待、將帶來更多確定性與穩定性」的說法出於此頁；該文另稱延期適用於吉隆坡聯合安排相關條款、2025 年 10 月釜山確認"
+        },
+        {
+          "outlet": "半島電視台：美中延長貿易休戰 6 個月",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "自報發布 2026-12-24T00:30Z、更新 06:18Z（記者 John Power）。聯合聲明第 4 段「Our priority will always remain…」的完整引語、中方談話英譯、「G20 峰會未就休戰延長達成協議」的背景均出於此頁"
+        },
+        {
+          "outlet": "日本放送協會 NHK WORLD：美方官員宣布美中延長貿易休戰 6 個月",
+          "url": "https://www3.nhk.or.jp/nhkworld/news/20261224de96683",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:06+00:00",
+          "note": "自報 2026-12-24T11:48（日本時間）。第 3 家獨立具名媒體核對展期日期；並寫明「2026 年 9 月雙方同意再延長 2 個月到 1 月 10 日」這一段前情"
+        },
+        {
+          "outlet": "Supply Chain Dive：美中延長休戰、談判持續",
+          "url": "https://www.supplychaindive.com/news/us-china-extend-trade-truce-by-six-months-as-talks-continue/886770",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:06+00:00",
+          "note": "自報發布 2026-12-23T16:19Z、更新 12 月 24 日 10:59Z（記者 Antone Gonsalves）。把 2025 年 10 月原協定寫成「美方把與芬太尼相關關稅由 20% 降到 10%、暫停對中國船舶的港口費措施」，並指出中國商務部確認但未提供細節——本稿據此標註該稅率對應尚無官方公告佐證"
+        },
+        {
+          "outlet": "《財新》：中美同意延長貿易休戰 6 個月",
+          "url": "https://www.caixinglobal.com/2026-12-24/china-us-agree-to-extend-trade-truce-for-six-months-102518531.html",
+          "status": "restricted",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "本輪回 200 但內文在導言後進入訂閱牆（頁面自報發布 2026 年 12 月 24 日 14:58（北京時間）），故標為需付費；可取的導言與商務部說法一致，未見額外獨家內容"
+        },
+        {
+          "outlet": "路透社：美中同意釜山貿易協定延長 6 個月（原站）",
+          "url": "https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "本輪回應 401 擋爬。內容以同一電稿的 Euronext 全文轉載核對；記錄層所引的 Daily Maverick 轉載版本本輪未另行取回"
+        },
+        {
+          "outlet": "路透社獨家：中國評估擴大稀土出口管制（原站）",
+          "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "本輪回應 401 擋爬。以亞洲新聞台與 Yahoo 財經的全文轉載核對，兩家刊載的是同一路透社稿，未見第二家獨立採訪，故內文標示為單一來源報導"
+        },
+        {
+          "outlet": "亞洲新聞台 CNA（路透社稿）：中國評估擴大稀土出口管制",
+          "url": "https://www.channelnewsasia.com/east-asia/china-weighs-broader-rare-earth-curbs-in-response-us-chip-bill-sources-6734031",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:42+00:00",
+          "note": "自報 2026-12-23T18:29（新加坡時間）。含「2 名知情人士」「含全面禁止的可能」「是否已決定實施路透社無法確定」等限定語，以及中國現行管制只要求 17 種稀土中 7 種出口許可的說明"
+        },
+        {
+          "outlet": "美聯社：美中同意把貿易休戰延長 6 個月",
+          "url": "https://apnews.com/article/china-us-trade-truce-trump-35c0c1d24eaae230333cc930de3d7061",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:48:18+00:00",
+          "note": "本輪回應 403 擋爬（取回的是驗證頁、無內容）。「2025 年初關稅一度升到 145%」「釜山會晤後同意一年期休戰、已先延到 1 月 10 日」等節改以英國廣播公司、路透社轉載版本與 NHK 交叉"
+        },
+        {
+          "outlet": "《衛報》：美中同意再延長貿易休戰 6 個月",
+          "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:41:50+00:00",
+          "note": "本輪回應 403 擋爬。「原為一年期休戰、9 月延長到 2027 年 1 月、現延到 7 月 10 日」與貝森特「the strongest it has ever been」的說法，改以英國廣播公司與 NHK 交叉"
+        },
+        {
+          "outlet": "Politico：美中同意延長貿易休戰 6 個月",
+          "url": "https://www.politico.com/news/2026-12-23/us-china-agree-to-six-month-extension-of-trade-truce-01227067",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "本輪回應 403 擋爬（驗證頁）。該稿引述的聲明原文與川普「avoid further escalation」談話，改以路透社電稿轉載與英國廣播公司交叉"
+        },
+        {
+          "outlet": "《日本新聞》（The Japan News）：路透社稿轉載",
+          "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20261224-365519",
+          "status": "blocked",
+          "status_code": "202",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "本輪回應 HTTP 202 且回應內容長度為 1（無可解析內文），屬站方擋爬；同一電稿以 Euronext 的全文轉載核對"
+        },
+        {
+          "outlet": "《美國新聞與世界報導》（U.S. News）：路透社稿轉載",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-23/us-and-china-agree-on-6-month-extension-of-busan-trade-pact",
+          "status": "unreachable",
+          "status_code": "000",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "本輪連線失敗（curl 無回應碼，非 404），屬連不上而非來源消失；同一電稿以 Euronext 轉載版本核對"
+        },
+        {
+          "outlet": "Axios：美國宣布美中貿易休戰延長",
+          "url": "https://www.axios.com/2026-12-23/china-trade-truce-chips",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:40:31+00:00",
+          "note": "本輪回應 403 擋爬（站方防火牆頁）。該稿提及的「全面禁止稀土出口看似抵觸釜山休戰安排」一節，屬另類解讀，未採入內文"
+        }
+      ],
+      "body_status": "交叉比對：美方宣布的原文以貝森特社群貼文為一手來源，但本輪取回的是需登入頁面，因此改以美聯社、Politico、英國廣播公司、路透社電稿全文轉載、半島電視台等 5 家以上的逐字引述交叉；中方證實以中國商務部官網 12 月 24 日 12:24 共識公告與 13:00 發言人談話為一手，並與新華社英文電、中國政府網英文網、中國日報網（含發言人黃玲記者會說法）交叉；展期時序（釜山 2025 年 10 月確認、2026 年 9 月先延 2 個月到 1 月 10 日、本次延到 7 月 10 日）由英國廣播公司、《衛報》引述、NHK 與 Supply Chain Dive 四家一致。已寫進內文的單方說法：一位不具名美國高層官員對路透社說「晶片立法不是延期考量、釜山安排不含出口管制」與「中國關鍵礦產將持續輸出」；路透社 12 月 23 日稀土獨家（原站 401，僅兩家轉載同一稿）；前貿易官員孟恩與比曼的解讀屬分析觀點。未取得佐證而明確標示的項目：休戰具體條款與稅率對應（僅 Supply Chain Dive 對原協定的整理，無美方或中方公告原文）、中國農產品採購承諾的數量與執行情形、延長適用於哪些措施的清單。本輪取不到內容的來源：路透社（401）、美聯社（403）、Politico（403）、《衛報》（403）、Axios（403）、《日本時報》系轉載（202 無內容）、《美國新聞與世界報導》（連線失敗）、《財新》（訂閱牆）、貝森特貼文原頁（需登入）。財政部與美國貿易代表署的新聞稿索引頁本輪可達，兩處均未見該聯合聲明的官網版本。"
+    },
+    "N-03": {
+      "headline_zh": "美國 11 月核心通膨升到 3 年多來最高，市場加碼押注 1 月再升息",
+      "headline_en": "US core inflation hits a three-year high, cementing bets on a January rate hike",
+      "deck_zh": "商務部經濟分析局 12 月 23 日公布：個人消費支出（PCE）價格指數 11 月年增 3.8%、月增 0.1%；剔除食品與能源的核心年增 3.4%（2023 年 11 月以來最高）、月增 0.2%；汽油價格月跌 7.9%、食品漲 0.4%。聯準會 12 月 9 日剛把基準利率上調 0.25 個百分點到 4%–4.25%，CME FedWatch 顯示 1 月 26 到 27 日會議升息機率約 85%；下次 PCE 發布排在 2027 年 1 月 28 日、也就是該次會議之後，因此這是決策前最後一份通膨數據。",
+      "deck_en": "Commerce Department data released on 23 December showed the PCE price index rose 3.8 per cent over the year and 0.1 per cent over the month in November, with core inflation at 3.4 per cent, its highest since November 2023, as gasoline prices fell 7.9 per cent. The Federal Reserve raised rates a quarter point to 4.00-4.25 per cent on 9 December, and CME FedWatch pricing put about an 85 per cent chance of another hike at the 26-27 January meeting; the next PCE release is scheduled for 28 January 2027.",
+      "body_zh": "美國商務部經濟分析局（BEA）12 月 23 日發布 11 月所得與支出統計（發布編號 BEA 26—57，管制至美東時間上午 8 時 30 分解禁）。物價面向：個人消費支出（PCE）價格指數較上月上升 0.1%，剔除食品與能源後的核心指數上升 0.2%；與 1 年前同月相比，整體指數上升 3.8%、核心指數上升 3.4%。經濟分析局的另外兩個數據頁寫明，核心年增率的路徑是 8 月 3.1%、9 月 3.2%、10 月 3.3%、11 月 3.4%，整體年增率則為 8 月 3.5%、9 月 3.7%、10 月 3.9%、11 月 3.8%。路透社報導指出，核心年增 3.4% 是 2023 年 11 月以來最大年增幅，且核心通膨在過去 3 個月的年化速率為 3.7%，遠高於聯邦準備理事會 2% 的目標；美聯社同一日的報導也寫「這是 2023 年 11 月以來最大年增」（路透社原站本輪回應 401，美聯社原站回應 403，兩稿內容分別以 Kitco News 全文轉載與美國廣播公司電訊版本核對）。\n\n構成面顯示油價是這個月整體通膨降溫的主因。路透社引述經濟部細項寫道：11 月汽油價格下跌 7.9%，是油價自 6 月以來首度單月下跌；食品價格連續第 2 個月上升 0.4%；耐久財價格下跌 0.6%（汽車與零件、休閒用品與車輛價格下滑，但其他耐久財上揚 1.4%）；服務價格連續第 2 個月上升 0.3%，其中住房與公共事業、運輸服務上揚，機票價格回升 0.8%，餐廳、酒吧、汽車旅館與飯店價格上升 0.8%，休閒服務上升 0.5%，金融保險服務與其他服務也增加。路透社並引述分析師指出，核心通膨的黏性有一部分來自企業沒有把降低的能源成本完全轉嫁給消費者。\n\n未取整數的月增率讓「符合預期」這個說法要分層看。路透社寫道，整體指數月增 0.1%（未取整數前為 0.06%）、符合路透社調查的估數；核心月增 0.2%（未取整數前為 0.246%）、也符合估數；但年增率兩項都比估數高，整體 3.8% 對估數 3.7%、核心 3.4% 對估數 3.3%。晨星引用 FactSet 估數的口徑則不同：整體月增 0.06% 低於估的 0.07%、核心月增 0.25% 高於估的 0.23%，兩項年增率都高於估數；Yahoo 財經則寫整體月增 0.1% 高於「不變」的預期。三家對「預期」的定義來自不同調查機構（路透社、FactSet、各家自訪經濟學家），本稿把 3 種口徑並陳，不取其中之一作為唯一答案。另據達拉斯聯邦準備銀行的截尾平均 PCE 估算，截至 11 月的 12 個月截尾平均值為 2.4%，明顯低於核心與整體年增率，這個差額常被用來討論通膨是普遍上漲還是少數項目拉動。\n\n所得與支出同步成長。經濟分析局公布，11 月個人所得增加 943 億美元（月率 0.3%），可支配個人所得增加 856 億美元（0.3%），名目個人消費支出增加 892 億美元（0.4%，其中財增加 188 億美元、服務增加 704 億美元），經價格調整後的實質消費增加 576 億美元（0.3%）；個人儲蓄為 1.04 兆美元，儲蓄率為可支配所得的 4.2%。經濟分析局在技術說明中寫道，所得增加主要來自報酬、業主所得與資產所得收入，部分被政府社會給付下降抵消，並註明 10 月含有一筆醫療保險改進基金的保費一次性回繳。另兩項同日發布的數據顯示，第三季國內生產毛額第三次估為年增率 4.3%（未修正），上週初次申領失業救濟金人數為 18 萬 1,000 人，低於市場預估的 19 萬人（路透社）。\n\n政策背景是聯準會 12 月 9 日的決策。聯邦公開市場委員會當日以 12 票對 0 票通過，把聯邦資金目標區間上調 0.25 個百分點到 4% 至 4.25%，聲明寫著「Inflation remains elevated」與「Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal」（美國聯邦準備理事會官方新聞稿）。多家報導指出，這是今年第 2 次升息、也是 3 個月內的第 2 次（路透社、美聯社）；CFO Dive 寫道，決策者同時公布的點陣圖顯示多數官員預期明年還要升息 2 到 3 次、每次 0.25 個百分點。12 月 23 日數據公布後，利率期貨對 1 月 26 到 27 日會議升息至少 0.25 個百分點的機率升到約 85%（CME FedWatch，自前一日的 82.7%、一周前的 80.4% 上揚），同一工具對 3 月會議再升一次的機率估計過半；債市端 10 年期公債殖利率升 1.3 個基本點到 5.024%、30 年期 5.422%、2 年期 4.859%（路透社）。需要說明的是，這 85% 是市場工具由聯邦資金期貨價格換算出的機率，不是官方發布的預測，且 CME FedWatch 工具頁面本輪回應 403 擋爬、數值以路透社、InvestmentNews、CFO Dive、ADM Investor Services 等各家引述交叉。\n\n各方怎麼解讀這份數據，屬觀點而非事實。Santander 美國資本市場美國首席經濟學家 Stanley（Stephen Stanley）對路透社說：「From a distance, the inflation data do not look bad」「On closer examination, however, the data are not good. One might say that we escaped by the skin of our teeth.」Nationwide 資深經濟學家 Ben Ayers 預期第 1 季還有 2 次 0.25 個百分點的升息；巴克萊經濟學家 Pooja Sriram 說手邊數據「do not offer evidence that inflation is returning to target at sufficient speed」；RSM 首席經濟學家 Joseph Brusuelas 認為最少會看到 1 月與 3 月連續升息；Northlight 資產管理投資長 Chris Zaccarelli 說通膨「continues to run far above target」、只要失業率維持低檔，聯準會不會轉向（後兩者出自 Yahoo 財經）。Mischler Financial 的 Tom di Galoma 與 Annex Wealth Management 的 Brian Jacobsen 則從債市角度說通膨仍是「聯準會在意的事」。亞特蘭大聯邦準備銀行前總裁博斯蒂克（Raphael Bostic）在彭博電視的訪談說「The Fed does have work to do」（CFO Dive 轉述）。\n\n對讀者而言，這份數據的時間點比數字本身更關鍵：這是 2026 年最後一份 PCE 月報，也是 1 月 26 到 27 日會議前最後一份通膨數據——經濟分析局公布的下次發布日是 2027 年 1 月 28 日，也就是該次會議之後。市場在 12 月 24 日只交易半天、12 月 25 日耶誕當日休市（路透社）。另兩個與物價同時進行的變數是貿易政策：同一天美方宣布美中貿易休戰延長 6 個月（見同日北美洲第 2 則）、國會剛把收緊對華晶片出口的法案送交總統（見同日北美洲第 1 則），ADM Investor Services 在 12 月 24 日的盤勢備註就把「中國確認休戰展期」列為當日股指期貨走揚的原因之一，同時點名晶片出口限制仍未定。\n\n尚未查證到的部分有 3 項。第一，10 月整體年增率是否由先前公布的數字上修為 3.9%：本輪查得的經濟分析局數據頁只顯示 10 月為 3.9%，未取得該局修正說明頁，CNBC 的對應報導頁本輪兩組網址都回應 404、未能取用，因此不寫「上修」。第二，「市場定價 1 月升息約 85%」屬單一工具（CME FedWatch）由期貨價格推算的機率，各家引述的數值在 85% 上下、但取樣時點不同（82.7% 到 85.4% 都出現在不同報導），本稿只保留「約 85%」並標明是市場定價。第三，對 2027 年利率路徑的判斷（例如「還需 2 到 3 次升息」）來自點陣圖與經濟學家推估，屬推論而非既成事實。",
+      "body_en": "The Commerce Department's Bureau of Economic Analysis released November income and spending data on 23 December, under embargo until 8:30 a.m. US Eastern time (release BEA 26-57). On prices, the PCE price index rose 0.1 per cent over the month and 3.8 per cent over the year; excluding food and energy it rose 0.2 per cent over the month and 3.4 per cent over the year. Two of the bureau's own data pages show the core annual path as 3.1 per cent in August, 3.2 in September, 3.3 in October and 3.4 in November, and the headline path as 3.5, 3.7, 3.9 and 3.8 per cent. Reuters reported that the 3.4 per cent core reading is the largest 12-month gain since November 2023 and that core inflation has been running at a 3.7 per cent annualised pace over the last three months, well above the Federal Reserve's 2 per cent target; the Associated Press filed the same comparison the same day. (Reuters' original page returned HTTP 401 to this batch and AP's returned 403; the two texts were checked in a full reprint on Kitco News and in the AP wire story carried by ABC News.)\n\nFuel was the main reason the headline figure cooled. Reuters, citing the detail, reported that gasoline prices fell 7.9 per cent in November - the first monthly drop for oil since June - while food prices rose 0.4 per cent for a second consecutive month. Durable-goods prices fell 0.6 per cent, with automobiles, parts, recreational goods and vehicles down but other durable goods up 1.4 per cent. Services prices rose 0.3 per cent for a second month, with housing, utilities and transportation higher, airfares rebounding 0.8 per cent, restaurants, bars, motels and hotels up 0.8 per cent, recreation services up 0.5 per cent, and financial services and insurance also rising. Reuters quoted economists saying part of the stickiness comes from firms not passing lower energy costs on to consumers.\n\nWhether the month was in line, or not, depended on the unrounded numbers and on which survey is used. Reuters reported that the 0.1 per cent monthly headline gain (0.06 per cent before rounding) matched its poll and that the 0.2 per cent core gain (0.246 per cent before rounding) also matched, while both annual rates beat estimates - 3.8 per cent against 3.7, and 3.4 per cent against 3.3. Morningstar, using FactSet consensus, put headline monthly at 0.06 per cent against a 0.07 per cent forecast and core monthly at 0.25 per cent against 0.23 per cent, with both annual rates above consensus. Yahoo Finance reported the monthly headline 0.1 per cent as higher than an expectation of no change. The three sets of \"expectations\" come from different surveys (Reuters, FactSet and individually canvassed economists), so all three readings are presented here rather than one. The Federal Reserve Bank of Dallas's trimmed-mean PCE estimate - an alternative core measure computed from bureau data - was 2.4 per cent over the 12 months to November, well below the headline and core rates, a gap analysts use to debate whether price rises are broad-based.\n\nIncomes and spending both grew. The bureau said personal income rose $94.3 billion (0.3 per cent at a monthly rate), disposable personal income $85.6 billion (0.3 per cent) and current-dollar PCE $89.2 billion (0.4 per cent, split $18.8 billion in goods and $70.4 billion in services); real spending rose $57.6 billion (0.3 per cent). Personal saving stood at $1.04 trillion and the saving rate at 4.2 per cent of disposable income. In its technical notes the bureau attributed the income gain mainly to compensation, proprietors' income and income receipts on assets, partly offset by lower government social benefits, and noted that October included one-time Medicare Improvement Fund premium rebate payments. Two other releases the same day showed third-quarter gross domestic product unchanged in its third estimate at a 4.3 per cent annualised rate and initial jobless claims at a seasonally adjusted 181,000, below the 190,000 expected (Reuters).\n\nThe policy backdrop is the Federal Reserve's 9 December decision. The Federal Open Market Committee approved a quarter-point increase in the target range to 4 to 4.25 per cent by a 12-0 vote, saying in its statement \"Inflation remains elevated\" and that \"Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal\" (Federal Reserve press release). Reuters and the Associated Press both note it was the second increase this year, and CFO Dive reports that the accompanying dot plot showed most officials expecting two or three further quarter-point hikes next year. After the 23 December data, interest-rate futures priced about an 85 per cent chance of at least a quarter-point hike at the 26-27 January meeting, up from 82.7 per cent the previous session and 80.4 per cent a week earlier, with the probability of another move in March above half (CME FedWatch, as reported by Reuters, 5paisa and others). In bonds the 10-year yield rose 1.3 basis points to 5.024 per cent, the 30-year was at 5.422 per cent and the 2-year at 4.859 per cent (Reuters). The 85 per cent figure is a market-implied probability derived from fed funds futures, not an official forecast; the CME FedWatch page itself returned HTTP 403 to this batch, so the value was cross-checked in Reuters, InvestmentNews-style trade-press and brokerage write-ups including CFO Dive and ADM Investor Services.\n\nInterpretations are opinions rather than facts. Stephen Stanley, chief US economist at Santander US Capital Markets, told Reuters: \"From a distance, the inflation data do not look bad. On closer examination, however, the data are not good. One might say that we escaped by the skin of our teeth.\" Ben Ayers of Nationwide expects two more quarter-point hikes in the first quarter; Barclays economist Pooja Sriram said the data do not show inflation returning to target fast enough; RSM chief economist Joseph Brusuelas expects back-to-back hikes in January and March; and Chris Zaccarelli of Northlight Asset Management said inflation \"continues to run far above target\" and that the Fed will not change course while unemployment stays low (the last two via Yahoo Finance). Tom di Galoma of Mischler Financial Group and Brian Jacobsen of Annex Wealth Management framed the same point from the bond market. Raphael Bostic, former president of the Federal Reserve Bank of Atlanta, said in a Bloomberg Television interview that \"The Fed does have work to do\" (as reported by CFO Dive).\n\nFor readers, the timing matters as much as the numbers: this is the last PCE report of 2026 and the last inflation print before the 26-27 January meeting, because the bureau has scheduled the next release for 28 January 2027. US markets traded a shortened session on 24 December and closed for Christmas on 25 December (Reuters). Two trade-policy developments ran alongside the data the same day - the six-month extension of the US-China tariff truce and the chip export control bill sent to the president - and ADM Investor Services listed China's confirmation of the truce among the reasons equity futures rose on 24 December while noting that semiconductor export restrictions remain unresolved.\n\nThree points remain unverified. Whether October's headline annual rate was revised up to 3.9 per cent: the bureau's data page shows 3.9 per cent for October, but this batch did not retrieve a revision note and CNBC's report on the topic returned HTTP 404 on two URL variants, so no upward-revision claim is made. The 85 per cent January probability comes from a single market tool at different sample times, with reported values between 82.7 and 85.4 per cent, so the text keeps only \"about 85 per cent\" and labels it market pricing. And any view of the 2027 rate path, including \"two or three more hikes\", is an inference from the dot plot and economist forecasts rather than an accomplished fact.",
+      "coverage": [
+        "美國商務部經濟分析局（BEA）「Personal Income and Outlays, November 2026」新聞稿與完整發布檔（一手，發布編號 BEA 26—57）",
+        "美國商務部經濟分析局：個人消費支出價格指數頁、剔除食品與能源的價格指數頁（一手，含 8 月到 11 月的逐月年增率）",
+        "美國聯邦準備理事會（Federal Reserve）：12 月 9 日聯邦公開市場委員會聲明（一手，12 票對 0 票、利率上調到 4% 至 4.25%）",
+        "達拉斯聯邦準備銀行：截尾平均 PCE 通膨估算頁（一手官方研究頁，11 月 12 個月截尾平均 2.4%）",
+        "路透社（記者 Lucía Mutignani 的物價稿與 Chuck Mikolajczak 的債市稿；原站回 401，全文以 Kitco News 與 Livemint 轉載版本核對）",
+        "美聯社（經濟記者 Paul Wiseman 的物價稿，經美國廣播公司 ABC News 電訊頁全文取回；美聯社原站回 403）",
+        "晨星（Morningstar，FactSet 估數口徑）、Yahoo 財經（記者 Jennifer Schonberger，另含 RSM 與 Northlight 訪談）、CFO Dive（點陣圖與升息機率、Bostic 談話轉述）",
+        "ADM Investor Services（12 月 24 日盤勢備註：升息機率、10 年期殖利率、股指期貨與提前收盤）；5paisa（以 CME FedWatch 補充 3 月會議機率的報導）",
+        "英國《金融時報》（同主題的物價專欄，本輪取得的是驗證頁、內容在訂閱牆後）；《紐約時報》與 CNBC 的對應頁面本輪回應 404，未納入取材"
+      ],
+      "links": [
+        {
+          "outlet": "美國商務部經濟分析局：11 月所得與支出新聞稿（一手）",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "一手來源，本輪實際取回。發布編號 BEA 26—57、管制至 12 月 23 日 08:30（美東時間）；個人所得 +943 億美元（0.3%）、可支配個人所得 +856 億美元、名目消費 +892 億美元（0.4%，財 +188 億、服務 +704 億）、實質消費 +576 億美元、儲蓄 1.04 兆美元、儲蓄率 4.2%；物價月增 0.1%、核心 0.2%、年增 3.8% 與 3.4%；下次發布日 2027 年 1 月 28 日 08:30；技術說明中的所得來源與 10 月醫療保險改進基金一次性回繳均出於此頁"
+        },
+        {
+          "outlet": "美國商務部經濟分析局：11 月所得與支出完整發布檔（一手 PDF）",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/pi1126.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "一手來源（本輪實際取回 38 萬位元組）。經濟分析局在該發布檔說明將自 2027 年起僅以網頁形式發布本報告，本頁同時提供歷史比較檔位址，供核對逐月序列使用"
+        },
+        {
+          "outlet": "美國商務部經濟分析局：核心個人消費支出價格指數頁（一手）",
+          "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index-excluding-food-and-energy",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "一手來源。核心年增率的逐月數字：2026 年 8 月 3.1%、9 月 3.2%、10 月 3.3%、11 月 3.4%；並註明該指數為聯準會制定貨幣政策時密切關注的指標、下次發布 2027 年 1 月 28 日"
+        },
+        {
+          "outlet": "美國商務部經濟分析局：個人消費支出價格指數頁（一手）",
+          "url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:07+00:00",
+          "note": "一手來源。整體年增率逐月數字：2026 年 8 月 3.5%、9 月 3.7%、10 月 3.9%、11 月 3.8%（本稿據此寫 10 月為 3.9%，不採「上修」的說法）"
+        },
+        {
+          "outlet": "美國聯邦準備理事會：12 月 9 日聯邦公開市場委員會聲明（一手）",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "一手來源，頁面標示發布時間 2026 年 12 月 9 日 14:00（美東時間）、表決 12 比 0。原文「The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent」「Inflation remains elevated」「Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal」與實施說明附檔資訊均出於此頁"
+        },
+        {
+          "outlet": "達拉斯聯邦準備銀行：截尾平均 PCE 通膨率（官方研究頁）",
+          "url": "https://www.dallasfed.org/en/research/pce",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "一手官方研究頁，頁面標示最新更新至 12 月 23 日、下次 2027 年 1 月 28 日。截至 11 月的 12 個月截尾平均為 2.4%，同頁並列整體 PCE 3.8%、核心 3.4% 與 6 月到 11 月的逐月對照表"
+        },
+        {
+          "outlet": "路透社（經 Kitco News 全文轉載）：汽油壓低月度通膨但價格壓力仍在",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-23/gasoline-tempers-monthly-us-pce-inflation-price-pressures-remain",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "路透社 12 月 23 日華盛頓電全文（本輪實際取回）。月增 0.1%（未取整前 0.06%）、汽油 -7.9%、食品 +0.4%、耐久財 -0.6%（其他耐久財 +1.4%）、服務 +0.3%（機票 +0.8%、餐廳旅館 +0.8%、休閒服務 +0.5%）、核心年增 3.4% 為 2023 年 11 月以來最大、近 3 個月核心年化 3.7%、CME FedWatch 對 1 月 26 到 27 日會議升息機率 85.0%（現行區間 4.00%–4.25%）、今年已升息 2 次，以及 Ben Ayers、Stephen Stanley、Pooja Sriram 的談話均出於此頁；頁面自報發布 2026-12-23T14:08（美東時間）"
+        },
+        {
+          "outlet": "路透社（經 Livemint 轉載）：通膨數據使升息押注不變、公債殖利率上揚",
+          "url": "https://www.livemint.com/market/us-treasury-yields-advance-as-inflation-data-keeps-hike-bets-intact-11798054599061.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "路透社 12 月 23 日紐約電全文（記者 Chuck Mikolajczak）。重點條列「1 月升息機率 85%（CME FedWatch）」「10 年期殖利率續於 5% 之上」；10 年 5.024%、30 年 5.422%、2 年 4.859%、初領失業救濟金 18 萬 1,000 人（預估 19 萬）、第三季國內生產毛額第三次估 4.3%、12 月 24 日縮短交易、12 月 25 日休市，以及 Tom di Galoma 與 Brian Jacobsen 的談話均出於此頁"
+        },
+        {
+          "outlet": "美聯社（經美國廣播公司 ABC News 電訊頁刊出）：聯準會偏好的通膨指標顯示上月物價上漲 3.8%",
+          "url": "https://abcnews.com/US/wireStory/feds-favored-inflation-measure-shows-prices-climbed-38-139145464",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:43:35+00:00",
+          "note": "美聯社經濟記者 Paul Wiseman 的原文（本輪實際取回；美聯社官網回 403 擋爬）。「核心年增為 2023 年 11 月以來最大」「聯準會本月第 2 次升息並釋放明年繼續升息的訊號」等節出於此頁；頁面自報 2026-12-23T08:32（美東時間）"
+        },
+        {
+          "outlet": "晨星：11 月 PCE 報告——物價指數年增 3.8%、優於預期",
+          "url": "https://www.morningstar.com/economy/november-pce-report-pce-inflation-index-up-38-stronger-than-expected",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "FactSet 估數口徑的對照表（本輪實際取回）：整體月增 0.06%（估 0.07%）、核心月增 0.25%（估 0.23%）、整體年增 3.8%（估 3.7%）、核心年增 3.4%（估 3.3%），並附 10 月值 0.34% 與 0.31%；與路透社的估數口徑不同，本稿兩者並陳"
+        },
+        {
+          "outlet": "CFO Dive：聯準會偏好的通膨指標升到 3 年高、升息機率上升",
+          "url": "https://www.cfodive.com/news/fed-inflation-gauge-rises-three-year-high-odds-rate-hike-grow-unemployment-Bostic/886751",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "自報發布 2026-12-23T12:19（美東時間）。寫明升息機率由 82.7% 升到 85%、12 月 9 日升息是 3 個月內第 2 次、點陣圖顯示多數官員預期明年再升 2 到 3 次，並轉述亞特蘭大聯邦準備銀行前總裁博斯蒂克（Bostic）在彭博電視的談話"
+        },
+        {
+          "outlet": "Yahoo 財經：通膨數據確立 1 月升息機率",
+          "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "自報發布 2026-12-23T13:42Z（記者 Jennifer Schonberger）。寫道整體月增 0.1% 高於「不變」的預期、核心月增 0.2% 符合預期、核心年增 3.4% 高於預期；RSM 首席經濟學家 Joseph Brusuelas 與 Northlight 資產管理投資長 Chris Zaccarelli 的談話出自此頁"
+        },
+        {
+          "outlet": "ADM Investor Services：11 月核心通膨上升（盤勢備註）",
+          "url": "https://www.admis.com/november-core-pce-inflation-rose",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "自報 2026-12-24T15:30Z。券商研究備註，用於市場端即時資訊：核心年增 3.41%（未取整）、1 月升息機率回到 85%、10 年期殖利率約 5.02%、3 月 S&P 500 期貨在中國確認休戰展期後漲 0.22% 到 7,458 點、美股因耶誕假期提前收盤"
+        },
+        {
+          "outlet": "5paisa：交易員押注 2027 年初再升息 2 次",
+          "url": "https://www.5paisa.com/news/traders-price-two-more-us-fed-rate-hikes-early-2027-core-pce-rises-3-4-percent",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "自報 2026-12-24T18:23（印度時間）。以 CME FedWatch 數據補充「3 月會議再升一次的機率過半、但未形成確定」一節；該媒體為券商體系媒體，此處僅作為單一工具的市場數據轉載使用"
+        },
+        {
+          "outlet": "路透社：美國月度通膨 11 月依預期放緩（原站）",
+          "url": "https://www.reuters.com/business/monthly-us-inflation-slows-expected-november-2026-12-23",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-31T05:40:43+00:00",
+          "note": "本輪回應 401 擋爬。內容以 Kitco News 的全文轉載版本核對（同一路透社電稿）"
+        },
+        {
+          "outlet": "美聯社：商務部顯示聯準會偏好的通膨指標年增 3.8%（原站）",
+          "url": "https://apnews.com/article/consumer-spending-inflation-tariff-layoffs-0024a851f47057354a90936febbffbc7",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "本輪回應 403 擋爬（取回的是驗證頁、無內容）；同一稿件以美國廣播公司電訊頁的全文版本核對"
+        },
+        {
+          "outlet": "CME Group：FedWatch 利率機率工具（一手工具頁）",
+          "url": "https://www.cmegroup.com/markets/interest-rates/cme-fedwatch-tool.html",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:43:07+00:00",
+          "note": "本輪回應 403 擋爬，未取得頁面數值。85% 這個數字全部來自各家報導對該工具的引述（路透社、CFO Dive、ADM 等），非本批直接讀取自該工具"
+        },
+        {
+          "outlet": "英國《金融時報》：高 PCE 通膨強化聯準會鷹派立場",
+          "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+          "status": "restricted",
+          "status_code": "403",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "本輪回應 403 且取回的是人工驗證頁（站方擋爬與訂閱機制並存），未取得內文；搜尋摘要顯示該文寫「整體年增 3.8% 高於預期 3.7%、核心依預期升到 3.4%」，與本稿採用的各家口徑一致，但因內容不可達，未作為引語來源"
+        },
+        {
+          "outlet": "CNBC：11 月 PCE 通膨報導",
+          "url": "https://www.cnbc.com/2026-12-23/pce-inflation-november.html",
+          "status": "dead",
+          "status_code": "404",
+          "checked_at": "2026-12-31T05:42:03+00:00",
+          "note": "本輪以兩組網址（含帶查詢參數版本）請求都回應 404「Not Found」，屬明確移除或位址失效，未納入取材；記錄層未引用該頁，此處僅留查證紀錄"
+        }
+      ],
+      "body_status": "交叉比對：物價與所得的原始數字一律以美國商務部經濟分析局的新聞稿、完整發布檔與兩個指數頁為一手依據（本輪全部實際取回）；利率現況與官方措辭以聯邦準備理事會 12 月 9 日聲明為一手；截尾平均以達拉斯聯邦準備銀行官方研究頁為一手。報導端以路透社兩篇電稿（物價與債市，原站 401，以 Kitco News 與 Livemint 全文轉載核對）、美聯社（原站 403，以美國廣播公司電訊頁核對）、晨星（FactSet 估數）、Yahoo 財經、CFO Dive 交叉；市場定價的 85% 由路透社、CFO Dive、ADM Investor Services、5paisa 四家分別引述同一個 CME FedWatch 工具（工具頁本輪 403 擋爬，故內文標明屬市場工具推算而非官方預測）。已明確寫進內文的口徑差異：「月增是否符合預期」在路透社、FactSet、Yahoo 三種調查下結論不同（本稿並陳）；10 月只寫 3.9%、不寫上修（本輪未取得修正說明，CNBC 對應頁面兩組網址皆 404）；經濟學家對利率路徑的判斷屬推估。本輪取不到內容的來源：路透社原站（401）、美聯社原站（403）、CME FedWatch 工具頁（403）、《金融時報》（403 驗證頁與訂閱牆）、CNBC（404，已標為失效）、《紐約時報》對應報導頁（404，未納入）；另有 2 家轉載站本輪連線失敗（無回應碼），未納入取材。"
+    }
+  }
+}

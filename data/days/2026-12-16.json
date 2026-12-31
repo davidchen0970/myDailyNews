@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:00:57Z",
+ "generated_at": "2026-12-31T09:21:45Z",
  "source_dirs": [
   "staging"
  ],
@@ -19239,7 +19239,7 @@
  ],
  "build": {
   "version": "m2-1",
-  "fingerprint": "447e4e015b1eb6f48b239216d09a5608fdab56e67debc0119b03cff3d899ae34",
+  "fingerprint": "67ea6a3a7d5c78738a0b1b1c7101f5907edf4aa46c549fb108983cffe48590bd",
   "inputs": {
    "staging/2026-12-16/國際重大新聞分洲彙整.md": "c219b2d3c9b469f7",
    "staging/2026-12-16/enrich.json": "0a910be16bf18c52",
@@ -19264,6 +19264,14 @@
    "staging/2026-12-30/enrich.southamerica.json": "676758f17c29d628",
    "staging/2026-12-30/enrich.africa.json": "94d929decd833c27",
    "staging/2026-12-30/enrich.oceania.json": "a0686661dbab3e34",
+   "staging/2026-12-31/國際重大新聞分洲彙整.md": "666cc7283d792a70",
+   "staging/2026-12-31/enrich.json": "c615b4cc0a437003",
+   "staging/2026-12-31/enrich.asia.json": "266c8b741d4ca5fe",
+   "staging/2026-12-31/enrich.europe.json": "7d5724f62c490469",
+   "staging/2026-12-31/enrich.northamerica.json": "5ece7a2dce73d5a0",
+   "staging/2026-12-31/enrich.southamerica.json": "34388cc71d9786b6",
+   "staging/2026-12-31/enrich.africa.json": "ff6969616b2d4426",
+   "staging/2026-12-31/enrich.oceania.json": "7f8ebceba38ef289",
    "data/sources-zh.json": "9d71ee064aca3efd",
    "tools/newslib/timezone/tz_tables.toml": "114ded45b2e0c142"
   }
