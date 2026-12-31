@@ -335,6 +335,8 @@ body {
   line-height: 1.76;
   color: var(--ink);
 }
+.cv-brief li.cv-brief-empty { display: block; }
+.cv-brief li.cv-brief-empty p { color: var(--ink-3); font-size: 12.5px; }
 
 .cv-label {
   font-family: var(--sans);

@@ -117,6 +117,7 @@
       of: "則",
 
       coverTitle: "一分鐘摘要", coverStart: "從一洲開始讀", coverBtn: "封面",
+      summaryEmpty: "本日未提供摘要",
       topicsTitle: "本日跨洲主題", topicsPending: "主題名稱僅有中文",
       nStories: (n) => `${n} 則`,
       boxStart: (name, n) => `從${name}第 1 則開始讀，共 ${n} 則`,
@@ -162,7 +163,7 @@
       dropped: (n) => `${n} link(s) dropped as dead`,
       of: "",
       coverTitle: "The one-minute brief", coverStart: "Start on a continent",
-      coverBtn: "Front page",
+      coverBtn: "Front page", summaryEmpty: "No brief was provided for this day",
       topicsTitle: "Cross-continent themes today", topicsPending: "theme names are Chinese only",
       nStories: (n) => `${n} ${n === 1 ? "story" : "stories"}`,
       boxStart: (name, n) => `Start with the first ${name} story, ${n} in total`,
@@ -275,7 +276,7 @@
     const zh = (d && d[base]) || [];
     return S.lang === "en" && en.length
       ? { rows: en, pending: false }
-      : { rows: zh, pending: S.lang === "en" && !en.length };
+      : { rows: zh, pending: S.lang === "en" && !en.length && zh.length > 0 };
   }
 
   function pool() {
@@ -629,10 +630,11 @@
     const brief = pickDay(d, "summary");
     el("cvNote").hidden = !brief.pending;
     if (brief.pending) el("cvNote").textContent = t("briefPending");
-    el("cvBrief").innerHTML = brief.rows.map((s, i) =>
-      `<li class="${i === 0 ? "lead" : ""}"><span class="cv-n" aria-hidden="true">${
-        String(i + 1).padStart(2, "0")}</span><p>${esc(s)}</p></li>`).join("")
-      || `<li><p class="gap-note">${esc(t("pendingHead"))}</p></li>`;
+    el("cvBrief").innerHTML = brief.rows.length
+      ? brief.rows.map((s, i) =>
+        `<li class="${i === 0 ? "lead" : ""}"><span class="cv-n" aria-hidden="true">${
+          String(i + 1).padStart(2, "0")}</span><p>${esc(s)}</p></li>`).join("")
+      : `<li class="cv-brief-empty"><p>${esc(t("summaryEmpty"))}</p></li>`;
 
     const topics = d.topics || [];
     el("cvTopicsLabel").hidden = !topics.length;
