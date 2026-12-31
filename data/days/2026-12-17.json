@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T02:06:04Z",
+ "generated_at": "2026-12-31T03:00:57Z",
  "source_dirs": [
   "staging"
  ],
@@ -22067,7 +22067,7 @@
  ],
  "build": {
   "version": "m2-1",
-  "fingerprint": "6a08666a1df73e2b7e0589b89a66f7c90b195eec705008c65b0052b3dd02f3f2",
+  "fingerprint": "447e4e015b1eb6f48b239216d09a5608fdab56e67debc0119b03cff3d899ae34",
   "inputs": {
    "staging/2026-12-16/國際重大新聞分洲彙整.md": "c219b2d3c9b469f7",
    "staging/2026-12-16/enrich.json": "0a910be16bf18c52",
@@ -22084,7 +22084,8 @@
    "staging/2026-12-17/enrich.southamerica.json": "a46e5199d818c51b",
    "staging/2026-12-17/enrich.africa.json": "86f9b6e2e949fd4b",
    "staging/2026-12-17/enrich.oceania.json": "33976b209b6388e4",
-   "staging/2026-12-30/國際重大新聞分洲彙整.md": "fdbc51f7862b260b",
+   "staging/2026-12-30/國際重大新聞分洲彙整.md": "2d08293e3a9a0df1",
+   "staging/2026-12-30/enrich.json": "dacb5cbb16b9a730",
    "staging/2026-12-30/enrich.asia.json": "40edaefbcf36ff04",
    "staging/2026-12-30/enrich.europe.json": "5c2a3769e64df5aa",
    "staging/2026-12-30/enrich.northamerica.json": "2782b1d30d867b42",
