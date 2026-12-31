@@ -7,8 +7,8 @@
   const LOADED_DAYS = new Map();
   const LOADING_DAYS = new Map();
 
-  async function fetchJson(path) {
-    const response = await fetch(path, { cache: "no-store" });
+  async function fetchJson(path, options) {
+    const response = await fetch(path, options);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     return response.json();
   }
@@ -49,7 +49,10 @@
     if (LOADING_DAYS.has(day)) { await LOADING_DAYS.get(day); return; }
     const entry = MANIFEST.days.find((item) => item.day === day);
     if (!entry) throw new Error(`找不到日期 ${day}`);
-    const pending = fetchJson("data/days/" + encodeURIComponent(entry.file)).then((payload) => {
+    const version = MANIFEST.generated_at || "";
+    const url = "data/days/" + encodeURIComponent(entry.file)
+      + (version ? `?v=${encodeURIComponent(version)}` : "");
+    const pending = fetchJson(url, { cache: "force-cache" }).then((payload) => {
       LOADED_DAYS.set(day, payload);
       rebuildData();
     }).finally(() => { LOADING_DAYS.delete(day); });
@@ -992,7 +995,7 @@
     el("themeBtn").textContent = themeLabel();
     document.documentElement.dataset.lang = S.lang;
     try {
-      MANIFEST = await fetchJson("data/days/index.json");
+      MANIFEST = await fetchJson("data/days/index.json", { cache: "no-store" });
       if (!MANIFEST || !Array.isArray(MANIFEST.days) || !MANIFEST.days.length) {
         throw new Error("empty manifest");
       }
