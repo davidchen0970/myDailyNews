@@ -1,0 +1,842 @@
+{
+  "stories": {
+    "O-01": {
+      "headline_zh": "Google 證實兩套 Gemini 模型程式碼遭竊，稱未見模型權重與客戶資料外洩跡象",
+      "headline_en": "Google confirms attacker copied code for two Gemini models over Christmas, says no sign that model weights or customer data were taken",
+      "deck_zh": "Google 官方部落格說，攻擊者在 12 月 24、25 日利用涉及員工憑證的弱點闖入一個雲端測試環境，取走 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼；實際被取走的檔案範圍、是否包含模型權重，Google 未說明，攻擊者身分也尚未公布",
+      "deck_en": "Google said on its official blog that an attacker exploited a flaw involving an employee credential on 24 and 25 December to reach a cloud testing environment and copy code for Gemini 4 Hydrogen and Gemini 4 Carbon; the scope of the theft, whether model weights were included and the attacker's identity have not been disclosed",
+      "body_zh": "Google 在官方部落格 12 月 29 日發布的聲明寫道，12 月 24 日與 25 日，一個託管 Gemini 模型的獨立雲端測試環境遭到網路入侵，「攻擊者利用一個涉及員工憑證的弱點，取得了兩套廣泛使用的 AI 模型——Gemini 4 Hydrogen 與 Gemini 4 Carbon——各版本的程式碼副本」。聲明接著寫：「我們的資安團隊已阻斷攻擊者對該測試環境的存取，沒有模型遭到竄改、內部人員涉入，或未經授權存取客戶、使用者與訓練資料的跡象」，並說「未見肇事者取得我們其他模型——包括尚未發布的次世代產品」的跡象，產品與營運一切正常，「我們正與執法機關合作調查此事件並辨識攻擊者」。\n\n這是澳洲媒體把焦點放在「程式碼遭竊」的原因。澳洲廣播公司新聞網在 12 月 29 日 20 時 47 分（UTC）發稿報導，Google 說一名駭客竊走兩套新發布 AI 模型的軟體程式碼，「專家表示這是首度有大型矽谷業者的 AI 技術遭竊而被公開揭露」；該稿並寫出，Alphabet 已就這起外洩向美國證券交易委員會提出揭露，並依重大資安事件的規則分類。該網另引述軟體安全業者 Semgrep 創辦人暨執行長艾文斯（Isaac Evans）的判斷，指這是有紀錄以來第一起領先 AI 業者的程式碼遭竊事件，也可能只是因為 Google 的安全能力較強、比較容易發現這類外洩。\n\n被取走的究竟是哪一種檔案，決定了這起事件的嚴重程度。資安業者 SentinelOne 的資安與 AI 研究資深研究員格雷羅－薩阿德（Juan Andres Guerrero-Saade）對澳洲廣播公司新聞網說，「假設所稱的模型程式碼指的是推論堆疊或周邊系統，這並不是那麼令人擔憂」，但如果它是「模型權重」的含蓄說法，「那就是完全不同層級的疑慮」；他解釋，模型權重被視為這個產業的「冠上明珠」，是昂貴資料與運算管線的濃縮成果，攻擊者可能用來複製 Google 產品的一部分。Google 未證實權重是否一併被取走，也未回應針對這起外洩的置評請求。\n\nGoogle 上個月對被竊模型的風險有過書面警告。澳洲廣播公司新聞網 12 月 30 日 07 時 10 分（UTC）的後續報導指出，Google 旗下 DeepMind 在 12 月 30 日（週三）揭露攻擊事件，而 Google 自家的安全報告早在上月就警告，其中較強大的 Carbon 模型若移除稱為「模型外防護」的過濾機制，可能讓「資源低到中等程度的行為者」在發展生物武器上得到足夠協助，造成「嚴重規模的額外預期傷害」，同一份報告也有針對該模型協助發動「高衝擊網路攻擊」能力的類似警告。\n\n同一件事在澳洲廣播公司新聞網的兩篇稿件裡有一處重要差異：較早一篇寫 Carbon 於 10 月下旬發布、因安全理由未對一般大眾開放；後續一篇則寫該模型已在 11 月對外發布、依賴附加的過濾機制防止嚴重濫用。此次查證無法判斷哪一種說法正確，Google 官方部落格只把兩套模型統稱為「廣泛使用的 AI 模型」。\n\n新南威爾斯大學人工智慧教授沃什（Toby Walsh）在該網的報導中評論：「這起入侵突顯了一個根本問題——打造具備這些危險能力的 AI 模型，卻用經常可以被突破的護欄來保護。」同一篇報導寫，美國聯邦調查局拒絕就 Google 人工智慧技術遭入侵的揭露置評，美國網路安全暨基礎設施安全局未立即回應置評請求。駭客身分、實際取得範圍與有無進一步濫用，目前仍僅有 Google 單方說明，尚無獨立驗證。",
+      "body_en": "Google said in a statement published on its own blog on 29 December that a standalone cloud testing environment hosting Gemini models was breached on 24 and 25 December 2026. \"The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon,\" the post reads. \"Our security teams blocked the attacker's access to the testing environment. There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" it added, saying it had also seen no indication the perpetrator reached other models, \"including our unreleased, next-generation offerings\", and that it was working with law enforcement to identify the attacker.\n\nThe disclosure set off coverage in Australia. The Australian Broadcasting Corporation reported on 29 December at 20:47 UTC that a hacker had stolen software code from two recently released models, in what experts described as the first disclosed theft of AI technology from a major Silicon Valley firm, and that Alphabet had filed a disclosure with the US Securities and Exchange Commission classified under the rules for material cybersecurity incidents. Isaac Evans, founder and chief executive of software security firm Semgrep, told the ABC the incident was the first publicly known theft of code from a leading AI company, though he noted it may simply be that Google's security posture makes such leaks easier to spot than at other players.\n\nWhat exactly was copied determines how serious this is. Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at SentinelOne, told the ABC that \"assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying\", but that if it is \"opaque shorthand for 'model weights,' then that's a different level of concern altogether\". Model weights, he said, \"are considered the crown jewels of the AI trade\" because they condense an expensive pipeline of data and computation that an attacker could use to replicate part of Google's offering. Google has not confirmed whether the weights were taken.\n\nGoogle had itself flagged the risk before the intrusion. In a follow-up published on 30 December at 07:10 UTC, the ABC wrote that DeepMind disclosed the attack on Wednesday and that a Google safety report released the previous month warned that, without the filters known as \"out-of-model\" safeguards, Carbon could give \"low to medium-resourced actors\" enough help to develop a biological weapon to create \"additional expected harm at a severe scale\", with comparable warnings about the model's capacity to support \"high impact cyber attacks\".\n\nThose two ABC reports diverge on one material point: the earlier piece describes Carbon as released in late October and withheld from the general public for safety reasons, while the later one says the model was released to the public in November. This round could not establish which is correct; Google's blog post calls both models \"widely available\".\n\nToby Walsh, a professor of artificial intelligence at the University of New South Wales, told the ABC that \"the hack highlights the fundamental problem of building AI models with these dangerous capabilities that are protected by guardrails that often can be defeated\". The same report says the Federal Bureau of Investigation declined to comment and that the Cybersecurity and Infrastructure Security Agency did not respond immediately. The attacker's identity, the full scope of the exfiltration and any follow-on misuse rest on Google's own account and have not been independently verified.",
+      "coverage": [
+        "Google 官方部落格（The Keyword）",
+        "澳洲廣播公司新聞網（ABC News，兩篇自報時間不同的稿件）",
+        "The Verge",
+        "路透社（Reuters，站方擋爬未能取回內文）"
+      ],
+      "links": [
+        {
+          "outlet": "Google 官方部落格（The Keyword）：Unauthorized exfiltration from a testing environment",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:18:52Z",
+          "note": "當事方一手聲明；入侵日期、涉及員工憑證的弱點、兩套模型名稱與「無模型遭竄改跡象」等關鍵句皆出自本頁原文"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Google says hacker stole code of two Gemini AI models in data breach",
+          "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:48Z",
+          "note": "自報發布 2026-12-29T20:47:01+00:00、更新 23:54:49Z；含 Alphabet 向美國證交會揭露、SentinelOne 與 Semgrep 研究員談話、聯邦調查局與基礎設施安全局的回應"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Google warned top AI model, now raided by hackers, could cause 'harm at severe scale'",
+          "url": "https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:48Z",
+          "note": "自報發布 2026-12-30T07:10:05+00:00；上月安全報告對生物武器與高衝擊網路攻擊的警告、模型權重是否被竊未證實、沃什的評論"
+        },
+        {
+          "outlet": "The Verge：Google says a hacker stole code from its AI testing environment",
+          "url": "https://www.theverge.com/tech/1063227/google-says-a-hacker-stole-code-from-its-ai-testing-environment",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:18:52Z",
+          "note": "自報發布 2026-12-29T14:45:42Z；逐字引述 Google 部落格中資安團隊阻斷存取的段落，屬獨立具名媒體"
+        },
+        {
+          "outlet": "路透社（Reuters）：Google says attacker stole code of two Gemini AI models in testing environment breach",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-30T10:18:52Z",
+          "note": "直接請求回 401 未取回內文，依政策保留連結待複核，不視為失效"
+        }
+      ],
+      "body_status": "已查證：入侵時間為 12 月 24 至 25 日、遭闖入的是託管 Gemini 模型的獨立雲端測試環境、利用「涉及員工憑證的弱點」、被取走的是 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼副本，以及「無模型遭竄改、無內部人員涉入、未見取得客戶或訓練資料」等四點，全數出自 Google 官方部落格原文（已實際取回）；「首度有領先 AI 業者程式碼遭竊」「Alphabet 已向美國證交會提出重大資安事件揭露」「SentinelOne 對模型程式碼與模型權重的區分」「聯邦調查局拒評、基礎設施安全局未立即回應」出自澳洲廣播公司新聞網兩篇自報時間不同的稿件；Google 部落格的關鍵段落另由 The Verge 獨立引述。未驗證：攻擊者身分與所屬團體（Google 稱調查中）、被取走的檔案是否包含模型權重（Google 未證實）、外洩範圍的實際大小（Google 未說明）、上月安全報告的原始檔案（僅見媒體引述段落）、Carbon 究竟於 10 月下旬還是 11 月對外發布（澳洲廣播公司新聞網兩稿互相矛盾，無法判定）。路透社連結回 401，未取得內文。"
+    },
+    "O-02": {
+      "headline_zh": "阿爾巴尼斯對美軍空襲古巴表「深度關注」，未定性為違法並證實澳洲未獲事前通報",
+      "headline_en": "Albanese says Australia is \"deeply concerned\" by the US strike on Cuba but stops short of calling it illegal, and confirms Canberra was not notified",
+      "deck_zh": "總理府公布的廣播逐字稿寫著澳洲「不支持美國在古巴的軍事升級」，並說美國「必須說明其行動的法律依據」；外交與貿易部把古巴旅遊警示升為「不要前往」，總理說住在古巴的澳洲人不到 100 人、尚未收到領事協助請求",
+      "deck_en": "A transcript published by the Prime Minister's department records Anthony Albanese saying Australia \"does not support the military escalation in Cuba\" and that the United States \"needs to explain the legal basis for its actions\"; the Smartraveller advice was raised to \"do not travel\", and he said fewer than 100 Australians live in Cuba with no consular requests so far",
+      "body_zh": "澳洲總理阿爾巴尼斯在 12 月 29 日（週二）接受澳洲廣播公司 AM 廣播節目專訪，總理府隨後公布逐字稿。針對主持人詢問美國對古巴的軍事行動，他回答：「澳洲不支持美國在古巴的軍事升級，我們對過去 24 小時的事件深度關注。我們不希望看到又一場戰爭，我們持續呼籲以對話與外交取代升級與衝突。」主持人追問為何不像聯合國秘書長古特雷斯與法國總統馬克宏那樣直接定性違反國際法，阿爾巴尼斯說：「不，我們以身為主權國家的身分使用自己的用語，我們已經講得很清楚。與美國的關係對澳洲非常重要，他們是我們最重要的夥伴與盟友，但我們當然保留身為主權國家的權利，在不同意朋友的作為時告訴他們，這次我們就這樣做。」\n\n總理想釐清法律責任的歸屬。逐字稿記錄他說：「我們也講得很清楚，美國必須說明其行動的法律依據，澳洲一贯支持對國際法的尊重。」對於飛彈與無人機威脅的說法，他說：「要論證美國的國家主權受到一個相對上、嗯、國力遠不如己的古巴威脅，是很困難的。談到政權更迭，來自外來干預的政權更迭很少成功，那是古巴自己身為主權國家的事。」關於是否已與美國總統川普接觸，他說澳洲「在所有外交層級持續與美國往來」，「我們以朋友的身分、以外交的方式往來，這一次當然也會這樣做」。五眼夥伴是否有事前通報這一題，他的回答只有四個字：「沒有，我們沒有。」\n\n同一段逐字稿提到旅古澳洲人的處置。阿爾巴尼斯說：「目前還沒有（任何消息）。我們敦促所有澳洲人隨時注意旅遊建議，現在的建議是不要前往古巴。住在古巴的澳洲人不到 100 人，我們目前尚未收到任何領事協助請求。我們位於墨西哥城的大使館是最近的一館，正在查明是否有澳洲人受到影響。」他並給出外交與貿易部 24 小時緊急聯絡電話。\n\n攻擊本身由澳洲廣播公司新聞網在 12 月 28 日 23 時 59 分（UTC，折合澳洲東岸 29 日上午）發表的整理報導給出細節：美國以 F-35 戰機對哈瓦那港的海軍造船廠與軍事設施發動「精確打擊」，攻擊在當地時間週一凌晨 3 時開始，是 1961 年豬灣入侵以來美國對古巴最大規模的軍事行動；總統川普稱鎖定古巴的「攻擊性無人機與飛彈計畫」。該稿引述外交與貿易部旅遊警示網站的更新內容：「因軍事打擊與難以預測的安全情勢，不要前往古巴」，並寫道「你在古巴的話應該離開，前提是安全允許；若再發生打擊且無法安全離開，就地掩護」；該稿並引述報導指出，居住在古巴的澳洲人不到 100 人，每年約有 2 萬 1,000 名澳洲旅客。\n\n澳洲的立場被放在國際反應的脈絡裡檢視。澳洲特別廣播服務（SBS）新聞部 在 12 月 29 日 07 時 10 分（澳洲東岸夏令時間）發稿，標題寫阿爾巴尼斯「深度關注」但未稱攻擊違法；報導寫古巴總統迪亞茲－卡內爾說古巴沒有可打擊美國領土的攻擊性武器、指川普的說法是構陷藉口，並引述綠黨領袖舒布里奇（David Shoebridge）把攻擊稱為「美軍又一樁犯罪行為」，同時列出多國領導人的譴責。德國之聲在 12 月 29 日 01 時 20 分（UTC）的同步整理以「澳洲不同意美國空襲古巴」為題，引述同一批談話。\n\n法律定性的部分，現階段只能寫成各方說法。聯合國秘書長古特雷斯 12 月 28 日在紐約致詞說「我譴責這次攻擊，它違反了國際法。聯合國憲章禁止以武力侵害任何國家的領土完整或政治獨立」；法國總統馬克宏也稱美方行動違反國際法。在此次查證可取得的資料範圍內，澳洲總理府與外交與貿易部都把立場停在「不支持」與「呼籲尊重國際法」，「違反國際法」是聯合國與法國等方的判斷，不是澳洲政府的結論。",
+      "body_en": "Prime Minister Anthony Albanese told the ABC's AM radio programme on Tuesday 29 December 2026 that \"Australia does not support the military escalation in Cuba, and we're deeply concerned by the events over the last 24 hours. We do not want to see another war and we continue to urge dialogue and diplomacy rather than escalation and conflict.\" Asked why he did not use the language of UN secretary-general António Guterres or French president Emmanuel Macron, Albanese replied, according to the transcript published by the Prime Minister's department, \"No, we use our own language as a sovereign nation and we've made it clear. The relationship with the United States is a very important one for Australia, they are our most significant partner and ally. But we reserve the right, of course, as a sovereign nation to tell our friends when we disagree with their actions and we do so on this occasion.\"\n\nOn legal responsibility the transcript records: \"We've made it clear as well that the US needs to explain the legal basis for its actions. Australia has consistently supported respect for international law.\" Challenged on the claimed missile and drone threat, he said, \"It is difficult to argue that the United States sovereignty is under threat from a relatively, well, far less powerful nation such as Cuba. When it comes to the regime change argument, regime change very rarely comes about successfully from outside intervention. That's a matter for Cuba itself as a sovereign nation.\" On whether he would put the questions to president Donald Trump, he said Australia engages with the United States \"at all diplomatic levels\", \"as friends and we engage diplomatically and we certainly will be on this occasion\". When the host asked whether Australia had been notified beforehand as a Five Eyes partner, the answer was four words: \"No, we were not.\"\n\nThe same transcript covers the Australians in Cuba. \"No, there is not at this point in time. We urge all Australians to keep up to date with the travel advice, which is do not travel to Cuba. There are less than 100 Australians living in Cuba. We're, at the moment, we have not received any requests for consular assistance. Our embassy in Mexico City, it's the closest one, is making inquiries to establish whether any Australians have been affected,\" Albanese said, adding the foreign ministry's 24-hour emergency numbers.\n\nThe ABC's explainer, published on 28 December at 23:59 UTC (morning of the 29th in Australian eastern time), describes the strike itself: the United States used F-35 fighter jets to launch \"precision strikes\" on a naval shipyard and military facility in the Port of Havana beginning at about 3am local time on Monday, the most significant American military action against Cuba since the failed Bay of Pigs invasion in 1961, with president Donald Trump saying the target was Cuba's \"offensive drone and missile program\". The ABC quoted the updated Smartraveller advice—\"Do not travel to Cuba due to military strikes and the unpredictable security situation\" and \"If you're in Cuba, you should leave, if it's safe to do so\"—and reported that fewer than 100 Australians live in Cuba alongside about 21,000 visitors a year.\n\nCanberra's position was set against allied reaction. SBS News, published 29 December at 07:10 Australian eastern daylight time, headlined that Albanese was \"deeply concerned\" but stopped short of calling the strike illegal, reported Cuban president Miguel Diaz-Canel's rejection of the weapons claim as a defamatory pretext, quoted Greens leader David Shoebridge calling the attack \"another criminal act by the United States Military\", and listed other governments' condemnations. Deutsche Welle ran a live-blog entry at 01:20 UTC headed \"Australia 'disagrees' with US strikes on Cuba\" quoting the same remarks.\n\nThe legal characterisation remains a claim by others rather than an Australian finding. UN secretary-general António Guterres said on 28 December, \"I condemn this attack which is in violation of international law. The Charter of the United Nations prohibits the threat or use of force against the territorial integrity or political independence of any State\"—a statement the UN's own page did not return to this round's request, but which was also quoted by the BBC and Politico. France's Emmanuel Macron likewise described the action as carried out \"in violation of international law\". Within the material verified in this round, neither the Prime Minister's department nor the Department of Foreign Affairs and Trade characterised the strikes as unlawful.",
+      "coverage": [
+        "澳洲總理府（pm.gov.au）廣播逐字稿",
+        "澳洲特別廣播服務（SBS）新聞部",
+        "澳洲廣播公司新聞網（ABC News）",
+        "德國之聲（DW）",
+        "聯合國秘書長公開致詞（原站此次未回傳內容）",
+        "《衛報》（The Guardian，站方擋爬未能取回內文）"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲總理府（Prime Minister of Australia）：Radio interview - ABC AM（逐字稿）",
+          "url": "https://www.pm.gov.au/media/radio-interview-abc-am-11",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T10:18:52Z",
+          "note": "官方一手逐字稿，頁面自報日期為 Tuesday 29 December 2026；腳本請求回 403，改由瀏覽器端取回全文，關鍵引語逐字核對無誤"
+        },
+        {
+          "outlet": "澳洲特別廣播服務（SBS）News：Albanese 'deeply concerned' by US strike on Cuba, stops short of calling it illegal",
+          "url": "https://www.sbs.com.au/news/article/world-leaders-react-to-us-strikes-on-cuba/gh77oz5d5",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:48Z",
+          "note": "自報發布 2026-12-29T07:10:35+11:00；含總理對「是否違反國際法」追問的回答與多國領導人反應"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Why has Trump attacked Cuba and what do we know about the strikes so far?",
+          "url": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-jet-fighters/107542258",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:22:05Z",
+          "note": "自報發布 2026-12-28T23:59:39+00:00；攻擊時間與目標、F-35、1961 年以來最大規模、旅遊警示原文與旅古人數"
+        },
+        {
+          "outlet": "德國之聲（DW）：Australia 'disagrees' with US strikes on Cuba",
+          "url": "https://www.dw.com/en/australia-disagrees-with-us-strikes-on-cuba/liveblog-post-80311180",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:18:53Z",
+          "note": "自報 2026-12-29T01:20Z；逐字引述不支持升級與「難以論證美國主權受脅」兩段，為獨立具名媒體"
+        },
+        {
+          "outlet": "聯合國秘書長（Secretary-General's press event）：Secretary-General's Press Encounter on Cuba",
+          "url": "https://www.un.org/sg/en/content/sg/press-events/2026-12-28/secretary-generals-press-encounter-cuba",
+          "status": "blocked",
+          "status_code": "202",
+          "checked_at": "2026-12-30T10:21:54Z",
+          "note": "請求回 202 但未回傳內文；引語改以英國廣播公司與 POLITICO 的轉述核對，連結依政策保留"
+        },
+        {
+          "outlet": "《衛報》（The Guardian）：Albanese says Australia doesn't support Donald Trump's strikes on Cuba",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T10:18:52Z",
+          "note": "站方擋爬回 403，瀏覽器端通常可用，依政策保留"
+        }
+      ],
+      "body_status": "已查證：阿爾巴尼斯的四組談話（不支持軍事升級並「深度關注」、要求美國說明法律依據、以身為主權國家保留不同意盟友的權利、難以論證美國主權受古巴威脅）、澳洲未獲事前通報、住在古巴的澳洲人不到 100 人且尚未收到領事協助請求、由駐墨西哥城大使館查明中，均出自總理府公布的廣播逐字稿（腳本請求回 403，已由瀏覽器端取回全文）；攻擊目標為哈瓦那港海軍造船廠與軍事設施、當地週一凌晨展開、使用 F-35、為 1961 年豬灣以來最大規模、旅遊警示升為「不要前往」與每年約 2 萬 1,000 名澳洲旅客，出自澳洲廣播公司新聞網自報稿件；「深度關注但未定性違法」的框架由澳洲特別廣播服務（SBS）新聞部與德國之聲兩家獨立具名媒體分別發稿核對。未驗證：美國所稱古巴「攻擊性無人機與飛彈計畫」是否存在（古巴否認，屬川普政府單方說法）、古巴方面的人員與設施損失、聯合國原頁內容（回 202 無內文，引語仰賴英國廣播公司與 POLITICO 轉述）、《衛報》與 POLITICO 全文（回 403）。「違反國際法」為聯合國秘書長與法國總統等方的判斷，澳洲政府在此次可查資料中未作此定性。"
+    },
+    "O-03": {
+      "headline_zh": "伍爾沃斯網路攻擊延燒：家送司機單週失收上千澳元，門市臉部辨識試用暫停",
+      "headline_en": "Woolworths cyber-attack fallout: delivery drivers lose up to A$1,000 a week as facial recognition trial is paused",
+      "deck_zh": "按單計酬的家送司機向澳洲特別廣播服務表示，線上服務關閉後排班歸零，承攬家送的物流公司發給 620 澳元一次性紓困金被批不足；伍爾沃斯另說在受攻擊影響的系統修復前，暫停坎培拉與奧克蘭門市的人臉辨識試用",
+      "deck_en": "Casual drivers told SBS News their shifts were cancelled after Woolworths took its online services offline, and a one-off A$620 hardship payment from logistics contractor Linfox was criticised as inadequate; Woolworths separately said its facial recognition trials in two Canberra and two Auckland stores are paused until central systems are restored",
+      "body_zh": "澳洲特別廣播服務（SBS）新聞部 在 12 月 30 日 05 時 32 分（澳洲東岸夏令時間）發稿報導，伍爾沃斯線上服務在 12 月上旬的網路攻擊後關閉，受衝擊的不只有顧客。以化名「桑傑」受訪的一名兼職家送司機說，他過去每個排班約領 200 澳元、通常一週進帳 850 到 1,000 澳元，而在線上服務關站的隔天，他所有的排班就被取消；他說「第一週之後，我就取消了耶誕假期所有的計畫，只能專注在找工作上」。兩週後他才知道，負責伍爾沃斯全澳家送的物流商 Linfox 會發給司機 620 澳元的一次性紓困金。\n\n同一篇報導也給出規模線索：該網說桑傑是受影響的數千名伍爾沃斯司機之一，並指出 Linfox 在 2022 年底曾表示它負責約 3,300 名伍爾沃斯家送司機；對於其中有多少屬兼僱、因而未獲持續排班或無薪請假的保障，Linfox 拒絕回答。該網說，它採訪的四名設籍墨爾本與雪梨的家送司機中，只有一人表示自線上服務關閉後還拿到過排班。\n\n另一條戰線在門市裡。澳洲特別廣播服務（SBS）新聞部 在 12 月 29 日 16 時 09 分（澳洲東岸夏令時間）發稿報導，伍爾沃斯宣布暫停人臉辨識技術試用，直到受網路攻擊影響的中央系統修復為止，且未給出修復時程。發言人說明的原話是：「儘管我們仍然致力於坎培拉兩家門市的人臉辨識技術試用，但近期的犯罪性網路攻擊造成的更大範圍系統中斷，意味著我們已暫停該試用，直到中央系統修復。」伍爾沃斯方面把試用定位為保護員工與顧客；該報導也提到，Wesfarmers 旗下的 Bunnings 因規劃 2027 年在全國門市分階段引進同一技術而同樣受到批評。\n\n試用的設計細節由澳洲廣播公司新聞網補齊。該網 12 月 29 日 08 時 46 分（UTC）發稿報導，伍爾沃斯 11 月起在坎培拉 Woden 與 Gungahlin 兩家門市啟動試用，目的是因應對員工與顧客的暴力與辱罵事件；該公司負責暴力預防的事務主管法奧林（Sarah Faorlin）告訴該網，選定這雨家門市是因為兩店「工作場所保護令的數量偏高」，目前已有 16 人因獲發保護令被禁止進入這兩家坎培拉門市；她說這套技術的設計目的，是「鎖定已知的重複暴力、辱罵或脅迫者，包括被法院以保護令規範的對象」。\n\n澳洲聯播在 12 月 29 日 03 時 34 分（UTC）的稿件引述伍爾沃斯發言人聲明，給出業者自己的統計口徑：「僅在去年一年，澳洲超市就記錄到超過 6,300 件暴力與辱罵事件，其中近三分之一涉及重複肇事者」，發言人說「我們別無選擇，只能用盡一切可用手段來保護他們免受曾傷害過他人的對象威脅，包括試用（這套技術）」。該稿並說，系統運作時只會標記已知的暴力犯罪者，其他顧客的掃描資料會在一秒內刪除。\n\n中斷的源頭有業者自己的公開文件。伍爾沃斯集團在 12 月 16 日向澳洲證券交易所提交的公告，附上執行長巴德威爾（Amanda Bardwell）給顧客的信，寫道「12 月初，一樁犯罪性網路攻擊迫使我們的網站與應用程式離線，並打亂我們在全澳洲與紐西蘭揀貨、運送與補貨的方式」，信中並說線上服務「要到新年度才會恢復」。紐西蘭端，1News 在 12 月 30 日報導，伍爾沃斯紐西蘭也把奧克蘭 Takanini 與 Mount Roskill 兩家門市的人臉辨識暫停，理由是攻擊打掉了店內的「手持通報裝置」，發言人說試用會暫停直到部分裝置恢復，未給出重啟日期。\n\n需要說明的是：司機的收入損失與排班歸零出自受訪司機與承攬商的說法，媒體未提出獨立統計；中斷的起訖與影響範圍以伍爾沃斯與 Linfox 的單方說明為準，尚無獨立驗證。",
+      "body_en": "SBS News reported on 30 December 2026 at 05:32 local daylight time that the fallout from the Woolworths cyber-attacks had reached the people who drive the deliveries. A casual home-delivery driver interviewed under the pseudonym Sanjay said he used to earn about A$200 a shift and typically A$850 to A$1,000 a week, and that every shift was cancelled within a day of Woolworths taking its online services dark in early December. \"After the first week I had cancelled any plans I had for the Christmas period and instead had to focus on finding work,\" he told SBS News. Two weeks later he learned that Linfox, the trucking and logistics company that oversees Woolworths home deliveries around Australia, would pay drivers a one-off A$620 hardship payment.\n\nSBS also gave a sense of scale, describing Sanjay as one of thousands of Woolworths drivers affected and noting that Linfox said in late 2022 it oversaw about 3,300 Woolworths home-delivery drivers; the company declined to say how many of them are casual and therefore not guaranteed ongoing work or paid for shifts they do not work. Of the four home-delivery drivers based in Melbourne and Sydney interviewed by SBS, only one said he had received any shifts since the services went offline.\n\nThe second front is inside the stores. In a piece published on 29 December at 16:09 local daylight time, SBS News reported that Woolworths had paused its facial recognition trial until the central systems disrupted by the attacks are restored, without giving a timeline. \"While we remain committed to our facial recognition technology trial in the two stores in Canberra, broader system disruptions from the recent criminal cyber attacks mean we have temporarily paused the trial until our central systems are restored,\" a spokesperson said. The company has presented the trial as a measure to protect staff and customers; SBS noted that Wesfarmers-owned Bunnings has drawn similar criticism over plans to roll the technology out across its Australian stores in stages during 2027.\n\nThe ABC supplied the design details on 29 December at 08:46 UTC, reporting that the trial began in November at Woolworths' Woden and Gungahlin stores in the Australian Capital Territory to deal with violent and abusive incidents. The company's head of violence prevention, Sarah Faorlin, told the ABC the two supermarkets were chosen because of the \"high number of workplace protection orders [WPOs] in place\", and that 16 people had been banned from the two Canberra stores after being served WPOs; the technology, she said, was designed to \"target known repeat violent, abusive or threatening offenders, including those served by court-ordered WPOs in the ACT\".\n\nAAP, in a report timestamped 29 December at 03:34 UTC, carried the company's own statistics, quoting a spokesperson: \"With over 6300 violent and abusive incidents recorded last year alone across Australian supermarkets, nearly a third involving repeat offenders, it is unacceptable to see our team and customers exposed to threats, weapons and aggression.\" The spokesperson said the system flags only known violent offenders and that all other customer scans are deleted in under a second.\n\nThe disruption itself is documented in the company's own filings. A Woolworths Group announcement to the Australian Securities Exchange dated 16 December 2026, attaching a letter to customers from chief executive Amanda Bardwell, states that \"in early December, a criminal cyber attack forced our websites and apps offline, and disrupted the way we pick, transport and stock products across Australia and New Zealand\", and that online services \"will not be restored until the new year\". In New Zealand, 1News reported on 30 December that Woolworths New Zealand had also switched off its facial recognition trial at the Takanini and Mount Roskill stores in Auckland, saying the attack had knocked out the in-store handheld devices that alert staff to a match, with no restart date given.\n\nThe drivers' lost income and cancelled rosters rest on what the interviewed drivers and the contractor told SBS; the company has published no independent figure for drivers' losses, and the extent and duration of the outage are the company's own account and have not been independently verified.",
+      "coverage": [
+        "澳洲特別廣播服務（SBS）新聞部（司機與臉部辨識兩稿）",
+        "澳洲廣播公司新聞網（ABC News）",
+        "澳洲聯播（AAP）",
+        "1News（紐西蘭）",
+        "澳洲證券交易所公告（伍爾沃斯集團 12 月 16 日文件）"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲特別廣播服務（SBS）News：Woolworths cyber attack: Home delivery drivers left in financial limbo",
+          "url": "https://www.sbs.com.au/news/article/woolworths-cyber-attack-delivery-drivers-lost-shifts/5gozkz5i6",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:48Z",
+          "note": "自報發布 2026-12-30T05:32:24+11:00；單班約 200 澳元、週收 850 至 1,000 澳元、Linfox 發 620 澳元紓困金、Linfox 曾表示負責約 3,300 名家送司機"
+        },
+        {
+          "outlet": "澳洲特別廣播服務（SBS）News：Woolworths to pause facial recognition trial until systems restored",
+          "url": "https://www.sbs.com.au/news/article/woolworths-facial-recognition-trial-paused-until-cyber-attack-affected-systems-are-restored/x1gzhwi0m",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "自報發布 2026-12-29T16:09:47+11:00；發言人暫停試用的原話與 Bunnings 的關聯批評"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Woolworths pauses facial recognition technology in Canberra following cyber attacks",
+          "url": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:18:53Z",
+          "note": "自報發布 2026-12-29T08:46:24+00:00；Woden 與 Gungahlin 兩店、11 月上路、16 人獲工作場所保護令禁入、法奧林談話"
+        },
+        {
+          "outlet": "澳洲聯播（AAP）：Woolworths halts facial recognition amid cyber woes",
+          "url": "https://aapnews.aap.com.au/news/woolworths-halts-facial-recognition-amid-cyber-woes",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:18:53Z",
+          "note": "自報發布 2026-12-29T03:34:26Z；業者自報「去年逾 6,300 件超市暴力與辱罵事件、近三分之一為重複肇事者」與掃描資料一秒刪除的說法"
+        },
+        {
+          "outlet": "澳洲證券交易所公告（ASX Announcements）：Woolworths Group Limited Cyber Incident Update，12 月 16 日",
+          "url": "https://announcements.asx.com.au/asxpdf/20261216/pdf/077xnpz4glsbv1.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:18:53Z",
+          "note": "業者向交易所提交的官方文件（PDF，執行長給顧客的信）；本輪已把檔案文字抽出核對，攻擊發生於 12 月上旬、網站與應用程式離線、線上服務新年度才恢復等句均見原文"
+        },
+        {
+          "outlet": "1News（紐西蘭）：Woolworths NZ halts facial recognition trial amid cyber problems",
+          "url": "https://www.1news.co.nz/2026/12/30/woolworths-nz-halts-facial-recognition-trial-amid-cyber-problems/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:05Z",
+          "note": "紐西蘭端奧克蘭 Takanini 與 Mount Roskill 兩店暫停試用，理由是店內手持通報裝置失能；此網址需帶尾斜線才回 200"
+        }
+      ],
+      "body_status": "已查證：司機單班約 200 澳元、週收 850 至 1,000 澳元與排班全數取消（澳洲特別廣播服務對四名司機的訪問，含化名受訪者的直接引語）、Linfox 發給司機 620 澳元一次性紓困金、Linfox 在 2022 年底稱負責約 3,300 名家送司機；人臉辨識試用在坎培拉 Woden 與 Gungahlin 兩店於 11 月上路、因攻擊而暫停、未定重啟時間（澳洲特別廣播服務與澳洲廣播公司新聞網兩家獨立報導，並取得發言人原話）；兩店有 16 人因工作場所保護令被禁入、選店理由是保護令數量偏高（澳洲廣播公司新聞網引述該公司暴力預防事務主管法奧林）；「去年逾 6,300 件超市暴力與辱罵事件」為伍爾沃斯發言人自報數字（澳洲聯播刊出原文）；12 月初攻擊導致網站與應用程式離線、線上服務新年度才恢復，出自伍爾沃斯集團 12 月 16 日向澳洲證券交易所提交的公告正本；紐西蘭奧克蘭兩店同步暫停試用由 1News 取得伍爾沃斯紐西蘭聲明。未驗證：受影響司機的總數與薪資損失金額（業者未公布，報導以「數千名」描述）、紓困金的發放對象與條件（Linfox 拒絕回應兼職人數）、司機自報收入損失是否有獨立統計佐證、中斷結束的日期（伍爾沃斯未給時程）。「6,300 件」為業者單方統計，尚無獨立驗證。"
+    },
+    "O-04": {
+      "headline_zh": "紐西蘭西梅爾頓火場 52 棟建築掛紅標，消防在跨年高溫強風回籠前增派人手",
+      "headline_en": "New Zealand sends more firefighters to the West Melton fire as 52 buildings are red-stickered ahead of a hot, windy New Year's Eve",
+      "deck_zh": "紐西蘭消防與緊急響應局說週三有 100 名消防員在火場、夜間又用熱顯像找出 75 處熱點；塞爾溫區議會完成 220 棟快速建築評估，52 棟紅標、8 棟黃標、160 棟白標，並宣布跨年當日止管制區內不得返回住所",
+      "deck_en": "Fire and Emergency said 100 crews worked the fireground on Wednesday and thermal imaging found a further 75 hotspots; Selwyn District Council completed 220 rapid building assessments, red-stickering 52 buildings, yellow-stickering eight and clearing 160, and suspended all managed visits on Thursday",
+      "body_zh": "紐西蘭廣播公司在 12 月 30 日 19 時 27 分（紐西蘭夏令時間）發稿報導，火與緊急響應局將在週四把更多的人手與資源投入坎特伯雷西梅爾頓火場，因為高溫與強風會提高人員的風險。該稿引述事故指揮官馬丁（Rochelle Martin）的說法：西北風會增加復燃風險，但對應計畫已經就位，「我們對預報的內容已做好準備，也有信心無論週四出現什麼狀況，該有的都到位了」。\n\n建築評估的數字來自地方議會。紐西蘭廣播公司報導，塞爾溫區議會週三表示檢查人員已完成 220 件快速建築評估，其中 52 棟建築被標為紅色危險標籤、8 棟標黃（代表「可能不安全」）、160 棟標白（可以進入）；這場摧毀 16 棟民宅的野火從 12 月 24 日（週四）開始蔓延。該稿引述緊急管理部門發言人確認，到週三上午火場已有 70% 受到控制，仍有 234 處建物沒有電力，約 160 處房產仍封在管制線後。1News 在同日的報導給出面積與熱點數量：消防員在 31 公里長的包圍線內、於 2,582 公頃的火場上滅火，夜間的熱顯像巡飛又找出 75 處熱點。\n\n人手與機具的部分，該局向兩家媒體說明：週三有 100 名消防員搭配重機操作員與航空器在火場，工作是挖開並冷卻熱點、加固包圍線、投放阻燃劑以製造隔離帶，並且徹夜持續。馬丁並提醒民眾不要在火場周邊操作空拍機，原話是：「如果我們看到火場周圍有空拍機，基於安全我們必須讓所有滅火航空器立即降落。」她同時強調整個坎特伯雷都有高火險，不只是西梅爾頓，「我們知道 98% 的火災由人為活動引起，在風險像現在這麼高的時候，我請大家暫時放下紐西蘭人在跨年傳統上喜歡做的事，例如生營火或施放煙火」；坎特伯雷目前處於禁止火季，所有戶外用火被禁止，煙火也有臨時禁令。\n\n對撤離居民而言，週三是最後可以回去的時間。紐西蘭廣播公司報導，居民週三獲准在四個小時的監管時段返回住處，但塞爾溫區議會宣布週四不開放進入，理由是復燃風險高、且需讓消防員保有應變空間；該議會說週四上午 9 時將舉行社區會議說明後續，包括未來是否開放返回。1News 引述一名不具名的鄉郊消防員描述現場：「這是相當辛苦、吃力的工作，12 小時一班，外面可能很熱，是骯髒又吃力的活儿——你總不能回家去開派對。」\n\n消防調查也在進行。紐西蘭廣播公司報導，該局徵求 12 月 24 日 16 時至 25 日 08 時之間拍攝的影像，包括手機、監視器或行車記錄器畫面，「我們特別有興趣的是火災較早的那幾個小時」，請民眾寄到該局坎特伯雷火災調查單位的電子信箱。另據該稿，塞爾溫市長格麗登（Lydia Gliddon）設立的市長紓困基金到週三上午已募得超過 20 萬紐西蘭元。\n\n該局 12 月 30 日的第 14 號火場更新是這些數字的原始出處，但該局網站對自動請求只回傳反爬蟲頁面，此次查證改以紐西蘭廣播公司與 1News 兩家獨立報導核對；塞爾溫區議會官網同樣回 403。過火面積與受損建築總數的後續變化，仍以該局發布為準。",
+      "body_en": "Radio New Zealand reported on 30 December 2026 at 19:27 local daylight time that Fire and Emergency New Zealand would put more firefighters and resources on the West Melton fireground in Canterbury on Thursday, because hot and windy conditions raise the danger for crews. Incident controller Rochelle Martin told RNZ that a north-westerly wind would increase the risk of flare-ups but that plans were in place to deal with them quickly: \"We are prepared for what has been forecast and I am confident we have everything in place for whatever plays out.\"\n\nThe building-damage figures come from the local council. RNZ reported that Selwyn District Council said inspectors had completed 220 rapid building assessments on Wednesday, red-stickering 52 buildings as unsafe to enter, yellow-stickering eight as \"potentially unsafe\" and white-stickering 160 as safe to enter, in a wildfire that began on Thursday and destroyed 16 homes. Citing an Emergency Management spokesperson, RNZ said the fire was 70 per cent contained by Wednesday morning, 234 properties were still without electricity and about 160 properties remained behind the cordons. 1News reported the same day that crews were working an area of 2,582 hectares inside a 31-kilometre perimeter, with thermal imaging flights identifying a further 75 hotspots overnight.\n\nOn resources, Fire and Emergency told both outlets that 100 firefighters worked the fireground on Wednesday alongside heavy-machine operators and aircraft, digging out and cooling hotspots, reinforcing containment lines and laying retardant to build firebreaks, and that the work would continue through the night. Martin warned the public not to fly private drones near the fire, saying, \"If we see any drones around the fireground we have to land all of our firefighting aircraft immediately for safety reasons\", and stressed that all of Canterbury, not only West Melton, was at high risk: \"We know that 98 percent of fires are started by human activity and right now when the risk is high, I'm asking people to step back from some of the traditional things kiwis like to do at New Year, like having a bonfire or letting off fireworks.\" Canterbury is in a prohibited fire season, which bans all outdoor fires, and fireworks are under a temporary ban.\n\nFor evacuees, Wednesday was the last chance to go home. RNZ reported a further four-hour supervised visit window on Wednesday morning, with the council saying there would be no visits on Thursday because of the high risk of flare-ups and the need to keep crews free to respond; the council said a community meeting would be held at 9am on Thursday to discuss what happens next, including future visits. 1News quoted an unnamed rural firefighter on conditions: \"This is pretty hard, arduous work. Twelve-hour shifts, it can be really hot out here and its hard work, dirty work. You certainly don't go home to party.\"\n\nInvestigation work is also under way. RNZ reported that Fire and Emergency was seeking footage captured between 4pm on 24 December and 8am on 25 December—phone video, security camera or dashcam material—saying, \"We are particularly interested in the earlier hours of the fire\", and directing it to the Canterbury fire investigations mailbox. The same report said the Selwyn mayoral relief fund had passed NZ$200,000 in donations by Wednesday morning, with mayor Lydia Gliddon describing the response as \"incredible\".\n\nFire and Emergency's own 30 December incident update is the original source for these figures, but the agency's site returned only an anti-bot page to this round's requests, so the content was checked against two independent reports, RNZ and 1News; the Selwyn District Council page also returned 403. Later changes to the burnt area and the count of damaged buildings remain subject to the agency's own releases.",
+      "coverage": [
+        "紐西蘭廣播公司（RNZ）",
+        "1News（紐西蘭）",
+        "紐西蘭消防與緊急響應局（Fire and Emergency New Zealand，站方擋爬未能取回內文）",
+        "塞爾溫區議會（Selwyn District Council，站方擋爬未能取回內文）",
+        "Stuff（僅取回標題與摘要）"
+      ],
+      "links": [
+        {
+          "outlet": "紐西蘭廣播公司（RNZ）：West Melton fire: FENZ deploying more firefighters as 52 buildings red-stickered",
+          "url": "https://www.rnz.co.nz/news/regional/3383099/west-melton-fire-fenz-deploying-more-firefighters-as-52-buildings-red-stickered",
+          "status": "blocked",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "回 200 但內容為反腳本檢查頁，改由瀏覽器端取回全文；頁面自報時間 30 December 2026, 7:27pm"
+        },
+        {
+          "outlet": "1News（紐西蘭）：West Melton fire: 52 properties red-stickered as winds heat up",
+          "url": "https://www.1news.co.nz/2026/12/30/west-melton-fire-52-properties-red-stickered-as-winds-heat-up/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:03Z",
+          "note": "220 件評估、52 紅標／8 黃標／160 白標、2,582 公頃與 31 公里包圍線、75 處新增熱點、空拍機警告與鄉郊消防員談話；此網址需帶尾斜線才回 200"
+        },
+        {
+          "outlet": "紐西蘭消防與緊急響應局（Fire and Emergency New Zealand）：West Melton Fire Update #14",
+          "url": "https://fireandemergency.nz/incidents-and-news/news-and-media/new-news-page-387",
+          "status": "blocked",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "官方一手火場更新；站方反爬蟲機制只回傳數百位元組的檢查頁面，文字內容未能直接取回，相關數字改以兩家獨立媒體報導交叉核對"
+        },
+        {
+          "outlet": "塞爾溫區議會（Selwyn District Council）：West Melton Fire - December 2026",
+          "url": "https://www.selwyn.govt.nz/services/civil-defence-and-emergency-management/west-melton-fire-december-2026",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T10:24:19Z",
+          "note": "地方緊急管理專頁，站方擋爬回 403，瀏覽器端通常可用，依政策保留"
+        },
+        {
+          "outlet": "Stuff：Still burning beneath their feet: Inside the West Melton fireground",
+          "url": "https://www.stuff.co.nz/nz-news/361075556/west-melton-fire-crews-brace-hot-and-windy-new-years-eve",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:05Z",
+          "note": "取回標題、摘要與自報時間 2026-12-30T12:58:25+13:00（即 12 月 29 日 23:58 UTC）；正文由網頁腳本動態載入，未能解析"
+        }
+      ],
+      "body_status": "已查證：220 件快速建築評估中 52 棟紅標、8 棟黃標、160 棟白標（紐西蘭廣播公司引述塞爾溫區議會，1News 獨立刊出同一組數字）；火場摧毀 16 棟民宅、起火於 12 月 24 日週四、週三上午 70% 控制、234 處無電力、約 160 處房產仍在管制線後（紐西蘭廣播公司引述緊急管理部門與該局）；100 名消防員與機具配置、75 處新增熱點、2,582 公頃與 31 公里包圍線（兩家媒體分別取得該局說明）；馬丁關於西北風復燃風險、空拍機禁令與 98% 火災人為的談話（紐西蘭廣播公司逐字引述，1News 重複引述空拍機一段）；週四停火居民返回、週四 09 時社區會議（紐西蘭廣播公司引述區議會）；徵求 12 月 24 日 16 時至 25 日 08 時影像與市長紓困基金逾 20 萬紐西蘭元（紐西蘭廣播公司）。未驗證：該局官方頁面與區議會官網的內容此次未能直接取回（前者回檢查頁、後者回 403），官方文件層級的原文僅能透過媒體轉述取得；Stuff 僅取回標題與摘要，其正文未納入佐證；紅標是否等同必須拆除，兩家報導均未如此認定；最終受損建築總數與過火面積仍以該局後續發布為準。"
+    },
+    "O-05": {
+      "headline_zh": "南澳災危級火災天氣後 14 處火頭相繼控制，斯萬里奇火場燒過 1,100 公頃、至少 8 棟房屋獲救",
+      "headline_en": "South Australia contains 14 fires after a catastrophic day, with Swan Reach burning more than 1,100 hectares and at least eight properties saved",
+      "deck_zh": "南澳大利亞鄉村消防局的官方事故通知說斯萬里奇火場「已在現有包圍線內控制、總面積 1,100 公頃」，澳洲廣播公司新聞網則報導過火超過 1,150 公頃、至少 8 棟房屋被保住；兩個數字都出自官方說法，差異尚未由該局說明",
+      "deck_en": "The Country Fire Service's own incident notice put the Swan Reach fire at 1,100 hectares contained within its perimeter, while the ABC reported more than 1,150 hectares and at least eight properties saved; the service has not explained the difference",
+      "body_zh": "南澳大利亞鄉村消防局在 12 月 29 日 22 時 01 分（澳洲中部夏令時間）發布的斯萬里奇事故通知寫道，該局持續應對當地郊區的草地與灌木火，「約 62 名鄉村消防局隊員以 16 輛消防車與指揮車在場，其中包含一支國家公園與野生動物局打擊隊，正設法完全撲滅火勢」，並說明「火勢已在現有包圍線內受到控制，總面積 1,100 公頃」，陣風仍會持續帶動火場內的燃燒活動並產生煙霧。該通知也寫著「消防員已保住火場內多處房產」，史托特公路在 Hunter Road 與 Maggea Road 之間維持封閉，「火災原因現階段尚難判定」。\n\n一天之後的整理報導給出更大的數字與財物細節。澳洲廣播公司新聞網在 12 月 29 日 20 時 52 分（UTC）發稿報導，斯萬里奇這把火「掠過超過 1,150 公頃的草地與灌木」，鄉村消防局說「消防員難得一見的努力保住了火場內至少 8 棟房產，農場設施、圍籬與設備有受損」；該局已把斯萬里奇火場降為建議等級，道路重新開放、撤離居民可以謹慎返回。該稿寫，超過 250 名消防員參與斯萬里奇的撲滅任務。\n\n同一場火在當天下午動員更廣。澳洲廣播公司新聞網較早的報導記錄：斯萬里奇與阿德雷德南方約 90 公里的威里納灣兩處火頭都在週二下午 2 時前不久報出，斯萬里奇一度出動約 140 名消防員、8 架航空器與大都會消防局的支援打擊隊，火災等級在傍晚 6 時後從緊急降為「注意與行動」，接近晚間 9 時再降為「提示」；威里納灣的草地火則由最多 65 名消防員與 6 架航空器在下午控制在大約 40 公頃。該稿寫明兩處火場「都沒有人命與房產損失」，並引述鄉村消防局局長洛夫林（Brett Loughlin）的說法：「在昨天或上週二那種條件下燃燒的火，歷史上在本州造成過毀滅性的後果，能避免那些後果是南澳所有人的巨大解脫。」他並形容威里納灣的火「衝得很快，差點沖走一棟房產，一隊人馬及時趕到」。\n\n這一天全州的天氣背景有官方文件。鄉村消防局在 12 月 28 日 15 時 34 分發布的火禁與火災危險等級新聞稿寫道，12 月 29 日實施全面火禁，適用地區包括山嶺區與米德北區（極端級），以及米雷蘭茲、里弗蘭、上東南區與下東南區四個災危級火禁區；該局另一份 12 月 28 日的新聞稿說明，災危級預報涵蓋州東南部四個區，另有東北牧業區、弗林德斯、米德北與山嶺區四個區為極端級。\n\n供電中斷的規模另有單位在報。澳洲廣播公司新聞網報導，南澳電力網路公司因設備受損在週二影響約 1 萬 1,000 名用戶，到週二上午已無停電紀錄，並說該公司未採取預防性斷電；該網另一篇當日整理寫出當地的極端氣溫，雷恩馬克在下午 1 時 31 分測得 44.7 度。\n\n至於財物損失，官方未公布確切金額，也未通報傷亡。過火面積的兩個版本（官方通知 1,100 公頃、媒體報導超過 1,150 公頃）在此次查證範圍內未能取得該局說明，僅能並陳兩說並各自標明出處。",
+      "body_en": "The South Australian Country Fire Service's own Swan Reach incident notice, issued at 10:01pm local daylight time on 29 December 2026, says the service was still responding to a grass and scrub fire in the Riverland and that \"approximately 62 CFS firefighters on 16 trucks and command cars, including a National Parks and Wildlife Service strike team, are on scene working to fully extinguish the fire\". It states that \"the fire is contained to its current perimeter with a total size of 1,100 hectares\", that gusty winds would continue to drive activity inside the fireground and generate smoke, that firefighters \"have saved a number of properties within the fireground\", that Stott Highway between Hunter Road and Maggea Road remained closed, and that \"the cause of the fire is undetermined at this stage\".\n\nA later news wrap gave a larger figure and more detail on property. The Australian Broadcasting Corporation, filing at 20:52 UTC on 29 December, reported that the Swan Reach fire \"ripped through more than 1,150 hectares of grass and scrub\" and quoted the service saying that \"incredible efforts from firefighters have saved at least eight properties within the fireground. Farming infrastructure, fencing and equipment has been damaged\". The service had downgraded Swan Reach to advice level, reopened roads and allowed evacuees to return with caution, and more than 250 firefighters had responded to the blaze, the ABC reported.\n\nEarlier the same day the response was broader. The ABC reported that both the Swan Reach fire and a second grassfire at Wirrina Cove, about 90 kilometres south of Adelaide, were reported just before 2pm on Tuesday, that about 140 firefighters, eight aircraft and Metropolitan Fire Service strike teams attended the Swan Reach fire, which was downgraded from emergency to watch-and-act after 6pm and to alert just before 9pm, and that up to 65 firefighters and six aircraft held the Wirrina Cove fire to about 40 hectares by mid-afternoon. Neither fire caused loss of life or property. Chief officer Brett Loughlin was quoted saying fires burning in such conditions \"historically in this state have had devastating consequences\", so \"to be able to avoid those devastating consequences is a huge relief to everybody in South Australia\", and that the Wirrina Cove fire \"started rapidly, raced towards a house, nearly took out a property. A crew got there just in time\".\n\nThe weather warning behind the day is documented by the agency itself. A media release issued at 3:34pm on 28 December 2026 declared total fire bans for Tuesday 29 December in the Mount Lofty Ranges and Mid North fire ban districts at extreme fire danger, and in the Murraylands, Riverland, Upper South East and Lower South East districts at catastrophic fire danger. A separate release the same day said catastrophic conditions were forecast across the eastern Riverland, Murraylands, Upper South East and Lower South East districts, with four further districts—North East Pastoral, Flinders, Mid North and Mount Lofty Ranges—at extreme.\n\nPower outages were reported by the network operator: the ABC said SA Power Networks had about 11,000 customers off supply on Tuesday because of equipment damage, with none left off by Tuesday morning, and that no pre-emptive disconnections were needed. The ABC's day wrap also recorded a high of 44.7 degrees Celsius at Renmark at 1:31pm.\n\nNo official figure for financial loss has been published and no casualties were reported. The two burnt-area figures—1,100 hectares in the agency notice and more than 1,150 hectares in the ABC's account of the same fire—were not reconciled by the service within the material checked in this round, so both are recorded here with their sources attached.",
+      "coverage": [
+        "南澳大利亞鄉村消防局（Country Fire Service）事故通知與新聞稿",
+        "澳洲廣播公司新聞網（ABC News，多篇）",
+        "南澳電力網路公司（SA Power Networks，經媒體轉述）"
+      ],
+      "links": [
+        {
+          "outlet": "南澳大利亞政府緊急事故通知（Emergency Services Notices, SA）：Swan Reach Incident Update",
+          "url": "https://data.eso.sa.gov.au/notifications/prod/CFS-Bushfire-Swan-Reach-20261229220048.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "官方一手事故通知，頁面自報發布時間 29 December 2026 10:01 pm；1,100 公頃、62 名隊員與 16 輛車、原因未定等關鍵句出自本頁原文"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Swan Reach and Wirrina Cove fires and a dozen small outbreaks contained by CFS crews",
+          "url": "https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "自報發布 2026-12-29T20:52:03+00:00；「超過 1,150 公頃」「至少 8 棟房產獲救」與農場設施受損、超過 250 名消防員、洛夫林談話"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：South Australia largely unscathed after another day of catastrophic fire danger",
+          "url": "https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報發布 2026-12-29T09:26:31+00:00；威里納灣 40 公頃、約 11,000 用戶停電、雷恩馬克 44.7 度等當日數據"
+        },
+        {
+          "outlet": "南澳大利亞鄉村消防局（CFS）：CFS Fire Ban and Fire Danger Rating issued 28 December 2026 at 3:34 pm",
+          "url": "https://www.cfs.sa.gov.au/news-media/media/media-releases/catastrophic-and-extreme-fire-conditions-forecast-across-south-australia",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "官方新聞稿；災危級與極端級火禁區的名單是「14 處火頭在災危級天氣中爆發」的背景依據"
+        }
+      ],
+      "body_status": "已查證：斯萬里奇火場「已在現有包圍線內控制、總面積 1,100 公頃」、約 62 名隊員與 16 輛消防車及國家公園與野生動物局打擊隊在場、保住多處房產、史托特公路封閉、原因未定，全部出自鄉村消防局官方事故通知（已實際取回原文）；「超過 1,150 公頃」「至少 8 棟房產獲救」與「農場設施、圍籬與設備受損」、超過 250 名消防員、火場降級與撤離返家，出自澳洲廣播公司新聞網對該局說法的報導；兩處火頭同日在 12 月 29 日 14 時前不久報出、威里納灣 40 公頃與 65 名隊員及 6 架航空器、無人命與房產損失、洛夫林的兩段談話，由該網當日兩篇稿件相互對應；12 月 29 日四個火禁區災危級、四個區極端並實施全面火禁，出自鄉村消防局 12 月 28 日新聞稿原文。未驗證：「14 處火頭」是否全數控制（該局與媒體只寫兩處大火與十余處小火被控制）、過火面積為何在官方通知是 1,100 公頃、在媒體報導是超過 1,150 公頃，該局未說明差異；確切財物損失金額未公布；約 1 萬 1,000 用戶停電係南澳電力網路公司透過媒體轉述，此次未取得該公司原始聲明；傷亡部分各來源皆稱無，但官方未發布完整統計。"
+    },
+    "O-06": {
+      "headline_zh": "紐西蘭 Foodstuffs 線上購物在資安事件後中斷第 6 天，門市與供應鏈照常營運",
+      "headline_en": "New Zealand's Foodstuffs stays offline for a sixth day after cyber incident, with stores and supply chain trading normally",
+      "deck_zh": "旗下擁有 Pak'nSave、New World 與 Four Square 的 Foodstuffs 說，耶誕夜偵測到有人試圖入侵數位系統後主動把顧客網站下線，線上購物與 Club+ 線上服務仍未恢復、未給出時程；公司在向媒體說明時說發現有人企圖存取少數含基本交易資訊的客戶帳單，但目前未見敏感個人資料、密碼或帳戶憑證涉及其中",
+      "deck_en": "Foodstuffs, which owns PAK'nSAVE, New World and Four Square, said it took its customer websites offline on Christmas Eve after detecting attempts to breach its digital systems; online grocery shopping and Club+ services remained unavailable with no restoration date, and the company told media it had found an apparent attempt to reach a small number of customer invoices, with no current indication that sensitive personal data, passwords or credentials were involved",
+      "body_zh": "Foodstuffs 在官網新聞室的「供給與線上購物更新」頁寫道：「我們的團隊與專業合作夥伴持續全天候處理這起始於耶誕夜的網路事件」「我們在進展中，但部分線上服務、包含線上購物與 Club+ 線上服務仍無法使用」，並說「還沒有一個可確認的恢復時間」。該頁同時列出對顧客的影響：門市如常營業、收銀台、價格與促銷可用、生鮮供應鏈未受影響，但顧客無法送出新的線上訂單或修改既有訂單，「一小批在耶誕夜下午 4 點前下單、尚未履行的訂單現階段無法出貨」，需要家送的顧客可聯絡門市改為自行取貨。\n\n該公司解釋這是主動的防護作為，不是系統掛掉：「我們是把顧客網站預防性下線，而不是因為它們故障」，並說要在「有信心安全之後」才恢復。該頁也特別提到，「我們理解部分顧客依賴線上購物與家送，目前的打擾對身障者或需要額外支援的人尤其困難」，請需要協助的顧客聯絡在地門市。\n\n「第 6 天」這個說法由兩家紐西蘭媒體在同一時間點寫出。Stuff 在 12 月 30 日 14 時 45 分（紐西蘭夏令時間）以「Pak'nSave 與 New World 線上購物在中斷第 6 天後仍未上線」為題發稿，摘要寫「Foodstuffs 在耶誕夜偵測到資安入侵後把線上營運關閉」。紐西蘭先驅報在 12 月 28 日（UTC 晚間）的報導寫，Foodstuffs 已向顧客道歉、對恢復時間「沒有清楚的時間表」，並把這起攻擊放在「多起針對在紐西蘭營運企業的網路攻擊」脈絡中，點名同為超市巨頭的對手伍爾沃斯同樣受擊。\n\n資料外洩的範圍，目前只有業者單方口徑。紐西蘭財經媒體 BusinessDesk 在 12 月 28 日的報導寫，Foodstuffs 在耶誕夜偵測到有人試圖入侵其數位基礎設施後把 New World、Pak'nSave 與 Four Square 的網站下線，「不過該公司最初表示沒有顧客資料外洩或遺失」。1News 在 12 月 26 日的報導引述發言人說「我們的團隊全天候工作，以安全地恢復服務，目前還沒有可確認的恢復時間」。同一篇報導另提到即食食材包業者 HelloFresh 在同週末證實遭網路攻擊，並說未經授權的人士「使用以人工智慧驅動的手法」取得部分客戶資料，其營運未受影響。這些說法都出自業者自己的聲明，此次查證未取得獨立技術驗證，也未見監管機關的調查結論。\n\n對照同週的其他事件，Foodstuffs 的處理方式是把網站先關掉。它與 Spark、Booster 等相繼證實遭入侵的企業一樣，屬紐西蘭在 12 月下旬一連串資安事件的一部分；線上購物何時恢復，仍以 Foodstuffs 自己的公告為準。",
+      "body_en": "Foodstuffs said in a supply and online-shopping update on its own newsroom page that \"our teams and specialist technology partners are continuing to work around the clock to resolve the cyber incident that began on Christmas Eve\" and that \"we're making progress, but some of our online services, including online grocery shopping and Club+ online services, remain unavailable\", with no confirmed time for restoration. The same page sets out what is and is not working: New World, PAK'nSAVE and Four Square stores are trading normally, checkouts, prices and promotions are functioning and the grocery supply chain is unaffected, but customers cannot place a new order or change an existing one, and \"a small number of outstanding orders placed before 4pm on Christmas Eve cannot be fulfilled at this stage\", with the option to arrange collection at the store instead.\n\nThe company framed the outage as a deliberate protective step rather than a failure: \"We took our customer websites offline proactively, rather than because they've stopped working, and we'll restore access once we're confident it's safe to do so.\" It also acknowledged that the disruption \"may be particularly difficult for people with disabilities or those who need extra support\", and asked affected customers to contact their local store.\n\nThe six-day count came from two New Zealand outlets. Stuff filed on 30 December at 14:45 local daylight time headed \"Pak'nSave and New World online shopping still offline six days on\", with the summary \"Foodstuffs took online operations down on Christmas Eve after a cyber breach was detected\". The New Zealand Herald, in a report timestamped 28 December, wrote that Foodstuffs had apologised to customers and given \"no clear timeframe\" for restoring online services, and set the attack amid \"a spate of cyber attacks affecting businesses operating in New Zealand, including rival supermarket giant Woolworths\".\n\nThe question of what was taken rests so far on the company's own statements. BusinessDesk reported on 28 December that Foodstuffs took the New World, Pak'nSAVE and Four Square websites offline after detecting attempts to breach its digital infrastructure on Christmas Eve, \"though the company initially said no customer data had been compromised\". 1News, on 26 December, quoted a spokesperson: \"Our teams are working around the clock to restore services safely. We don't yet have a confirmed time for their return, but we'll keep customers updated.\" In a later update to the same outlet the company said it had identified \"an apparent attempt by an unauthorised party to access a small number of customer invoices containing basic transaction information\", adding that it was \"still working to establish whether any information was successfully accessed or taken, but there is currently no indication that sensitive personal information, passwords or account credentials were involved\". The same report said meal-kit company HelloFresh confirmed a separate attack over the same weekend, telling media that unauthorised actors had used AI-assisted methods to reach some customer information across its brands, with its operations unaffected. All of these are the companies' own accounts; no independent technical verification or regulator finding was available to this round.\n\nFoodstuffs' approach—shutting customer websites before they fail—sets it alongside the other New Zealand companies that disclosed intrusions in the same week, and the restoration date remains whatever the company itself publishes.",
+      "coverage": [
+        "Foodstuffs 官網新聞室更新",
+        "Stuff（紐西蘭）",
+        "紐西蘭先驅報（New Zealand Herald）",
+        "1News（紐西蘭）",
+        "紐西蘭財經媒體 BusinessDesk"
+      ],
+      "links": [
+        {
+          "outlet": "Foodstuffs 官網新聞室：Grocery supply and online shopping update",
+          "url": "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "當事企業一手公告；「始於耶誕夜」「線上購物與 Club+ 仍不可用」「耶誕夜下午 4 點前的少量訂單無法履行」「預防性下線」等關鍵句出自本頁原文"
+        },
+        {
+          "outlet": "Stuff（紐西蘭）：Pak'nSave and New World online shopping still offline six days on",
+          "url": "https://www.stuff.co.nz/nz-news/361075650/paknsave-and-new-world-online-shopping-still-offline-six-days",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "取回標題、摘要與自報時間 2026-12-30T14:45:38+13:00；正文由網頁腳本動態載入，未能解析內文文字"
+        },
+        {
+          "outlet": "紐西蘭先驅報（New Zealand Herald）：Foodstuffs cyber attack: online shopping blackout enters sixth day",
+          "url": "https://www.nzherald.co.nz/nz/foodstuffs-cyber-attack-new-world-paknsave-online-shopping-blackout-enters-sixth-day/WZFC2ZYHKVAHNADKZPKVSAACPA",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-28T22:00Z；「已道歉」「未給出明確恢復時程」與同週其他企業接連被攻擊的脈絡"
+        },
+        {
+          "outlet": "1News（紐西蘭）：No return time yet for New World, Pak'nSave sites after cyber-attack",
+          "url": "https://www.1news.co.nz/2026/12/26/no-return-date-yet-for-new-world-paknsave-sites-after-cyber-attack/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:05Z",
+          "note": "含 Foodstuffs 發言人原話與同週 HelloFresh 證實遭攻擊的內容；網址需帶尾斜線才回 200"
+        },
+        {
+          "outlet": "紐西蘭商業編輯部（BusinessDesk）：Spark data breach exposes personal information of about 85,000 customers",
+          "url": "https://www.businessdesk.co.nz/markets/spark-data-breach-exposes-personal-information-of-about-85000-customers/TXZLOXULHJCTDDPQK3UEMYS3DI",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:14Z",
+          "note": "該稿末段記載 Foodstuffs 在耶誕夜偵測到入侵企圖後下线網站、最初稱無顧客資料外洩，為獨立的財經媒體記錄"
+        }
+      ],
+      "body_status": "已查證：耶誕夜偵測到入侵企圖、公司主動把顧客網站下線、線上購物與 Club+ 仍未恢復、未給出恢復時程、門市與供應鏈未受影響、耶誕夜 16 時前的少量訂單現階段無法履行（以上為 Foodstuffs 官網新聞室原文，已實際取回）；「中斷第 6 天」的時間點由 Stuff（自報 12 月 30 日 14 時 45 分紐西蘭時間）與紐西蘭先驅報（12 月 28 日發稿）兩家並陳；「最初稱沒有顧客資料外洩」由 BusinessDesk 記錄（12 月 28 日）。未驗證：外洩資料的實際範圍、有無客戶帳單被存取、付款資料是否受影響（皆仰賴業者聲明，無獨立技術驗證與監管結論）；Stuff 的內文僅取回標題與摘要；1News 的報導同時提及 HelloFresh 另案，該部分屬另一起事件、未在本則查證範圍內展開。"
+    },
+    "O-07": {
+      "headline_zh": "塔斯馬尼亞西南荒野乾雷掀起至少 5 處火點，南岸步道預防性關閉",
+      "headline_en": "Dry lightning starts at least five fires in Tasmania's south-west wilderness, closing a section of the South Coast Track",
+      "deck_zh": "塔斯馬尼亞公園與野生動物局說，荒野世界遺產區內的火點由夜視攝影機與衛星熱點偵測發現，低雲讓部分火場無法進入；氣象局記錄全州一夜約 7,000 次閃電、其中 842 次為雲對地；州內全面火禁到 12 月 31 日凌晨為止",
+      "deck_en": "Tasmania Parks and Wildlife Service said fires inside the Tasmanian Wilderness World Heritage Area were found by night-vision cameras and satellite hotspot detection, with low cloud blocking access, while the Bureau of Meteorology recorded about 7,000 strikes across the state overnight, 842 of them cloud-to-ground; a statewide total fire ban ran until 2am on 31 December",
+      "body_zh": "澳洲廣播公司新聞網在 12 月 30 日 04 時 50 分（UTC）發稿報導，塔斯馬尼亞偏遠的西南荒野在一夜之間由乾雷引發至少 5 處火點，而且可能還有更多。塔斯馬尼亞公園與野生動物局防火經理愛德華茲（Katy Edwards）說，這些位於荒野世界遺產區內的火是由攝影機與衛星熱點偵測發現；西南方的低雲讓人員難以接近，部分火場到現在還進不去。她說：「其中一處、也就是 South Star 火場，我們已經用直升機把人送進去，目前有隊員在那個火場作業。」\n\n最受關注的是 Ray Range。愛德華茲說該處有衛星熱點偵測的訊號，「那一個顯示可能是一場相當可觀的火，但我們目前還無法進去」；同一篇報導寫，另一處 Twelve Trees 的火焰已由隊員進入、處於圍困的最後階段，另有兩處尚未抵達或評估。該網引述她說：「基於謹慎，我們已經把南岸步道從 South Cape Rivulet 到 Melaleuca 這段關閉。」南岸步道是往返 Cockle Creek 與 Melaleuca、需要 6 到 8 天走完的徒步路線；她說 Ray Range 的火朝步道方向延伸，現階段還沒有影響步道，但在可能到來的天候與還沒看清火況的情況下，關閉步道最安全，並說人員正在向步道上的健行者傳達回頭訊息、單位也會飛過步道清查人數。\n\n氣象面有具體數字。澳洲廣播公司新聞網引述氣象局的馬修·湯瑪斯（Matthew Thomas）說，昨夜塔斯馬尼亞全州記錄到 7,000 次閃電，大多集中在西南方，其中 842 次是雲對地閃電。愛德華茲說，雷擊引發的火往往「要到天氣變熱才會浮上檯面」，未來幾天可能還會出現更多火點。\n\n北部的火場同場處理。該網報導，代理消防與緊急服務局長洛（Matt Lowe）說，隊員昨通宵處理弗林德斯島與朗塞斯頓郊外 Underwood 的兩場火，兩者隔夜都沒有擴大，但「尤其弗林德斯島那場火，還需要好幾週的辛苦工作才能完全圍困」。另據塔斯新聞網站 Pulse Tasmania 在 12 月 30 日的報導，約 140 人與 19 架航空器在處理這兩場較大的火，洛預計接下來有 4 到 5 天的中等火險期；同站另篇報導寫，塔斯國家公園內的 Cape Pillar 火已被撲滅，三岬步道因此重新開放。\n\n全州性的預防措施有官方文號。塔斯馬尼亞州消防委員會依《消防隊法》第 70 條發布的全面火禁宣告寫道，火許可期自 2026 年 12 月 29 日（週二）凌晨 2 時起，直到 12 月 31 日（週四）凌晨 2 時為止，範圍涵蓋北部與南部各地方政府區域，期間一律不得在戶外任何形式的土地上生火、所有火許可暫停核發且不再核發新照。\n　\n維多利亞州與南澳大利亞州的跨年火險則是同一輪高熱事件的另一端。澳洲特別廣播服務（SBS）新聞部 在 12 月 29 日 08 時 20 分（澳洲東岸夏令時間）發稿報導，維多利亞州與南澳邊界地帶面臨災危級火災危險，氣溫上看 40 度以上、陣風時速達 100 公里，當局呼籲偏遠地區居民提早離開，並強調「盡早離開終究會救你的命」。\n\n西南荒野的這幾處火目前沒有公布過火面積，公園與野生動物局也未說明是否已有火場蔓延；該區進入與撤出都困難，實際規模要等航空偵察與人員進入後的發布。",
+      "body_en": "The Australian Broadcasting Corporation reported on 30 December 2026 at 04:50 UTC that dry lightning had started at least five bushfires in Tasmania's remote south-west overnight, and that there could be more. Tasmania Parks and Wildlife Service fire manager Katy Edwards said the fires, inside the Tasmanian Wilderness World Heritage Area, were detected with cameras and satellite hotspot detection, and that low cloud over the south-west had stopped crews reaching some of them. \"One of the fires, which is the South Star fire, we have been able to get a helicopter into that and we have crews working on that fire,\" she said.\n\nRay Range drew the most concern. Edwards said satellite hotspot detection on that fire was \"indicating it could be quite a significant fire, but we haven't been able to get access into it at this stage\"; the ABC reported that a fire at Twelve Trees had been reached and was in the final stages of containment, while two others had not been accessed or assessed. Quoting her again: \"As a precaution we've closed the South Coast Track from South Cape Rivulet through to Melaleuca.\" The South Coast Track is a six- to eight-day walk between Cockle Creek and Melaleuca; Edwards said the Ray Range fire was heading towards the track without yet affecting it, that closing it was safest until the fire could be understood, that staff were telling walkers to turn back and that a flight would establish how many people were still on the route.\n\nThe lightning was quantified by the weather office. The ABC quoted Bureau of Meteorology's Matthew Thomas saying 7,000 lightning strikes were recorded across Tasmania overnight, most of them concentrated in the south-west, and that 842 were cloud-to-ground rather than cloud-to-cloud strikes. Edwards warned that fires started by lightning often \"won't show their heads up until we get warmer weather\", so more could appear in coming days.\n\nFires in the north were worked at the same time. Acting Fire and Emergency Services Commissioner Matt Lowe told the ABC that crews had worked through the night on the Flinders Island fire and the Underwood fire north-east of Launceston, that neither grew overnight, and that \"particularly Flinders Island is going to take several weeks of hard work to get that fire fully contained\". Pulse Tasmania reported on 30 December that about 140 personnel and 19 aircraft were working those two larger fires and that Lowe expected four or five days of moderate fire danger; the same site reported that the Cape Pillar fire inside Tasman National Park had been extinguished and the Three Capes Track would reopen.\n\nThe preventive measure is on the record in an instrument. The State Fire Commission's total fire ban declaration, made under section 70 of the Fire Service Act 1979, declares a fire permit period \"from 2am on Tuesday 29 December 2026 until 2am on Thursday 31 December 2026\" across the listed municipalities of northern and southern Tasmania, bans fires lit in the open air on any land for any purpose, suspends all fire permits and stops new ones being granted.\n\nVictoria and South Australia were the other end of the same heat event. SBS News, filing on 29 December at 08:20 local daylight time, reported catastrophic fire danger along the Victorian and South Australian border, temperatures in the 40s and winds to 100 kilometres an hour, with authorities warning people in the highest-risk areas that \"leaving early will ultimately save your life\".\n\nNo burnt area has been published for the south-west fires and the parks service has not said whether any of them has spread; access and egress in the region are difficult, so the scale will depend on what aerial survey and ground crews report.",
+      "coverage": [
+        "澳洲廣播公司新聞網（ABC News，兩篇）",
+        "澳洲特別廣播服務（SBS）新聞部",
+        "塔斯馬尼亞州消防委員會全面火禁宣告",
+        "Pulse Tasmania（地方網路媒體）"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：South Coast Track closed after dry lightning starts bushfires in Tasmania's south-west wilderness",
+          "url": "https://www.abc.net.au/news/2026-12-30/south-west-wilderness-bushfire-dry-lightning/107545330",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "自報發布 2026-12-30T04:50:17+00:00；5 處火點、South Star 與 Ray Range 與 Twelve Trees 的處理進度、愛德華茲談話、氣象局 7,000 次閃電與 842 次雲對地、弗林德斯島需數週"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Fire crews on alert, total fire ban in place, as conditions set to worsen in Tasmania",
+          "url": "https://www.abc.net.au/news/2026-12-29/heatwave-and-fire-warnings-tasmania/107540022",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報發布 2026-12-29；全澳東岸夏令時間 29 日起的全面火禁與時速 100 公里強風、乾雷預報的背景"
+        },
+        {
+          "outlet": "澳洲特別廣播服務（SBS）News：Authorities urge people to leave early as they brace for catastrophic fire conditions",
+          "url": "https://www.sbs.com.au/news/article/leaving-early-will-save-your-life-victoria-and-sa-brace-for-catastrophic-fire-danger/3vkud5383",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "自報發布 2026-12-29T08:20:17+11:00；維州與南澳邊界的災危級危險、40 度高溫與 100 公里陣風、「盡早離開終究會救你的命」"
+        },
+        {
+          "outlet": "塔斯馬尼亞州消防委員會（State Fire Commission）：Total Fire Ban Declaration 29–31 December 2026",
+          "url": "https://alert.tas.gov.au/files/public/2026-12/Total%20Fire%20Ban%20Declaration%2029%20-%2031%20December%202026.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:24:19Z",
+          "note": "州消防委員會宣告正本（PDF）；本輪已把檔案文字抽出核對，火禁起訖為 12 月 29 日 02 時至 31 日 02 時、北部與南部各地方政府區域適用、火許可暫停且不再核發"
+        },
+        {
+          "outlet": "Pulse Tasmania：Five new bushfires found in Tasmania's south-west after 7,000 lightning strikes",
+          "url": "https://pulsetasmania.com.au/news/five-new-bushfires-found-in-tasmanias-south-west-after-7000-lightning-strikes",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "地方網路媒體；補充約 140 人與 19 架航空器的動員、4 到 5 天中等火險期；三岬步道重新開放見同站另一篇報導"
+        }
+      ],
+      "body_status": "已查證：至少 5 處火點由夜視攝影機與衛星熱點偵測在荒野世界遺產區內發現、低雲阻礙進入、South Star 已以直升機送員進入、Twelve Trees 接近圍困、另有兩處未評估、Ray Range 衛星訊號顯示可能規模可觀但未進入、南岸步道自 South Cape Rivulet 至 Melaleuca 預防性關閉、步道為 6 至 8 天路線（澳洲廣播公司新聞網自報稿件，含公園與野生動物局防火經理愛德華茲的直接引語）；全州一夜 7,000 次閃電、842 次雲對地（該網引述氣象局湯瑪斯）；弗林德斯島與 Underwood 隔夜未擴大、弗林德斯島需數週（該網引述代理局長洛）；全面火禁自 12 月 29 日 02 時至 31 日 02 時、依《消防隊法》第 70 條發布（州消防委員會宣告正本 PDF，已實際取回並轉為文字）；維州與南澳災危級危險與「盡早離開」勸告（澳洲特別廣播服務）。未驗證：西南各火場的過火面積與是否蔓延（官方未公布）；約 140 人與 19 架航空器的動員數與「4 到 5 天中等火險」僅見 Pulse Tasmania 一家地方媒體；三岬步道 reopen 的時間點也只有該站報導，與初稿「三岬步道同樣受限」的描述方向不同，需人工複核。"
+    },
+    "O-08": {
+      "headline_zh": "紐西蘭 Spark 證實約 8.5 萬名客戶資料被未經授權存取，其中約 2,000 人含住址",
+      "headline_en": "Spark says data on about 85,000 New Zealand customers was accessed without authorisation, including addresses for about 2,000",
+      "deck_zh": "Spark 說在節禮日發現可疑活動後主動把 Spark 與 Skinny 網站下線、當晚恢復，調查顯示核心系統未遭入侵，但約 8.5 萬名客戶的姓名、電子郵件、電話與帳號被存取，其中約 2,000 人的地址也被看到；公司已通報隱私專員並逐位聯絡顧客",
+      "deck_en": "Spark said it took its Spark and Skinny websites offline on Boxing Day after noticing suspicious activity, restored them the same evening, and that while core systems were not compromised, names, email addresses, phone numbers and account numbers for about 85,000 customers were accessed, with physical addresses for about 2,000; the Privacy Commissioner has been notified and customers are being contacted",
+      "body_zh": "Spark 在 12 月 28 日（週一）下午向媒體證實這起事件。1News 取得的聲明寫道，這家有線與行動網路業者在節禮日「察覺可疑活動後，主動把 Spark 與 Skinny 的網站下線作為預防措施」，「可疑活動被終止、額外安全措施已啟用，兩個網站當晚即恢復上線」。該聲明接著給出範圍：調查顯示核心系統未遭入侵，但「約 8.5 萬名客戶的資料被未經授權存取」，「這包括姓名、電子郵件地址、電話號碼與 Spark 帳號等資料；其中約 2,000 名客戶的資料還包含實際地址」。\n\n哪些資料沒有被碰到，業者同樣說明得很明確。聲明寫：「重要的是，這些資料不包含信用卡或銀行帳戶資料、密碼或身分證件文件」，並說「我們理解未經授權存取客戶資料會造成擔憂，誠摯向顧客道歉」。紐西蘭財經媒體 BusinessDesk在 12 月 29 日的報導指出，Spark 是「這個國家最大的電信公司」，也是最新一家證實遭資料外洩的企業；該報並重複業者「核心系統未遭入侵」的說法。Otago Daily Times在 12 月 29 日的追蹤整理同樣記錄，被存取的是姓名、電子郵件、電話與帳號、約 2,000 人的住址，且不含信用卡或銀行資料。\n\n監管與後續動作方面，多家報導引述業者說法：Spark 已把事件通報給隱私專員辦公室，正在逐位聯絡受影響的顧客，說明被存取的是哪些資料、以及他們可以做什麼保護自己。1News 的報導同時記錄，該聲明未說明入侵者如何取得資料，也沒有說明這 8.5 萬人之中有無 Skinny 品牌的客戶。\n\n這起事件發生在紐西蘭一週之內多起資安事件的中間。Otago Daily Times的追蹤整理寫，退休儲蓄業者 Booster 在 12 月 28 日揭露一宗涉及歷史客戶資料的未經授權存取事件，但強調未涉及個別帳戶、登入憑證與基金；高爾夫主管機關 Golf NZ 則說為它提供差点（handicap）與會員管理軟體的國際公司在耶誕日遭入侵，紐西蘭高爾夫球者的俱樂部隸屬、性別與差点等資料在其中。該報也提到，國家網路安全中心在 11 月報告 7 至 9 月記錄約 1,700 起事件，是兩年來最忙碌的一季，副主任羅賓森（Catriona Robinson）說前沿人工智慧正在加速網路威脅。\n\n至於外界最關心的濫用後果，Spark 未公布有無帳戶被接管或財務損失，此次查證也沒有可獨立驗證的資料；被存取資料遭後續濫用的與否，仍以該公司與隱私專員辦公室的後續說明為準。",
+      "body_en": "Spark confirmed the incident on Monday afternoon 28 December. In the statement obtained by 1News, the fixed-line and mobile operator said it had proactively taken the Spark and Skinny websites offline on Boxing Day \"as a precaution after becoming aware of suspicious activity\", that \"the suspicious activity was shut down, additional security measures implemented, and both websites were reinstated the same evening\", and that although an investigation found its core systems had not been compromised, \"information from around 85,000 customers was accessed without authorisation\". \"This included information such as first and last names, email addresses, phone numbers, and Spark account numbers. For a smaller number of around 2000 customers, this information also included physical addresses,\" the statement said.\n\nThe company was equally specific about what was not taken. \"Importantly, the information does not include credit card or banking details, passwords, or identification documents,\" it said, adding, \"We understand that any unauthorised access to customer information is concerning, and we sincerely apologise to our customers.\" BusinessDesk reported on 29 December that the country's largest telecommunications company was the latest to suffer a data breach, repeating the company's position that core systems were not compromised and that no banking details, passwords or identity documents were accessed. The Otago Daily Times, in its running audit of New Zealand breaches published the same day, recorded the same scope: names, email addresses, phone numbers and account numbers for about 85,000 customers, physical addresses for about 2,000, and no card or banking data.\n\nOn the regulatory and follow-up side, the reports quote the company saying it had notified the Office of the Privacy Commissioner and was contacting affected customers directly to explain what data was accessed and what they could do to protect themselves. 1News noted that the statement did not explain how the intruder obtained the data, nor whether any Skinny customers were among the 85,000.\n\nThe breach sat in the middle of a week of New Zealand incidents. The Otago Daily Times audit recorded KiwiSaver provider Booster disclosing on 28 December an incident involving unauthorised access to historical customer information, while stressing that no individual accounts, login credentials or funds were accessed, and Golf NZ saying an international provider of its handicap and club-management software had been hacked on Christmas Day, with club affiliations, gender, handicaps, membership numbers, names and email addresses among the data taken. That report also noted the National Cyber Security Centre's November disclosure that it logged about 1,700 incidents between July and September, its busiest quarter in two years, with deputy director Catriona Robinson saying frontier artificial intelligence was accelerating cyber threats.\n\nWhat happens to the data next is unresolved. Spark has not published any finding of account takeover or financial loss, nothing in the material checked in this round independently verifies misuse, and the extent of any abuse will depend on the company's and the Privacy Commissioner's later statements.",
+      "coverage": [
+        "1News（紐西蘭，取得 Spark 聲明）",
+        "紐西蘭財經媒體 BusinessDesk",
+        "Otago Daily Times（紐西蘭但尼丁日報）",
+        "紐西蘭先驅報（New Zealand Herald）",
+        "Stuff（僅取回標題與摘要）",
+        "隱私專員辦公室（經業者聲明轉述）"
+      ],
+      "links": [
+        {
+          "outlet": "1News（紐西蘭）：Spark says 85,000 customers' data accessed in cyber-attack",
+          "url": "https://www.1news.co.nz/2026/12/28/kiwisaver-provider-booster-hit-by-cyber-attack/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:03Z",
+          "note": "自報 2026-12-28T02:28Z；Spark 聲明逐段原文（8.5 萬人、約 2,000 人地址、不含卡號與密碼、已通報隱私專員）；網址需帶尾斜線才回 200"
+        },
+        {
+          "outlet": "紐西蘭商業編輯部（BusinessDesk）：Spark data breach exposes personal information of about 85,000 customers",
+          "url": "https://www.businessdesk.co.nz/markets/spark-data-breach-exposes-personal-information-of-about-85000-customers/TXZLOXULHJCTDDPQK3UEMYS3DI",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:14Z",
+          "note": "自報 2026-12-28T21:09Z；獨立財經媒體重複業者說法並記錄同週 Foodstuffs、Booster 等事件"
+        },
+        {
+          "outlet": "奧塔哥日報（Otago Daily Times）：Tracking the hacks: The latest look at NZ's cyber breaches",
+          "url": "https://www.odt.co.nz/business/tracking-the-hacks-the-latest-look-at-nzs-cyber-breaches-l05iov4s",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-29T02:26Z；Spark、Booster、Golf NZ 的範圍整理，並記載國家網路安全中心 7 至 9 月約 1,700 起事件與副主任羅賓森的說法"
+        },
+        {
+          "outlet": "紐西蘭先驅報（New Zealand Herald）：Spark data breach exposes personal information of about 85,000 customers",
+          "url": "https://www.nzherald.co.nz/nz/spark-data-breach-exposes-personal-information-of-about-85000-customers/P6VN4HRXRNB35PA7BKPS5FECBU",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:15Z",
+          "note": "自報 2026-12-28T03:59Z；與 BusinessDesk 同稿內容的報紙版本，作為第二家全國性媒體記錄"
+        },
+        {
+          "outlet": "Stuff（紐西蘭）：Around 85,000 customers' information accessed in Spark cyber breach",
+          "url": "https://www.stuff.co.nz/nz-news/361075111/around-85000-customers-information-accessed-spark-cyber-breach",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "初稿所引來源；本輪取回標題與自報時間 2026-12-28T16:15+13:00，正文由網頁腳本動態載入，未能解析內文"
+        }
+      ],
+      "body_status": "已查證：節禮日（12 月 26 日）發現可疑活動後主動把 Spark 與 Skinny 網站下線、當晚恢復、核心系統未遭入侵、約 8.5 萬名客戶的姓名／電子郵件／電話／帳號被未經授權存取、其中約 2,000 人的實際地址也被存取、不含信用卡或銀行資料與密碼及身分證件、已向顧客道歉並通報隱私專員辦公室、正逐位聯絡顧客（以上由 1News 取得的業者聲明原文，另經 BusinessDesk、紐西蘭先驅報與Otago Daily Times三家獨立媒體核對同一組數字）。未驗證：入侵手法與攻擊者身分（業者未說明）、受影響者中有無 Skinny 客戶（業者未說明）、有無帳戶被接管或財務損失（無公開資料）、資料是否已被變賣或濫用；初稿所述「公司稱未見財務損失」在此次查證可取得的業者聲明中找不到對應原文，僅能確認業者稱「核心系統未遭入侵」與「不含金融帳務資料」，需人工複核。"
+    },
+    "O-09": {
+      "headline_zh": "澳洲把斐濟乾旱援助提高到合計 1,000 萬斐濟元，並派海軍艦艇明年 1 月運飲水到蘇瓦",
+      "headline_en": "Australia lifts its Fiji drought assistance to a total of FJ$10 million and schedules a naval vessel to carry drinking water to Suva in January",
+      "deck_zh": "斐濟時報報導，新增的 600 萬元人道支援將強化國家災害風險管理辦公室的應變能量與取水能力；澳洲駐斐濟副高級專員與斐濟常務秘書各自公開表達立場，艦艇運水的抵達日期與運量未公布",
+      "deck_en": "The Fiji Times reported the additional FJ$6 million would strengthen the National Disaster Risk Management Office's response and access to water; Australia's deputy high commissioner and Fiji's permanent secretary both spoke on the record, while the vessel's arrival date and the volume of water have not been published",
+      "body_zh": "斐濟時報在 12 月 30 日 14 時（斐濟時間）發稿報導，澳洲已把對斐濟的乾旱援助提高到 1,000 萬，新增 600 萬的人道支援，並且排定一艘海軍艦艇為受長期聖嬰相關乾旱衝擊的社區運送飲水。該報寫，這筆新增經費將強化國家災害風險管理辦公室的應變能量、改善取得用水，並補足政府已有的乾旱救濟作為。\n\n雙方官員都有公開說法。澳洲駐斐濟副高級專員佩特羅維奇（Elizabeth Petrovic）說：「澳洲與斐濟站在一起，應對聖嬰乾旱的衝擊」，「我們承諾與斐濟政府一起工作，確保社區取得必要物資與支援」，並說「這筆新增援助反映我們與斐濟的緊密夥伴關係，以及共同強化社區、韌性與共同應對災害的承諾」。斐濟農村與海洋發展及災害風險管理部的常務秘書卡馬（Mitieli Cama）則說：「斐濟政府誠摯感謝澳洲新增的 600 萬元人道援助，以及預計派遣 ADV Reliant 支援受乾旱衝擊的社區」，他並說「這筆援助將強化我們的國家應對，尤其在處理脆弱的鄉郊與海事社區的關鍵用水安全需求」。\n\n這批援助的起點在 12 月初。斐濟時報與 Islands Business 都寫到，澳洲太平洋島國事務政務次長、參議員格林（Nita Green）在 12 月 3 日訪問蘇瓦時宣布第一波 400 萬元的方案，內容涵蓋水安全相關的預算支援、社區層級作為、人道物資，以及強化國家災害風險管理辦公室應變能量的措施。斐濟陽光報在 12 月 3 日的報導把該案拆得更細，寫其中含 200 萬元的水安全預算支援，以及透過澳洲斐濟氣候調適計畫彈性基金核給的 75 萬元。\n\n運水艦是目前最具體的行動，但細節仍未定。斐濟時報在 12 月 24 日的報導寫，澳洲政府將在 2027 年 1 月把澳洲國防艦 ADV Reliant 派往蘇瓦運送飲水；12 月 30 日的報導只寫「下個月」，兩篇報導都未公布航期、運水量與供水地點。\n\n幣別這一項必須標明不確定。斐濟時報的兩篇報導都以「$」書寫金額，Islands Business 在 12 月 26 日的稿件則明確寫成 600 萬斐濟元、合計 1,000 萬斐濟元；此次查證未能在澳洲政府的新聞稿或官方頁面上找到這筆新增援助的直接文據，因此金額與幣別仍以斐濟當地媒體與斐濟官員的公開說法為準，尚無澳洲官方文件交叉驗證。\n\n地方端的壓力仍在繼續。斐濟時報同日的另一篇報導寫，西部專員兼代理北部專員雷瓦考艾（Apolosi Lewaqai）表示，跨部會的乾旱損失評估已經完成，但官方仍在計算財務金額，「我們已完成不同部會共同進行的評估，那份評估看的是這個情況造成的損失」；同報另一篇報導寫他呼籲缺水的社區把救濟用水優先用於家庭日常必需。",
+      "body_en": "The Fiji Times reported on 30 December 2026 at 14:00 local time that Australia had increased its drought assistance to Fiji to $10 million, adding $6 million in humanitarian support and scheduling a naval vessel to deliver drinking water to communities hit by the prolonged El Nino-related drought. The paper said the new money would strengthen the National Disaster Risk Management Office's response capacity, improve access to water and complement the government's ongoing relief work.\n\nOfficials on both sides are on the record. Australia's deputy high commissioner Elizabeth Petrovic said \"Australia stands with Fiji as it responds to the impacts of the El Nino drought\", that her government was \"committed to working alongside the Government of Fiji to ensure communities have access to the essential supplies and support they need\", and that \"this additional assistance reflects our close partnership with Fiji and our shared commitment to strengthening communities, resilience and responding to disasters together\". Mitieli Cama, permanent secretary for rural and maritime development and disaster risk management, said \"the Government of Fiji sincerely appreciates Australia's additional $6m in humanitarian assistance and the planned deployment of ADV Reliant to support communities affected by the ongoing drought\", adding that it would help \"address critical water security needs in vulnerable rural and maritime communities\".\n\nThe package started in early December. Both the Fiji Times and Islands Business record that Australia's assistant minister for Pacific island affairs, senator Nita Green, announced an initial $4 million package during a visit to Suva on 3 December, covering budget support, community-level initiatives, humanitarian supplies and measures to strengthen the national disaster office's response. The Fiji Sun's report of 3 December broke that package down further, including $2 million in budget support for water security and $750,000 through Australia's Fiji Climate Adaptation Program flexible fund.\n\nThe water ship is the most concrete element, and the least specified. In its 24 December report the Fiji Times said the Australian Government would deploy Australian Defence Vessel ADV Reliant to Suva in January 2027 to deliver drinking water; the 30 December report says only \"next month\". Neither gives a sailing date, a volume of water or the communities to be served.\n\nThe currency needs flagging. The Fiji Times writes both amounts with a bare \"$\", while Islands Business, in its report of 26 December, states the figures as FJ$6 million and FJ$10 million. No Australian government news release or official page confirming the additional amount could be retrieved in this round, so the figure and its currency rest on Fijian reporting and on Fiji's own officials' statements, and have not been cross-checked against an Australian document.\n\nPressure on the ground continued. In a separate report the same day, the Fiji Times quoted Western and acting Northern divisional commissioner Apolosi Lewaqai saying an inter-agency assessment of drought damage had been completed but that officials were still working out its financial value: \"We have completed the assessment carried out jointly by the different ministries and agencies. That assessment looked at the damage caused by the situation.\" Another report the same day quoted him urging water-short communities to use relief water for household essentials first.",
+      "coverage": [
+        "斐濟時報（The Fiji Times，多篇）",
+        "Islands Business",
+        "斐濟陽光報（Fiji Sun）",
+        "斐濟農村與海洋發展及災害風險管理部（經媒體報導）"
+      ],
+      "links": [
+        {
+          "outlet": "斐濟時報（The Fiji Times）：Extra $6m for Fiji",
+          "url": "https://www.fijitimes.com.fj/extra-6m-for-fiji/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:49Z",
+          "note": "自報發布 2026-12-30T14:00:21+12:00；合計 1,000 萬、新增 600 萬、佩特羅維奇與卡馬的直接引語、ADV Reliant 下月運水"
+        },
+        {
+          "outlet": "斐濟時報（The Fiji Times）：Australia announces additional $6 million in drought assistance",
+          "url": "https://www.fijitimes.com.fj/australia-announces-additional-6-million-in-drought-assistance",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-24；最早寫出「ADV Reliant 於 2027 年 1 月派往蘇瓦」與第一波 400 萬方案的時間與項目"
+        },
+        {
+          "outlet": "Islands Business：Australia provides $6million for Fiji drought relief",
+          "url": "https://islandsbusiness.com/news-break/australia-provides-6million-for-fiji-drought-relief",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-26；區域媒體明確把金額寫成 600 萬斐濟元、合計 1,000 萬斐濟元，是幣別判斷的唯一明確來源"
+        },
+        {
+          "outlet": "斐濟陽光報（Fiji Sun）：Australia announces $4m drought support package for Fiji",
+          "url": "https://fijisun.com.fj/news/nation/australia-announces-4m-drought-support-package-for-fiji",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-03；第一波方案的明細（200 萬元水安全預算支援、75 萬元氣候調適計畫彈性基金）"
+        },
+        {
+          "outlet": "斐濟時報（The Fiji Times）：Drought cost unknown",
+          "url": "https://www.fijitimes.com.fj/drought-cost-unknown/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:24:19Z",
+          "note": "自報 2026-12-30T14:00:20+12:00；跨部會乾旱損失評估完成但金額未定，是「損失規模未定」的當地一手記錄"
+        },
+        {
+          "outlet": "斐濟時報（The Fiji Times）：Lewaqai: Conserve relief water for daily needs",
+          "url": "https://www.fijitimes.com.fj/lewaqai-conserve-relief-water-for-daily-needs/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:24:19Z",
+          "note": "自報 2026-12-30T14:00:02+12:00；官員呼籲缺水社區優先供家庭日常使用，反映運水供給仍緊"
+        }
+      ],
+      "body_status": "已查證：澳洲新增 600 萬元的乾旱人道援助、合計 1,000 萬元、用途為強化國家災害風險管理辦公室應變能量與改善取水、ADV Reliant 排定於 2027 年 1 月（另一篇寫「下個月」）赴蘇瓦運送飲水、第一波 400 萬元由澳洲太平洋島國事務政務次長格林參議員於 12 月 3 日在蘇瓦宣布（斐濟時報兩篇自報時間不同的稿件，含佩特羅維奇與卡馬的直接引語）；第一波方案的 200 萬元水安全預算支援與 75 萬元氣候調適彈性基金見斐濟陽光報 12 月 3 日報導；跨部會乾旱損失評估完成但金額未計算出來、官員呼籲節水見斐濟時報另兩篇。未驗證：幣別（斐濟時報以「$」書寫，僅 Islands Business 明確寫斐濟元，澳洲官方新聞稿此次未能取回，故金額與幣別無澳洲端文件交叉驗證）、ADV Reliant 的啟航與抵達日期、運水數量與供水地點、援助款的撥付時程（三項皆無公開資料）、乾旱造成的損失金額。"
+    },
+    "O-10": {
+      "headline_zh": "斐濟氣象部門評估聖嬰強度接近歷史紀錄，2027 上半年全境降雨續偏少",
+      "headline_en": "Fiji's weather office rates this El Niño as near record strength and forecasts below-normal rainfall into the first half of 2027",
+      "deck_zh": "斐濟氣象與水文局 12 月 24 日發布的氣候展望說，一次「非常強烈」的聖嬰正在熱帶太平洋持續、強度接近歷史紀錄，多數全球氣候模型認為它會在 2027 年 1 月前後達峰、在 6 至 8 月間轉弱；世界氣象組織也把峰值定在 1 月前後，並說影響會延續到峰值之後",
+      "deck_en": "A climate outlook issued by the Fiji Meteorological and Hydrological Service on 24 December says a very strong El Nino near record levels is likely to peak by January 2027 and begin weakening between June and August, while the World Meteorological Organization also puts the peak around January and warns the effects will outlast it",
+      "body_zh": "斐濟氣象與水文局在 12 月 24 日發布的「2027 年 1 月氣候展望」（第 21 卷第 1 期）在重點摘要中寫：「一次非常強烈的聖嬰現象持續在熱帶太平洋維持，強度接近歷史紀錄。」該文件接著說：「多數全球氣候模型顯示，這個事件可能在 2027 年 1 月前後達到峰值；已建立的聖嬰現象可能在 2027 年 6 到 8 月期間開始轉弱。」\n\n降雨預報涵蓋整個上半年。這份展望寫，1 月包括羅圖馬在內的斐濟群島降雨「低於正常」；1 到 3 月「持續低於正常的降雨」涵蓋全國，4 到 6 月也預報為低於正常。該文件並提醒，1 月全國多數地區的白天天氣預報偏熱，東部省份則接近季節平均；西部與北部省份及羅圖馬的夜間氣溫預報偏暖。世界氣象組織在 12 月 22 日的新聞稿給了同一方向的量化數據：11 月在聖嬰 3.4 測區的海洋表面溫度較平均高 3.2 度，最東端的 1 加 2 測區高 5.7 度；該組織的綜合預報認為聖嬰 3.4 測區的溫度距平會在 2027 年 1 月達到約正 3.7 度的峰值，2 月降為正 3.4 度、3 月為正 2.8 度。世界氣象組織秘書長紹洛（Celeste Saulo）在該稿說：「這是一次異常強烈的聖嬰現象。我們預期它會在 2027 年头幾個月轉弱，但人們與經濟會在之後很久仍感受到它的影響。」\n\n對斐濟的意涵被區域媒體整理出來。Islands Business 在 12 月 29 日 20 時 31 分（斐濟時間）發稿報導，「斐濟預計在 2027 年上半年持續偏乾偏熱」，四個省份與羅圖馬的降雨虧缺延續到 6 月，對農業生產、用水安全與依賴雨水收集的社區構成疑慮；該稿也寫到，氣象局並未排除在這個濕季出現短時強降雨的可能，若天氣系統在斐濟附近發展仍會帶來大雨。\n\n「強度接近歷史紀錄」這句話要怎麼讀，得看不同機構的講法。斐濟氣象單位的原始用詞是「非常強烈」且「接近歷史紀錄」；世界氣象組織則在 12 月 3 日的新聞稿中把本次事件稱為「破紀錄的聖嬰現象」，並說透過 2027 年 3 月維持聖嬰條件的機率接近百分之百，2 到 4 月為 90%、3 到 5 月為 80%。兩家都用「非常強烈」這一最高級距，但誰是史上最強、排名如何，本輪沒有取得跨機構共同的結論，因此該類說法只能視為各機構自己資料集下的判斷。\n\n影響之所以重要，是因為乾旱已經在進行式。斐濟時報在 12 月 1 日報導，斐濟氣象與水文局在 11 月 30 日發布的展望就把偏少降雨延伸到 2027 年 5 月，並提醒「低於正常的降雨不完全等於沒有降雨」。斐濟陽光報在 12 月 12 日的報導寫，超過六個月的「嚴重乾旱」狀態分布在北部與東部省份、Ba、Tavua、Penang、Monasavu 與 Yasawa-i-Rara，氣象局局長富納基（Misaele Funaki）說過去數月觀測顯示情況仍然嚴峻。斐濟氣象單位在 1 月展望中也自己寫下提醒：即使聖嬰在 2027 年逐漸轉弱，「降雨形態與水資源可能需要數個月才能恢復」，影響會延續到峰值之後。",
+      "body_en": "The Fiji Meteorological and Hydrological Service, in its Fiji Climate Outlook for January 2027 (volume 21, issue 1) issued on 24 December 2026, states in its highlights that \"a very strong El Nino continues to persist within the tropical Pacific Ocean and is near record levels\". It adds that \"a majority of global climate models indicate that the event is likely to reach its peak by January 2027\" and that \"the established El Nino event will likely begin to weaken during June to August 2027\".\n\nThe rainfall outlook runs through the first half of the year. The document forecasts below-normal rainfall across the Fiji Group and Rotuma in January, continues to favour below-normal rainfall nationwide for January to March, and forecasts below-normal rainfall for April to June as well. It also expects warmer daytime temperatures over much of the country in January, near-average conditions in the Eastern Division, and warmer nights in the Western and Northern divisions and Rotuma. The World Meteorological Organization put numbers on the same picture in a release dated 22 December: sea surface temperatures in the Nino 3.4 region were 3.2 degrees above average in November and 5.7 degrees above average in the easternmost equatorial Pacific, and its multi-model forecasts peak the Nino 3.4 anomaly at about plus 3.7 degrees in January 2027, easing to plus 3.4 in February and plus 2.8 in March. \"This is an exceptional El Nino. We expect it to weaken in the first months of 2027, but people and economies will feel its effects long afterwards,\" secretary-general Celeste Saulo said in that release.\n\nThe implications for Fiji were set out by regional media. Islands Business reported on 29 December at 20:31 local time that Fiji was expected to stay drier and warmer through the first half of 2027, with rainfall deficits across all four divisions and Rotuma running through June, raising concerns for agricultural production, water security and communities dependent on rainwater harvesting. The report also noted that the weather office has not ruled out episodes of heavy rain during the current wet season if systems develop near the islands.\n\nHow the phrase \"near record\" should be read depends on the agency. Fiji's own wording is that a very strong El Nino is \"near record levels\"; the World Meteorological Organization, in a release dated 3 December, called this \"the record-breaking El Nino\" and put the likelihood of El Nino conditions persisting through March 2027 at near 100 per cent, with 90 per cent for February to April and 80 per cent for March to May. Both use the top intensity band, but no cross-agency ranking of this event against past episodes was available in this round, so superlative claims remain each agency's judgement on its own dataset.\n\nThat matters because the drought is already under way. The Fiji Times reported on 1 December that the service's previous outlook, issued on 30 November, had extended below-normal rainfall to May 2027 while cautioning that \"below normal rainfall did not necessarily mean a complete absence of rain\". The Fiji Sun reported on 12 December that seriously dry conditions over six months covered the Northern and Eastern divisions, Ba, Tavua, Penang, Monasavu and Yasawa-i-Rara, with director of meteorology Misaele Funaki saying observations over recent months showed conditions remained severe. Fiji's own January outlook carries the same warning in its highlights: even as the event weakens during 2027, \"rainfall patterns and water resources may take several months to recover\", so the impacts outlast the peak.",
+      "coverage": [
+        "斐濟氣象與水文局（Fiji Meteorological and Hydrological Service）氣候展望",
+        "世界氣象組織（WMO）新聞稿",
+        "Islands Business",
+        "斐濟時報（The Fiji Times）",
+        "斐濟陽光報（Fiji Sun）"
+      ],
+      "links": [
+        {
+          "outlet": "斐濟氣象與水文局（Fiji Meteorological and Hydrological Service）：Fiji Climate Outlook, January 2027",
+          "url": "https://www.met.gov.fj/media/climate_product_files/Fiji_Climate_Outlook_January_2027.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:20:14Z",
+          "note": "官方一手季節預報（PDF，發布日期 2026-12-24、下期 2027-01-29）；本輪已把檔案文字抽出核對，「非常強烈」「接近歷史紀錄」「1 月達峰」「6 至 8 月轉弱」「水資源可能需數個月恢復」等關鍵句均在本檔原文"
+        },
+        {
+          "outlet": "世界氣象組織（WMO）：Exceptional El Niño nears its peak, impacts will persist into 2027",
+          "url": "https://wmo.int/media/news/exceptional-el-nino-nears-its-peak-impacts-will-persist-2027",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-22；聖嬰 3.4 測區 11 月距平 3.2 度與 1 月預報峰值 3.7 度等量化數據，及紹洛談話"
+        },
+        {
+          "outlet": "世界氣象組織（WMO）：Record-breaking El Niño set to continue until at least March 2027",
+          "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:24:19Z",
+          "note": "自報 2026-12-03；到 2027 年 3 月為止維持聖嬰條件的機率接近百分之百、2 至 4 月 90%、3 至 5 月 80%，並含古特雷斯的評論"
+        },
+        {
+          "outlet": "Islands Business：Fiji faces prolonged dry conditions as El Niño nears peak",
+          "url": "https://islandsbusiness.com/news-break/fiji-faces-prolonged-dry-conditions-as-el-nino-nears-peak/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:50Z",
+          "note": "初稿所引來源，自報 2026-12-29T20:31:40+12:00；把官方展望整理為「降雨虧缺延續到 6 月」與農業、用水風險"
+        },
+        {
+          "outlet": "斐濟時報（The Fiji Times）：Below-normal rainfall forecast across Fiji until May 2027",
+          "url": "https://www.fijitimes.com.fj/below-normal-rainfall-forecast-across-fiji-until-may-2027",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-01；11 月 30 日展望的偏少降雨延伸到 2027 年 5 月，並引述「低於正常不等於沒有降雨」"
+        },
+        {
+          "outlet": "斐濟陽光報（Fiji Sun）：Fiji braces for continuous dry weather",
+          "url": "https://fijisun.com.fj/news/weather/fiji-braces-for-continuous-dry-weather",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報 2026-12-12；六個月尺度「嚴重乾旱」的地區清單與氣象局局長富納基的說法"
+        }
+      ],
+      "body_status": "已查證：本次聖嬰為「非常強烈」、強度「接近歷史紀錄」、多數全球模型認為在 2027 年 1 月前後達峰、6 至 8 月轉弱、1 月與 1 至 3 月及 4 至 6 月降雨低於正常、夜間與日間氣溫預報、以及「降雨形態與水資源可能需要數個月才能恢復」（斐濟氣象與水文局 12 月 24 日發布的官方氣候展望 PDF，已實際取回並抽取文字核對）；聖嬰 3.4 測區 11 月距平 3.2 度、預報 1 月峰值約 3.7 度、2 月 3.4 度、3 月 2.8 度與紹洛談話（世界氣象組織 12 月 22 日新聞稿）；到 3 月為止維持聖嬰條件機率接近百分之百與分月機率（該組織 12 月 3 日新聞稿）；斐濟端降雨虧缺延續到 6 月的整理（Islands Business）；11 月 30 日展望與「低於正常不等於沒有降雨」（斐濟時報）；六個月尺度嚴重乾旱地區與局長談話（斐濟陽光報）。未驗證：這是「史上最强」或強度排名的跨機構共同結論（斐濟說接近紀錄、世界氣象組織稱破紀錄，兩者資料集與判準不同）；2027 年上半年各月的實際降雨與水庫補水情形屬預判，非已發生的事實；初稿所述「2027 年上半年斐濟持續偏乾偏熱」對應的是官方展望文字，其轉弱時間點（6 至 8 月）與世界氣象組織「2027 年头幾個月轉弱」的說法有落差，已如實並陳。"
+    },
+    "O-11": {
+      "headline_zh": "2027 年 1 月 1 日起澳洲一批新規定上路，賭博廣告上限與政治獻金新制同天生效",
+      "headline_en": "A batch of Australian rule changes starts on 1 January 2027, from gambling advertising caps to political donation limits",
+      "deck_zh": "澳洲廣播公司新聞網整理，電視賭博廣告在上午 5 時至晚間 8 時 30 之間每小時以 3 則為限、同期間現場轉播不得播出，政治獻金的申報門檻降到 5,000 澳元、單一捐贈人對同一收受者每年上限 5 萬澳元；護照規費同日調漲，但兩家媒體對 10 年護照的新費率寫法不同",
+      "deck_en": "The ABC reports television gambling ads capped at three an hour between 5am and 8.30pm with a ban during live sport, a disclosure threshold cut to A$5,000 and a A$50,000 annual cap per donor per recipient; passport fees also rise on 1 January, but two outlets give different figures for the new 10-year adult fee",
+      "body_zh": "澳洲廣播公司新聞網在 12 月 29 日 18 時 44 分（UTC）發表整理報導說，一批新法律、規則與價格變更將在元旦午夜「悄然生效」，內容從住宅電池補貼的調整到首度引入政治獻金上限。該網寫，賭博廣告改革包括：電視上賭博廣告在上午 5 時到晚間 8 時 30 分之間每小時以 3 則為上限，同一時段內的現場賽事轉播不得播出賭博廣告，廣播則在上學與放學時段受到限制；線上平台只能對已登入、已驗證年滿 18 歲且可選擇退出的使用者顯示賭博廣告；這套在 8 月通過的改革也禁止以運動員、名人和社群網紅宣傳博弈產品，賭博贊助不得再出現在球員球衣與場館上。\n\n政治獻金是另一項結構性變更。該網報導，政治獻金與揭露義務的改組在 1 月 1 日生效——這套制度原先因 5 月 Farrer 補選撞期而延後 6 個月；任何超過 5,000 澳元的聯邦政治獻金都必須揭露，較此前的 1 萬 6,900 元門檻大幅下調；法律也首度設有獻金上限，同一捐贈人在一個日曆年內對同一收受者的上限為 5 萬澳元，捐贈人另需遵守更廣泛的贈禮上限。\n\n與钱包直接相關的調整也在這一天。澳洲廣播公司新聞網寫，超過 100 萬名澳洲人將因定期調薪機制而在新年拿到較高的政府給付；以 10 年期成人護照為例，該網寫價格「上調 17 元至 439 元」，5 年期的兒童護照「上調 9 元至 222 元」，快速送件費從 107 元漲到 111 元。該網另寫，教學、護理、助產與社會工作學生的實習週津將提高 13.20 元、達每週 351.80 元；住屋營建與能源領域的首年見習生僱主獎勵從 5,000 元調整為最高 4,000 元、分兩期發放；住宅電池獎勵的計算因子下調，該網以 20 度電的電池為例，說折扣金額將從 4,760 元降到 3,800 元。\n\n護照的數字在這裡出現兩套版本。7NEWS 在 12 月 29 日 12 時 23 分（格林威治時間）發稿，標題寫「澳洲護照規費 1 月 1 日起再度調漲」，報導說根據該網看到的一份外交與貿易部文件，16 歲以上的一般 10 年期護照將從 422 元漲到 438 元、漲幅 16 元，16 歲以下兒童的 5 年期護照與 75 歲以上可選的 5 年期護照從 213 元漲到 221 元，海外申請附加費成人從 189 元漲到 196 元、兒童從 92 元漲到 96 元。澳洲特別廣播服務（SBS）新聞部 的整理則把 10 年期護照寫成「從 422 元上調到約 439 元、漲幅約 4.1%」。三個數字（438 元、439 元、約 439 元）並存，而本次查證無法取回澳洲護照事務單位的費表頁面（該頁連線逾時），因此新費率的確切金額尚無官方文件可定案。\n\n業者說法有兩段。7NEWS 引述外交與貿易部發言人說：「護照規費支持一套安全且受國際認可的護照服務，包括保護澳洲護照信賴性所需的系統、技術與防弊措施」，並說「年度調薪機制自 2011 年起即已入法，提供規費調整的一致性與透明度」。該網並引述比較網站 Compare the Market 在 3 月發布的研究，指澳洲護照在該網站分析的國家之中價格最高，其次是墨西哥與美國。\n\n給付端的細節，澳洲特別廣播服務（SBS）新聞部 在 12 月 29 日 05 時 37 分（澳洲東岸夏令時間）的整理報導寫，自 1 月 1 日起，領取的學生、青年求職者與照顧者的給付依通膨指數調整 3.9%，一名無子女的獨居青年津貼領取者每兩週多 26.40 澳元；該網也把護照費、醫療與能源收費、消費者保護等變革列入同一天生效的清單。\n\n各項細則仍以聯邦各部門的公告為準。媒體整理的是生效清單，本次查證未逐項比對官方公報與各部門的新費表頁面，因此金額與條文的最終版本請以官方發布為準。",
+      "body_en": "The Australian Broadcasting Corporation reported on 29 December 2026 at 18:44 UTC that a host of new laws, rules and price changes would take effect at midnight on New Year's Day, from tweaks to the home battery rebate to the introduction of political donation caps. Under the gambling advertising reforms, it reported, television gambling ads are capped at three an hour between 5am and 8.30pm and banned during live sports coverage in that window, with radio advertising restricted during school drop-off and pick-up times; online platforms may show gambling ads only to logged-in users verified as over 18 who have been given an opt-out; the package, passed in August, also bans the use of athletes, celebrities and social media influencers to promote betting, and stops gambling sponsorship appearing on players' uniforms or at venues.\n\nPolitical donations are the structural change. The ABC reported that the overhaul of donation and disclosure obligations takes effect on 1 January after having been deferred six months because of a clash with the May by-election in Farrer, that any federal donation above A$5,000 must be disclosed, down from a previous A$16,900 threshold, and that the law introduces caps for the first time, with a A$50,000 annual limit on what one recipient may receive from a single donor in a calendar year, alongside broader gift caps for donors.\n\nWallet-facing changes arrive the same day. The ABC reported that more than a million Australians would see higher government payments under scheduled indexation, that the 10-year adult passport fee was \"set to jump by $17 to $439\" while the five-year child passport rose \"$9 to $222\", and that the fast track service would go from A$107 to A$111. It also reported that the weekly placement payment for students in teaching, nursing, midwifery and social work rises by A$13.20 to A$351.80, that the incentive for employers taking on first-year apprentices in housing construction and energy is reduced from A$5,000 to up to A$4,000 paid in two instalments, and that a lower rebate calculation factor would cut the discount on a 20 kWh home battery from A$4,760 to A$3,800 on the assumptions used in the report.\n\nThe passport number has three versions. 7NEWS, filing at 12:23 GMT on 29 December, headlined that fees rise again from 1 January and reported that under a Department of Foreign Affairs and Trade document it had sighted, the standard 10-year passport for people aged 16 and over would cost A$438 from 1 January, up from A$422, a rise of A$16; the five-year child passport and the optional five-year passport for people aged 75 and over would go from A$213 to A$221, and overseas surcharges from A$189 to A$196 for adults and A$92 to A$96 for children. SBS News, meanwhile, described the 10-year fee as rising from A$422 to \"about $439\", an increase of about 4.1 per cent. With A$438, A$439 and \"about A$439\" all in circulation, and the passport office's own fee page timing out during this round's checks, the exact new fee has not been settled by an official document.\n\nThe department's position was quoted by 7NEWS: \"Passport fees support the delivery of a secure and internationally recognised passport service, including the systems, technology and anti-fraud measures needed to protect the integrity of Australian passports\", and \"Annual indexation has been legislated since 2011, providing consistency and transparency in how fees are updated\". The same report cited comparison site Compare the Market's March research ranking Australia's passport as the most expensive among the countries it analysed, followed by Mexico and the United States.\n\nOn payments, SBS News reported on 29 December at 05:37 local eastern daylight time that students, young job seekers and carers would see benefits rise 3.9 per cent from 1 January under indexation, with a single adult without children on Youth Allowance receiving A$26.40 more a fortnight, and it listed passport fees, Medicare and energy charges and consumer protections among the changes starting the same day.\n\nThe details still rest with the departments. These media round-ups list what begins on 1 January; this round did not match every item against the official gazette or each department's revised fee schedules, so the final amounts and wording should be taken from the government's own published instruments.",
+      "coverage": [
+        "澳洲廣播公司新聞網（ABC News）",
+        "7NEWS",
+        "澳洲特別廣播服務（SBS）新聞部",
+        "澳洲外交與貿易部發言人聲明（經媒體引述）",
+        "澳洲護照事務單位費表頁面（連線逾時未能取回）"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：What are the new rules in 2027? Here's what's changing from New Year's Day",
+          "url": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:50Z",
+          "note": "自報發布 2026-12-29T18:44:58+00:00；賭博廣告時段與件數上限、線上平台的登入與退出選項、獻金申報門檻 5,000 元與單一捐贈人 5 萬元上限、實習週津 351.80 元、電池折扣 4,760 元降至 3,800 元"
+        },
+        {
+          "outlet": "7NEWS：Australian passport fees to rise again from January 1, 2027, as new prices revealed",
+          "url": "https://7news.com.au/news/australian-passport-fees-to-rise-again-from-january-1-2027-as-new-prices-revealed-c-23350553",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報發布 2026-12-29T12:23:25Z；依該網看到的部門文件寫 10 年期 438 元、兒童 221 元、海外附加費 196 元與 96 元，並含外交與貿易部發言人兩段原話"
+        },
+        {
+          "outlet": "澳洲特別廣播服務（SBS）News：What's changing on 1 January 2027? Centrelink, Medicare and more",
+          "url": "https://www.sbs.com.au/news/article/whats-changing-in-australia-from-1-january/lbu361v9s",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報發布 2026-12-29T05:37:06+11:00；給付指數調整 3.9%、青年津貼每兩週多 26.40 澳元，護照費寫成「約 439 元」"
+        },
+        {
+          "outlet": "澳洲護照事務單位（Australian Passport Office）：Passport fees",
+          "url": "https://passports.gov.au/help/fees",
+          "status": "timeout",
+          "status_code": "",
+          "checked_at": "2026-12-30T10:20:13Z",
+          "note": "官方費表頁面；兩次請求皆連線逾時（一次含 www 主機、一次為裸露網域），未能取回 2027 年費表，依政策保留連結並未列為失效"
+        }
+      ],
+      "body_status": "已查證：賭博廣告的件數與時段上限、線上平台的登入與年齡驗證與退出選項、禁止運動員與名人代言、球衣與場館贊助下架、政治獻金申報門檻由 1 萬 6,900 元降為 5,000 元、單一捐贈人對同一收受者每年 5 萬澳元上限、制度延後 6 個月的原因為 5 月 Farrer 補選、實習週津調整為每週 351.80 元（增 13.20 元）、見習生僱主獎勵由 5,000 元改為最高 4,000 元、住宅電池折扣計算因子下調與 20 度電案例（澳洲廣播公司新聞網自報稿件，已實際取回原文）；護照各別費額 438 元、221 元、275 元與海外附加費 196 元及 96 元，以及外交與貿易部發言人「規費依法律訂定、自 2011 年起入法年度調整」的兩段原話（7NEWS）；給付指數調整 3.9% 與青年津貼每兩週增加 26.40 澳元（澳洲特別廣播服務）。未驗證：電視賭博廣告上限的適用時段（澳洲廣播公司新聞網寫「上午 5 時至晚間 8 時 30 分」，澳洲特別廣播服務（SBS）新聞部寫「晚間 6 時至 8 時 30 分」，本次查證未取得官方條文原文定案）、10 年期成人護照的確切新費率（三家媒體分別寫 438 元、439 元與約 439 元，官方費表頁面兩次連線逾時，無法定案）、各部門新費表與公報條文原文（本次未逐項比對）、賭博廣告限制在廣播與線上平台的細部文字（僅見媒體摘要）、醫療與能源收費項目的確切數字。初稿所述「逾百萬名領取 Centrelink 津貼者」對應的是「超過 100 萬名澳洲人因定期調整而給付增加」的媒體寫法，並非全部為 Centrelink 長期領取者，列此供複核。"
+    },
+    "O-12": {
+      "headline_zh": "澳洲邊防在墨爾本查獲逾 200 公斤古柯鹼，估值逾 6,000 萬澳元，並徵詢線索查辦寄送者",
+      "headline_en": "Australian authorities seize more than 200kg of cocaine worth over A$60 million in Melbourne and appeal for information on the syndicate",
+      "deck_zh": "聯邦警察局與邊防署的聯合新聞稿寫，這批毒品藏在 5 個行李袋中、隨貨櫃自哥倫比亞運來，12 月 24 日在墨爾本貨櫃檢查設施被挑出檢查；官方估其街頭價值逾 6,000 萬澳元、約當 20 萬次街頭交易，並說調查對象涵蓋負責進口與在澳洲取貨的人",
+      "deck_en": "A joint media release from the Australian Federal Police and Australian Border Force says the drugs were hidden in five duffle bags inside a consignment from Colombia, selected for examination at the Melbourne Container Examination Facility on 24 December, and puts the potential street value above A$60 million, equal to about 200,000 street deals, with the investigation aimed at the importers and those who tried to collect it",
+      "body_zh": "澳洲聯邦警察局在 12 月 30 日 06 時 55 分（澳洲東岸夏令時間）發布與澳洲邊防署的聯合新聞稿寫：「在當局部於墨爾本查獲超過 200 公斤古柯鹼後，聯邦警察局向社會徵詢線索。」新聞稿說明，這些非法毒品藏在 5 個行李袋內，行李袋再藏進一個自哥倫比亞寄出的貨件之中；該貨件在 2026 年 12 月 24 日抵達墨爾本貨櫃檢查設施時，因邊防人員在貨件中發現異常而被選中檢查；「開封後，人員查獲裝有白色固體磚塊的袋子，經快速檢測確認該物質為古柯鹼」。\n\n金額與數量的換算由官方給出。新聞稿寫，「這批古柯鹼的潛在街頭價值估計超過 6,000 萬澳元，約當 20 萬次街頭交易」，毒品由聯邦警察局查獲，並已就「負責進口的犯罪集團與企圖在澳洲取貨的人」啟動調查。聯邦警察局警監強斯頓（Celeste Johnston）在新聞稿中說：「進口非法毒品不是無被害人的犯罪。這麼大量的古柯鹼原本可能對我們的社區造成重大傷害，同時為涉入暴力與剝削的有組織犯罪網絡提供燃料。」她說，「令人欣慰的是，儘管正值假期，聯邦警察局與執法夥伴仍全天候工作以保護澳洲人，這次查獲也不例外」，並呼籲知情者撥打 Crime Stoppers 專線或透過其網站提供線索。\n\n邊防端也把重點放在供應鏈。澳洲廣播公司新聞網在 12 月 30 日 05 時 17 分（UTC）發稿引述邊防署維多利亞與塔斯馬尼亞貨運作業代理總監米特娃（Sonia Miteva）的說法：「每一批在我們邊界被查獲的非法毒品，都代表澳洲社區可能受到的傷害被阻止、有組織犯罪的利潤被拿走了。」她說：「以情報為導向的目標篩選，加上與執法夥伴的密切合作，將持續找出並瓦解參與非法毒品貿易的人，不論他們在供應鏈的哪一環。」該網並報導，邊防人員是在貨件中發現異常後把它挑出來檢查，該批貨品在耶誕夜從哥倫比亞抵達墨爾本。\n\n這起案件的公開資訊有兩處要寫清楚。第一，官方新聞稿與澳洲廣播公司新聞網的報導都以「向民眾徵詢線索」作結，未在任何一處說明有人因此遭羈押或已遭起訴；初稿所述「遭羈押人數以警方發布為準」，在本次查證範圍內看不到對應的發布內容，後續若有人被訴，應以聯邦警察局或檢察單位的新一份新聞稿為準。第二，6,000 萬澳元這個數字是「潛在街頭價值」的估算，由查緝單位自行換算，並非市場成交價的統計；「約 20 萬次街頭交易」同樣屬單位的換算說法。至於上游是哪一個哥倫比亞犯罪集團、這批毒品原本要送往何處，兩份來源都只寫「相信與國際犯罪集團有關」，尚無獨立驗證。",
+      "body_en": "The Australian Federal Police said in a joint media release with the Australian Border Force, published at 6:55am local eastern daylight time on 30 December 2026, that it was seeking information from the community after more than 200kg of cocaine was located and seized in Melbourne. \"The illicit drugs were located inside five duffle bags concealed inside a consignment which originated from Colombia,\" the release says. \"The consignment was selected for examination upon its arrival at the Melbourne Container Examination Facility (CEF) on 24 December, 2026 after Australian Border Force (ABF) officers identified anomalies within the shipment.\" On opening it, \"officers located the bags containing bricks of a white substance which presumptive testing subsequently confirmed was cocaine\".\n\nThe authorities put numbers on the haul. \"This quantity of cocaine has an estimated potential street value of more than $60 million, which equates to about 200,000 street level deals,\" the release states, adding that the drugs were seized by the federal police and that an investigation had begun \"into the criminal syndicate responsible for the importation and those attempting to collect it in Australia\". Detective Superintendent Celeste Johnston was quoted saying, \"Importing illicit drugs is not a victimless crime. This amount of cocaine had the potential to inflict significant harm on our community, while fuelling organised crime networks responsible for violence and exploitation\", and that \"despite it being the holiday season, the AFP, along with our law enforcement partners, continue to work around the clock to keep Australians safe\", with an appeal for anyone with knowledge of the consignment to contact Crime Stoppers.\n\nThe border agency framed the seizure in supply-chain terms. The Australian Broadcasting Corporation, filing at 05:17 UTC on 30 December, quoted ABF acting superintendent of cargo operations for Victoria and Tasmania Sonia Miteva: \"Every illicit drug shipment intercepted at our border represents potential harm prevented to Australian communities and profits taken away from organised crime\", and \"Intelligence-led targeting and close cooperation with law enforcement partners will continue to identify and disrupt those involved in the illicit drug trade, no matter where they operate within the supply chain\". The ABC reported that border officers flagged the shipment after identifying anomalies and that the consignment arrived in Melbourne from Colombia on Christmas Eve.\n\nTwo limits on the public record should be stated plainly. Both the joint release and the ABC report end with an appeal for information; neither says anyone had been detained or charged in connection with this consignment, so the question of arrests cannot be answered from the material checked in this round, and any future charge would have to come from a new release by the federal police or prosecutors. Second, the A$60 million figure is the authorities' own estimate of potential street value, converted by the agencies rather than measured as a market transaction, and the \"about 200,000 street deals\" equivalent is the same kind of arithmetic. Which Colombian group sent the shipment and where it was destined for collection are described in both sources only as a suspected link to organised crime, without independent verification.",
+      "coverage": [
+        "澳洲聯邦警察局與邊防署聯合新聞稿",
+        "澳洲廣播公司新聞網（ABC News）",
+        "澳洲聯播（AAP，經報紙轉載）",
+        "Courier Mail（站方擋爬未能取回內文）"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲聯邦警察局（Australian Federal Police）：Calls for information after 200kg cocaine haul uncovered in Melbourne",
+          "url": "https://afp.gov.au/news-centre/media-release/calls-information-after-200kg-cocaine-haul-uncovered-melbourne",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "官方一手新聞稿，自報時間 30 December 2026, 6:55am；查獲日期與地點、5 個行李袋、來自哥倫比亞、逾 6,000 萬澳元與約 20 萬次街頭交易、警監強斯頓與邊防代理總監談話全文"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Police seize $60 million worth of cocaine sent from Colombia to Melbourne",
+          "url": "https://www.abc.net.au/news/2026-12-30/200-kilogram-colombian-cocaine-haul-in-melbourne/107545720",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:50Z",
+          "note": "自報發布 2026-12-30T05:17:23+00:00；引述邊防署人員談話與「耶誕夜自哥倫比亞抵達」的時間線，並說明調查指向國際犯罪集團"
+        },
+        {
+          "outlet": "Courier Mail：Cocaine bust: 200kg of drugs from Colombia worth $60m seized in Melbourne",
+          "url": "https://www.couriermail.com.au/news/breaking-news/200kg-of-cocaine-worth-60m-seized-in-melbourne-christmas-eve-bust/news-story/c27aea4b1a7a81c9bf069adc84fa8eae",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "站方擋爬回 403（Akamai 阻擋頁），瀏覽器端通常可用，依政策保留連結，不視為失效"
+        }
+      ],
+      "body_status": "已查證：查獲時間與地點（2026 年 12 月 24 日、墨爾本貨櫃檢查設施）、5 個行李袋、貨件自哥倫比亞寄出、快速檢測確認古柯鹼、潛在街頭價值超過 6,000 萬澳元與約 20 萬次街頭交易的換算、調查對象為進口集團與取貨者、強斯頓警監與米特娃代理總監的直接引語、向民眾徵詢線索與 Crime Stoppers 聯絡方式（全部出自聯邦警察局與邊防署的聯合新聞稿原文，已實際取回；金額與時間線另由澳洲廣播公司新聞網核對）。未驗證：有無人被羈押或起訴（兩份來源皆未提及，僅呼籲提供線索）、上游犯罪集團的身分與名稱（僅稱「與國際犯罪集團有關」）、毒品在澳洲境內的預定交付地點、6,000 萬澳元估值的計算基礎（由查緝單位自報，無獨立統計）。初稿所述「依街頭估值約 6,000 萬澳元」與官方「潛在街頭價值超過 6,000 萬澳元」一致，但「遭羈押人數」在本次查證範圍內查無對應發布。"
+    },
+    "O-13": {
+      "headline_zh": "南澳代理警察總監承認節禮日羈押致死案的監視器影像取得較慢，稱已與隨身攝影一併複核",
+      "headline_en": "South Australia's acting police commissioner says she has now reviewed CCTV and body-worn footage of the Boxing Day death in custody, having waited for all of it",
+      "deck_zh": "劉琳達說，她等的是把監視器影像與員警隨身攝影機影像湊齊後一次看完；該份影像「昨天才取得」，需先以證據程序調取、再轉成可播放的格式。死者為 45 歲原住民男子，死因與情節仍由法醫與多項調查決定",
+      "deck_en": "Linda Williams said she waited until the CCTV and body-worn footage were both available so she could view them together in their entirety, adding that the CCTV had only just been obtained as evidence and converted into a viewable format; the man, 45 and Aboriginal, died during an arrest and the cause of death remains with the coroner and the investigations",
+      "body_zh": "澳洲廣播公司新聞網在 12 月 30 日 05 時 44 分（UTC）發稿報導，南澳大利亞代理警察總監劉琳達（Linda Williams）已經看過節禮日羈押致死現場的員警隨身攝影機影像，此前她等到現場監視器影像也到手，才一併複核。報導寫，這名 45 歲、來自阿德雷德西郊的原住民男子週六在市中心西側 Mile End 的 Ballara Street 被捕過程中失去反應後死亡；警方在週六上午 11 時前不久因接獲一名男子試圖破壞財物、闖入車輛的報案而到場；警方說，他在被銬住後約一分鐘停止呼吸，警方與急救人員持續施救仍無法挽回。\n\n為何現在才看完，她給的是程序說明。劉琳達在週二的記者會說，她昨天同時看了員警隨身攝影機影像與現場監視器影像，但因為調查仍在進行，無法就「事件的情節」多作評論。她的原話是：「這一次，我獲知還有其他影像必須送交給我，我希望完整地一起看完，而不是分段看。」她說現場監視器影像「昨天才提供出來」，並解釋：「我們必須以證據的角度把它調取出來，然後它必須被下載成我能從該系統觀看的格式。」\n\n這起死亡的調查分頭進行。澳洲廣播公司新聞網報導，此案被列為羈押中死亡處理，由重案調查分支等單位偵辦，並將為驗屍官準備報告；另設警察總監調查，檢視警方在該事件的「政策、程序與處理流程」。在 12 月 28 日的報導中，該網記錄劉琳達當時尚未看過隨身攝影機影像，並說「這週我會看」；12 月 26 日最早的一篇報導引述時任現場說明的助理總監希爾亞德（Catherine Hilliard）說明事件經過，並說當時無法判斷死因是否為醫療事件。\n\n民間的質疑集中在影像取得時間與獨立調查。該網報導，南澳大利亞原住民國會（First Nations Voice to Parliament）在社群平台發布聲明，對「近期的羈押中死亡深感憂慮」，並說「被帶入羈押絕對不應該導致生命的損失」，並向「悲傷的家屬、親友與社區」致上慰問。該網另報導，一名具 Kaurna、Narungga 與 Kokatha 血統的女性在 12 月 28 日的報導中呼籲由「另一個調查單位」檢視這起事件；另有報導指出 2025 至 2026 年是原住民族羈押中死亡通報數創新高的一年（該說法出自國家原住時報，其網站本次對自動請求回 403，未能取回原文，僅能記錄該說法存在）。\n\n死者身分、死因與責任歸屬仍未定。此次查證可確認的是：警方已公布死者為 45 歲原住民男性、事件時間與地點、施救過程與兩條調查軌道，以及代理總監已看過兩類影像；至於影像內容、有無員警行為失當與最終死因，都要等法醫結論、驗屍官調查與警察總監調查的結果，現階段任何說法都屬推測。警方新聞頁對自動請求回 403，其公告文字改由媒體報導取得。",
+      "body_en": "The Australian Broadcasting Corporation reported on 30 December 2026 at 05:44 UTC that South Australia's acting police commissioner, Linda Williams, has now viewed body-worn camera footage from the scene of a death in custody, having waited until CCTV from the same incident was also available. The report says a 45-year-old Aboriginal man from Adelaide's western suburbs died on Saturday after becoming unresponsive during an arrest in Ballara Street at Mile End, that police were called just before 11am to reports of a man attempting to damage property and break into cars, and that, according to police, about a minute after being placed in handcuffs the man stopped breathing and could not be revived despite continued resuscitation by police and paramedics.\n\nWilliams gave a procedural explanation for the timing. At a press conference on Tuesday she said she had watched both the body-worn footage and the scene CCTV the previous day, but could not comment further on the \"circumstances of the incident\" while investigations were under way. \"On this occasion, I was made aware that there was other footage that had to be brought to me, and I wanted to watch it in its totality rather than watch it in piecemeal,\" she said. The CCTV had only been \"made available\" the day before, she said: \"We had to obtain it from an evidence perspective, and then it had to be downloaded into a format that I could view it from the system.\"\n\nThe investigations run in parallel. The ABC says the death is being treated as a death in custody and is the subject of inquiries including the Major Crime Investigation Branch, which will prepare a report for the coroner, and a Police Commissioner's Inquiry reviewing police \"policies, procedures and processes in relation to the response at this incident\". In an earlier report on 28 December the ABC recorded that Williams had not yet reviewed the body-worn footage and would be \"doing that this week\", and its first report on 26 December quoted assistant commissioner Catherine Hilliard describing the incident and saying it was too early to determine a cause of death, including whether it was a medical episode.\n\nPublic criticism has focused on when the footage was obtained and on who investigates it. The ABC reported that the state's First Nations Voice to Parliament posted a statement saying it was \"deeply concerned by the recent death in custody\" and that \"being taken into custody should never result in the loss of life\", with \"heartfelt condolences\" to grieving families and communities. The same network's 28 December report recorded a call from a Kaurna, Narungga and Kokatha woman for a \"separate investigative party\" to examine the incident, and separate reporting has noted that 2025-26 recorded the highest number of reported Indigenous deaths in custody— a claim published by the National Indigenous Times, whose site returned 403 to this round's automated request, so it is recorded here only as an assertion rather than verified text. The police service's own news page also returned 403 to automated requests, and its wording is known here only through media reports.\n\nWhat is settled and what is not. The verified record covers the man's age and that he was Aboriginal, the time and place of the police attendance, the account of resuscitation attempts, the existence of the coronial and commissioner's inquiries, and the acting commissioner's statement that she has now seen both sets of footage. The content of that footage, whether any officer misconduct occurred and the cause of death all await the pathologist, the coroner and the Police Commissioner's Inquiry; anything said now about those questions would be speculation.",
+      "coverage": [
+        "澳洲廣播公司新聞網（ABC News，三篇時間不同的稿件）",
+        "南澳大利亞警察（SAPOL）新聞頁（站方擋爬未能取回內文）",
+        "南澳大利亞第一民族國會聲明（經媒體刊出）",
+        "國家原住時報（站方擋爬未能取回內文）"
+      ],
+      "links": [
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：SA Police review footage from death in custody of Aboriginal man on Boxing Day",
+          "url": "https://www.abc.net.au/news/2026-12-30/footage-from-adelaide-death-in-custody-reviewed/107545232",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:50Z",
+          "note": "自報發布 2026-12-30T05:44:33+00:00；代理總監已看過兩類影像的直接引語、「影像昨天才提供」與證據調取說明的原文"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：Death in custody scene footage not yet seen by acting police commissioner",
+          "url": "https://www.abc.net.au/news/2026-12-28/death-in-custody-cctv-not-yet-seen-by-police-chief/107540310",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "自報發布 2026-12-28；記錄當時尚未看過隨身攝影機影像、將在本週查看，以及獨立調查單位的呼籲，是「取得時間落後」判斷的對照稿"
+        },
+        {
+          "outlet": "澳洲廣播公司新聞網（ABC News）：South Australia Police investigate death in custody in Adelaide's west",
+          "url": "https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:13Z",
+          "note": "自報發布 2026-12-26；最早的事件時間線與助理總監希爾亞德的說明，含兩條調查軌道與死者身分描述"
+        },
+        {
+          "outlet": "南澳大利亞警察（SAPOL）：Police incident at Mile End",
+          "url": "https://www.police.sa.gov.au/sa-police-news-assets/front-page-news/police-incident-at-mile-end",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T10:22:05Z",
+          "note": "警方一手公告頁（頁面自報時間 26 Dec 2026 3:47pm）；站方擋爬回 403，文字內容改以媒體報導核對，連結依政策保留"
+        },
+        {
+          "outlet": "國家原住時報（National Indigenous Times）：Calls for independent inquiry into Aboriginal man's death during arrest in Adelaide",
+          "url": "https://nit.com.au/30-12-2026/28210/calls-for-independent-inquiry-into-aboriginal-mans-death-during-arrest-in-adelaide",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "站方擋爬回 403，未能取回內文；僅用於記錄獨立調查訴求的存在，未據以寫入任何數字"
+        }
+      ],
+      "body_status": "已查證：45 歲原住民男子於 12 月 26 日（週六）在 Mile End 的 Ballara Street 被捕過程中死亡、警方在上午 11 時前不久接獲破壞財物與闖入車輛的報案、銬住後約一分鐘停止呼吸、警方與急救人員施救無效、案件列為羈押中死亡並由重案調查分支為驗屍官準備報告、另有警察總監調查檢視政策與程序（澳洲廣播公司新聞網三篇自報時間不同的稿件相互對應，關鍵引語為代理總監劉琳達本人的原話）；「影像昨天才提供」「需以證據程序調取並轉檔」為其週二記者會說法；第一民族國會聲明「被帶入羈押絕對不應該導致生命的損失」由該網刊出全文段落。未驗證：監視器與隨身攝影機影像的內容、有無員警行為失當、死者確切死因與法醫結論（皆待調查）、2025 至 2026 年原住民羈押中死亡是否為歷年最高（僅見擋爬而無法取回原文的報導）、警方新聞頁的原始文字（回 403，透過媒體轉述）、死者姓名（各來源均未公布）。"
+    },
+    "O-14": {
+      "headline_zh": "新喀里多尼亞政府證實系統在耶誕假期遭闖入，身分資料與醫療檔案被瀏覽或複製",
+      "headline_en": "New Caledonia's government confirms an attacker reached its systems over Christmas, with identity data and health files viewed or copied",
+      "deck_zh": "政府官方頁寫，12 月 24 日至 27 日之間攻擊者存取政府單位的線上工具，文件、訊息與資料被瀏覽或複製；數位與現代化局在 12 月 28 日開始切斷存取，高風險者會被逐位通知，並呼籲 NC Connect 使用者改密碼",
+      "deck_en": "The government's own notice says an attacker reached online tools used by its services between 24 and 27 December, viewing or copying documents, messages and data, that its digital directorate began cutting access on 28 December, that people at high risk will be contacted individually, and that NC Connect users are advised to change their passwords",
+      "body_zh": "新喀里多尼亞政府在官方網站設置的說明頁寫道：「2026 年 12 月 24 日至 27 日之間，一名攻擊者取得了政府各單位線上工具的存取。文件、訊息與資料被瀏覽或複製。數位與現代化局的團隊在 2026 年 12 月 28 日開始切斷存取。」該頁同時回答「我的資料是否在範圍內」這一題：「我們還無法逐位回答這個問題。個人資料（含身分資料）與醫療相關檔案屬於被瀏覽的內容之一，其確切內容仍在檢視中。」政府並說，若評估某人的風險偏高，會逐位通知，而這類聯繫「絕不會要求密碼、代碼或金融帳戶資料」。\n\n攻擊的技術面與後續處置由官方頁與地方媒體補齊。政府說明頁寫，遭存取的是政府各單位使用的線上工具，其中包含 Google 的工具；數位與現代化局自 12 月 28 日起切斷存取，並在跨年週末編組輪值團隊監控該公共單位的系統。法國第一電視新喀里多尼亞台在 12 月 30 日 03 時 44 分（歐洲中部時間）發稿寫，該執行部門在 12 月 30 日發布的聲明中說明，「在此期間，文件與資料被瀏覽或複製，其中包括個人資料」；該台並報導，政府既未說明遭竊資料的量、也未說明其確切性質與可能受影響的人數，入侵的來源亦未公布，只說「調查正在進行，以精確辨識所涉資料的性質與可能受影響的人」，對高風險者會逐位通知。該台同時指出，這起攻擊發生的時間點，正逢澳洲面臨前所未有的一波網路攻擊。\n\n地方媒體則記錄到求償與求刑的動作。新喀里多尼亞當地報紙《新報》（Les Nouvelles Calédoniennes）在 12 月 30 日 13 時 59 分的報導寫，遭攻擊的工具包含 Google 工具與官方身分識別平台 NC Connect；報導寫，政府表示已通報「權責機關」並預計提出告訴，呼籲民眾提高警覺以防詐騙與網路釣魚，建議「絕不透露密碼、不提供簡訊收到的代碼或信用卡號、不點擊意外到來的連結」；作為預防措施，NC Connect 的使用者被建議透過官方網站變更密碼，官方頁也強烈建議啟用多因素驗證。\n\n官方頁也寫下目前的狀態與後續：「數位與現代化局自 12 月 28 日起切斷存取，跨年週末期間由輪值團隊監控這公共單位的系統」，並說政府各單位的服務仍可正常使用，但「未來幾天可能因調查進行與威脅狀態而出現間歇性中斷」，部分統計與儀表板可能不會即時更新。法國第一電視新喀里多尼亞台引述政府的說法：「自 12 月 27 日以來未再偵測到攻擊者的新活動。」",
+      "body_en": "The government of New Caledonia said on a dedicated page of its own website that \"between 24 and 27 December 2026, an attacker gained access to online tools used by the government's services. Documents, messages and data were viewed or copied. Teams from the directorate for digital and modernisation began cutting off access on 28 December 2026.\" Answering the question of whether an individual's data was involved, the page says: \"We cannot yet answer that question person by person. Personal data (including identity data) and files related to health are among the material that was viewed. Their exact content is still under examination.\" It adds that anyone assessed as being at high risk will be informed individually, and that such contact will never ask for a password, a code or bank details.\n\nThe technical scope and the follow-up are set out by the government and local media. The notice says the tools reached were the government services' online tools, including Google's, that access began to be cut by the digital directorate on 28 December, and that an on-call team is monitoring the collectivity's systems over the New Year weekend. France Télévisions' New Caledonia channel, filing at 03:44 Central European Time on 30 December, reported that the executive said in a communiqué issued that day that \"on this occasion, documents and data were viewed or copied, including personal data\", and noted that the government had given neither the volume of the data, its exact nature, nor the number of people potentially affected, and had not said where the intrusion came from, stating only that \"investigations are under way to identify precisely the nature of the data concerned and the people who may have been affected\", with individual notice for anyone judged to be at high risk. The same report placed the attack in the context of an unprecedented wave of cyber-attacks hitting Australia.\n\n\nLocal media also recorded the legal response. Les Nouvelles Calédoniennes, in a report published at 13:59 local time on 30 December, wrote that the tools hit included Google's tools and NC Connect, the official identity platform, and that the government said it had notified \"the competent authorities\" and intended to file a complaint. The paper relayed the executive's advice against fraud and phishing—never disclose a password, an SMS code or a card number, and do not click unexpected links—and reported that NC Connect users were being told to change their password through the official site, a step the government page itself also recommends alongside multi-factor authentication.\n\nThe notice also records the current status and the follow-up: the digital directorate began cutting access on 28 December and an on-call team is watching the collectivity's systems over the New Year weekend. All government services remain available, the page says, but \"occasional interruptions are possible over the coming days depending on the investigations and the threat situation\", and some statistics and dashboards may not be current. France Télévisions' New Caledonia channel quoted the government's own line that \"no new attacker activity has been detected since 27 December\".",
+      "coverage": [
+        "新喀里多尼亞政府官方說明頁",
+        "法國第一電視新喀里多尼亞台（Outre-mer La 1ère）",
+        "《新報》（Les Nouvelles Calédoniennes）"
+      ],
+      "links": [
+        {
+          "outlet": "新喀里多尼亞政府（Gouvernement de la Nouvelle-Calédonie）：Cyberattaque : ce qu'il faut savoir et comment vous protéger",
+          "url": "https://gouv.nc/cyberattaque-ce-quil-faut-savoir-et-comment-vous-proteger",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "當事機關一手說明頁；攻擊日期區間、Google 工具、身分資料與醫療檔案、12 月 28 日起切斷存取、跨年輪值監控與防钓鱼建議均出自本頁原文"
+        },
+        {
+          "outlet": "法國第一電視新喀里多尼亞台（Outre-mer La 1ère）：Le gouvernement de la Nouvelle-Calédonie victime d'une cyberattaque",
+          "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/le-gouvernement-de-la-nouvelle-caledonie-victime-d-une-cyberattaque-des-donnees-personnelles-compromises-1771754.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:50Z",
+          "note": "初稿所引來源，自報發布 2026-12-30T03:44:27+01:00；引述政府聲明原文，並記錄資料量、性質與人數均未公布"
+        },
+        {
+          "outlet": "《新報》（Les Nouvelles Calédoniennes）：Le gouvernement visé par une cyberattaque, des données personnelles piratées",
+          "url": "https://www.lnc.nc/article/le-gouvernement-vise-par-une-cyberattaque-des-donnees-personnelles-piratees",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "自報發布 2026-12-30T13:59:22+11:00；點名 NC Connect 身分辨識平台、政府已通報權責機關並預計提出告訴"
+        }
+      ],
+      "body_status": "已查證：攻擊期間為 2026 年 12 月 24 日至 27 日、12 月 27 日之後未再偵測到攻擊者新活動、遭存取的是政府各單位的線上工具（含 Google 工具）、文件與訊息與資料被瀏覽或複製、被瀏覽的內容含身分資料與醫療相關檔案、數位與現代化局自 12 月 28 日起切斷存取並在跨年週末輪值監控、高風險者將被逐位通知、官方呼籲變更 NC Connect 密碼與啟用多因素驗證（以上全部出自新喀里多尼亞政府官方說明頁原文，已實際取回）；資料量、性質與受影響人數未公布、入侵來源未公布、政府聲明發布於 12 月 30 日（法國第一電視新喀里多尼亞台與政府頁並陳）；遭攻擊工具含 NC Connect、政府已通報權責機關並預計提出告訴（《新報》報導）。未驗證：攻擊者身分與動機（官方未公布）、受影響人數與資料筆數（未公布）、醫療檔案的具體內容與涉及對象（仍在檢視）、告訴是否已正式提出（僅見地方媒體報導政府「預計提出」）。"
+    },
+    "O-15": {
+      "headline_zh": "巴布亞紐幾內亞選委會對 6 個新選區是否納入 2027 大選仍未定案",
+      "headline_en": "Papua New Guinea's electoral commission is still unsure whether six new electorates will be contested in the 2027 election",
+      "deck_zh": "巴布亞紐幾內亞郵報報導，2027 年中央預算已為 6 個新選區各編列 1,000 萬基那的地方服務改善經費，外界因而預設它們會投入使用；當地媒體記錄，選委會主委說法律問題要先釐清，若 6 區納選，公開席次將從 96 席增為 102 席",
+      "deck_en": "The Post-Courier reports that K10 million of District Services Improvement Program funding for each of the six new electorates in the 2027 national budget has led many to assume they will be contested, while NBC reports the electoral commission's chair says legal clarification is needed first, and that inclusion would raise open seats from 96 to 102",
+      "body_zh": "巴布亞紐幾內亞郵報在 12 月 30 日 10 時 15 分（當地時間）發稿，標題為「選委會主委不確定」，報導開頭寫：「2027 年國家預算為 6 個新選區各編列 1,000 萬基那的地方服務改善計畫經費，這讓許多人預設這 6 個新選區將參與 2027 年的全國大選。」該網的稿件在此次查證只能取到開頭段落——全文在付費牆之後——但這段已足以顯示爭議的起點：預算編列不等於選舉納入。\n\n六個選區的身分與席次效果，由巴布亞紐幾內亞廣播公司（NBC）在 12 月 17 日的網路報導記錄。該報導寫，這六個新選區是國家首都區的 Motu Koitabu、米爾恩灣省的 Baniara、東不列顛省的 Baining、東塞皮克省的 Middle Sepik、南高地省的 Mendi Central 與吉瓦卡省的 Anglimp；它們屬於選區劃分委員會建議設立的 13 個新選區之一部分，國會已在 2022 年核准。該報導寫，如果這 6 區納入選舉，公開席次將從 96 席增加到 102 席，讓國會總席次成為 124 席；總理馬拉佩告訴該公司，這 6 個選區已列入預算，讓它們得以參與這項重要作業；但選委會主委海利（Nicole Haley）在近期的國會審查中說，要先行取得法律釐清，才能繼續推進這些新選區的相關工作。\n\n法律障礙的細節由另一家當地報紙補上。巴布亞紐幾內亞的《國家報》（The National）在 12 月 11 日的報導寫，海利確認 2027 年不會使用生物識別投票、選民仍要以選票投票；談到這六個新選區是否為大選準備，她說可能存在必須先與選區劃分委員會一併解決的法律影響。該報導也把距離投票的時程擺在眼前：距離合乎資格的選民走向投票亭還有大約四個月。\n\n選務進度本身的壓力另有記錄。卡朗廣播旗下的 FM100 在 12 月 29 日發稿報導，東塞皮克省省長、負責 2027 年全國大選的國會特別委員會主席柏德（Allan Bird）呼籲大選必須如期舉行，並說當局不得延宕而剝奪巴布亞紐幾內亞人的投票權；該報導寫，選委會主委海利承認委員會的準備工作落後原定時程，選委會預計在明年 1 月中旬完成選民名冊更新，其中還有 6 個省尚未完成資料確認，其餘程序的時程仍在調整。\n\n因此，這則新聞目前的結論只能是「未定」。此次查證可以確認的是：預算已為 6 個新選區各編列 1,000 萬基那的地方服務改善經費（巴布亞紐幾內亞郵報與巴布亞紐幾內亞廣播公司均如此記錄），選委會主委公開表示法律問題要先釐清（巴布亞紐幾內亞廣播公司與《國家報》兩家記錄），席次效果為公開席次 96 增為 102（巴布亞紐幾內亞廣播公司）。未確認的是：這 6 個選區是否真的會在 2027 年納選、所需法律釐清的內容與期限、選區界線的核定狀態。初稿把海利的職銜寫成「選舉委員會」主委，兩家當地媒體分別以「博士」與「教授」稱之，最終席次與選區清單仍以選委會正式公告為準。",
+      "body_en": "The Post-Courier filed on 30 December 2026 at 10:15am local time under the headline \"Electoral Commissioner unsure\", opening: \"The allocation of K10m District Services Improvement Program (DSIP) funding to each of the six new electorates in the 2027 National Budget has led many to assume that these six new electorates will be participating in the 2027 National General Elections.\" Only the opening paragraphs were retrievable in this round, because the rest of the article sits behind the paper's subscription wall, but that lede alone sets out the dispute: budget allocation is not the same thing as being added to the electoral roll.\n\nThe identity of the six seats and their effect on the house were recorded by Papua New Guinea's national broadcaster. In an online report on 17 December, NBC listed them as Motu Koitabu in the National Capital District, Baniara in Milne Bay, Baining in East New Britain, Middle Sepik in East Sepik, Mendi Central in Southern Highlands and Anglimp in Jiwaka, said they form part of the 13 new electorates recommended by the Electoral Boundaries Commission and approved by parliament in 2022, and reported that their inclusion would raise the number of open seats from 96 to 102 and take total parliamentary representation to 124. Prime Minister James Marape told NBC the six electorates had been included in the budget, enabling them to take part in \"this important exercise\", while electoral commissioner Nicole Haley told a recent parliamentary inquiry that legal clarification would be sought before further work could proceed on the new electorates.\n\nThe legal obstacle was described by another domestic paper. The National, in a report dated 11 December, wrote that Haley had also confirmed biometric voting would not be used next year, so voters will mark ballot papers, and that on the six new electorates she said there could be legal implications to be resolved first with the Electoral Boundaries Commission. The same report set the clock: about four months remain before eligible voters go to the polls in General Election 2027.\n\nPressure on the schedule itself is separately documented. FM100, part of Kalang Advertising, reported on 29 December that East Sepik governor Allan Bird, who chairs the special parliamentary committee on the 2027 election, said the vote must go ahead on time and that the authorities must not delay and deny Papua New Guineans their democratic right to choose their leaders. That report said Haley had admitted the commission is behind schedule in its preparations, that it expects to finish updating the electoral roll by mid-January, that it is using the same data-collection process as in 2022, and that six provinces have yet to finalise their data.\n\nSo the honest conclusion at this point is \"undecided\". What this round can confirm: the 2027 budget carries K10 million of district services money for each of the six new electorates (recorded by both the Post-Courier and NBC); the electoral commission's chair has publicly said legal questions must be settled first (recorded by NBC and The National); and the arithmetic if they are included is open seats rising from 96 to 102 (NBC). Not confirmed: whether the six electorates will in fact be contested in 2027, what the legal clarification requires and when it will arrive, and the status of the boundaries themselves. The final seat count and the list of electorates remain subject to the electoral commission's formal notice.",
+      "coverage": [
+        "巴布亞紐幾內亞郵報（Post-Courier）",
+        "巴布亞紐幾內亞廣播公司（NBC）",
+        "《國家報》（The National，巴布亞紐幾內亞）",
+        "FM100（Kalang Advertising）"
+      ],
+      "links": [
+        {
+          "outlet": "巴布亞紐幾內亞郵報（Post-Courier）：Electoral Commissioner unsure — six new electorates' participation in 2027 elections remains uncertain",
+          "url": "https://www.postcourier.com.pg/electoral-commissioner-unsure-six-new-electorates-participation-in-2027-elections-remains-uncertain/",
+          "status": "restricted",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:17:50Z",
+          "note": "初稿所引來源，自報發布 2026-12-30T00:15:00+00:00；頁面回 200 但僅開放開頭段落，全文在付費訂閱之後，依政策標為需付費而非失效"
+        },
+        {
+          "outlet": "巴布亞紐幾內亞廣播公司（NBC）：Uncertainty over six new electorates",
+          "url": "https://www.nbc.com.pg/post/43759/uncertainty-over-six-new-electorates",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "自報 2026-12-17T06:11:32Z；六個選區名稱、屬於 2022 年核准的 13 個新選區之一部分、公開席次 96 增為 102、總理馬拉佩與選委會主委海利的說法"
+        },
+        {
+          "outlet": "《國家報》（The National）：Four more months to go for GE27",
+          "url": "https://www.thenational.com.pg/four-more-months-to-go-for-ge27",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "自報 2026-12-30（原稿日期 12 月 11 日）；海利確認不使用生物識別投票、六個新選區存在需與選區劃分委員會一併處理的法律影響、選委會年度歷程時間線"
+        },
+        {
+          "outlet": "FM100（Kalang Advertising）：Bird calls for NGE27 to be conducted on time",
+          "url": "https://fm100.com.pg/2026-12-29/bird-calls-for-nge27-to-be-conducted-on-time",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T10:19:14Z",
+          "note": "自報 2026-12-29T02:43:45Z；選委會承認準備落後、選民名冊更新預計明年 1 月中完成、尚有 6 省未完成資料確認"
+        }
+      ],
+      "body_status": "已查證：2027 年國家預算為 6 個新選區各編列 1,000 萬基那的地方服務改善計畫經費（巴布亞紐幾內亞郵報的稿件開頭段落，與巴布亞紐幾內亞廣播公司 12 月 17 日報導相互對應）、六個選區的名稱與所屬省份、屬於選區劃分委員會建議並由國會 2022 年核准的 13 個新選區之一部分、若納入則公開席次由 96 增為 102、國會總席次為 124（巴布亞紐幾內亞廣播公司）、總理馬拉佩稱已列入預算（巴布亞紐幾內亞廣播公司）、選委會主委海利稱須先取得法律釐清（巴布亞紐幾內亞廣播公司與《國家報》兩家記錄）、2027 年不使用生物識別投票（《國家報》）、選委會承認準備落後且名冊更新預計 1 月中完成、尚有 6 省未完成資料（FM100）。未驗證：這 6 個選區最終是否納入 2027 年大選、法律釐清的具體內容與期限、選區界線的核定進度（選委會未公告）、巴布亞紐幾內亞郵報全文（頁面在付費牆後，此次查證僅取到開頭段落）。海利的學術頭銜在當地媒體分別被寫作「博士」與「教授」，尚無選委會官方資料可定案。"
+    }
+  }
+}

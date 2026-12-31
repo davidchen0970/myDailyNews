@@ -1,7 +1,69 @@
 (function () {
   "use strict";
 
-  const DATA = window.NEWS_DATA || { items: [], days: [], continents: [], grades: {} };
+  const DATA = { items: [], days: [], continents: [], grades: {}, disclosure: {},
+                 source_dirs: [], generated_at: "", build: {} };
+  let MANIFEST = { generated_at: "", days: [] };
+  const LOADED_DAYS = new Map();
+  const LOADING_DAYS = new Map();
+
+  async function fetchJson(path) {
+    const response = await fetch(path, { cache: "no-store" });
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  }
+
+  function rebuildData() {
+    const order = MANIFEST.days.map((entry) => entry.day);
+    const payloads = order.map((day) => LOADED_DAYS.get(day)).filter(Boolean);
+    const first = payloads[0];
+    if (first) {
+      DATA.generated_at = MANIFEST.generated_at || first.generated_at || "";
+      DATA.source_dirs = first.source_dirs || [];
+      DATA.grades = first.grades || {};
+      DATA.disclosure = first.disclosure || {};
+      DATA.build = first.build || {};
+    }
+    const continents = [];
+    const seen = new Set();
+    payloads.forEach((payload) => {
+      (payload.continents || []).forEach((continent) => {
+        if (seen.has(continent.key)) return;
+        seen.add(continent.key);
+        continents.push(continent);
+      });
+    });
+    DATA.continents = continents;
+    DATA.days = order.map((day) => {
+      const payload = LOADED_DAYS.get(day);
+      return payload && payload.days && payload.days[0];
+    }).filter(Boolean);
+    DATA.items = order.flatMap((day) => {
+      const payload = LOADED_DAYS.get(day);
+      return (payload && payload.items) || [];
+    });
+  }
+
+  async function loadDay(day) {
+    if (LOADED_DAYS.has(day)) { rebuildData(); return; }
+    if (LOADING_DAYS.has(day)) { await LOADING_DAYS.get(day); return; }
+    const entry = MANIFEST.days.find((item) => item.day === day);
+    if (!entry) throw new Error(`找不到日期 ${day}`);
+    const pending = fetchJson("data/days/" + encodeURIComponent(entry.file)).then((payload) => {
+      LOADED_DAYS.set(day, payload);
+      rebuildData();
+    }).finally(() => { LOADING_DAYS.delete(day); });
+    LOADING_DAYS.set(day, pending);
+    await pending;
+  }
+
+  async function ensureLoaded(day) {
+    if (day === "*") {
+      await Promise.all(MANIFEST.days.map((entry) => loadDay(entry.day)));
+    } else if (day) {
+      await loadDay(day);
+    }
+  }
 
   const el = (id) => document.getElementById(id);
   const store = {
@@ -23,7 +85,7 @@
 
     rail: (store.get('nd-rail')
            || (window.innerWidth < 1041 ? 'off' : 'on')) === 'on',
-    fold: loadFold(),
+    fold: new Set(),
     continents: new Set(),
     grades: new Set(),
     q: "",
@@ -131,22 +193,22 @@
     .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
 
-  const DISCLOSURE = DATA.disclosure || {};
+  const disclosure = () => DATA.disclosure || {};
 
   const disclosureText = (slot) => {
-    const one = (DISCLOSURE.texts || {})[slot];
+    const one = (disclosure().texts || {})[slot];
     if (!one) return "";
     const line = S.lang === "en" ? one.en : one.zh;
     return typeof line === "string" ? line : "";
   };
 
   const bylineSlot = (it) => {
-    const states = DISCLOSURE.byline_states || {};
+    const states = disclosure().byline_states || {};
     return it && it.enriched ? states.enriched : states.plain;
   };
 
   function renderDisclosure() {
-    const mounts = DISCLOSURE.mounts || {};
+    const mounts = disclosure().mounts || {};
     Object.keys(mounts).forEach((place) => {
       const node = el(mounts[place]);
       if (!node) return;
@@ -250,13 +312,18 @@
     store.set(RESUME_KEY, JSON.stringify({ day: it.day, id: it.id }));
   }
 
-  function takeResume() {
+  function readResume() {
     let r = null;
     try { r = JSON.parse(store.get(RESUME_KEY) || "null"); } catch (e) { return null; }
     if (!r || !r.id) return null;
-    if (!DATA.items.some((i) => i.id === r.id)) return null;
-    if (r.day && DATA.days.some((d) => d.day === r.day)) S.day = r.day;
+    if (r.day && MANIFEST.days.some((entry) => entry.day === r.day)) S.day = r.day;
     return r;
+  }
+
+  function takeResume(resume) {
+    if (!resume || !resume.id) return null;
+    if (!DATA.items.some((i) => i.id === resume.id)) return null;
+    return resume;
   }
 
   function playEnter(node) {
@@ -749,11 +816,12 @@
     syncViews();
     renderDisclosure();
     el("themeBtn").textContent = themeLabel();
-    const d = DATA.days.find((x) => x.day === S.day);
     el("mhDate").textContent = S.day === "*" ? (T[S.lang].indexTitle) : (S.day || "—");
+    const totalDays = MANIFEST.days.length;
+    const totalItems = MANIFEST.days.reduce((n, entry) => n + Number(entry.items || 0), 0);
     el("colophonNote").textContent =
       `${DATA.source_dirs.join(" ・ ")}｜建檔 ${DATA.generated_at}｜`
-      + `${DATA.days.length} 日 ${DATA.items.length} 則`;
+      + `${totalDays} 日 ${totalItems} 則`;
     document.documentElement.lang = S.lang === "zh" ? "zh-Hant" : "en";
   }
 
@@ -829,11 +897,18 @@
       renderAll();
     });
 
-    el("daySelect").addEventListener("change", (e) => {
-      S.day = e.target.value;
-      reflow(false);
-      S.cover = true;
-      renderAll(); renderColophon();
+    el("daySelect").addEventListener("change", async (e) => {
+      const nextDay = e.target.value;
+      el("daySelect").disabled = true;
+      try {
+        await ensureLoaded(nextDay);
+        S.day = nextDay;
+        reflow(false);
+        S.cover = true;
+        renderAll(); renderColophon();
+      } finally {
+        el("daySelect").disabled = false;
+      }
     });
 
     el("q").addEventListener("input", (e) => { S.q = e.target.value; reflow(false); renderIndex(); });
@@ -900,35 +975,42 @@
       ${errataHtml(d.errata, droppedFrom(d.items))}`;
   }
 
-  function boot() {
-    if (!DATA.items.length) {
-      el("story").innerHTML = '<p class="gap-note">尚未產生資料檔，請先執行 '
-        + '<code>python3 tools/build_data.py</code></p>';
-      return;
-    }
+  async function boot() {
     const th = store.get("nd-theme");
     if (th) document.documentElement.dataset.theme = th;
     el("themeBtn").textContent = themeLabel();
     document.documentElement.dataset.lang = S.lang;
+    try {
+      MANIFEST = await fetchJson("data/days/index.json");
+      if (!MANIFEST || !Array.isArray(MANIFEST.days) || !MANIFEST.days.length) {
+        throw new Error("empty manifest");
+      }
+      S.day = MANIFEST.days[MANIFEST.days.length - 1].day;
+      const resume = readResume();
+      await loadDay(S.day);
+      S.fold = loadFold();
 
-    const resume = takeResume();
+      el("daySelect").innerHTML =
+        (MANIFEST.days.length > 1 ? '<option value="*">全部</option>' : "")
+        + MANIFEST.days.map((d) => `<option value="${esc(d.day)}">${esc(d.day)}</option>`).join("");
+      el("daySelect").value = S.day;
 
-    el("daySelect").innerHTML =
-      (DATA.days.length > 1 ? '<option value="*">全部</option>' : "")
-      + DATA.days.map((d) => `<option value="${esc(d.day)}">${esc(d.day)}</option>`).join("");
-    el("daySelect").value = S.day;
+      setRail(S.rail);
+      reflow(false);
 
-    setRail(S.rail);
-    reflow(false);
-
-    if (resume) {
-      const at = list.findIndex((i) => i.id === resume.id);
-      if (at >= 0) { S.pos = at; unfoldCurrent(); }
+      const activeResume = takeResume(resume);
+      if (activeResume) {
+        const at = list.findIndex((i) => i.id === activeResume.id);
+        if (at >= 0) { S.pos = at; unfoldCurrent(); }
+      }
+      bind();
+      renderAll();
+      renderColophon();
+      if (S.pos > 0) revealActiveRow();
+    } catch (err) {
+      el("story").innerHTML = '<p class="gap-note">尚未產生資料檔，請先執行 '
+        + '<code>python3 tools/build_data.py</code></p>';
     }
-    bind();
-    renderAll();
-    renderColophon();
-    if (S.pos > 0) revealActiveRow();
   }
 
   boot();

@@ -17,8 +17,16 @@ on:
       - 'tools/**'
       - 'staging/**'
 
+permissions:
+  contents: read
+
+concurrency:
+  group: tools-ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
-  test-and-build:
+  lint:
+    name: lint and policy
     runs-on: ubuntu-latest
 
     permissions:
@@ -41,19 +49,12 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
-          cache-dependency-path: 'requirements.txt'
+          cache-dependency-path: 'tools/requirements.txt'
 
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      - name: Install CJK fonts
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk fonts-wqy-zenhei
-          fc-cache -f
-          fc-list :lang=zh-tw | head -n 3
+          pip install -r tools/requirements.txt
 
       - name: Lint and formatting check
         run: |
@@ -66,39 +67,156 @@ jobs:
         run: |
           python3 -m newslib.policy
 
+  unit:
+    name: unit tests
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          token: ${{ secrets.SUBMODULE_READ_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: 'tools/requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r tools/requirements.txt
+
       - name: Run unit tests
         working-directory: tools
         run: |
-          # Run the modular unit tests and report coverage
-          pytest --cov=newslib --cov-report=xml --cov-report=term-missing
+          pytest -m "not browser" --cov=newslib --cov=news_server --cov-report=term-missing
+
+  browser:
+    name: browser tests (${{ matrix.browser }})
+    # Playwright 1.42's WebKit build needs the Ubuntu 22.04 library set.
+    runs-on: ubuntu-22.04
+
+    permissions:
+      contents: read
+
+    strategy:
+      fail-fast: false
+      matrix:
+        browser:
+          - chromium
+          - firefox
+          - webkit
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          token: ${{ secrets.SUBMODULE_READ_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: 'tools/requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r tools/requirements.txt
+
+      - name: Install the browser Playwright drives
+        run: |
+          python -m playwright install --with-deps ${{ matrix.browser }}
+
+      - name: Install CJK fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk fonts-wqy-zenhei
+          fc-cache -f
+          fc-list :lang=zh-tw | head -n 3
+
+      - name: Run browser tests on ${{ matrix.browser }}
+        working-directory: tools
+        run: |
+          pytest -m browser --browser=${{ matrix.browser }}
+
+      - name: Upload browser screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-screenshots-${{ matrix.browser }}
+          path: tools/screenshots/
+          if-no-files-found: ignore
+
+  build:
+    name: build and verify artifacts
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          token: ${{ secrets.SUBMODULE_READ_TOKEN || github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+          cache-dependency-path: 'tools/requirements.txt'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r tools/requirements.txt
 
       - name: Test build pipeline
         run: |
           # A rebuild must equal what the site is serving. `.news/` is this repo's own runtime
           # state and is not checked in, so the publish day set is taken from the committed
-          # product itself: the question this step asks is "does rebuilding data/news.json
-          # change it?", and that question can only be asked against the file on disk.
+          # daily manifest itself: the question this step asks is "does rebuilding the daily
+          # product change it?", and that question can only be asked against the files on disk.
           python3 - <<'EOF'
           import json, pathlib
-          product = json.load(open("data/news.json", encoding="utf-8"))
-          days = sorted({item["day"] for item in product["items"]})
+          index = json.load(open("data/days/index.json", encoding="utf-8"))
+          entries = index["days"]
+          days = [entry["day"] for entry in entries]
+          total = sum(len(json.load(open(pathlib.Path("data/days") / entry["file"]))
+                            ["items"]) for entry in entries)
           folder = pathlib.Path(".news/state")
           folder.mkdir(parents=True, exist_ok=True)
           (folder / "publish_days.json").write_text(
               json.dumps({"days": days}, ensure_ascii=False), encoding="utf-8")
-          print("發布日期:", days, "｜站上筆數:", len(product["items"]))
+          print("發布日期:", days, "｜站上筆數:", total)
           EOF
           python3 tools/build_data.py --check
 
       - name: Verify build artifacts
         run: |
-          # Validate the product as JSON and contract, not only that it is non-empty
-          python3 tools/scripts/check_product.py data/news.json
-          test -s data/news.js || { echo "data/news.js is missing or empty"; exit 1; }
-          
-          # Verify the artifact permission is 0644 (-rw-r--r--)
-          PERM=$(stat -c "%a" data/news.json)
-          if [ "$PERM" != "644" ]; then
-            echo "Unexpected file permission for data/news.json: $PERM (expected 644)"
-            exit 1
-          fi 
+          # Validate the per-day product as JSON and contract, not only that it is non-empty
+          python3 tools/scripts/check_product.py data/days/index.json
+          test -s data/days/index.json || { echo "data/days/index.json is missing"; exit 1; }
+          test ! -e data/news.js || { echo "aggregate data/news.js should be gone"; exit 1; }
+          test ! -e data/news.json || { echo "aggregate data/news.json should be gone"; exit 1; }
+
+          # Verify every product file is 0644 (-rw-r--r--)
+          for path in data/days/*.json; do
+            PERM=$(stat -c "%a" "$path")
+            if [ "$PERM" != "644" ]; then
+              echo "Unexpected file permission for $path: $PERM (expected 644)"
+              exit 1
+            fi
+          done

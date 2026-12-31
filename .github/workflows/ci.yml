@@ -42,38 +42,60 @@ jobs:
           set -e
           python3 - <<'PY'
           import json, pathlib, sys
-          path = pathlib.Path("data/news.json")
-          if not path.is_file():
-              print(f"✗ 找不到產物：{path}", file=sys.stderr)
+          days_dir = pathlib.Path("data/days")
+          index_path = days_dir / "index.json"
+          if not index_path.is_file():
+              print(f"✗ 找不到每日產物索引：{index_path}", file=sys.stderr)
               sys.exit(1)
           try:
-              data = json.loads(path.read_text(encoding="utf-8"))
+              index = json.loads(index_path.read_text(encoding="utf-8"))
           except (OSError, UnicodeDecodeError, json.JSONDecodeError) as err:
-              print(f"✗ 無法解析 data/news.json：{err}", file=sys.stderr)
+              print(f"✗ 無法解析 data/days/index.json：{err}", file=sys.stderr)
               sys.exit(1)
-          if not isinstance(data, dict):
-              print("✗ data/news.json 頂層不是物件", file=sys.stderr)
+          entries = index.get("days") if isinstance(index, dict) else None
+          if not isinstance(entries, list) or not entries:
+              print("✗ data/days/index.json 的 days 必須是非空陣列", file=sys.stderr)
               sys.exit(1)
           required = ("generated_at", "source_dirs", "continents", "grades",
                       "disclosure", "days", "items", "build")
-          missing = [key for key in required if key not in data]
           failures = []
-          if missing:
-              failures.append("缺少頂層鍵：" + "、".join(missing))
-          for key in ("days", "continents", "source_dirs"):
-              if not isinstance(data.get(key), list) or not data.get(key):
-                  failures.append(f"{key} 必須是非空陣列")
-          if not isinstance(data.get("generated_at"), str) or not data["generated_at"].strip():
-              failures.append("generated_at 必須是非空字串")
-          items = data.get("items")
-          if not isinstance(items, list) or not items:
-              failures.append("items 必須是非空陣列（至少 1 則）")
+          total_items = 0
+          for entry in entries:
+              if not isinstance(entry, dict) or not entry.get("day") or not entry.get("file"):
+                  failures.append("索引項目缺少 day/file")
+                  continue
+              path = days_dir / pathlib.Path(str(entry["file"])).name
+              try:
+                  data = json.loads(path.read_text(encoding="utf-8"))
+              except (OSError, UnicodeDecodeError, json.JSONDecodeError) as err:
+                  failures.append(f"{path} 無法解析：{err}")
+                  continue
+              if not isinstance(data, dict):
+                  failures.append(f"{path} 頂層不是物件")
+                  continue
+              missing = [key for key in required if key not in data]
+              if missing:
+                  failures.append(f"{path} 缺少頂層鍵：" + "、".join(missing))
+              for key in ("days", "continents", "source_dirs"):
+                  if not isinstance(data.get(key), list) or not data.get(key):
+                      failures.append(f"{path} 的 {key} 必須是非空陣列")
+              if not isinstance(data.get("generated_at"), str) or not data["generated_at"].strip():
+                  failures.append(f"{path} 的 generated_at 必須是非空字串")
+              items = data.get("items")
+              if not isinstance(items, list):
+                  failures.append(f"{path} 的 items 必須是陣列")
+              else:
+                  total_items += len(items)
+          if total_items <= 0:
+              failures.append("每日產物合計 items 不可為空（0 則）")
+          if pathlib.Path("data/news.json").exists() or pathlib.Path("data/news.js").exists():
+              failures.append("不應再有匯總的 data/news.json 或 data/news.js")
           if failures:
-              print("✗ 產物驗證失敗：data/news.json", file=sys.stderr)
+              print("✗ 產物驗證失敗：data/days/", file=sys.stderr)
               for failure in failures:
                   print(f"  - {failure}", file=sys.stderr)
               sys.exit(1)
-          print(f"✓ 產物驗證通過：data/news.json（{len(items)} 則）")
+          print(f"✓ 產物驗證通過：data/days/（{len(entries)} 日・{total_items} 則）")
           PY
 
       - name: Validate JavaScript

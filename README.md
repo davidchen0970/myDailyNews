@@ -14,8 +14,9 @@ python3 tools/build_data.py      # Markdown + 補強檔 → data/
 python3 -m http.server 8080      # http://localhost:8080
 ```
 
-直接雙擊 `index.html` 也能跑，資料以 `data/news.js` 注入，`file://` 下正常。
-`data/` 是建置產物，倉庫裡已附一份現成的，所以 clone 下來不跑建置也能直接開啟。
+站台改用逐日載入：前端先讀 `data/days/index.json`，再只抓當天需要的
+`data/days/YYYY-MM-DD.json`；不再產生匯總的 `news.json`／`news.js`。因此請用上方
+`python3 -m http.server`（或 GitHub Pages）開啟，不能直接用 `file://` 雙擊。
 
 新的一天用 `tools/scripts/run_day.sh` 起步；一個工作日怎麼跑、做錯了怎麼挽回，
 都只寫在 [`tools/docs/OPERATIONS.md`](tools/docs/OPERATIONS.md)，本檔不另述。
@@ -172,8 +173,8 @@ index.html                版面骨架（封面 + 側欄 + 單則閱讀 + 總覽
 assets/styles.css         報紙文字流樣式；紙色／夜間；側欄與進場動畫；含列印樣式
 assets/app.js             封面、單則閱讀、側欄、總覽、篩選、來源中文名、雙語、續讀、鍵盤
 staging/                  記錄層（Markdown）與補強層（JSON）
-data/news.json            建置產出，供 http:// 服務使用
-data/news.js              同一份資料的 js 包裝，讓 file:// 直接開啟也能讀
+data/days/index.json      日期索引（只有日期與檔名，沒有新聞內容）
+data/days/YYYY-MM-DD.json 每日建置產出，前端只載入需要的日期
 data/sources-zh.json      來源中文名對照表
 tools/                    產製流程工具與維運手冊（Git submodule）
 tools/build_data.py       Markdown + 補強檔 → data/

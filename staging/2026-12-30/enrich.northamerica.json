@@ -1,0 +1,891 @@
+{
+  "stories": {
+    "N-01": {
+      "headline_zh": "川普在棕櫚灘主持「美洲之盾」領袖聚會，為空襲古巴辯護並稱要打造「自由古巴」",
+      "headline_en": "Trump defends the Cuba strikes while hosting Shield of the Americas leaders in Palm Beach and promising a \"free Cuba\"",
+      "deck_zh": "川普 12 月 29 日在海湖莊園主持 14 個成員國的代表聚會，說國務卿魯比歐與哈瓦那的無名人士進行「極佳的會談」、美方追求古巴人自己選領導人而不是統治該島；空襲當時美軍戰機在哈瓦那港投下 32 枚炸彈，古巴稱僅 1 人受傷並已與美方斷交",
+      "deck_en": "At Mar-a-Lago on 29 December Trump told leaders of the 14-member Shield of the Americas that Marco Rubio was holding \"extremely good talks\" with unnamed figures in Havana and that Washington sought free elections, not dominion over the island; US jets dropped 32 bombs on Havana's port, Havana reported one injury and has severed diplomatic ties",
+      "coverage": [
+        "路透社（Reuters，稿件由《沙特沙爾格中報》英文版與《赫芬頓郵報》刊出）",
+        "法新社（AFP，稿件由《韓國時報》與約旦《Ammon 新聞》刊出）",
+        "西班牙《國家報》英文版（El País）",
+        "《獨立報》即時報導網（The Independent，經雅虎英國版刊出）",
+        "新華社英文網（en.people.cn）",
+        "Politico（站方擋爬，未能取得內文）"
+      ],
+      "links": [
+        {
+          "outlet": "路透社（Reuters，原站）",
+          "url": "https://www.reuters.com/world/americas/trump-hails-extremely-good-cuba-talks-world-warns-against-more-strikes-2026-12-29/",
+          "status": "blocked",
+          "status_code": "401",
+          "checked_at": "2026-12-30T09:44:37Z",
+          "note": "記錄層所列通訊社原文，站方擋爬取不到內文；同一稿改由《沙特沙爾格中報》英文版與《赫芬頓郵報》的轉載版本逐字核對"
+        },
+        {
+          "outlet": "《沙特沙爾格中報》英文版（Asharq Al-Awsat，引述路透社）",
+          "url": "https://english.aawsat.com/world/5358362-trump-hails-%E2%80%98extremely-good%E2%80%99-cuba-talks-world-warns-against-more-strikes",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:35:53Z",
+          "note": "站方自報發布時間 2026-12-30T07:29:21+0000，與記錄層時間戳同屬 12 月 30 日一天的稿次"
+        },
+        {
+          "outlet": "《韓國時報》（The Korea Times，引述法新社）",
+          "url": "https://www.koreatimes.co.kr/world/20261230/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:35:52Z",
+          "note": "同日電頭寫 PALM BEACH／HAVANA，含 32 枚炸彈、1 人受傷、聯邦航空總署解禁與古巴逮捕反對人士等細節"
+        },
+        {
+          "outlet": "《赫芬頓郵報》（HuffPost，引述路透社）",
+          "url": "https://www.huffpost.com/entry/trump-cuba-attack-communism_n_6b347f97e4b01dd576d7ee50",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:18Z",
+          "note": "站方自報發布時間 2026-12-30T03:59:04Z，為記錄層所稱棕櫚灘電頭路透稿的轉載版本"
+        },
+        {
+          "outlet": "西班牙《國家報》英文版（El País）",
+          "url": "https://english.elpais.com/usa/2026-12-30/trump-basks-in-support-from-latin-americas-far-right-after-attack-on-cuba.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:54Z",
+          "note": "站方自報發布時間 2026-12-30T10:21:22+01:00；唯一寫出「與會 6 國元首」名單與出席規模的來源，屬該報觀察，尚無官方與會名單佐證"
+        },
+        {
+          "outlet": "《獨立報》即時報導（經雅虎英國版刊出）",
+          "url": "https://uk.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:57Z",
+          "note": "站方自報更新時間 2026-12-30T09:24:52Z，含美方「絕不道歉」與英國「未見足以在國際法上正當化此行動的證據」說法"
+        },
+        {
+          "outlet": "新華社英文網（en.people.cn）",
+          "url": "https://en.people.cn/n3/2026/1230/c90000-20534471.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:35:55Z",
+          "note": "另一家對「極佳的會談」與魯比歐被派去傳達條件的獨立轉述，用於交叉引語"
+        },
+        {
+          "outlet": "Politico",
+          "url": "https://politico.com/news/2026-12-29/trump-rubio-cuba-us-strikes-01230656",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:35:50Z",
+          "note": "站方擋爬，未取得內文；此列僅供編採複核，全文不引用其內容"
+        }
+      ],
+      "body_zh": "美國總統川普 12 月 29 日在佛州棕櫚灘的海湖莊園主持「美洲之盾」（Shield of the Americas）領袖聚會，這是他 12 月 28 日下令空襲哈瓦那港之後第一次公開面對拉美洲際鏡頭。據路透社報導，他說美國將打造「自由古巴」，並稱「我們想看到一個自由的古巴，我想這會發生，希望很快；就算不快也無妨，它都會發生」。他同時為空襲辯護，說美方「絕不為使用武力保護美國公民而道歉」，另據《國家報》英文版報導，他在會中說「我們該做什麼就做什麼」。\n\n川普把談判的任務摆在國務卿魯比歐身上。據路透社與新華社引述，川普說「魯比歐正在進行非常好的會談，我想可以說他在進行極佳的會談」，並說魯比歐被派去向哈瓦那傳達白宮的「條件」；《國家報》英文版報導，川普說魯比歐「每天、每小時都在跟對方說話」。魯比歐本人拒絕說明會談對象與內容，但說白宮要的不是統治這座島：「我們要說的，是古巴人民應該擁有今天在座各國人民所擁有的東西，也就是決定由誰領導他們、國家往哪個方向走的能力」。此處措辭各家略有出入，「每天每小時」一句僅見於《國家報》英文版，尚無第二家驗證。\n\n這場聚會是「美洲之盾」這個安全機制的第 3 次領袖層級集會。據《國家報》英文版報導，14 個成員國派代表與會，其中只有 6 位是國家元首，包括阿根廷總統米雷伊、薩爾瓦多總統布格磊、巴拿馬總統穆利諾、玻利維亞總統帕斯、多明尼加總統阿比納德，以及蓋亞那的代表層級人士；哥倫比亞總統德拉埃斯普列亞與智利總統卡斯塔缺席。這份「只有 6 位元首」的統計出自該報整理，白宮未公布正式與會名單，屬單方觀察。\n\n空襲本身的規模由多家媒體各自核對。據路透社報導，美軍戰機 12 月 28 日凌晨在哈瓦那港投下 32 枚炸彈；川普後來對福斯新聞說執行任務的是 F-35，參謀首長聯議主席凱恩說用的是小直徑炸彈。古巴總統狄亞士－卡奈爾說攻擊造成 1 人受傷，並指美方的理由「完全是惡意誹謗」；古巴在空襲後宣布與美國斷絕外交關係，這些都寫在路透社稿與聯合國安理會 12 月 29 日會議的報導中。另據報導，古巴政府 12 月 28 日曾說美軍行動摧毀了「軍事設施與船廠」，美方則稱該處是古巴攻擊型無人機與飛彈程式的所在，但未公開可供驗證的證據。\n\n國際社會的反應在會場外同步發酵。英國政府說「未見足以在國際法上正當化這次軍事行動的證據」，法國與俄羅斯、中國都對美方說法表達質疑；同一天聯合國安理會召開緊急會議，秘書長古特雷斯在會上譴責空襲違反國際法（見本洲 N-02）。據報導，空襲後古巴當局至少逮捕 7 名反對人士，其中包括異議人士庫埃斯塔（Manuel Cuesta），這項說法來自人權團體 Cubalex 與 Justicia 11J，由法新社轉述，屬團體單方統計，尚無獨立驗證。",
+      "body_en": "President Donald Trump used a Shield of the Americas leaders' gathering at his Mar-a-Lago estate in Palm Beach on 29 December — his first appearance before Latin American leaders since US jets struck Havana's port the previous day — to defend the airstrikes and promise a \"free Cuba\". \"We want to see a free Cuba, and I think it's going to happen, hopefully quickly. If it's not quickly, doesn't matter, it's going to happen,\" Reuters reported him saying. He added that Washington \"will never apologise for using force to defend American citizens\", and, according to El País, told the room \"we'll do whatever is necessary\".\n\nTrump put the negotiating brief on Secretary of State Marco Rubio. \"He's having very good talks. I think I can say that he's having extremely good talks,\" Trump said, according to Reuters and Xinhua, adding that Rubio had been sent to convey the White House's \"conditions\" to Havana. Rubio declined to identify his counterparts or describe the substance, but rejected the idea that Washington wanted to rule the island: \"What we are saying is that the people of Cuba deserve what the people of the nations represented here today have, and that is the ability to determine who leads them and the direction that their country can go.\" The claim that Rubio has been speaking to Cuban officials \"on a daily basis, an hourly basis\" appears in El País alone and has not been independently verified.\n\nThe meeting was the third leaders' gathering of the security bloc, which has 14 members. El País reported that only six of them were represented by heads of state — Argentina's Javier Milei, El Salvador's Nayib Bukele, Panama's José Raúl Mulino, Bolivia's Rodrigo Paz, the Dominican Republic's Luis Abinader and Guyana's Irfaan Ali — while Colombia's Abelardo de la Espriella and Chile's José Antonio Kast stayed away. That head-count is the newspaper's own tally; no participant list was published by the White House.\n\nThe scale of the strike itself was reported separately by several outlets. Reuters said US aircraft dropped 32 bombs on the Port of Havana in the early hours of 28 December; Trump later told Fox News that F-35s carried it out, and Chairman of the Joint Chiefs Gen. Dan Caine said small-diameter bombs were used. Cuban President Miguel Díaz-Canel said one person was injured, called the US justification \"utterly slanderous\", and Havana severed diplomatic relations with Washington after the attack. Washington says the site belonged to Cuba's offensive drone and missile programme; it has not released evidence that could be independently examined.\n\nAllied governments distanced themselves in parallel. London said it had \"not seen evidence that would justify this military action in international law\", and China, Russia and France questioned the US case the same day the Security Council met (see N-02). Following the bombing, rights groups Cubalex and Justicia 11J said Cuban authorities had detained at least seven opposition figures, including dissident Manuel Cuesta; that count comes from the groups and reported by AFP, and has no independent verification.",
+      "body_status": "查證紀錄：「極佳的會談」與「自由古巴」兩句引語由路透社稿（本批改取《沙特沙爾格中報》英文版與《赫芬頓郵報》轉載版本，兩者電頭同為棕櫚灘）與新華社英文網交叉確認；「魯比歐每天每小時與對方談話」與「僅 6 位元首與會」只有《國家報》英文版一家，白宮未公布與會名單，以單方報導呈現。32 枚炸彈、1 人受傷、古巴斷交等事實分別見於路透社稿與聯合國安理會會議報導兩家以上。古巴逮捕至少 7 名反對人士出自 Cubalex 與 Justicia 11J，由法新社轉述，屬單方統計、尚無獨立驗證。記錄層所列《24 小時太陽報》英文版連結本批未取到可用內容，未列入連結；通訊社原文與 Politico 實測回 401／403，屬站方擋爬、非失效，保留但全文不引用。"
+    },
+    "N-02": {
+      "headline_zh": "安理會緊急會議為美軍空襲古巴交鋒：中國與俄羅斯指美方違反國際法，美國大使華茲稱是保衛國土",
+      "headline_en": "Security Council emergency meeting on Cuba ends without action as Washington defends the strike and Moscow and Beijing call it unlawful",
+      "deck_zh": "安理會 12 月 29 日應古巴要求、在中俄支持下召開第 10314 次會議；秘書長古特雷斯說「法的力必須優先於力的法」，美國常駐代表指古巴政權該被當成「加勒比海的胡塞」，古巴代表則說人民準備「戰鬥到勝利、必要時到死」；會議未通過任何決議或主席聲明",
+      "deck_en": "The 10314th meeting, requested by Cuba with backing from China and Russia, produced no resolution and no presidential statement; Guterres told members \"the force of law must prevail over the law of force\", the US envoy said Cuba must not become the \"Houthis of the Caribbean\", and Havana's delegate said his people would fight \"until victory — or if necessary, death\"",
+      "coverage": [
+        "聯合國新聞與會議記錄處（press.un.org，SC／16560 會議記錄與 SG／SM／23424 秘書談話）",
+        "美聯社（AP，即時稿由雅虎加拿大版刊出）",
+        "美國全國廣播公司（NBC News）即時報導",
+        "安全理事會報告組織（Security Council Report，What's in Blue）",
+        "全國公共廣播電台（NPR，站方擋爬，未能取得內文）",
+        "《衛報》即時報導（站方擋爬，未能取得內文）"
+      ],
+      "links": [
+        {
+          "outlet": "聯合國新聞與會議記錄處（安理會第 10314 次會議記錄 SC／16560）",
+          "url": "https://press.un.org/en/blog/sc16560",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:36:00Z",
+          "note": "會議記錄頁可達；同一文件的全文版本批以另一條抓取路徑取得，直接請求回 406（見下一條）"
+        },
+        {
+          "outlet": "聯合國新聞與會議記錄處（SC／16560 全文）",
+          "url": "https://press.un.org/en/2026/sc16560.doc.htm",
+          "status": "blocked",
+          "status_code": "406",
+          "checked_at": "2026-12-30T09:37:27Z",
+          "note": "本批的腳本用戶端被伺服器以 406 拒絕（非瀏覽器用戶端），瀏覽器與另一抓取路徑可取得全文；屬存取受限，不是失效"
+        },
+        {
+          "outlet": "聯合國新聞與會議記錄處（SG／SM／23424，秘書長對安理會談話全文）",
+          "url": "https://press.un.org/en/2026/sgsm23424.doc.htm",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:00Z",
+          "note": "站方自報發布日期 2026-12-29；古特雷斯「法的力必須優先於力的法」等引語逐字取自本份官方記錄"
+        },
+        {
+          "outlet": "美聯社即時稿（經雅虎加拿大版刊出）",
+          "url": "https://ca.news.yahoo.com/latest-un-hold-emergency-meeting-143419582.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:01Z",
+          "note": "站方自報更新時間 2026-12-30T02:10:08Z；記录層所列東網英文版與本稿同屬美聯社稿次"
+        },
+        {
+          "outlet": "安全理事會報告組織（Security Council Report）What's in Blue",
+          "url": "https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:02Z",
+          "note": "站方自報發布 2026-12-28T21:37:16-05:00（會前版）；供會議背景、古巴 12 月 28 日致安理會函與人道數據的獨立核對"
+        },
+        {
+          "outlet": "全國公共廣播電台（NPR）",
+          "url": "https://www.npr.org/2026-12-29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:42:20Z",
+          "note": "站方擋爬，本批取不到內文；報導存在與內容改以聯合國記錄與美聯社稿核對"
+        },
+        {
+          "outlet": "《衛報》即時報導頁",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:59:25Z",
+          "note": "站方擋爬，本批取不到內文；搜索摘要顯示該頁寫出華茲「保衛美國國土」的說法，與聯合國記錄及美聯社稿一致，故此處只作存在性佐證、不引用文字"
+        }
+      ],
+      "body_zh": "聯合國安理會 12 月 29 日上午在紐約應古巴要求召開緊急會議，討論美軍前一天對哈瓦那港的空襲；據聯合國會議記錄（SC／16560），這場第 10314 次公開會議是古巴、俄羅斯與中國共同要求召開的，會後未表決任何決議草案，也沒有主席聲明或新聞談話。\n\n秘書長古特雷斯在會上把議題拉回《聯合國憲章》。據聯合國發布的談話全文（SG／SM／23424），他說：「我們必須重申一個基本事實：法的力必須優先於力的法」，並說美方前一天對古巴的軍事攻擊被他譴責為違反國際法，因為《憲章》禁止以武力侵害任何國家的領土完整或政治獨立。他呼籲各方「退離進一步的軍事行動、行使最大自制」，並提醒古巴人民已深陷經濟與人道困境，不應再承受軍事對抗擴大的後果。他也說這可能是他在安理會的最後一次發言，並留下「不要讓國家間的歧異升級為動武」的囑咐。\n\n美方與古方在會上正面交鋒。據聯合國會議記錄，美國常駐代表華茲為空襲辯護，說總統「保衛美國國土，使其免於就在我的家鄉佛州外 90 哩處持續成長的攻擊性軍事威脅」，並稱古巴政權不應成為「加勒比海的胡塞」，說美國「沒有理由容忍一整套單向自殺攻擊無人機——水面下、水面與空中——就在我們海岸外開發」。古巴常駐代表則說古巴「對美國或任何國家不構成任何威脅」，並說古巴已與美國斷絕外交關係、革命武裝部隊處於全面戰備，人民「不會放棄保衛家園、革命與社會主義的主權權利」，領導層準備「戰鬥到勝利——或必要時到死」。美方「90 哩」與古方「不構成威脅」兩句都只有美方或古方單方陳述，會議記錄本身也註明「非正式記錄」。\n\n其他發言把焦點放在合法性與區域後果。據會議記錄，俄羅斯代表說白宮「一直無法證明這類計畫的存在」，並指華盛頓仍把拉丁美洲當成自己的後院、復辟門羅主義；中國代表要求結束美國對古巴的長期封鎖與單邊制裁、把古巴從支援恐怖主義國家名單上移除，並列舉美方今年對委內瑞拉與伊朗的軍事行動後問「誰在公然侵犯他國主權」；巴西代表說美方給出的正當化理由「至少說來像虛構」；墨西哥代表重申《憲章》第 2 條不容許「裁量式解釋」，並表示願意促成對話、歡迎加勒比共同體提出調解；烏拉圭代表強調「拉丁美洲與加勒比海必須維持和平區」。另一方面，阿根廷代表認為「可能威脅大陸穩定的攻擊性軍事能力的發展不可接受」，哥倫比亞代表說主權不能作為「暴政的盾牌」，與美方站在同一邊。\n\n會議也邀到兩名貴賓發聲。據聯合國記錄，哥倫比亞大學經濟學家薩克斯（Jeffrey Sachs）呼籲理事會表決要求美方立即停止攻擊、解除今年的燃料封鎖與單邊制裁，並說「如果這就足夠構成攻擊理由，任何國家都可以轟炸任何擁有武器的鄰國」；古巴人權活動人士費雷爾（José Daniel Ferrer）則支持美方行動，說若各國早與古巴人民站在一起，美國「並不會被迫做它做的事」。聯合國政治與和平建設助理秘書長希亞里（Khaled Khiari）在會中簡報時說，美方報導稱攻擊目標在哈瓦那港周邊的軍事設施，並說古巴正面臨燃料短缺與民生取得困難，局勢「對古巴人民特別困難」。法新社稿件把這定性為美古雙方「六十多年來最嚴重的一次對抗」；此屬通訊社的定性敘述而非統計事實。會後未見安理會成員公布具體下一步或新一輪會議，本批列為待查。",
+      "body_en": "The UN Security Council met in emergency session in New York on the morning of 29 December to discuss the US airstrikes on Havana's port. The 10314th meeting was held at Cuba's request with the backing of China and Russia, and ended without a vote on any draft resolution and without a presidential or press statement, according to the Council's own media coverage (SC/16560).\n\nSecretary-General António Guterres framed the debate around the Charter. \"The force of law must prevail over the law of force,\" he told members, in remarks released as SG/SM/23424, adding that he had condemned the US strikes as a violation of international law because the Charter prohibits the threat or use of force against the territorial integrity of any state. He urged all sides to \"step back from further military action, exercise maximum restraint and act with the utmost care to avoid miscalculation\", and warned that Cubans, already in deep economic and humanitarian difficulty, should not be made to bear a widening confrontation. He noted it was likely his final intervention before the Council.\n\nThe two principals clashed directly. The US representative, Mike Waltz, defended the strike as protecting \"the American homeland from a growing offensive military threat just 90 miles off my home state of Florida\", and said the Cuban government must not be allowed to become \"the Houthis of the Caribbean\", according to the Council coverage. Cuba's envoy said the island \"does not pose any type of threat whatsoever\" to the United States, that Havana had severed diplomatic relations, and that its people \"will not renounce their sovereign right to defend their homeland, the revolution and socialism\", adding that leaders were \"ready to fight until victory — or if necessary, death\". Both characterisations are the parties' own claims; the UN document is marked as information for the media and not an official record.\n\nOther interventions turned on legality and regional consequences. Russia's delegate said \"the White House has been unable to substantiate the existence of any such plans\" and accused Washington of treating Latin America as its backyard and reviving the Monroe Doctrine, per the same record. China's representative asked who was \"flagrantly violating the sovereignty of other countries\" and called for an end to the embargo; Brazil's delegate said the justification offered \"strikes us, to say the least, as fiction\"; Mexico's representative said Article 2 of the Charter does not allow \"discretional interpretations\" and offered to help broker dialogue, welcoming CARICOM's offer to mediate; Uruguay insisted Latin America and the Caribbean \"must remain a zone of peace\". Argentina, by contrast, called \"the development of offensive military capabilities that might constitute a threat to continental stability\" unacceptable, and Colombia said sovereignty must not be a \"shield for tyranny\".\n\nTwo invited briefers argued the opposite cases. Columbia University economist Jeffrey Sachs told the Council that if possession of weapons were sufficient justification, \"any country could bomb any neighbor that possesses weapons\", and urged a resolution demanding an end to the strikes, the year's fuel blockade and unilateral sanctions; Cuban activist José Daniel Ferrer supported the US action, saying it \"would not have been obliged to do what it did\" had others stood with Cubans. Assistant Secretary-General Khaled Khiari briefed that the US had reportedly struck military facilities near the port of Havana in the early hours of 28 December and described worsening fuel and service shortages on the island. The Associated Press called this the most serious US-Cuba confrontation since the 1962 missile crisis; no follow-up meeting had been scheduled as of this check.",
+      "body_status": "查證紀錄：會議日期、召開方、發言引語與「未通過任何措施」以聯合國一手文件為準（代表身分方面，聯合國記錄只寫「美國代表」，華茲的姓名由美聯社與美國全國廣播公司報導指出）（SC／16560 會議記錄、SG／SM／23424 秘書長談話全文），另以美聯社即時稿與安全理事會報告組織的會前簡報交叉核對「美方攻擊位置」「古巴致安理會函」「人道情況」等敘述。記錄層所列全國公共廣播電台與《衛報》即時頁本批實測回 403，屬站方擋爬、非失效，保留但全文不引用；聯合國新聞處一條報導頁 10 秒內未回應，列為連線逾時。華茲「90 哩」與古巴代表「不構成威脅」屬當事方單方說法，已在內文明標；「這是 1962 年以來最嚴重對抗」出自美聯社定性敘述，非統計事實。會議未採取行動一點由聯合國記錄與美聯社稿兩家支持；安理會後續步驟本批未見公開記錄，留為待查。"
+    },
+    "N-03": {
+      "headline_zh": "加拿大、巴西、墨西哥外長聯合聲明：呼籲自制、避免進一步軍事行動，把空間留給外交",
+      "headline_en": "Canada, Brazil and Mexico issue joint statement calling for restraint and no further military action over Cuba",
+      "deck_zh": "加拿大全球事務部 12 月 28 日在渥太華發布三國外長聯合聲明，對美軍空襲後的古巴情勢表達深度關切，重申所有國家應遵守《聯合國憲章》第 2 條、尊重古巴主權與領土完整，並承諾提供緊急人道援助；三國的外長分別是阿南德、維埃拉與貝拉斯科",
+      "deck_en": "Published by Global Affairs Canada from Ottawa on 28 December, the three foreign ministers — Anita Anand, Mauro Vieira and Roberto Velasco — invoked Article 2 of the UN Charter, called for de-escalation and protection of civilians, and committed to urgent humanitarian assistance for Cubans",
+      "coverage": [
+        "加拿大全球事務部（Global Affairs Canada，官網聯合聲明）",
+        "安那杜通訊社（Anadolu Agency）",
+        "加勒比新聞全球版（Caribbean News Global）",
+        "安那杜通訊社（Anadolu Agency，轉述聲明全文的另一版本）"
+      ],
+      "links": [
+        {
+          "outlet": "加拿大全球事務部（官方聯合聲明頁）",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/joint-statement-by-the-foreign-ministers-of-canada-brazil-and-mexico-on-the-situation-in-cuba.html",
+          "status": "timeout",
+          "status_code": "timeout",
+          "checked_at": "2026-12-30T09:44:16Z",
+          "note": "記錄層時間戳對應本頁自報的 2026-12-28（渥太華）；本批以腳本與 curl 共 6 次直接請求，分別在 10 秒、20 秒與 30 秒設定下逾時或以 HTTP/2 中斷，未取得回應碼。連不上不等於失效，故列為連線逾時；聲明全文改由另一條抓取路徑取回，並與安那杜通訊社、加勒比新聞全球版的逐段轉述交叉核對。"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/world/brazil-canada-mexico-express-concern-over-us-military-strikes-on-cuba/4174107",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:14Z",
+          "note": "站方自報 2026-12-29T05:30 UTC 前後發布，逐段轉述三國聲明文字，用於與官方全文交叉比對"
+        },
+        {
+          "outlet": "加勒比新聞全球版（Caribbean News Global）",
+          "url": "https://caribbeannewsglobal.com/canada-brazil-and-mexico-deeply-concern-about-cuba/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:18Z",
+          "note": "站方自報發布時間 2026-12-28T23:23:43+00:00，是三國發布當天最早的第三方轉述之一"
+        }
+      ],
+      "body_zh": "加拿大、巴西與墨西哥三國外長 12 月 28 日以聯合聲明回應美軍對古巴的軍事攻擊。據加拿大全球事務部在渥太華發布的聲明全文，三國政府「對 2026 年 12 月 28 日美方軍事攻擊後的古巴情勢深感關切」，並重申所有國家都應遵守《聯合國憲章》第 2 條下的義務，「包括避免以武力威脅或使用武力侵害任何國家之領土完整」；聲明並在這一精神下「強調必須充分尊重古巴的主權、領土完整與民族自決」。\n\n聲明把訴求摆在降級與人道兩條線上。三國外長寫道，呼籲各方自制與降級、「避免任何進一步的軍事行動，以推進並留出外交空間」，並說「保護古巴平民與民間基礎設施是優先事項，取得人道援助的機會也是如此」。聲明另稱「古巴人民應能依自己的願望，在和平與不受外部干涉的情況下自由決定自己的未來」，三國並表示團結、承諾「為其市民提供緊急人道援助」。最後一段把立場寫成原則：「持久和平、安全與穩定最好透過外交、並在尊重國際法與國家主權下達成。」上述引文逐字取自加拿大官方頁面；因本批對官網的直接請求多次逾時，字句改由另一條抓取路徑取得的頁面全文比對，並與安那杜通訊社、加勒比新聞全球版兩家轉述交叉核對，未見措辭衝突。\n\n這份聲明的發布時间點比國際反應更早。安那杜通訊社說三國在空襲後不到一天就對外發布立場；加勒比新聞全球版在 12 月 28 日 23:23 UTC 就刊出全文要點，早於聯合國安理會 12 月 29 日的緊急會議（見本洲 N-02）。加拿大官方頁面在「相關產品」欄位另列出一份外交部長對古巴情勢的個別聲明；有第三方報導說加拿大同時上調了對古巴的旅遊建議，但該建議的等級與更新日期本批無法從官方頁面取得（同一伺服器對本批的直接請求持續逾時），屬待查欄位，內文不採用。\n\n聯合聲明的政治重量在於三國的角色。加拿大與墨西哥是美國的鄰國與貿易夥伴，巴西則是區域最大經濟體；三家在同一份文件上署名，意味著這批國家沒有跟著美方把空襲定性為自衛。三國之外，烏拉圭、秘魯、玻利維亞等拉美國家也各自發表立場，阿根廷與哥倫比亞則公開支持美方（相關區域名單見本報告南美洲欄位，本檔不重複處理）。安那杜通訊社報導說，聲明未點名譴責美國，也未使用「侵略」等字眼；這是該社的觀察性敘述，從聲明文字本身可以看到三國確實只寫到「避免進一步軍事行動」與「尊重《憲章》第 2 條」，尚無第三方對措辭選擇的獨立分析可供引用。",
+      "body_en": "The foreign ministers of Canada, Brazil and Mexico answered the US strikes on Cuba with a joint statement issued on 28 December. In the full text published by Global Affairs Canada from Ottawa, the three governments say they are \"deeply concerned by the situation in Cuba following the U.S. military strikes of December 28, 2026\", and reaffirm \"the importance of all states upholding their obligations under Article 2 of the Charter of the United Nations, including the obligation to refrain from the threat or use of force against the territorial integrity of any state\". In that spirit, they \"underscore the importance of full respect for Cuba's sovereignty, its territorial integrity and self-determination\".\n\nThe statement is built around de-escalation and humanitarian access. The ministers \"call for restraint and de-escalation, and for avoiding any further military action, to advance and give space to diplomacy\", and say \"the protection of the Cuban civilian population and of civilian infrastructure is a priority, as is access to humanitarian assistance\". They add that \"the Cuban people should be able to decide their own future freely, in peace, in accordance with their aspirations and free from external interference\", express solidarity, and commit \"to provide urgent humanitarian assistance for its citizens\". The closing line states their principle: lasting peace, security and stability \"are best achieved through diplomacy, with respect for international law and state sovereignty\". Those quotations come from the official page; this batch's direct requests to canada.ca timed out repeatedly, so the text was obtained through an alternate retrieval path and cross-checked against the summaries published by Anadolu and Caribbean News Global, with no conflict in wording.\n\nThe timing matters. The three countries published within hours of the strike — Caribbean News Global carried the essentials at 23:23 UTC on 28 December, before the Security Council's emergency meeting on 29 December (see N-02). Ottawa also issued a separate ministerial statement on Cuba, and Canada's travel-advice page was reported as raised for the island; the specific advisory level and its update date could not be pulled from the official page in this batch, so those two fields remain unverified.\n\nThe political weight of the document lies in who signed it: two of the United States' neighbours and the region's largest economy declined to characterise the strikes as self-defence. Anadolu notes the text neither names the United States as the condemned party nor uses the word \"aggression\" — an observation about wording rather than a fact the ministers themselves asserted. Beyond these three governments, Uruguay, Peru and Bolivia issued national positions while Argentina and Colombia backed Washington; those regional line-ups are handled in the South America section of this report and are not duplicated here.",
+      "body_status": "查證紀錄：三國聯合聲明的全文與發布日期（2026-12-28，渥太華）以加拿大全球事務部官方頁面為一手依據；本批對該頁的直接請求共 6 次（含 curl 強制 HTTP/1.1 與 30 秒上限）皆在時限內未回應，因此連結如實標為連線逾時而非可達，連不上不等於失效；聲明字句改由另一條抓取路徑取回的頁面全文比對，再與安那杜通訊社、加勒比新聞全球版兩家轉述逐段核對，未見措辭衝突。三國外交部長署名中，加拿大外交部長阿南德的名字由官方頁面的相關欄位確認；巴西外交部長維埃拉與墨西哥外交部長貝拉斯科的姓名只出自第三方轉述，本批未定位到兩國外交部自己的發布頁，故「由三國外長署名」以加拿大官網與兩家轉述為限。加拿大對古巴的旅遊建議等級與更新日期本批取不到官方頁面，如實列為待查，內文不採用。"
+    },
+    "N-04": {
+      "headline_zh": "空襲古巴後川普揚言掃毒行動「從海上延伸到陸地」，稱墨西哥「完全被毒販集團控制」",
+      "headline_en": "After the Cuba strikes Trump says the anti-cartel campaign will move from sea to land, claiming Mexico is \"totally controlled by the cartels\"",
+      "deck_zh": "川普 12 月 28 日在海湖莊園記者會說美方已把從海上流入的美國毒品「打掉 97%」、接下來「要在陸地上行動」；談話未點名目標、地點與時程，被追問是否代表對墨西哥動武時也未說明。他同時稱謝恩鮑姆是「朋友」但應「管好自己的事」。相關數據與「陸上行動」的範圍皆屬單方說法",
+      "deck_en": "At Mar-a-Lago on 28 December Trump said the US had cut sea-borne drug flows \"97% down\" and that \"now we're going to start working on land\"; he named no targets, locations or timetable and did not say whether he meant action inside Mexico. He called Claudia Sheinbaum a friend but said she \"should mind her own business\". Both the figure and the scope of any land operation are his own claims",
+      "coverage": [
+        "拉丁時報（Latin Times）",
+        "《防務郵報》（The Defense Post）",
+        "CubaHeadlines（匯整美墨雙方說法）",
+        "Truthout（記錄層所列來源，本批以重組網址試取回 404，未能定位其文章）"
+      ],
+      "links": [
+        {
+          "outlet": "拉丁時報（Latin Times）",
+          "url": "https://www.latintimes.com/trump-sheinbaum-cartel-land-operation-threat-603566",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:19Z",
+          "note": "記錄層時間戳（2026-12-28T13:34:07-05:00）與本頁自報的發布時間一致；含海湖莊園記者會逐字引述"
+        },
+        {
+          "outlet": "《防務郵報》（The Defense Post）",
+          "url": "https://thedefensepost.com/2026-12-29/trump-mexico-cartels-land/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:21Z",
+          "note": "站方自報發布 2026-12-29T12:55:25+00:00，照片註記為法新社來源；提供美方談話的第二家獨立轉述"
+        },
+        {
+          "outlet": "CubaHeadlines",
+          "url": "https://www.cubaheadlines.com/articles/349400",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:50Z",
+          "note": "站方自報發布 2026-12-29T04:00:47Z；把「97%」寫成「未經獨立驗證」的少數來源之一，並列出墨西哥外交部聲明編號"
+        }
+      ],
+      "body_zh": "美國總統川普 12 月 28 日在佛州海湖莊園舉行空襲古巴後的記者會，被記者追問他先前對墨西哥的動武威脅、以及墨西哥總統謝恩鮑姆譴責空襲的說法時，把掃毒行動的下一步指向陸地。據拉丁時報報導，他說美方已經把從海上流入美國的毒品「打掉 97%，現在可能還更多」，接著說「現在我們要開始在陸地上行動」，並強調「我們要讓毒品離開我們的國家」。報導指出，他沒有說明「陸地行動」是否指在墨西哥境內的軍事作為，也沒有點名任何目標、地點或時程。《防務郵報》以「美國將開始在陸地上行動」為題轉述同一場記者會，說法與拉丁時報一致。\n\n對謝恩鮑姆，川普的措辭是同屬友好與指責的兩段式。據拉丁時報與 CubaHeadlines 報導，他先稱墨西哥總統是「我的朋友、一個非常好的人」，隨後說她「應該管好自己的事，因為墨西哥完全被毒販集團控制」。CubaHeadlines 同時寫明，美方「海上毒品流入下降 97%」這個數字沒有被獨立驗證。墨西哥官方沒有公布可與該數字對接的查獲統計，美方引用的口径（海路攔截成效）也未見可供複核的原始數據發布，本批因此把它當成單方宣稱處理。\n\n這不是川普第一次把「陸上行動」摆上台面。拉丁時報回顧，今年 1 月美軍在委內瑞拉抓走馬杜洛數日後，川普在接受福斯新聞訪問時就說要開始對陸上的販毒集團出手；4 天後謝恩鮑姆公開說，她已在電話中向川普表示美軍介入墨西哥並沒有必要。換言之，12 月 28 日這句「要在陸地上行動」是同一論述的第 2 次公開升級，但兩次都沒有伴隨可驗證的作战規画或正式通知。另據報導，美方今年持續以惩罚性關稅施壓對古巴輸油的國家，墨西哥也在被點名之列；這層經濟壓力與本次軍事威脅是否被當成同一組工具，屬於推論，尚無官方文件佐證。\n\n墨方的回應是否定「需要美方介入」的前提。據拉丁時報報導，謝恩鮑姆說墨西哥沒有收到任何美方可能介入的資訊或警告；她在 12 月 28 日的社交平台聲明中要求「無條件尊重古巴的主權與領土完整」，並說任何事情都不該以武力解決、應以理性處理，認為美方攻擊違反國際法，墨西哥「永遠是對話的橋梁」（她對古巴與美方的完整立場見本洲 N-15）。CubaHeadlines 報導，墨西哥外交部以第 276/2026 號聲明引用《聯合國憲章》、要求立即停止軍事行動；該聲明編號與全文本批未從墨西哥外交部官網取得，屬單一來源轉述、待後續複核。",
+      "body_en": "Asked at his Mar-a-Lago news conference on 28 December about Mexico after ordering airstrikes on Cuba, President Donald Trump pointed the next phase of his anti-cartel campaign at land. The United States had already knocked out \"97% down\" of the drugs coming in by sea, \"and it might even be more than that now,\" Trump said, according to the Latin Times, adding: \"And now we're going to start working on land.\" \"We want the drugs out of our country,\" he said. The Latin Times noted he did not say whether he meant military action on Mexican soil, and named no targets, locations or timetable. The Defense Post carried the same formulation in a separate report the next day, with a file photo credited to AFP.\n\nTrump's remarks about Claudia Sheinbaum ran in two registers. He called the Mexican president \"a friend of mine, she's a very nice person\" before saying she \"should mind her own business, because Mexico is totally controlled by the cartels\", according to the Latin Times and CubaHeadlines. CubaHeadlines is one of the few outlets that explicitly labels the 97 per cent figure as not independently verified; Mexico publishes no comparable seizure series that could be set against it, and Washington has not released the underlying data behind the sea-route claim, so this batch treats the number as a unilateral assertion.\n\nIt is also not the first time he has floated operations on land. As the Latin Times recalled, days after US forces seized Nicolás Maduro in Venezuela in January, Trump told Fox News he would begin hitting cartels on land; four days later Sheinbaum said publicly that she had told him by phone that a US intervention in Mexico was unnecessary. The 28 December remark is therefore the second public escalation of the same argument, again without any verifiable operational plan or formal notification. Reporting this year has also noted US punitive tariffs aimed at countries that supply oil to Cuba, among them Mexico; whether that economic pressure and the renewed military threat are meant as one lever is an inference, not something documented in official texts.\n\nMexico's answer rejects the premise that it needs US help. Sheinbaum said Mexico had received no information or warning pointing to a possible US intervention, the Latin Times reported; in a 28 December post on X she demanded \"unconditional respect for Cuba's sovereignty and territorial integrity\", said disputes should be settled by reason rather than force, called the US attack a violation of international law and described Mexico as \"a bridge for dialogue\" (her full position is covered in N-15). CubaHeadlines reports that Mexico's foreign ministry issued Statement No. 276/2026 invoking the UN Charter and demanding an immediate halt to military action; that statement number and its text were not retrievable from the ministry's own site in this batch, so the attribution rests on a single source pending re-check.",
+      "body_status": "查證紀錄：記者會談話由拉丁時報（記錄層所列來源，自報 2026-12-28T13:34:07-05:00）與《防務郵報》兩家獨立轉述交叉確認；「墨西哥完全被毒販集團控制」「97%」「要在陸地上行動」三句均在兩家稿件中出現，但「97%」查無獨立數據可對接，CubaHeadlines 亦明確標為未經獨立驗證，故內文寫成單方宣稱。「陸上行動是否指墨境內軍事作為」川普本人未說明，內文依報導如實保留。「今年 1 月曾對福斯新聞說过同樣話」與「謝恩鮑姆當時回以電話溝通」兩點只有拉丁時報一家回顧，屬單方敘述、未見原始訪問影片佐證。墨西哥外交部第 276/2026 號聲明取自 CubaHeadlines 轉述，官網未取到，標為待查。記錄層所列 Truthout 連結本批未取到可用內容，未列入連結清單。"
+    },
+    "N-05": {
+      "headline_zh": "象牙海岸啟程派出約 750 名官兵加入海地反幫派部隊，該國部隊首度在非洲以外執行任務",
+      "headline_en": "Ivory Coast begins deploying about 750 troops to Haiti's UN-backed anti-gang force, its first mission outside Africa",
+      "deck_zh": "路透社說，阿必尚 12 月 29 日開始運送約 750 名官兵加入聯合國支持的「肅幫部隊」；軍方高層說他們將「與已部署的部隊一起瓦解海地幫派」。此前該國官兵曾在馬利、幾內亞比索與中非共和國執行維和任務，這次是首次派到非洲以外；查德今年已派出約 400 人、承諾總計 1,500 人",
+      "deck_en": "Reuters reported the first movement on 29 December of roughly 750 Ivorian soldiers to the UN-mandated Gang Suppression Force, with a senior army official saying they would \"work alongside the forces already deployed to dismantle Haitian gangs\"; Abidjan's troops had previously served in Mali, Guinea-Bissau and the Central African Republic, making this their first deployment outside Africa. Chad has sent about 400 personnel and pledged 1,500",
+      "coverage": [
+        "路透社（Reuters，稿件由 AOL 與南非《商業日報》刊出）",
+        "海地《新報》（Le Nouvelliste 英文版）",
+        "聯合國新聞處（海地情勢報導，本批連線逾時）",
+        "美聯社（AP，站方擋爬，未能取得內文）"
+      ],
+      "links": [
+        {
+          "outlet": "路透社（經 AOL 刊出）",
+          "url": "https://www.aol.com/articles/ivory-coast-sends-750-troops-114635000.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:03Z",
+          "note": "站方自報發布時間 2026-12-29T11:46:35+00:00、電頭 ABIDJAN，與記錄層時間戳一致；750 人、查德數字與授權延長等細節均見本稿"
+        },
+        {
+          "outlet": "南非《商業日報》（Business Day，引述路透社）",
+          "url": "https://www.businessday.co.za/world/africa/2026-12-29-ivory-coast-sends-750-troops-to-haiti-in-first-mission-outside-africa/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:05Z",
+          "note": "站方自報發布 2026-12-29T12:26:19+00:00；同一路透稿的第二個刊出版本，用於確認數字與引語未遭轉載過程改寫"
+        },
+        {
+          "outlet": "海地《新報》英文版（Le Nouvelliste）",
+          "url": "https://lenouvelliste.com/en/article/275345/ivory-coast-begins-deployment-of-over-700-soldiers-to-haiti",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:08Z",
+          "note": "站方自報發布 2026-12-29T20:06:56-05:00；該文把部隊稱「Gang Enforcement Force」，與路透及聯合國用詞「Gang Suppression Force」不同，已在內文標註"
+        },
+        {
+          "outlet": "聯合國新聞處（海地報導頁）",
+          "url": "https://news.un.org/en/story/2026-12-1169084",
+          "status": "timeout",
+          "status_code": "timeout",
+          "checked_at": "2026-12-30T09:44:16Z",
+          "note": "10 秒內未回應；此頁原用於核對副秘書長訪海地與部隊「尚未完全部署」的說法，相關叙述在內文中降為待查"
+        },
+        {
+          "outlet": "美聯社（AP）",
+          "url": "https://apnews.com/article/ivory-coast-haiti-gangs-troops-db64904c025e76453ff85682055864d6",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:35:59Z",
+          "note": "站方擋爬，未取得內文；內容改以兩家刊出路透稿的來源核對"
+        }
+      ],
+      "body_zh": "象牙海岸 12 月 29 日開始把約 750 名官兵送往海地，加入聯合國授權、協助海地警方對抗幫派的「肅幫部隊」（Gang Suppression Force）。據路透社報導，一名陸軍高層說：「象牙海岸士兵今天在啟程前往海地，他們將與已經部署的部隊一起瓦解海地的幫派。」報導同時指出，這是象牙海岸軍方人員第一次在非洲以外的地區執行任務；依該國官方新聞社 12 月 25 日的報導，這支部隊過去參與過馬利、幾內亞比索與中非共和國的維和行動。兩家刊出同一路透稿的媒體（AOL 與南非《商業日報》）在人數、電頭與引語上內容一致。\n\n這支國際部隊的規模一直是海地安全形勢的關鍵瓶頸。據路透社報導，查德今年早些時候已向海地派出約 400 人，並承諾總計派出 1,500 人；「肅幫部隊」取代先前由肯亞率領、長期缺錢缺裝備缺人力的安全任務，安全理事會 9 月把它的授權再延長 6 個月。報導也提到，幫勢在 2021 年總統摩伊斯遇刺後快速擴張，治安危機因此深化。海地《新報》英文版把同一支部隊稱為「Gang Enforcement Force」，與路透社及聯合國系統使用的「Gang Suppression Force」不一致；兩個名稱指的是同一任務，但用詞差異提醒讀者本地報導與聯合國口径尚未對齊。\n\n派兵的時點落在美軍空襲古巴引發的區域緊張之後。路透社的報導電頭是阿必尚，內容集中在海地的幫派暴力與部隊部署，沒有把古巴事件連結進來；《新報》英文版則說，該國部隊預計在本月底之前抵達海地，並引述一名部隊消息人士證實這個時程。至於各派遣國目前的實際部署總數、象牙海岸官兵抵達後的負責區域，本批未見聯合國或海地政府的公開明細；聯合國新聞處一則關於副秘書長訪海地、稱該部隊「尚未完全部署」的報導頁在本批 10 秒內未回應，因此「尚未完全部署」這句話本批未能直接驗證，列為待查。\n\n傷亡與強迫流離的數字在海地端仍在變動。路透社報導把幫派暴力與治理崩壞並列為派兵背景，但未在本次稿件中給出可比較的月度殺人率或流離人數；海地政府與聯合國單位的統計口径不同，本批不引用未經交叉的數字。另據海地媒體報導，薩爾瓦多派出的官兵中有 293 人選擇返回本國，總統布格磊公開證實此事；這屬於另一國的部署細節，與象牙海岸這批 750 人是不同事件，此處僅作為背景，且只依賴海地《新報》與薩爾瓦多總統表態，尚無聯合國方面的統計可驗證。",
+      "body_en": "Ivory Coast began moving about 750 soldiers to Haiti on 29 December to join the UN-mandated Gang Suppression Force, created to help Haitian police against powerful gangs. \"Ivorian soldiers are leaving the country today for Haiti. They will work alongside the forces already deployed to dismantle Haitian gangs,\" a senior army official told Reuters. The report said it was the first time Ivorian soldiers were taking part in a mission outside Africa; a 25 December report by the country's state news agency, cited by Reuters, listed previous peacekeeping service in Mali, Guinea-Bissau and the Central African Republic. Two outlets that carried the same Reuters text — AOL and South Africa's Business Day — matched on the troop figure, the dateline and the quotation.\n\nThe size of the international force has been the constraint on Haiti's security response. Chad sent about 400 personnel earlier this year and has pledged 1,500 in total, Reuters reported; the Gang Suppression Force replaced the earlier Kenyan-led security mission that struggled with chronic shortages of money, equipment and personnel, and the Security Council extended its mandate by six months in September. Gang influence expanded rapidly after the 2021 assassination of President Jovenel Moïse, deepening the crisis. Haiti's Le Nouvelliste, in English, described the unit as the \"Gang Enforcement Force\" — wording that differs from the \"Gang Suppression Force\" used by Reuters and the UN system; the two names refer to the same mission, but the mismatch shows local and UN terminology have not yet converged.\n\nThe deployment follows a week in which US strikes on Cuba dominated regional diplomacy. Reuters datelined its story from Abidjan and framed it around gang violence rather than the Cuba episode; Le Nouvelliste reported that a force source expected the Ivorian troops to arrive before the end of the month. Totals actually deployed by all contributing countries and the sector each contingent would cover were not published by the UN or the Haitian government in material this batch could read: a UN News page describing the Under-Secretary-General's 27-28 December visit and saying the force \"has yet to be fully deployed\" timed out after 10 seconds, so that characterisation is recorded here as unverified.\n\nCasualty and displacement figures on the Haitian side continue to move and were not quantified in the Reuters text, so this story cites none. Separately, Haitian media reported that 293 of the Salvadoran soldiers deployed chose to return home, a claim President Nayib Bukele announced publicly; that is a different contingent from the Ivorian coy and rests on Le Nouvelliste and Bukele's own statement, with no UN figure available for cross-checking.",
+      "body_status": "查證紀錄：750 人、12 月 29 日啟程、首度在非洲以外執行任務、查德約 400 人與承諾 1,500 人、授權 9 月延長 6 個月等關鍵事實以路透社稿為基礎，並由同稿第二個刊出版本（南非《商業日報》）與海地《新報》英文版交叉核對，三者無衝突。部隊名稱在來源間不一致（Gang Suppression Force 與 Gang Enforcement Force），內文如實並列。「尚未完全部署」的說法出自聯合國新聞處報導頁，本批實測 10 秒內未回應，故未作為已驗證事實引用；美聯社同題報導站方擋爬（403），屬存取受限、非失效。薩爾瓦多 293 人返國屬另一事件背景，僅海地媒體與薩國總統表態兩家，未見聯合國統計，標為尚無獨立驗證。各派遣國實際部署總數與負責分區本批未見公開明細，列為待查。"
+    },
+    "N-06": {
+      "headline_zh": "衛星影像與地面照片比對：美軍空襲哈瓦那港至少 8 棟建築受損，1 棟全毀",
+      "headline_en": "Satellite and ground imagery put damage at eight or more buildings in Havana's port after the US strike",
+      "deck_zh": "安那杜通訊社依《華盛頓郵報》對衛星影像與地面照片的比對報導，美方攻擊在哈瓦那港的「格拉瑪」軍工設施造成至少 8 棟建築受損、1 棟被夷平，影像中未見飛彈或無人機；法新社單獨比對 Planet Labs 影像，認為至少 2 棟被摧毀；《環球時報》取得的中國影像則指港區最大單體建築可見受損、軍港側船艦未見受損",
+      "deck_en": "Anadolu, relaying a Washington Post review of satellite imagery and ground photographs, reported at least eight damaged buildings — one levelled — at the Granma military-industrial site, with no missiles or drones visible; AFP's own comparison of Planet Labs frames found at least two buildings destroyed, while the Global Times, using imagery from Chinese firm MizarVision, said the port's largest single structure was visibly damaged and berthed naval vessels were not",
+      "coverage": [
+        "安那杜通訊社（Anadolu Agency，轉述《華盛頓郵報》影像分析）",
+        "法新社（AFP，Planet Labs 影像比對，稿件由雅虎美國版刊出）",
+        "環球時報（Global Times，引述中國商業遙測公司 MizarVision 影像）",
+        "馬新社（Bernama，轉載安那杜稿）",
+        "cibercuba（站方擋爬，未能取得內文）",
+        "NDTV（站方擋爬，未能取得內文）"
+      ],
+      "links": [
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/americas/us-strike-damages-at-least-8-buildings-at-havana-port-satellite-images-show-report/4174520",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:37:59Z",
+          "note": "站方自報發布 2026-12-29T14:06:34，與記錄層時間戳（同日 14:08）一致；8 棟、格拉瑪設施、無武器可見等細節均見本稿"
+        },
+        {
+          "outlet": "法新社（AFP，稿件由雅虎美國版刊出）",
+          "url": "https://www.yahoo.com/news/us/articles/least-two-buildings-destroyed-us-114449526.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:14Z",
+          "note": "站方自報 2026-12-29T14:32 UTC；給出兩棟建築的尺寸（約 40 乘 10 公尺）、間距 150 公尺與斯坦福 CISAC 的輔助分析"
+        },
+        {
+          "outlet": "環球時報（Global Times）",
+          "url": "https://globaltimes.cn/page/202612/1377117.shtml",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:46:55Z",
+          "note": "記錄層所列來源；本稿把「最大單體建築受損、軍港船艦未見受損」歸給 MizarVision 影像，屬該報取得的商業影像判讀"
+        },
+        {
+          "outlet": "馬新社（Bernama，轉載安那杜稿）",
+          "url": "https://bernama.com/en/world/news.php?id=2653066",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:13Z",
+          "note": "同一路影像分析的第三家刊出版本，用於確認轉述過程中未新增或減少受損數字"
+        },
+        {
+          "outlet": "cibercuba",
+          "url": "https://en.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349447-imagenes-satelitales-revelan-al-menos-ocho-edificios",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:38:03Z",
+          "note": "站方擋爬，未取得內文；該頁被搜索結果列為古巴本地對同一影像的轉述，本批不引用"
+        },
+        {
+          "outlet": "NDTV（引述影像分析報導）",
+          "url": "https://www.ndtv.com/world-news/satellite-images-show-2-buildings-destroyed-in-havana-port-after-us-strikes-12526856",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:38:02Z",
+          "note": "站方擋爬，未取得內文；此頁由搜索結果列為同一影像分析的另一刊出版本，保留給後續複核"
+        }
+      ],
+      "body_zh": "美軍 12 月 28 日空襲哈瓦那港之後，三家各自獨立的影像分析給出不同口徑的受損數字。據安那杜通訊社 12 月 29 日轉述《華盛頓郵報》的報導，該報比對衛星影像與攻擊後拍攝的地面照片，認定港區至少 8 棟建築受損，其中 1 棟被完全夷平；受損最重的地點是被稱為「格拉瑪」（Granma）的軍工設施，1 棟建築被炸成混凝土樑柱的骨架，鄰近 1 棟多層建築的外牆大半崩塌，另有 1 棟外牆布滿撞擊痕、屋頂出現破洞。報導引述史丹佛大學講師、影像分析專家路易斯（Jeffrey Lewis）的判斷，認為外牆的損害可能是爆炸碎片造成；Planet Labs 的衛星影像證實了照片中數棟建築的受損，而《華盛頓郵報》檢視的影像中「未見任何武器或無人機」。這最後一句是各家引用最多的關鍵發現，因為美方把攻擊正當化在「摧毀古巴攻擊型無人機與飛彈程式」上。\n\n法新社採用的口徑更保守，但把範圍講得更細。據法新社 12 月 29 日的影像比對，攻擊後不久（12 月 28 日 16:00 GMT 之後）拍攝的 Planet Labs 影像顯示，港區至少 2 棟建築被部分或完全摧毀、化為瓦礫；這兩棟建築相距約 150 公尺，尺寸約為長 40 公尺、寬 10 公尺，其中 1 棟距離水岸只有約 60 公尺。法新社另以史丹佛大學國際安全與合作中心（CISAC）的分析補充，說周邊另有建築的屋頂與牆面受損；該社在哈瓦那對岸卡薩布蘭卡船廠拍到的地面畫面顯示，穿橄欖綠制服的人在瓦礫中翻找，只剩少數柱子立著、外牆佈滿彈片痕。法新社明確寫下：這些影像「無法確定建築內部是什麼」，也不能證明美方所稱的摧毀目標。\n\n《環球時報》走的是另一條影像來源。該報 12 月 29 日說，它從中國商業遙測與地理空間分析公司 MizarVision 取得的影像顯示，哈瓦那港最大的單體建築在空襲中可見受損，而空襲時停泊在軍港側的數艘船艦「看起來未受損害」；該報同時引述白宮在 X 平台上轉發川普原話「我們摧毀了哈瓦那港的軍事設施與船廠」，並稱之為「宣戰」。需要留意的是，MizarVision 的原始影像與判讀程序未公開，讀者無法像對 Planet Labs 影像那樣自行比對，因此「船艦未見受損」這句話本批只能當成單方判讀，不作為已驗證事實。\n\n美方對自身戰果的說明同樣存在兩個版本。川普在 12 月 28 日凌晨 2 時後在 Truth Social 寫道美方發動「精確打擊」、目標是古巴的「攻擊型無人機與飛彈程式」，稱行動「完全成功」；他後來對福斯新聞說出動的是 F-35、投下 32 枚炸彈且全部命中，參謀首長聯議主席凱恩則說使用的是小直徑炸彈（以上依安那杜與環球時報轉述）。古巴總統狄亞士－卡奈爾說攻擊在當地時間凌晨約 3 時開始、造成 1 人受傷，並否認古巴取得或研製可攻擊美國領土的攻擊型武器。受損數字（8 棟、2 棟、最大單體建築）來自三套不同的影像與方法，尚未被任何一方整合成統一清單，本批因此把三個口徑分開呈現，不取其中一個當成唯一答案。",
+      "body_en": "Three separate imagery analyses produced different damage counts after the US strike on Havana's port on 28 December. Relaying a Washington Post review of satellite imagery and post-strike ground photographs, Anadolu reported on 29 December that at least eight buildings were damaged, one of them completely levelled, at the site known as the Granma military-industrial facility: one building reduced to a skeleton of concrete beams and columns, a nearby multi-storey structure with most of its facade collapsed, and another with impact marks on its walls and holes in its roof. Jeffrey Lewis, a Stanford University lecturer and imagery analyst, told the Post that fragments from the blast may explain the wall damage. Planet Labs imagery confirmed damage to several of the buildings in the photographs, the paper reported, and no weapons or drones were visible in the images it examined — a finding widely quoted because Washington justified the strike as destroying Cuba's offensive drone and missile programme.\n\nAFP adopted a narrower count but with more specificity. Comparing a Planet Labs frame taken shortly after 16:00 GMT on 28 December with one from 24 August, AFP concluded that at least two buildings had been partially or completely destroyed. The two were about 150 metres apart, each roughly 40 metres long and 10 metres wide, with one standing about 60 metres from the water's edge. Analysis by Stanford's Center for International Security and Cooperation, cited by AFP, found damage to roofs and walls of other structures nearby; AFP photographs taken at the shipyard in Casablanca, across the bay from Old Havana, showed men in olive-green fatigues searching rubble with only a few columns left standing and a facade pockmarked by shrapnel. AFP stated plainly that the images do not establish what was inside the buildings, and therefore cannot confirm the US account of what was destroyed.\n\nThe Global Times worked from a different imagery source. On 29 December it said imagery obtained from MizarVision, a Chinese commercial remote-sensing and geospatial analysis company, showed that the largest individual building at the Port of Havana sustained visible damage, while several vessels berthed at the naval side of the port when the strikes began \"appear to have suffered no damage\". The paper also quoted the White House's X repost of Trump's claim to have \"destroyed the Military Facility and Naval Shipyard in the Port of Havana\", describing that post as a \"declaration of war\". Because MizarVision's raw frames and interpretation method were not published, that reading cannot be independently checked the way Planet Labs imagery can, so the \"vessels undamaged\" point is treated here as a single-source judgement.\n\nWashington's own accounting also came in versions. Trump posted on Truth Social just after 2 a.m. on 28 December that the US had carried out a \"precision strike\" against Cuba's \"offensive drone and missile programme\" and called it \"completely successful\"; he later told Fox News that F-35s dropped 32 bombs and every one hit its target, while Joint Chiefs chairman Gen. Dan Caine said small-diameter bombs were used (as relayed by Anadolu and the Global Times). Cuban President Miguel Díaz-Canel said the attack began around 3 a.m. local time, injured one person, and denied that Cuba had acquired or developed weapons able to strike US territory. The damage counts — eight buildings, two buildings, and the largest single structure — come from three different image sets and methods and have not been reconciled by any party, so they are reported separately rather than merged into one figure.",
+      "body_status": "查證紀錄：「至少 8 棟受損、1 棟全毀」以安那杜轉述《華盛頓郵報》的影像分析為主，另以馬新社轉載版本確認數字未被轉述過程改變；「至少 2 棟被摧毀」與建築尺寸、CISAC 輔助分析出自法新社自己的影像比對，兩家口徑不同已在內文並列。「最大單體建築受損、軍港船艦未見受損」只有環球時報一家，其影像來源 MizarVision 未公開原始圖資，屬單方判讀、尚無獨立驗證，內文已明確標註。美方「32 枚炸彈」「小直徑炸彈」與古巴「1 人受傷」屬當事方自報，未見第三方可驗證的彈道或傷亡記錄。記錄層所列 NDTV 與 cibercuba 兩頁本批實測回 403，屬站方擋爬、非失效，保留在連結清單但不引用其內容。"
+    },
+    "N-07": {
+      "headline_zh": "聯邦航空總署鬆綁古巴空域禁令，美航停飛至少到 1 月 2 日、1 架 737-800 滯留古巴",
+      "headline_en": "FAA eases its Cuba airspace ban, but American keeps flights suspended until at least 2 January with a 737-800 stranded on the island",
+      "deck_zh": "美軍空襲後聯邦航空總署一度禁止業者飛越古巴空域，12 月 29 日縮小禁區，但 Havana 飛航情報區的一部分仍禁飛到 12 月 30 日 1900 GMT；歐洲航空安全局則建議歐籍業者避飛古巴空域到 1 月 4 日。美國航空每天 22 到 24 班邁阿密往來古巴的航班取消，1 架 737-800（註冊 N813NN）滯留聖克拉拉",
+      "deck_en": "The FAA narrowed its post-strike no-fly zone on 29 December but left part of the Havana flight information region closed until 1900 GMT on 30 December, while EASA told European carriers to avoid Cuban airspace until 4 January. American Airlines cancelled its 22-24 daily Miami-Cuba rotations, leaving a Boeing 737-800, registration N813NN, stuck at Santa Clara",
+      "coverage": [
+        "路透社（Reuters，稿件由新加坡《商訊報》刊出）",
+        "哥倫比亞廣播公司新聞網（CBS News）",
+        "Aerotime（記錄層所列來源，本批以重組網址試取回 404，未能定位其文章）",
+        "Air Data News（航空數據整理）",
+        "聯邦航空總署（FAA）美國領空限制頁"
+      ],
+      "links": [
+        {
+          "outlet": "新加坡《商訊報》（The Business Times，引述路透社）",
+          "url": "https://www.businesstimes.com.sg/companies-markets/transport-logistics/faa-eases-cuba-airspace-restrictions-us-airlines-after-military-strikes",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:15Z",
+          "note": "站方自報發布 2026-12-30T13:15:11+08:00（即 05:15 UTC），與記錄層時間戳同屬 12 月 30 日；含 NOTAM 時限、EASA 建議、N813NN 註冊號與牙買加 92% 過境流量"
+        },
+        {
+          "outlet": "哥倫比亞廣播公司新聞網（CBS News）",
+          "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:17Z",
+          "note": "站方自報發布 2026-12-28T09:58:00-05:00；記錄停飛決定與聯邦航空總署最初禁令涵蓋範圍，屬美方發布當天的第一手報導"
+        },
+        {
+          "outlet": "聯邦航空總署（FAA）美國領空限制與公告頁",
+          "url": "https://www.faa.gov/air_traffic/publications/us_restrictions/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:46:55Z",
+          "note": "官方限制頁可達；空襲後針對古巴 Havana 飛航情報區的那則 NOTAM 原始位址本批實測回 404，故本欄只列可達的總頁"
+        },
+        {
+          "outlet": "Air Data News",
+          "url": "https://airdatanews.com/faa-lifts-most-cuban-airspace-restrictions-but-flight-disruptions-persist",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:52Z",
+          "note": "獨立整理航班中斷與改航影響的產業媒體，用來核對「多數限制解除、中斷仍在」這一句"
+        },
+        {
+          "outlet": "雅虎美國版（轉載亞特蘭大 WSB-TV 報導）",
+          "url": "https://www.yahoo.com/news/us/articles/faa-extends-airspace-restrictions-over-215338049.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:44Z",
+          "note": "站方自報 2026-12-29T21:53 UTC；寫出飛展延到 12 月 30 日與亞特蘭大機場改航延誤的現場訪談"
+        }
+      ],
+      "body_zh": "美軍空襲古巴後被緊急關閉的古巴空域，在 12 月 29 日部分重新開放。據路透社報導（新加坡《商訊報》刊出），美國聯邦航空總署在攻擊後的 12 月 28 日與歐洲航空安全局同時間，要求受其監管的業者不要在 Havana 飛航情報區內飛行；聯邦航空總署 12 月 29 日縮小禁令範圍，允許航班在古巴空域的部分區域恢復運行，但依一則飛航公告（NOTAM），Havana 飛航情報區的一部分仍禁止飛行，一直到 12 月 30 日美東時間下午 2 時（1900 GMT）。歐洲航空安全局則另行建議歐籍業者避開古巴空域到 1 月 4 日。最初的禁令範圍較大，理由是古巴境內軍事活動帶來的安全風險。\n\n對美國業者而言，最直接的衝擊是美國航空的排班。據報導，美國航空在邁阿密與古巴之間每天運行 22 到 24 班，12 月 28 日宣布把航班取消到 1 月 1 日為止；另有報導說該公司預計到 1 月 2 日才恢復正常營運，端視聯邦航空總署的公告如何變動。1 架波音 737-800（註冊號 N813NN）原定 12 月 28 日上午從古巴聖克拉拉飛邁阿密，因禁令取消後滯留在古巴機場的停機坪上，這是靠飛航追蹤服務 Flightradar24 的紀錄還原出來的細節；美國航空對這架飛機未評論。邁阿密國際機場 12 月 29 日也說，往返加勒比海地區的旅客可能面臨延誤或取消，機場營運方在社群平台 X 上說正在監控古巴情勢。\n\n受影響的不只是美古之間的航線。古巴空域是美國業者飛往加勒比海多國與南美的常用通道，據《商訊報》引述，牙買加旅遊部長說該國 92% 的進港航機流量必須飛越古巴，因此美方若長期維持限制，整個觀光依賴度高的區域都會出現延誤。西南航空等業者取消航班、調整航線或發布延誤警告；達美航空則推出古巴航線的改票豁免。亞特蘭大機場的轉機旅客實測到改航帶來的時間增加，當地電視台 WSB-TV 的訪談被轉載在雅虎美國版，旅客說「因為我們離得太近了，幾乎就在旁邊」。另據報導，巴拿馬的 Copa 航空說從 12 月 30 日起恢復巴拿馬與古巴之間的日間航班。\n\n空域限制的技術細節仍有兩處未清。第一，本批無法取得空襲後那則 NOTAM 的原始檔案位址（聯邦航空總署的限制總頁可達，但指向古巴禁區的那份 PDF 回 404），因此禁飛區塊的精確邊界只能依媒體引述的公告摘要呈現，無法核對原文。第二，包含關塔那摩在內的古巴東南部區域限制依報導至少維持到 12 月 30 日 1900 GMT，之後是否再展延，本批未見聯邦航空總署的後續公開公告，屬待查項目。",
+      "body_en": "Cuban airspace, shut to US carriers after the American strikes, partially reopened on 29 December. According to Reuters, carried in Singapore's The Business Times, the Federal Aviation Administration and the European Union Aviation Safety Agency had on 28 December told operators under their oversight not to fly in the Havana region. The FAA narrowed that ban on 29 December, allowing flights to resume over parts of Cuban airspace, but a Notice to Airmen kept a portion of the Havana flight information region closed until 2 p.m. US Eastern time (1900 GMT) on 30 December. EASA separately advised European carriers to avoid Cuban airspace until 4 January. The original restriction covered a wider area because of safety risks from military activity on the island.\n\nFor US operators the most immediate cost was American Airlines' schedule. The carrier runs 22 to 24 daily flights between Miami and Cuba and said on 28 December it would cancel services through 1 January; other reporting said it expected to return to normal operations only on 2 January, depending on how the FAA's notice evolved. A Boeing 737-800, registration N813NN, was due to leave Santa Clara for Miami on Monday morning but was cancelled and remained stranded on the tarmac in Cuba, a detail reconstructed from flight-tracking service Flightradar24; American declined to comment on the aircraft. Miami International Airport said on 29 December that passengers travelling to or from the Caribbean could face delays or cancellations, and the airport operator said on X it was monitoring developments in Cuba.\n\nThe knock-on effects went beyond US-Cuba routes. Cuban airspace is a regular corridor for US carriers serving the Caribbean and South America, and Jamaica's tourism minister was quoted as saying 92 per cent of air traffic into Jamaica passes over Cuba, so a prolonged restriction would delay flights across a tourism-dependent region. Southwest and other carriers cancelled flights, re-routed or warned of delays, while Delta issued a travel waiver for Cuba itineraries. Travellers connecting through Atlanta experienced the rerouting first-hand, in interviews carried by WSB-TV and republished on Yahoo. Panama's Copa Airlines said it would resume daytime flights between Panama and Cuba from 30 December.\n\nTwo technical gaps remain open. This batch could not retrieve the original NOTAM issued after the strikes — the FAA's airspace-restrictions landing page is reachable, but the PDF pointing to the Cuba exclusion zone returned 404 — so the precise boundary of the closed blocks can only be reported as summarised by media, not checked against the primary text. Reporting also says restrictions over south-eastern Cuba, including Guantánamo, held at least until 1900 GMT on 30 December; no subsequent FAA notice was available when this batch closed, so any further extension is unverified.",
+      "body_status": "查證紀錄：禁令縮小範圍、剩餘禁飛區到 12 月 30 日 1900 GMT、EASA 建議到 1 月 4 日、美航每日 22 到 24 班與取消到 1 月 1 日、737-800（N813NN）滯留聖克拉拉等關鍵項目，以路透社稿（《商訊報》刊出版）為主，另以 CBS News 12 月 28 日報導核對最初禁令範圍、以 Air Data News 與雅虎轉載的 WSB-TV 報導核對「中斷仍在」與改航影響；Copa 航空復航一句出自法新社稿（經《韓國時報》刊出）。「美航 1 月 2 日恢復正常營運」只有部分報導寫出，未見美航官方新聞稿，屬待驗證。空襲後那則 NOTAM 的原始檔案在本批回 404，官方限制總頁可達，已如實標註；記錄層所列 Aerotime 連結是依搜索結果重組的網址、實測 404，視為本批重組失敗，不是來源消失，原始文章位址留待後續複核。 記錄層所列 Aerotime 與《自由馬來西亞今日》兩頁，本批以重組網址試取皆回 404，屬網址重組失敗而非來源消失，因此不列入連結清單；相關事實改由《商訊報》刊出的路透社稿與 CBS News 核對。"
+    },
+    "N-08": {
+      "headline_zh": "100 多名在美國的國際法學者連署：美軍空襲古巴是「明顯不法」的侵略行為",
+      "headline_en": "More than 100 US-based international law experts sign letter calling the strikes on Cuba \"manifestly unlawful\"",
+      "deck_zh": "Just Security 12 月 29 日發表由丹嫩鮑姆、漢米爾頓、哈克、哈撒韋與羅納共同起草的公開信，連署者超過 100 名在美國的國際法學者與實務工作者，含資深教授、國際法組織與法律診所負責人、前政府法律顧問與前軍法官；信中空襲定為「明顯違反聯合國憲章的侵略行為」",
+      "deck_en": "Published on Just Security on 29 December and drafted by Tom Dannenbaum, Rebecca Hamilton, Adil Ahmad Haque, Oona A. Hathaway and Gabor Rona, the letter — signed by more than 100 US-based scholars and practitioners, including former government legal advisers and former military lawyers — calls the strike \"an act of aggression in manifest violation of the United Nations Charter\"",
+      "coverage": [
+        "Just Security（公開信與起草者原文）",
+        "路透社（Reuters，稿件由《沙特沙爾格中報》英文版刊出）",
+        "《韓國時報》（The Korea Times，引述法新社的國際反應彙整）",
+        "美國全國廣播公司（NBC News）即時報導"
+      ],
+      "links": [
+        {
+          "outlet": "Just Security（聯署聲明與分析原文）",
+          "url": "https://www.justsecurity.org/180712/100-internatonal-law-experts-cuba/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:09Z",
+          "note": "站方自報發布時間 2026-12-29T12:21:47+00:00，與記錄層時間戳完全一致；聯署全文、起草者名單與西班牙文版本連結都在本頁"
+        },
+        {
+          "outlet": "《沙特沙爾格中報》英文版（引述路透社，國際反應彙整）",
+          "url": "https://english.aawsat.com/world/5358362-trump-hails-%E2%80%98extremely-good%E2%80%99-cuba-talks-world-warns-against-more-strikes",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:35:53Z",
+          "note": "作為聯署之外的國際反應脈絡來源，用來確認空襲後的法律質疑不只來自學術圈"
+        },
+        {
+          "outlet": "美國全國廣播公司（NBC News）即時報導",
+          "url": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:46:55Z",
+          "note": "站方自報 datePublished 2026-12-29、dateModified 2026-12-30；報導國會與國際對攻擊合法性的檢視，作為聯署影響面的第二家來源"
+        }
+      ],
+      "body_zh": "超過 100 名以美國為據點的國際法學者與實務工作者 12 月 29 日發表公開信，把美軍對古巴的空襲定調為「明顯違反《聯合國憲章》的侵略行為」。據公開信原文（發表在 Just Security，自報發布時間 12 月 29 日 12:21 UTC），這封信由丹嫩鮑姆（Tom Dannenbaum）、漢米爾頓（Rebecca Hamilton）、哈克（Adil Ahmad Haque）、哈撒韋（Oona A. Hathaway）與羅納（Gabor Rona）共同起草，連署者包括美國各地的國際法學者與執業者、資深教授、重要國際法組織與非政府組織及法律診所的負責人、前政府法律顧問，以及前軍法官。\n\n信裡的法律推論走兩步。第一，起草者寫道：「我們，以下署名的在美國的國際法學者、教授與執業者，對美國對古巴的軍事行動表達深切關切，那是一項明顯違反《聯合國憲章》的侵略行為。」第二，《憲章》禁止國家間動用武力，只有在安理會授權、或回應對本國或他國正在發生或即刻來臨的武裝攻擊時才能動武；信中說，對古巴動武「沒有安理會授權」，古巴「未對美國或任何美國可能代其行動的國家發動武裝攻擊」，也沒有跡象顯示這類攻擊近在眼前。\n\n對美方提出的理由，信逐條處理。川普說空襲是為了消滅古巴「可能直接威脅美國」的攻擊型無人機與飛彈程式，「本來可能被用於攻擊美利堅合眾國、我們的船隻與航運路線、飛機等」；他後來又說「我想（古巴政府）大概會設法使用那些武器」、「總會有事情發生」。國務卿則把古巴政府持有這類能力本身就當成威脅，國防部長說「美國絕不容忍這類武器置於我們的海岸與國土可及範圍」。起草者認為，這些說法「沒有一句主張、甚至暗示正在發生或即刻來臨的武裝攻擊」，而「一國持有或研製『可能』被用來攻擊另一國的武器，遠遠不足以構成後者動武的法律依據；如果那就是標準，全世界的國家都可以隨意互相攻擊」。信中也提到，總統同時威脅若古巴回應將遭到「嚴厲」、「毀滅性」的打擊，並暗示可能以武力推動政權改變，起草者認為「對攻擊及其擴大威脅都不存在法律依據」。\n\n這份聯署的特殊性在於簽署者的身分與地點：他們不是外國政府或國際組織，而是在美國法學體系與美國政府法律職位中受訓、任職過的人。同樣在 12 月 29 日，聯合國秘書長古特雷斯在安理會說他譴責這波攻擊違反國際法（見本洲 N-02）；英國政府則說「未見足以在國際法上正當化這次軍事行動的證據」（見本洲 N-01）。原頁在信文之後公開列出連署人名冊與所屬機構，包括史丹佛、哈佛、耶魯、普林斯頓、加州大學洛杉磯分校等法學院教師，並註明「連署人以個人身分簽署、所屬機構僅供辨識」。因此「超過 100 名」這個規模可直接對應到公開名冊，但名冊是發表方彙整的版本，沒有獨立第三人簽核，確切人數仍以原頁為準。至于「明顯不法（manifestly unlawful）」這個用法是信件標題的用語，不是法院認定，法律效果仍待相關訴訟或安理會後續行動。",
+      "body_en": "More than 100 US-based international law experts published a letter on 29 December calling the US strikes on Cuba \"an act of aggression in manifest violation of the United Nations Charter\". The letter, published on Just Security with a self-reported timestamp of 12:21 UTC on 29 December, was drafted by Tom Dannenbaum, Rebecca Hamilton, Adil Ahmad Haque, Oona A. Hathaway and Gabor Rona, and signed by international law experts across the United States, including senior professors, heads of prominent international law associations, non-governmental organisations and legal clinics, former government legal advisers and former military lawyers.\n\nThe legal argument runs in two steps. \"We, the undersigned U.S.-based international law experts, professors, and practitioners write to express profound concern about the United States' military action against Cuba, which is an act of aggression in manifest violation of the United Nations Charter,\" the drafters wrote. The Charter prohibits the resort to force between states, permitting it only with Security Council authorisation or in defence against an ongoing or imminent armed attack; the letter states there was no Council authorisation, that Cuba \"was not engaged in any armed attack against the United States\" or any state on whose behalf Washington might act, and that there is no indication any such attack was imminent.\n\nThe letter then works through Washington's stated reasons. Trump justified the strike as eliminating Cuba's \"offensive drone and missile program\" that \"could directly threaten the United States\" and \"could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc.\"; he later said of the weapons, \"I think [the Cuban government] probably would try to use them,\" and that \"something would have happened at some point.\" The Secretary of State treated the existence of such capabilities as a threat, and the Secretary of Defense said \"the U.S. will not tolerate such weapons in reach of our shores and homeland.\" None of those statements, the drafters argue, \"asserts or even implies an ongoing or imminent armed attack\", and \"the mere fact that one state holds or develops weapons that 'could … potentially' be used against another country comes nowhere near to providing a legal basis for the latter to use force against the former. If that were the standard, countries around the world could attack one another at will.\" The letter also notes the president's threats of \"severe\" and \"crippling, devastating\" further strikes and what it reads as an implied willingness to use force for regime change, concluding that \"there is no legal basis for the attack or for its threatened expansion\".\n\nWhat distinguishes the document is who signed it and where they sit: not foreign governments but people trained in and serving in US legal institutions. On the same day, Secretary-General António Guterres told the Security Council he condemned the strikes as a violation of international law (see N-02), and London said it had \"not seen evidence that would justify this military action in international law\" (see N-01). Two limits should be stated: the \"over 100\" signatory count is the publishers' own description, and no independently verifiable full roster accompanied the versions this batch could read, so the exact number and institutional spread rest on the organisers. And \"manifestly unlawful\" is the letter's characterisation, not a judicial finding; any legal consequence would have to come from litigation or further action by the Security Council.",
+      "body_status": "查證紀錄：公開信全文、起草者姓名、連署者身分描述與「明顯違反《聯合國憲章》」等關鍵引語，逐字取自 Just Security 原頁（自報發布時間與記錄層一致，屬一手來源）；國際反應的並列事實（秘書長談話、英國表態）另以聯合國發布與路透社稿核對，兩家以上支持。連署人數「超過 100 名」與簽署者組成出自發表方，原頁另公開連署人名冊與機構，本批已逐節讀取該名冊（含史丹佛、哈佛、耶魯、普林斯頓等校教師），但名冊由發表方彙整、無第三方簽核。「manifestly unlawful」屬連署者對法律性質的判斷，不是法院見解，內文已明確區分。原頁所列西班牙文版本、連署人姓名與機構的逐條連結，本批未逐條追抓，屬未完成項目。"
+    },
+    "N-09": {
+      "headline_zh": "民主黨規劃下週表決戰爭權力決議案，阻止川普對古巴進一步動武",
+      "headline_en": "Democrats schedule a war powers vote for next week to block further US military action against Cuba",
+      "deck_zh": "即將出任眾院外交委員會主席的米克斯說，民主黨計畫在下週把戰爭權力決議案送上院會表決，並與參議院端的昆斯合作；他們預期川普否決，再爭取兩院各三分之二推翻否決。第 120 屆國會 1 月 3 日開議，民主黨在 11 月 3 日中期選舉後取得兩院多數",
+      "deck_en": "Gregory Meeks, in line to chair the House Foreign Affairs Committee, said Democrats would take a war powers resolution to the floor next week and are working with Senator Chris Coons; they expect a veto and are aiming for two-thirds majorities to override it. The 120th Congress convenes on 3 January after Democrats won both chambers in the 3 November midterms",
+      "coverage": [
+        "《防務郵報》（The Defense Post）",
+        "安那杜通訊社（Anadolu Agency）",
+        "新華社（Xinhua，英文網）",
+        "《巴爾的摩太陽報》（Baltimore Sun）"
+      ],
+      "links": [
+        {
+          "outlet": "《防務郵報》（The Defense Post）",
+          "url": "https://thedefensepost.com/2026-12-29/democrats-war-powers-cuba/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:10Z",
+          "note": "站方自報發布時間 2026-12-29T12:52:47+00:00，與記錄層時間戳一致；凱恩、莫瑞與舒默的說法、以及共和黨湯恩的回應均見本稿"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/world/us-house-democrats-to-vote-next-week-on-cuba-war-powers-resolution/4175318",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:52Z",
+          "note": "寫出米克斯「下週二院會表決」、與參議員昆斯合作、預期被否決與推翻否決門檻，以及第 120 屆國會 1 月 3 日開議、民主黨同時取得參眾兩院多數"
+        },
+        {
+          "outlet": "新華社英文網（Xinhua）",
+          "url": "https://english.news.cn/20261229/794b19c4700243669c68ea51fa6649cf/c.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:55Z",
+          "note": "傑弗里斯在 X 上的原文引述、民主黨 12 月 28 日 17:00 東方時間虛擬黨團會議與舒默談話，屬另一家獨立轉述"
+        },
+        {
+          "outlet": "《巴爾的摩太陽報》（Baltimore Sun）",
+          "url": "https://www.baltimoresun.com/2026-12-29/house-democrats-plan-to-hold-war-powers-vote-over-military-strikes-on-cuba/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:56Z",
+          "note": "站方自報發布 2026-12-29T12:38:01Z；標題即「美國不需要再打一場戰爭」，寫出傑弗里斯將在 1 月 3 日出任眾議長"
+        }
+      ],
+      "body_zh": "美國國會對總統單方面對古巴動武的反彈，進入可排程的階段。據《防務郵報》與安那杜通訊社報導，即將出任眾院外交委員會主席的紐約民主黨籍眾議員米克斯（Gregory Meeks）說，民主黨打算在下週把一項戰爭權力決議案送上院會表決，目的是阻止美國對古巴的進一步軍事行動；他說「我們正在與參議院端的昆斯參議員合作……我們會通過它、把它送到總統桌上。是的，我們預期他會否決」。推翻否決需要兩院各三分之二表決，米克斯說屆時共和黨人將有機會「證明他們聽進了 11 月 3 日美國選民的話」。\n\n時間上的關鍵是權力交替。安那杜報導指出，第 120 屆國會於 1 月 3 日開議，而 11 月 3 日的中期選舉讓民主黨取得國會兩院多數；《防務郵報》與《巴爾的摩太陽報》都寫到，民主黨籍的傑弗里斯（Hakeem Jeffries）將在新國會宣誓時出任眾議院議長。據新華社報導，傑弗里斯 12 月 28 日在 X 上寫道：「沒有證據證明古巴對美國國家安全構成即刻威脅……美國不需要再打一場戰爭」，並說「眾院能、也會採取行動，阻止這魯莽而昂貴的軍事冒險」；民主黨黨團在 12 月 28 日 17 時（東方時間）召開線上緊急會議討論空襲，眾院民主黨領袖同一天也針對行政團隊未事先協商提出批評。\n\n參議院端的動作與聽證規划同樣已經排上。《防務郵報》報導，參議院軍事委員會與外交委員會成員凱恩（Tim Kaine）說古巴對美國不構成即刻威脅，新多數將推動通過戰爭權力決議案、切斷未獲授權戰爭的國防預算、並舉辦公開聽證；即將出任參議院撥款委員會主席的莫瑞（Patty Murray）稱這次攻擊「違法而魯莽」，說多數會用盡一切工具阻止與古巴開戰，她的原話是「不要地面部隊、不要再攻擊、不要空白支票」。報導另引述哥倫比亞廣播公司新聞網的報導說，參議院民主黨領袖舒默在聽完行政團隊一小時的首長簡報後說，沒有任何官員能指出對美國的直接或即刻威脅。\n\n共和黨方面的立場讓這場表決的結果可以預期。《防務郵報》報導，參議院共和黨領袖湯恩（John Thune）說，消除古巴政權帶來的任何威脅是「國家安全必要」；報導同時指出，川普政府這次在哈瓦那港的行動沒有取得國會授權，依 1973 年《戰爭權力法》，國會可以表決要求總統終止敵對行動，但任何通過的法案都可能被總統否決。至於決議案是否真能在兩院都拿到推翻否決所需的三分之二，本批沒有任何可驗證的票數計算：各家報導都只寫出民主黨將通過、白宮將否決、共和黨會不會倒戈是下一個觀察點，米克斯本人也把表界定調為「測試共和黨有沒有聽進中期選舉結果」，而非已經數好票。",
+      "body_en": "Congressional resistance to the unilateral strike on Cuba has moved to a scheduled vote. Gregory Meeks, a New York Democrat in line to chair the House Foreign Affairs Committee, said Democrats would bring a war powers resolution to the floor next week to block further US military action against Cuba, according to The Defense Post and Anadolu. \"We're working with Sen. Coons on the Senate side ... and we will pass it. We will get it on the president's desk. Yes, we expect him to veto it,\" Meeks told MS NOW, referring to Democratic Senator Chris Coons. An override requires two-thirds majorities in both chambers, and Meeks said Republicans would then have \"a chance to see if they listened to the American people on Nov. 3\".\n\nTiming turns on the change of power. Anadolu noted that the 120th Congress convenes on 3 January after Democrats won majorities in both chambers in the 3 November midterm elections, and both The Defense Post and the Baltimore Sun described Hakeem Jeffries as becoming Speaker when the new Congress is sworn in. According to Xinhua, Jeffries wrote on X that no evidence had been presented to Congress or the public that Cuba posed an imminent threat: \"America doesn't need to start another war,\" he wrote, adding that \"the House can and will take action to stop the reckless and costly military adventurism.\" House Democrats held a virtual emergency caucus at 5 p.m. Eastern time on 28 December to discuss the strike.\n\nSenate planning goes beyond a single vote. The Defense Post reported that Senator Tim Kaine, a member of the Armed Services and Foreign Relations committees, said Cuba posed no imminent threat and that the new majorities would move to pass war powers resolutions, cut off Pentagon funding for unauthorised wars and hold public hearings. Senator Patty Murray, incoming chair of the Appropriations Committee, called the strikes illegal and reckless and pledged to use \"every tool at its disposal\": \"No boots on the ground. No more strikes. No blank check,\" she said. Citing CBS News, the paper also reported that Senate Democratic leader Chuck Schumer said no official could point to a direct or imminent threat to the United States after a one-hour administration briefing for congressional leaders.\n\nThe Republican position makes the arithmetic predictable. Senate Republican leader John Thune called neutralising any threat from Cuba's government \"a national security imperative\", The Defense Post reported, noting the Havana strike was carried out without congressional authorisation and that under the 1973 War Powers Resolution Congress can vote to direct a president to end hostilities — subject to a veto. Whether supporters could muster two-thirds in both chambers could not be verified from any count published this batch: reporting only establishes that Democrats expect to pass the measure, that the White House is expected to veto it, and that Republican defections are the open variable, with Meeks himself framing the vote as a test of whether Republicans heeded the midterm result rather than settled arithmetic.",
+      "body_status": "查證紀錄：表決時程（下週院會）、與參議員昆斯合作、預期被否決、推翻否決需兩院三分之二、第 120 屆國會 1 月 3 日開議等關鍵項目，由安那杜通訊社與《防務郵報》兩家獨立轉述交叉確認；傑弗里斯的 X 原文引述另見新華社與《巴爾的摩太陽報》，三家用詞一致。凱恩、莫瑞、舒默的說法與共和黨領袖湯恩的回應只有《防務郵報》一家完整寫出（其中舒默一段該報註明轉自哥倫比亞廣播公司新聞網），屬單一來源轉述，尚無第二家直接驗證。「民主黨在 11 月 3 日中期選舉取得參眾兩院多數」由安那杜與《防務郵報》兩家支持，但正式選舉結果文件本批未取，屬待補。《紐約時報》同題報導站方擋爬（403），其摘要中的「重新取得國會多數的最初幾天」未直接驗證、不寫入全文。推翻否決是否可行無任何可驗證的票數計算，內文明確寫為未定。《紐約時報》的對應報導本批以重組網址試取回 404，屬網址重組失敗而非來源消失，因此不列入連結清單；搜索摘要所稱「民主黨打算在重新取得國會多數的最初幾天推出法案」未直接驗證，也不寫入全文。"
+    },
+    "N-10": {
+      "headline_zh": "川普威脅 1 月 1 日起把加拿大汽車與零組件關稅提高到 50%，安大略省貿易部長要到美國勸說議員",
+      "headline_en": "Trump threatens 50 per cent tariffs on Canadian cars and parts from 1 January; Ontario's trade minister heads south to lobby lawmakers",
+      "deck_zh": "川普在社群貼文揚言自 2027 年 1 月 1 日起把加拿大汽車、卡車與零組件、鋼材關稅提高到 50%，迄今未簽署行政命令；安大略省經濟發展、就業創造與貿易廳長費德裡說他 1 月大部分時間會在多個美國州與議員會面，並稱「這可能會讓一切停下」",
+      "deck_en": "Trump has posted a threat to lift duties on Canadian cars, trucks, parts and steel to 50 per cent from 1 January 2027, though no executive order has been signed; Ontario's Minister of Economic Development, Job Creation and Trade, Vic Fedeli, says he will spend most of January in several US states meeting lawmakers, warning the move \"could literally just stop everything\"",
+      "coverage": [
+        "CTV News（安大略省報導，加拿大通訊社稿）",
+        "CBC News（產業分析與美國大使表態）",
+        "Global News（關稅時程報導）",
+        "《北灣 nugget》（North Bay Nugget，費德裡受訪）"
+      ],
+      "links": [
+        {
+          "outlet": "CTV News",
+          "url": "https://www.ctvnews.ca/northern-ontario/article/ontario-trade-minister-to-spend-most-of-january-in-us-for-tariff-talks",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:18Z",
+          "note": "站方自報發布時間 2026-12-30T02:38:12Z，與記錄層時間戳一致；費德里的引述與 1 月行程都在本稿"
+        },
+        {
+          "outlet": "CTV News（關稅威脅原始報導，加拿大通訊社稿）",
+          "url": "https://www.ctvnews.ca/politics/article/trump-threatens-to-hike-tariffs-on-canadian-autos-steel-to-50-in-january/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:44Z",
+          "note": "站方自報發布 2026-08-24T16:43:41Z，是「1 月 1 日提高到 50%」貼文的初始報導，用於確認威脅最初出現的時間點"
+        },
+        {
+          "outlet": "CBC News（產業分析）",
+          "url": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:37Z",
+          "note": "站方自報發布 2026-12-28；含 Cox Automotive 分析師與美方車廠對 50% 關稅的判斷，屬跨邊產業面的佐證"
+        },
+        {
+          "outlet": "CBC News（美國大使表態）",
+          "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:48Z",
+          "note": "站方自報發布 2026-12-17T17:50:17Z；美國駐加大使霍克斯特拉說 1 月 1 日威脅應被「非常、非常認真」看待"
+        },
+        {
+          "outlet": "Global News",
+          "url": "https://globalnews.ca/news/12198682/donald-trump-tariffs-jan-1/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:37Z",
+          "note": "另一家加拿大媒體對 1 月 1 日關稅上調的整理報導，用來確認「尚未簽署行政命令」的狀態"
+        },
+        {
+          "outlet": "《北灣 Nugget》（North Bay Nugget）",
+          "url": "https://nugget.ca/news/ontario-watching-closely-as-jan-1-tariff-threat-approaches",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:59:37Z",
+          "note": "費德里 12 月 21 日對該報談 1 月 1 日準備工作（經濟發展團隊待命、民主黨 100 小時計畫、共和黨可能倒戈推翻否決），與 CTV 的報導互補"
+        }
+      ],
+      "body_zh": "美加貿易戰在年底回到最敏感的項目：汽車。CTV News 報導，美國總統川普在社群平台貼文揚言，自 2027 年 1 月 1 日起對所有加拿大車輛、卡車（不論大小）、汽車零組件與鋼材把關稅提高到 50%；報導同時寫明，截至目前他沒有簽署任何行政命令，這讓 1 月 1 日到底會不會真的生效成為問號。CTV 對這一路線的初始報導可追溯到 8 月 24 日的貼文，當時就是「50%、1 月 1 日」的口径；Global News 在 12 月底的整理報導同樣把這件事列為「正在逼近的上調」而非已生效的措施。\n\n安大略省的對應做法是直接去美國說客。據 CTV News 報導，安大略省經濟發展、就業創造與貿易廳長費德裡（Vic Fedeli）表示，他會在 1 月的大部分時間待在美國，到多個州與議員會面，「省長要求我去」；他說「我們會到好幾個美國州」，目標是讓議員理解關稅如何影響美國的日常物價。他把希望摆在 1 月 3 日宣誓就任的新國會與民主黨身上，說「很多議員有 100 天計畫，民主黨有 100 小時計畫，關稅是他們打算處理的三項之一」；他也說即使川普否決，「我們認為會有足夠的共和黨人支持推翻否決」，同時承認「希望從來不是計畫」。談到 50% 關稅對安大略車輛製造的影響，他說「這可能讓一切停下」，並說省裡在「保護安大略基金」裡已為關稅預留經費。\n\n美方產業界對同一措施的評估與加拿大方向一致。CBC News 的分析報導說，若川普真把對加拿大車輛、零組件與鋼材的稅率翻倍到 50%，喊疼的不只加拿大：Cox Automotive 分析師基婷（Erin Keating）稱這「等於是讓美國製造業吞下毒藥」，並說除少數公司有短期庫存可以撐之外，北美工廠可能進入「停擺」；報導指出，零組件跨境往返多次，任何針對零件的稅都會直接反映到美國車廠成本與新車售價上。美國駐加大使霍克斯特拉（Pete Hoekstra）則在 12 月 17 日對 CTV 節目說，加拿大應該把 1 月 1 日的威脅「非常、非常認真」看待，並說 1 月提高汽車關稅「機率很高」——這是美方官員少數公開承認此路徑可能成真的一段話。\n\n還有一層不確定性在談判桌上。CBC 與 CTV 都報導，加拿大總理卡尼（Mark Carney）沒有在最近一次 G20 峰會期間與川普舉行雙邊會談，加美貿易端由貿易部長勒布朗（Dominic LeBlanc）與美方代表進行「深入」討論、後續仍排定會談；至於美方是否在 1 月 1 日之前以「部分減免」或「以談判換延期」的方式處理，本批沒有可驗證的官方文件。新車價格與安大略廠的排程影響，目前也只有產業訪談與省府說法，沒有官方經濟影響評估，本批以推論呈現。",
+      "body_en": "The US-Canada trade war closed the year on its most sensitive product: cars. President Trump has posted a threat to raise tariffs on all Canadian cars, trucks \"both large and small\", automotive parts and steel to 50 per cent starting 1 January 2027, CTV News reported, noting that no executive order has been signed — which leaves it open whether the increase actually takes effect. CTV's original coverage of the threat dates to a 24 August post using the same \"50 per cent on 1 January\" formulation, and Global News' late-December wrap-up likewise describes the increase as looming rather than in force.\n\nOntario's response is to go lobby in the United States. Vic Fedeli, Ontario's Minister of Economic Development, Job Creation and Trade, told CTV News he will spend most of January in the United States, travelling to several states to meet lawmakers — \"the premier has asked me to\" — and to argue that the tariffs raise the cost of living for ordinary Americans. \"A lot of lawmakers have a 100-day plan. The Democrats have a 100-hour plan and tariffs are one of the three items they intend to cover,\" he said, placing hope in the new Congress sworn in on 3 January, and adding that even if Trump vetoes such legislation \"we think there will be enough Republican support to join the Democrats in overriding his veto\", while conceding \"hope is never a plan\". On what a 50 per cent duty would do to Ontario vehicle manufacturing he said: \"It could literally just stop everything,\" noting the province has money set aside for tariffs in its Protect Ontario Fund.\n\nUS industry assessments point the same way. CBC News reported that if the doubling on Canadian vehicles, parts and steel goes ahead, the pain would not stop at the border: Erin Keating, executive analyst at Cox Automotive, called it \"sort of like taking a poison pill for U.S. manufacturing\" and said that after a few weeks of backlog at some companies, plants across North America could come to a \"standstill\", given how many components cross back and forth. US Ambassador to Canada Pete Hoekstra told CTV on 17 December that Canada should take the 1 January threat \"very, very seriously\" and put the probability of January auto tariffs high — one of the few public acknowledgements by a US official that the path may be real.\n\nA third uncertainty sits at the negotiating table. CBC and CTV both report that Prime Minister Mark Carney held no bilateral meeting with Trump during the recent G20 summit, with trade minister Dominic LeBlanc carrying out \"in-depth\" talks and further sessions scheduled. Whether Washington converts the deadline into partial relief or a negotiation-linked delay cannot be verified from any official document available in this batch; the effects on new-car prices and Ontario plant schedules rest on industry interviews and the provincial government's own statements, and are presented as inference rather than established fact.",
+      "body_status": "查證紀錄：「1 月 1 日起提高到 50%」與「尚未簽署行政命令」兩項以 CTV News（加拿大通訊社稿，含 8 月 24 日初始報導與 12 月 29 日後續）與 Global News 兩家加拿大媒體交叉；費德里的 1 月行程、100 小時計畫、推翻否決預期與「可能讓一切停下」等引語出自 CTV 對他的專訪；美方產業影響引語出自 CBC News 對 Cox Automotive 分析師的訪談，大使霍克斯特拉的表態另有 CBC 12 月 17 日報導為據，兩者與 CTV 不同媒體、彼此獨立。G20 期間未舉行加美雙邊會談一點由 CBC 與 CTV 兩家報導支持。新車價格影響、省府補強措施的效果與 1 月 1 日是否真的生效，本批無官方文件或統計可驗證，內文明確寫為推論或待查。"
+    },
+    "N-11": {
+      "headline_zh": "空軍司令部證實：駐美 2 架 F-16V 在圖森地面滑行時相撞，機體受損、飛行員無恙",
+      "headline_en": "Taiwan's Air Force confirms two F-16V Block 20 jets damaged in a taxiing collision at Tucson; pilots unharmed",
+      "deck_zh": "空軍司令部 12 月 30 日表示，派駐美國莫里斯空中國民警衛隊基地的 2 架 F-16 BLK 20 型戰機（單座、雙座各 1 架），在美國當地時間 12 月 29 日 12 時 55 分例行訓練地面滑行時碰撞，機體受損、人員均安，肇因由美方專案調查；聯邦航空總署說航管先指示前方戰機停下，後方戰機隨後撞上其尾部",
+      "deck_en": "Taipei's Air Force Command said Wednesday that two F-16V Block 20 jets — one single-seat, one two-seat — based at Morris Air National Guard Base collided while taxiing during routine training at 12:55 local time on 29 December, damaging both aircraft with no injuries; the FAA said a controller had told the lead jet to stop before the trailing jet struck its tail",
+      "coverage": [
+        "中央社（CNA／Focus Taiwan，引述空軍司令部新聞稿）",
+        "美聯社（AP，稿件由美國廣播公司新聞網刊出）",
+        "聯邦航空總署（FAA，經中央社轉述的新聞稿說明）",
+        "亞利桑那州國民兵（經美聯社與地方媒體轉述）",
+        "《中國時報》（引述空軍司令部說明與現場經過）",
+        "azcentral（站方擋爬，未能取得內文）"
+      ],
+      "links": [
+        {
+          "outlet": "中央社（Focus Taiwan 英文版）",
+          "url": "https://focustaiwan.tw/politics/202612300003",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:49Z",
+          "note": "站方自報發布時間 2026-12-30T09:23:00+08:00，與記錄層時間戳一致；含空軍司令部新聞稿措辭與聯邦航空總署說明"
+        },
+        {
+          "outlet": "美國廣播公司新聞網（ABC News，引述美聯社）",
+          "url": "https://abcnews.go.com/US/wireStory/2-taiwanese-military-jets-catch-fire-after-colliding-139246881",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:38:50Z",
+          "note": "站方自報發布 2026-12-29T23:19:27Z；含現場起火、機場消防滅火、第 162 聯隊與塔台指示等美方端細節"
+        },
+        {
+          "outlet": "《中國時報》（即時新聞）",
+          "url": "https://www.chinatimes.com/realtimenews/20261230001325-260417",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:52:30Z",
+          "note": "寫出長機由我方飛官駕駛、僚機為美方飛官駕駛的細節，並引述空軍司令部新聞稿；該細節屬該報引述，尚無空軍司令部原文佐證"
+        },
+        {
+          "outlet": "美聯社（AP 原文）",
+          "url": "https://apnews.com/article/military-jets-collide-tucson-arizona-6a35443f1cb5f7b9892418469c336147",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:38:51Z",
+          "note": "站方擋爬，未取得內文；同一美聯社稿改以 ABC News 刊出版本逐字核對"
+        },
+        {
+          "outlet": "azcentral（《亞利桑那共和日報》體系）",
+          "url": "https://www.azcentral.com/story/news/local/arizona/2026-12-29/tucson-airport-f-16-collision-taiwan/",
+          "status": "restricted",
+          "status_code": "402",
+          "checked_at": "2026-12-30T09:50:25Z",
+          "note": "回 402（需訂閱付款），屬存取受限而非失效；本批未取得內文，記錄層所列「站方擋爬」在此如實修正為付費限制"
+        }
+      ],
+      "body_zh": "中華民國空軍司令部 12 月 30 日上午發布新聞稿證實，該軍派駐美國莫里斯空中國民警衛隊基地的 2 架 F-16 BLK 20 型戰機（單座、雙座各 1 架），在美國當地時間 12 月 29 日 12 時 55 分於例行訓練的地面滑行時發生碰撞，機體受損、人員均安，相關肇因現由美方專案調查中。中央社說，事故地點在亞利桑那州圖森，該基地與圖森國際機場共用跑道。空軍司令部的說明未公布受損程度與修復時程。\n\n美方單位的說法補上了地面過程。據中央社轉述聯邦航空總署發布的新聞稿，當時航管員指示前方那架 F-16 停下、讓另一架飛機先行，後方的 F-16 隨後撞上前方戰機的尾部。美聯社報導（由美國廣播公司新聞網刊出）說，碰撞發生在圖森國際機場、造成兩架飛機起火但無人受傷，機場消防人員撲滅火勢；亞利桑那州國民兵說，這 2 架戰機隸屬第 162 聯隊，那是一支飛 F-16、訓練美國與國際飛官的單位。聯邦航空總署說正在調查，通常會在下一個工作日公布初步報告，並強調目前掌握的資訊仍屬初步、可能變動。\n\n本地報導另外寫出兩架飛機的駕駛編組。《中國時報》引述空軍司令部的說明與機場端資訊報導，長機由我方飛官駕駛、僚機由美方飛官駕駛，兩機當時正準備起飛執行訓練，因有民航機起降，塔台要求兩架戰機等待；該報說我方飛官依指示煞車停下，美方飛官疑似未聽到指令，從後方撞上，當場造成戰機起火，兩名飛官立即逃生。「美方飛官疑似未聽到指令」這一句是該報引述的說法，空軍司令部的新聞稿與聯邦航空總署的聲明都只寫到「航管指示前方戰機停下、後機撞上尾部」，未指認誰失誤，也未說明通信是否正常，因此這部分屬單方轉述、尚無獨立驗證。\n\n這批戰機的脈絡是美方對台軍售與訓練安排。中央社指出，我方 F-16V（Block 20）是由原 F-16A/B 構型升級而來，與近年開始交機的新製 F-16V Block 70 不同；美聯社報導則說，台灣向美國採購 F-16 機隊、目前仍在等待 66 架 F-16V 的完整交機，飛官在美國接受該型機訓練。事故對交機時程與訓練排程的影響，本批未見空軍司令部或美方單位的公開說明，屬待查欄位。另需記錄一處時間差：記錄層把事件寫為 12 月 28 日，但空軍司令部新聞稿、中央社與美方單位的自報時間都指向美國當地時間 12 月 29 日中午，本批依來源自報的 12 月 29 日撰寫，日期差異留由編採在記錄層裁定。",
+      "body_en": "Taiwan's Air Force Command confirmed in a statement Wednesday morning that two of its F-16V Block 20 jets — one single-seat and one two-seat — based at Morris Air National Guard Base in the United States collided while taxiing during routine training at 12:55 local time on 29 December, damaging both aircraft and injuring no one, with the cause under a US-side investigation. CNA said the base shares runways with Tucson International Airport in Arizona; the statement did not quantify the damage or give a repair timeline.\n\nUS agencies supplied the ground sequence. In a press release quoted by CNA, the Federal Aviation Administration said an air traffic controller instructed the lead F-16 to stop to let another aircraft pass, after which the trailing F-16 struck the lead jet's tail. The Associated Press, carried by ABC News, reported that the collision at Tucson International Airport caused fires on both aircraft with no injuries, and that airport emergency crews extinguished them; the Arizona National Guard said both jets were assigned to the 162nd Wing, a pilot-training unit that flies F-16s for US and international students. The FAA said it is investigating, would normally publish a preliminary report on the next business day, and cautioned that the information available so far is preliminary and may change.\n\nLocal reporting added detail about who was flying. China News reported, citing the Air Force Command's account and airport information, that the lead aircraft was flown by a Taiwanese pilot and the wingman by a US pilot, that the two jets were preparing for take-off when the tower told them to hold for a commercial movement, and that the Taiwanese pilot braked as instructed while the US pilot apparently did not hear the instruction and struck the jet ahead. That attribution of fault is this newspaper's reporting alone: neither the Air Force Command statement nor the FAA release identifies who erred, and neither addresses whether radio communication functioned, so the point is recorded as a single-source account without independent verification.\n\nThe aircraft sit inside the US arms-sales and training framework. CNA noted Taiwan's F-16V (Block 20) fleet was upgraded from the original F-16A/B configuration and differs from the newly built F-16V Block 70 jets now being delivered, while AP said Taiwan bought its F-16 fleet from the United States and is still awaiting full delivery of an order for 66 F-16Vs, with pilots trained stateside. Neither air force nor US officials addressed the incident's effect on delivery or training schedules in material available to this batch. One date discrepancy is recorded here: the record layer lists the event as 28 December, while the Air Force Command statement and the US-side accounts all self-report 29 December local time, which is what this text follows — the record-layer entry is left for editorial adjudication rather than edited by this batch.",
+      "body_status": "查證紀錄：事故時間、地點、機型與「人員均安、肇因由美方調查」以中央社引述的空軍司令部新聞稿為主（自報時間與記錄層一致，屬一手來源），另以美聯社稿（ABC News 刊出版）與聯邦航空總署新聞稿轉述交叉核對「地面滑行相撞、兩機起火、無傷亡、第 162 聯隊」等事實，兩家以上一致。「長機我方飛官、僚機美方飛官」「美方飛官疑似未聽到指令」只有《中國時報》一家轉述，空軍司令部與聯邦航空總署版本均未指認失誤方，內文標為單方轉述、尚無獨立驗證。azcentral 回 402（需訂閱）、美聯社原文回 403，皆屬存取受限、非失效，保留標示但不引用。記錄層與來源自報的日期差（12 月 28 日對 12 月 29 日當地時間）如實記錄、未改動記錄層。"
+    },
+    "N-12": {
+      "headline_zh": "大氣河接連衝擊加州：新年連假面臨連續豪雨、內華達山脈上看 12 呎降雪，燒跡區接獲疏散警告",
+      "headline_en": "Back-to-back atmospheric rivers pound California into the New Year: flood warnings, up to 12 feet of Sierra snow, burn-scar evacuations",
+      "deck_zh": "國家氣象局洛杉矶與奧克斯納德辦事處說，12 月 29 日起一連數天的風暴會帶來 3 到 8 吋普遍降雨、山麓與山區可達 8 到 16 吋，降雪讓部分內華達山脈地點累計上看 12 呎；洛杉磯消防局對 Palisades、Hurst、Sunset 等燒跡區發布疏散警告，西埃拉麥德雷對伊頓火燒跡區下方山谷發布警告，文圖拉縣另對歷史低窪區發布警告",
+      "deck_en": "The National Weather Service office for Los Angeles and Oxnard put much of the state under flood watches from 30 December as successive storms deliver 3 to 8 inches of rain, 8 to 16 inches in foothills and mountains and up to 12 feet of snow in parts of the Sierra Nevada; Los Angeles Fire Department warned the Palisades, Hurst and Sunset burn scars, Sierra Madre warned canyons below the Eaton scar, and Ventura County warned historic flood-prone areas",
+      "coverage": [
+        "國家氣象局洛杉磯與奧克斯納德辦事處（NWS Los Angeles/Oxnard，預報討論與災警產品）",
+        "美國廣播公司新聞網洛杉磯台（ABC7 Los Angeles）即時風暴報導",
+        "KTLA（稿件由雅虎新聞刊出）",
+        "拉丁時報（Latin Times）",
+        "美聯社（AP，站方擋爬，未能取得內文）",
+        "加州州長緊急服務辦公室（Cal OES，官方入口頁）"
+      ],
+      "links": [
+        {
+          "outlet": "國家氣象局洛杉磯與奧克斯納德辦事處（預報討論 AFD）",
+          "url": "https://forecast.weather.gov/product.php?site=SGX&issuedby=LOX&product=AFD&format=CI&version=1&glossary=1",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:24Z",
+          "note": "官方產品頁，產品自報 251 PM PST Tue Dec 29 2026；洪水警-watch、冬季風暴 watch、強風 watch 的時段與分區逐條取自本產品"
+        },
+        {
+          "outlet": "美國廣播公司新聞網洛杉磯台（ABC7）即時風暴頁",
+          "url": "https://abc7.com/live-updates/atmospheric-river-bring-days-rain-southern-california-new-years-week/20202083/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:22Z",
+          "note": "站方自報更新 2026-12-30T07:07:09Z；含洛杉磯全市清理 5,000 個雨水篦子與西埃拉麥德雷疏散警告的生效時段"
+        },
+        {
+          "outlet": "KTLA（稿件由雅虎新聞刊出）",
+          "url": "https://www.yahoo.com/news/weather-news/articles/evacuation-warnings-issued-los-angeles-211751323.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:56Z",
+          "note": "站方自報 2026-12-29T21:17:51Z；寫出 Los Angeles 消防局的分區代碼、警告生效與解除時段，以及警方對高風險戶逐戶通知"
+        },
+        {
+          "outlet": "拉丁時報（Latin Times）",
+          "url": "https://www.latintimes.com/california-atmospheric-river-snow-flooding-travel-603657",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:56Z",
+          "note": "另一家對同一風暴系列的整理報導，含道路中斷與跨年活動影響；其「12 呎降雪」口徑與國家氣象局產品一致"
+        },
+        {
+          "outlet": "加州州長緊急服務辦公室（Cal OES）入口頁",
+          "url": "https://caloes.ca.gov/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:52Z",
+          "note": "官方入口頁可達；本次州級動員資源的具體數字與發布頁本批未定位到，因此資源調度細節未寫進全文"
+        },
+        {
+          "outlet": "美聯社（AP，風暴報導）",
+          "url": "https://apnews.com/article/extreme-weather-storm-atmospheric-river-california-ffe48bea22cfd558ddaefb13eaa188ce",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:40:18Z",
+          "note": "站方擋爬，未取得內文；搜索摘要顯示該稿寫到馬林縣 San Anselmo 一度發布疏散命令，此句未直接驗證、不寫入全文"
+        }
+      ],
+      "body_zh": "一連由大氣河供電的風暴從 12 月 29 日起推動進加州，把新年連假推入洪水、土石流與交通中斷的風險裡。據國家氣象局洛杉磯與奧克斯納德辦事處 12 月 29 日下午的預報討論，一道「顯著且可能危險」的風暴伴隨大氣河水氣進駐，該處對洛杉磯縣大部分區域發布洪水警戒（Flood Watch），時段從 12 月 30 日傍晚到 1 月 1 日深夜，並對聖貝納迪諾與文圖拉以東的山區發布冬季風暴警戒（週四傍晚到週六上午），同時對山脊與內陸地區發布強風警戒。\n\n雨量與雪量的預估是這波預報的重點。國家氣象局的產品與地方電視台整理的數字一致：洛杉磯縣與南加州多數地區在這波連續風暴中普遍累積 3 到 8 吋雨水，山麓與山區可達 8 到 16 吋，山區的雨勢短時可達每小時 2 吋；北边的內華達山脈則面臨暴雪與吹雪，部分地點到週末累計降雪上看 12 呎。美國廣播公司新聞網洛杉磯台說，多項山洪暴發警報可能同時出現，並強調這不是一場風暴，而是接連數場、把土壤含水推到飽和的組合，因此土石流與碎石流的門檻比平常低得多。國家氣象局的預報討論也提到，強烈的副熱帶噴流會帶來陣風，低地陣風可達每小時 45 哩，部分地區有 30% 的機率出現每小時 60 哩的強陣風。\n\n疏散與整備從燒跡區開始。據 KTLA 報導（雅虎刊出版本），洛杉磯消防局 12 月 29 日對 Palisades、Hurst、Sunset 三處火燒跡區發布疏散警告，從 12 月 30 日下午 6 時生效、至少維持到 1 月 2 日上午 8 時，受影響的分區包括 LFD-1081、1083、1085、1087、1089、1091、1092、1093、1095、1096、1097（Palisades）、0891（Mandeville）、0001-B（Hurst）、0835（Sunset）；警告區內被認定高風險的家戶，將由洛杉磯警方逐戶遞交疏散命令。西埃拉麥德雷市則對伊頓火燒跡區下方的北部山谷發布疏散警告，從 12 月 30 日上午 8 時到 1 月 2 日上午 8 時，並同步實施紅旗停車限制。文圖拉縣緊急服務單位另外對歷史性易淹水區域、12 月 1 日豪雨受損地點發布警告，包括 Ojai 以北的 Matilija 峽谷、North Fork 與 Camino Cielo，文圖拉市河的沿岸、Camarillo Springs 移動住宅社區、Oxnard 平原 Lewis 道路段與 Carlisle 峽谷。\n\n市政層面的防範措施包括清疏與沙包。美國廣播公司新聞網洛杉磯台報導，洛杉磯市長拉曼（Nithya Raman）說全市已在 70 個最易淹水的地點清理約 5,000 個雨水篦子，洛杉磯衛生與環境局執行長金羅培茲（Joone Kim-Lopez）說雖已達市定目標仍會持續清理；燒跡區與易淹水街廓的居民可到消防隊領免費沙袋。需要說明的是，截至本批查證，人员傷亡與實際積水深度仍無官方統一統計：有商業氣象媒體以「至少 2 人喪生」標題報導（本批實測被擋、未取得內文），此項數字未能從政府或警消單位驗證，本檔不採用，留待後續連結複核與人工查證。",
+      "body_en": "A series of atmospheric-river-fuelled storms moving into California from 29 December pushed the New Year holiday into flood, debris-flow and travel-disruption territory. In its forecast discussion issued at 2:51 p.m. PST on 29 December, the National Weather Service office for Los Angeles and Oxnard described a significant and potentially dangerous storm embedded in moist flow, kept a Flood Watch over most of Los Angeles County from the evening of 30 December through late Friday night, added a Winter Storm Watch for mountain zones from Thursday evening into Saturday morning, and posted High Wind Watches for ridgelines and interior areas.\n\nThe rainfall and snowfall outlooks drove the response. Across Los Angeles County and much of Southern California the sequence is expected to drop 3 to 8 inches of rain, with 8 to 16 inches in foothills and mountains and short-period rain rates near 2 inches per hour, while parts of the Sierra Nevada face blizzard conditions with totals reaching 12 feet by the weekend, figures carried consistently by the NWS product and by local stations including ABC7. The station stressed this is not one storm but several in succession, saturating soils so that mud and debris flows need far less rain than usual to start. The NWS discussion also noted a strong subtropical jet bringing gusty winds, with lowland gusts to 45 mph and a 30 per cent chance of gusts to 60 mph in places.\n\nEvacuation warnings began at the burn scars. The Los Angeles Fire Department warned the Palisades, Hurst and Sunset scars on 29 December, effective from 6 p.m. on 30 December until at least 8 a.m. on 2 January, covering zones LFD-1081, 1083, 1085, 1087, 1089, 1091, 1092, 1093, 1095, 1096 and 1097 in the Palisades area, 0891 in Mandeville, 0001-B at Hurst and 0835 at Sunset, with police to hand evacuation orders to high-risk homes inside the warning area, KTLA reported. Sierra Madre issued a warning for canyon neighbourhoods below the Eaton Fire scar over the same window, with red-flag parking restrictions attached. Ventura County's emergency services warned historically flood-prone ground and areas damaged in the 1 December downpours, including Matilija Canyon, North Fork and Camino Cielo north of Ojai, the Ventura River corridor in the city of Ventura, the Camarillo Springs mobile-home community, the Lewis Road stretch south of Pleasant Valley Road on the Oxnard Plain and the Carlisle Canyon area.\n\nCities moved on drainage and sandbags. Los Angeles Mayor Nithya Raman said crews cleared about 5,000 storm drains across 70 of the city's most flood-prone locations, and Joone Kim-Lopez, head of Los Angeles Sanitation and Environment, said work would continue past the target; residents near scars and flood-prone blocks could collect free sandbags at fire stations. One limit needs stating: as of this check there was no consolidated official tally of deaths or flood depths for this storm sequence. A commercial weather outlet ran a headline claiming at least two deaths, but its page blocked this batch's request and no government or fire-service source could confirm it, so that figure is not used here and is left for the next link-and-claim recheck.",
+      "body_status": "查證紀錄：警戒種類與時段逐條取自國家氣象局洛杉磯與奧克斯納德辦事處的官方預報產品（自報 2026-12-29 14:51 PST），雨量與雪量口徑另以 ABC7 與 KTLA（雅虎刊出版）兩家地方媒體交叉；疏散警告的分區代碼、生效與解除時段、警方逐戶遞交命令等細節以 KTLA 稿為主，西埃拉麥德雷的時段與洛杉磯清理 5,000 個雨水篦子以 ABC7 即時頁為主，拉丁時報作第三家核對。「至少 2 人喪生」出自商業氣象媒體標題，該頁本批回 403 取不到內文、也無警消或政府單位可驗證，故不採用並如實記錄。美聯社風暴稿回 403、azcentral 無相關稿，皆屬存取受限；加州州長緊急服務辦公室只取到官方入口頁，州級資源調度（救災引擎、急流救援隊數量）未見本批可驗證的發布頁，因此未寫入全文。"
+    },
+    "N-13": {
+      "headline_zh": "懷俄明州長戈登因一連串網路攻擊宣布緊急狀態，州府稱攻擊「非常複雜」並有AI 工具參與",
+      "headline_en": "Wyoming's governor declares a state of emergency after a string of cyberattacks that officials called \"very sophisticated\" and AI-assisted",
+      "deck_zh": "戈登 12 月 28 日簽署第 2026-0013 號行政命令，讓企業科技服務部可動用包括國民警衛隊在內的一切資源；州府說 12 月 8 日、9 日、20 日與 25 日共 4 波攻擊，其中 12 月 20 日打到薪資系統、12 月 25 日攻擊「非常複雜」且有助攻的人工智慧工具；州長辦公室與州務卿部分線上服務離線，技術單位證實部分個資外洩",
+      "deck_en": "Gov. Mark Gordon signed Executive Order 2026-0013 on 28 December, letting the Department of Enterprise Technology Services draw on all resources including the National Guard. The order lists four incidents on 8, 9, 20 and 25 December; officials said the 20 December attack hit the payroll system and the Christmas Day intrusion was \"very sophisticated\" and aided by AI tools. The governor's own website and some Secretary of State services stayed offline, and the state confirmed some personal data was taken",
+      "coverage": [
+        "懷俄明州州長辦公室（第 2026-0013 號行政命令與發布稿，經地方媒體全文轉載）",
+        "牛仔州日報（Cowboy State Daily）",
+        "County 17（轉載州長辦公室發布稿）",
+        "基奧瓦縣報導（Kiowa County Press，整理個資外洩與人力投入）",
+        "美國廣播公司新聞網（ABC News，稿件由地方電台系統轉載，本批連線逾時）",
+        "WYMT／wyo4news（站方擋爬，未能取得內文）"
+      ],
+      "links": [
+        {
+          "outlet": "牛仔州日報（Cowboy State Daily）",
+          "url": "https://cowboystatedaily.com/2026-12-28/wyoming-declares-state-of-emergency-over-cyberattacks-puts-national-guard-on-call",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:46:55Z",
+          "note": "站方自報發布 2026-12-28；4 波攻擊日期、CGI 薪資系統、CrowdStrike 12 月 9 日通報與網站離線清單均見本稿"
+        },
+        {
+          "outlet": "County 17（轉載州長辦公室發布稿）",
+          "url": "https://county17.com/2026-12-28/wyoming-governor-gordon-declares-state-of-emergency-after-cyber-attacks",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:43Z",
+          "note": "站方自報發布 2026-12-28T18:22:24Z；州長與企業科技服務部部長克萊因斯的發布稿引語逐字取自本稿"
+        },
+        {
+          "outlet": "基奧瓦縣報導（Kiowa County Press）",
+          "url": "https://www.kiowacountypress.net/content/wyoming-declares-cyberattack-emergency-after-personal-information-taken",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:50Z",
+          "note": "站方自報 2026-12-29；寫出「州府員工與民眾個資受影響、人數與類別未公布」、5 名國民警衛隊成員投入與約 6 名聯邦網路安全單位人力進駐"
+        },
+        {
+          "outlet": "懷俄明州州長辦公室（第 2026-0013 號行政命令 PDF，雲端檔案頁）",
+          "url": "https://drive.google.com/file/d/1-USaqCjHEHvn0XQV80s5YldtUjahpDMp/view",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:55Z",
+          "note": "地方媒體轉載州長發布稿時附上的官方命令檔連結；本批取回的是雲端檢視頁（內含檔案載入提示），命令條文文字改由三家轉載稿比對"
+        },
+        {
+          "outlet": "wyo4news（州長發布稿原文頁）",
+          "url": "https://wyo4news.com/news/governor-gordon-announces-state-of-emergency-designation-following-cyberattacks",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:42:27Z",
+          "note": "站方擋爬，未取得內文；命令名稱與州長引語改由 County 17 與牛仔州日報兩家轉載核對"
+        },
+        {
+          "outlet": "WSJM（轉載 ABC News 報導）",
+          "url": "https://wsjm.com/2026-12-29/wyoming-governor-declares-state-of-emergency-deploys-national-guard-after-string-of-cyberattacks",
+          "status": "timeout",
+          "status_code": "timeout",
+          "checked_at": "2026-12-30T09:40:19Z",
+          "note": "10 秒內未回應；該稿是唯一寫出「羅德島州法院系統被攻擊癱瘓、甘薩斯與馬里蘭也宣布緊急狀態」等跨州對照的版本，相關句子未列入全文"
+        }
+      ],
+      "body_zh": "懷俄明州州長戈登 12 月 28 日簽署第 2026-0013 號行政命令（標題為「針對多起網路事件的緊急狀態宣告」），對一連串攻擊州政府系統與委外廠商的網路事件宣布緊急狀態。據牛仔州日報與 County 17 轉載的州長發布稿，這道命令讓企業科技服務部能量「運用一切可用資源，包括懷俄明州國民警衛隊」，以支援已在進行的處置工作。戈登在發布稿中說：「我們眼前關於網路安全與更強大駭客能力現實，在過去幾個月已經顯著改變……懷俄明必須分析、排序並強化我們數位基礎設施的安全。隨著人工智慧快速演進並被惡意行為者使用，立法者現在必須重新評估我們手上有哪些工具、並取得未來需要的工具。」企業科技服務部部長克萊因斯（Jeff Clines）說：「州長這項果斷作為，能為團隊提供守護懷俄明科技系統所需的資源。」\n\n命令本身列出 4 起事件。據牛仔州日報與基奧瓦縣報導整理的命令內容：最早的事故在 12 月 8 日前後，州的薪資與財務系統委外供應商 CGI 因資料中心出現「可疑活動」而把系統下線；12 月 9 日，資安公司 CrowdStrike 通報企業科技服務部，指出一場影響州伺服器的「大規模利用事件」；12 月 20 日與 12 月 25 日州政府再遭攻擊，兩次都利用網頁伺服器與應用程式的弱點。州府說明，12 月 20 日那一波打到州的薪資系統，導致對廠商與承包商的付款延後；克萊因斯把 12 月 25 日那次描述為「非常複雜」，並說攻擊有人工智慧工具協助、駭客還試圖竊取保護機密網頁流量的憑證類工具。命令寫道，技術團隊自首次攻擊以來「晝夜工作」以控制影響，包括完成多輪修補、把系統下線以切斷存取、並重建系統移除弱點。\n\n對外可見的影響是網站與線上服務離線。州長發布稿與多家報導都提到，一連串攻擊迫使州把部分線上服務下線，其中包括州長自己的網站與州務卿的部分線上服務。第二個影響是個資：戈登在 12 月 28 日的記者會後確認「部分個人資料已被竊取」，克萊因斯說州府員工與一般民眾都受影響，但州府未公布涉及的人數與資料類別，並承諾會「個別、直接、即時」通知受影響者。投入處置的人力方面，報導說 12 月 28 日已有 5 名國民警衛隊成員開始協助，聯邦網路安全與基礎設施安全局也有約 6 名人員支援州國土安全單位的調查；州府同時把州國土安全部 納入啟動範圍。\n\n這起事件被放在「各州接连因網路攻擊宣布緊急狀態」的脈絡下報導，但跨州對照的部分本批未能驗證：有報導把懷俄明列為接連宣布緊急狀態的其中一州，並提到其他州的法院系統被攻擊癱瘓，但唯一寫出這些對照細節的轉載頁在本批 10 秒內未回應，因此本檔只記錄懷俄明州內的事實，不把「第 4 個宣布緊急狀態的州」這類排序寫成結論。州長辦公室發布的行政命令原始檔案以雲端連結提供，本批取回的是檔案檢視頁而非可解析的命令全文，命令條文以三家地方媒體的轉載內容交叉比對，未見彼此衝突，但若需逐條引用仍需由人能讀取該 PDF 後覆核。",
+      "body_en": "Wyoming Governor Mark Gordon signed Executive Order 2026-0013 on 28 December — a \"Declaration of Emergency for Multiple Cyber Events\" — after a string of attacks on state systems and a vendor. Per the Governor's release as carried by Cowboy State Daily and County 17, the order lets the Department of Enterprise Technology Services \"leverage all available resources, including Wyoming's National Guard\", to support work already under way. \"The realities before all of us regarding cybersecurity and enhanced hacking capabilities have shifted significantly in the last few months,\" Gordon said. \"Wyoming must analyze, prioritize, and strengthen the security of our digital infrastructure. With the rapid advancement of artificial intelligence and its use by bad actors, lawmakers must now reevaluate the tools we have and acquire the tools we will need for the future.\" ETS Director Jeff Clines said the move \"will help provide the resources our team needs to continue our work to safeguard Wyoming's technology systems\".\n\nThe order itself lists four incidents. As summarised by Cowboy State Daily and Kiowa County Press: on or about 8 December the state's payroll and financial-system vendor CGI took systems offline after \"suspicious activity in its data center\"; on 9 December the security firm CrowdStrike alerted ETS to a mass exploitation event affecting state servers; and on 20 and 25 December the state was hit again, both times exploiting web-server and application vulnerabilities. Officials said the 20 December round struck the state payroll system, delaying payments to vendors and contractors, and Clines described the Christmas Day intrusion as \"very sophisticated\" and assisted by artificial-intelligence tools, with attackers also attempting to steal the machine credentials that protect sensitive web traffic. The order says the ETS team has \"worked around the clock since the date of the initial attack\", completing multiple patches, taking systems offline to contain access and redeveloping systems to remove vulnerabilities.\n\nThe outward impact was offline services and exposed data. The Governor's release and multiple reports say a series of attacks forced some online services off the air, including the governor's own website and some Secretary of State services. Gordon later confirmed that personal information was taken; Clines said both state employees and members of the public were affected, though the state had not said how many people or which data categories, promising those affected would be notified \"individually, directly and promptly\". On manpower, reporting says five Wyoming National Guard members began assisting on 28 December and about six personnel from the federal Cybersecurity and Infrastructure Security Agency are helping the state's Homeland Security department with the investigation.\n\nThis episode has been framed inside a wider pattern of states declaring emergencies over cyberattacks, but that cross-state comparison could not be verified here: the only version carrying those details timed out after 10 seconds in this batch, so this file records only Wyoming's own facts and does not assert a ranking such as \"the fourth state to declare an emergency\". The order's primary PDF is linked through the Governor's release as a cloud-file page; this batch retrieved the viewer rather than a parseable copy of the order, so the clauses were cross-checked across three local outlets' reprints, which did not conflict, though verbatim citation of the order still needs a human able to open the PDF.",
+      "body_status": "查證紀錄：行政命令編號、簽署日期（12 月 28 日）、4 起事件日期與 12 月 8 日 CGI 事件、12 月 9 日 CrowdStrike 通報等，以州長辦公室發布稿的三家轉載（牛仔州日報、County 17、基奧瓦縣報導）交叉，三者內容一致；州長與克萊因斯的引語逐字取自轉載稿，未見彼此用詞衝突。「12 月 25 日攻擊非常複雜且有人工智慧工具協助」出自克萊因斯在 12 月 28 日記者會的說法，屬州府單方認定，未見獨立資安單位證實；個資外洩涉及人數與類別州府未公布，屬待查。「5 名國民警衛隊成員、約 6 名聯邦網路安全單位人員」只有基奧瓦縣報導一家寫出具體數字，尚無第二家驗證。命令原始 PDF 以雲端連結呈現、本批取回檢視頁，條文未逐字引用；wyo4news 回 403、轉載 ABC News 的頁面連線逾時，皆屬存取受限而非失效，跨州對照細節因此不寫入全文。"
+    },
+    "N-14": {
+      "headline_zh": "聯邦法官認定：川普讓華爾街付費先讀 Truth Social 貼文「很可能」違反憲法",
+      "headline_en": "Federal judge finds Trump's paid early access to Truth Social posts for Wall Street likely unconstitutional",
+      "deck_zh": "紐約南區聯邦法院法官奧特肯裁定，川普媒體公司販售「Truth API」、讓華爾街業者的每月最高 10 萬美元在公眾之前取得可能影響市場的貼文，「構成對政府資訊的差別取得體系」，很可能同時牴觸憲法第一與第五修正案；法官暫未發出禁制令，留待兩造就救濟範圍再行陳報",
+      "deck_en": "US District Judge J. Paul Oetken ruled that Truth Media's \"Truth API\" — charging Wall Street firms up to USD 100,000 a month for posts ahead of the public — is \"a system of preferential access to governmental information\" likely violating the First and Fifth Amendments; he withheld an injunction pending further briefing on remedy",
+      "coverage": [
+        "美聯社（AP，稿件由雅虎新聞刊出）",
+        "《綜藝》（Variety）（裁定要點與四項結論整理）",
+        "《TheWrap》（稿件由雅虎新聞刊出）",
+        "白宮（發言人 Lauren Bis 聲明）",
+        "美國有線電視新聞網（CNN，本批以重組網址試取回 404，未能定位其報導頁）",
+        "紐約南區聯邦法院紀錄站 CourtListener（案號 1:26-cv-06867-JPO，第 103 號裁定）"
+      ],
+      "links": [
+        {
+          "outlet": "CourtListener（第 103 號裁定書 PDF，69 頁）",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.670362/gov.uscourts.nysd.670362.103.0.pdf",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:56:22Z",
+          "note": "裁定書原件（Case 1:26-cv-06867-JPO, Document 103, Filed 12/29/26），本批取回的是 PDF 二進位檔、未逐頁解析文字，引語仍以法院紀錄頁的摘要文字與三家報導為準"
+        },
+        {
+          "outlet": "CourtListener（The Intercept Media, Inc. v. Trump 案紀錄，第 103 號裁定）",
+          "url": "https://www.courtlistener.com/docket/74637796/103/the-intercept-media-inc-v-trump",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:56:19Z",
+          "note": "法院紀錄頁含裁定摘要與全文文字：駁回被告的駁回動議、被告應於裁定公布後 14 天內提出答辯、准許原告司法認知聲請、禁制令之聲請待兩造就範圍補行陳報後再裁，補充簡狀以 15 頁為限、於 2027 年 1 月 15 日前提出；由奧特肯法官於 2026-12-29 簽署"
+        },
+        {
+          "outlet": "美聯社（稿件由雅虎新聞刊出）",
+          "url": "https://www.yahoo.com/news/politics/articles/judge-president-trump-likely-violates-210208115.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:25Z",
+          "note": "站方自報 2026-12-29T21:02:08Z；含奧特肯引語、當事人與被告名單、白宮發言人回應與「不願發出禁制令」的理由"
+        },
+        {
+          "outlet": "《綜藝》（Variety）（稿件由雅虎新聞刊出）",
+          "url": "https://www.yahoo.com/news/politics/articles/judge-rules-trump-media-offering-211420717.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:52:30Z",
+          "note": "逐條列出法院對 Truth API 的四項違憲疑慮，並寫出兩造下一步陳報的日期（1 月 15 日）"
+        },
+        {
+          "outlet": "《TheWrap》（稿件由雅虎新聞刊出）",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-selling-preferential-access-truth-214912100.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:55Z",
+          "note": "另一家娱乐產業媒體對同一裁定的整理，用來確認「第一與第五修正案」的表述不是單一來源"
+        }
+      ],
+      "body_zh": "紐約南區聯邦法院法官奧特肯（J. Paul Oetken）12 月 29 日裁定，美國總統川普讓華爾街業者在公眾之前先看到 Truth Social 貼文、此事「很可能」違反憲法。據美聯社報導，華爾街業者的每月最高代價是 10 萬美元，換取在公開之前取得可能影響市場的貼文；奧特肯在書面裁定中援引 40 年前聯邦上訴法院一個判決，該判決談到「讓政府壟斷公共資訊之傳播所固有之弊病」，並把川普提供的專屬服務類比為那個判決所禁止的情形。川普是 Truth Social 母公司川普媒體與科技集團（TMTG）的最大股東。\n\n裁定把這個服務放進國家行為的框架。據《綜藝》（Variety）刊出的整理，法院認為川普的私人事業與政府之間存在「共同行為」，因此把 Truth API 帶入憲法審查，並認為被告「透過只把政府資訊導向 Truth API 的付費層級」構成了可訴的行為。報告原告提出的四點都成立：Truth API（1）侵害他們平等取得政府資訊的權利，（2）在公共場域設下時空方式限制卻缺乏正當政府利益，（3）對「免于被迫補貼言論」的權利構成違憲條件，（4）建立了一套違反平等保護基本原則的政府資訊差別取得體系。《TheWrap》的整理同樣把結論寫為很可能牴觸第一與第五修正案，兩家對裁定主文的描述一致。\n\n這場訴訟由 The Intercept Media Inc. 與「新聞自由基金會」（Freedom of the Press Foundation）提起，被告包括川普本人、白宮副幕僚長斯卡維諾（Daniel Scavino）、總統助理哈普（Natalie J. Harp）、總統行政辦公室與白宮辦公室。原告在 8 月於曼哈頓提起訴訟，請求法院阻止川普透過 Truth Social 公司的付費服務從其政策貼文獲利；該服務名為 Truth API，於 8 月開始提供，讓訂閱者在其他所有人之前取得關於戰爭、關稅等政策的可能影響市場的貼文。被告主張延後優勢最多只有 50 毫秒、傷害微不足道，奧特肯認為被告「錯了」；原告則舉證差距至少有好幾秒。報導說，如果領先 17 秒，訂閱 Truth API 的記者可以看完貼文、發布一則短貼文、並取得公眾的注意、讀者與信任。\n\n救濟範圍還沒定。法院紀錄顯示，奧特肯駁回被告的駁回動議、准許原告的司法認知聲請，並要求被告在裁定公布後 14 天內提出答辯；他沒有走到原告要求的那一步——也就是在 Truth API 運作期間禁止總統在 Truth Social 發布公告——而是把禁制令之声請暫緩裁決，要兩造就「預期禁制令的範圍」在 2027 年 1 月 15 日前各提一份不超過 15 頁的補充簡狀。原告委託的代理團隊包含公民責任與道德調查中心（CREW）、耶魯法學院媒體自由與資訊取得診所、公益倡議組織 Public Integrity Project 與 Altshuler Berzon 律師事務所（依《綜藝》報導）。白宮發言人比斯（Lauren Bis）說這份裁定是「試圖控制總統如何與美國民眾溝通的野蠻侵入」，並說「我們會上訴，並相信自己會勝訴」；她同時點出奧特肯是由前總統歐巴馬任命。證券交易委員會透過發言人拒絕對此評論。新聞自由基金會倡議主管斯特恩（Seth Stern）說，法官拒絕「川普把總統職位變成他的個人儲蓄罐、出售他自己於任內製造的新聞的優先取得權」的做法「完全正確」，並指出裁定就在川普用 Truth Social 宣布轟炸古巴的隔天作出、付費業者比所有人更早知道攻擊消息。這段把古巴空襲與付費取得連結起來的說法出自原告方主張，本批未見法院在裁定中採認，屬單方論述。",
+      "body_en": "US District Judge J. Paul Oetken in Manhattan ruled on 29 December that President Donald Trump is likely violating the Constitution by letting Wall Street firms pay up to USD 100,000 a month to see market-moving Truth Social posts before the public, the Associated Press reported. In a written ruling Oetken cited a federal appeals court decision from 40 years ago referring to the \"evils inherent in allowing government to create a monopoly over the dissemination of public information in any form\", and likened the exclusive service offered by Trump — the largest shareholder of Trump Media & Technology Group, Truth Social's parent — to precisely what that court sought to prohibit.\n\nThe ruling places the product inside state action. As summarised in Variety's account of the order, the court found that Trump's private company \"engages in joint activity\" with the government, bringing Truth API within constitutional scrutiny, and that defendants \"engage in actionable conduct by exclusively channeling governmental information to the preferential strictures of Truth API\". Plaintiffs, the judge wrote, demonstrated that the service (1) violates their right to equal access to governmental information, (2) instantiates a time, place and manner restriction in a public forum without any cognisable government interest, (3) imposes unconstitutional conditions on the right to be free of compelled subsidisation of speech, and (4) implements \"a system of preferential access to governmental information in violation of basic precepts of equal protection\". TheWrap described the same holding as a likely breach of the First and Fifth Amendments, so the characterisation of the ruling rests on more than one outlet.\n\nThe case was brought by The Intercept Media Inc. and the Freedom of the Press Foundation against Trump, White House deputy chief of staff Daniel Scavino, presidential aide Natalie J. Harp, the Executive Office of the President and the White House Office. Filed in Manhattan in August, it sought to stop Trump profiting from a paid service his social-media company began offering in August that delivered his posts on war, tariffs and other policy ahead of everyone else. Defendants argued the head start was at most 50 milliseconds and the harm too slight; Oetken said they were \"mistaken\", and plaintiffs pointed to evidence of at least a several-second gap. Reporting noted that with a seventeen-second head start a subscribed reporter could read the post, publish a short-form social media post and capture the public's attention, readership and trust.\n\nThe remedy is still open. Oetken declined to go as far as the plaintiffs asked — barring Trump from posting on Truth Social while the service operates — saying the precise scope of an injunction requires additional briefing; The court record shows Oetken denied defendants' motion to dismiss, granted plaintiffs' motion for judicial notice, ordered defendants to answer within 14 days, and deferred the preliminary-injunction motion pending supplemental briefing — 15-page briefs are due on or before 15 January 2027. White House spokeswoman Lauren Bis called the ruling \"an outrageous intrusion ... to try and control how the President communicates with the American public\", noting Oetken is an Obama appointee, and said \"we will appeal and are confident we will prevail\". The Securities and Exchange Commission declined to comment through a spokesperson. Seth Stern, chief of advocacy at the Freedom of the Press Foundation, said the judge was \"exactly right to reject Trump's attempt to turn the presidency into his personal piggy bank\" by selling early access to news he creates, adding that the ruling landed the day after Trump used Truth Social to announce the bombing of Cuba, so paying customers learned of the strikes first. That linkage between the Cuba announcement and the paid feed is the plaintiffs' framing; the ruling itself did not adopt it, and it is reported here as advocacy, not a judicial finding.",
+      "body_status": "查證紀錄：裁定日期、法官姓名與職位、每月 10 萬美元、當事人與被告名單、白宮發言人回應、拒發禁制令的理由，以美聯社稿（雅虎刊出版）為主，另以《綜藝》（Variety）與《TheWrap》兩家整理稿交叉核對四項違憲結論與第一、第五修正案的表述，三家一致。「領先至少數秒」與「50 毫秒之辯」兩組數字分屬原告與被告主張，內文已寫明是雙方各自的主張而非法院認定。「付費者比所有人更早知道古巴攻擊」出自新聞自由基金會的聲明，法院未採認，屬單方論述。裁定原文 PDF 本批未取到可直接解析的連結，因此逐字引語僅限三家報導共同出現的部分；搜索結果所列 CNN 報導頁以重組網址實測回 404，屬本批重組失敗、非來源消失，原始位址留待後續複核。 記錄層所列 CBS News 連結與搜索結果中的 CNN 報導頁，本批以重組網址試取回 404，屬網址重組失敗而非來源消失，因此不列入連結清單；裁定內容改由美聯社稿（雅虎刊出版）、《綜藝》（Variety）與《TheWrap》三家整理交叉。 裁定主文（駁回駁回動議、14 天內答辯、准許司法認知、禁制令待補充簡狀、15 頁上限與 2027 年 1 月 15 日期限、由奧特肯於 2026-12-29 簽署、裁定書共 69 頁）改以法院紀錄站 CourtListener 的案號 1:26-cv-06867-JPO 第 103 號文件為一手依據，與三家報導一致；裁定書 PDF 本批取回但未逐頁解析，因此書中較長的段落未直接引用。原告代理團隊名單出自《綜藝》報導，屬單一來源。"
+    },
+    "N-15": {
+      "headline_zh": "謝恩鮑姆回應川普：墨西哥「正在做我們的工作」，合作不等於不在古巴議題上表態",
+      "headline_en": "Sheinbaum answers Trump: Mexico is \"doing our job\", and cooperation does not mean silence on Cuba",
+      "deck_zh": "在川普說墨西哥「完全被毒販集團控制」、她「應該管好自己的事」之後，謝恩鮑姆 12 月 29 日在晨間記者會說，安全合作不意味著對分歧保持沉默，墨西哥「正在做我們的工作」；她同時重申對古巴的立場來自憲政外交原則，並說將在 1 月第二週公布年度治安成果",
+      "deck_en": "After Trump said Mexico is \"totally controlled by the cartels\" and that she \"should mind her own business\", Sheinbaum told her morning news conference on 29 December that security cooperation \"does not imply keeping silent about differences\", that \"we are doing our job\", and that her Cuba position follows Mexico's constitutional foreign-policy principles; she said her annual public-security report would come in the second week of January",
+      "coverage": [
+        "《理由報》（La Razón）",
+        "SDP Noticias",
+        "拉丁時報（Latin Times）",
+        "CubaHeadlines（整理墨方聲明與措辭）",
+        "《Triuna 新聞》墨西哥版（tribuna.com.mx，引述謝恩鮑姆原話）"
+      ],
+      "links": [
+        {
+          "outlet": "《理由報》（La Razón）",
+          "url": "https://razon.com.mx/mexico/2026-12-30/estamos-haciendo-nuestro-trabajo-sheinbaum",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:45:00Z",
+          "note": "標題即「Estamos haciendo nuestro trabajo」；寫出「安全合作不意味在古巴議題上沉默」與 1 月第二週公布治安成果的規画"
+        },
+        {
+          "outlet": "SDP Noticias",
+          "url": "https://www.sdpnoticias.com/internacional/deberia-ocuparse-de-sus-asuntos-trump-responde-a-sheinbaum-por-cuba",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:44:57Z",
+          "note": "站方自報發布 2026-12-28T15:38:14Z；記錄川普「應該管好自己的事」談話的現場脈絡（記者會提問），與記錄層時間戳屬同一事件不同稿次"
+        },
+        {
+          "outlet": "拉丁時報（Latin Times）",
+          "url": "https://www.latintimes.com/trump-sheinbaum-cartel-land-operation-threat-603566",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:42:20Z",
+          "note": "寫出謝恩鮑姆「墨西哥未收到美方可能介入的任何資訊或警告」與其對主权原則的表述，屬英文端第二家來源"
+        },
+        {
+          "outlet": "CubaHeadlines",
+          "url": "https://www.cubaheadlines.com/articles/349400",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:40:50Z",
+          "note": "站方自報 2026-12-29T04:00:47Z；把墨方立場寫為「strong opposition」與要求「無條件尊重古巴主權與領土完整」，並提到墨外交部第 276/2026 號聲明"
+        },
+        {
+          "outlet": "Tribuna（墨西哥網路媒體 tribuna.com.mx）",
+          "url": "https://tribuna.com.mx/mexico/2026-12-29/sheinbaum-responde-a-trump-tras-posicionamiento-sobre-cuba-nos-estamos-encargando-del-narcotrafico_740480",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T09:59:40Z",
+          "note": "站方擋爬，未取得內文；搜索摘要顯示其標題引用「Nos estamos encargando」，與《理由報》的「Estamos haciendo nuestro trabajo」為不同句式，故全文只採用可讀取的兩家"
+        }
+      ],
+      "body_zh": "墨西哥總統謝恩鮑姆 12 月 29 日在晨間記者會回應美國總統川普前一天的指涉。据《理由報》報導，她說「我們正在做我們的工作」，並強調安全事務上的雙邊合作並不意味著要對分歧保持沉默；她把墨美關係拆成兩條並行的線：一條是反組織犯罪的合作與成果，另一條是墨西哥在國際事務上的立場表達。她也宣布，將在 1 月第二週公布今年的治安成果與 2027 年工作規画，把重點放在持續降低暴力與強化執法機制的能量。\n\n會談的起因是川普在空襲古巴後對她的公開回應。SDP Noticias 報導，川普在海湖莊園被記者問到謝恩鮑姆譴責美方干預古巴時說，她是他「朋友、非常好的人」，但「應該管好自己的事，因為墨西哥完全被毒販集團控制」；拉丁時報也寫到同一場記者會中他把海上毒品流量稱「下降 97%」、並說接下來「要在陸地上行動」。對「美方是否可能像對古巴那樣對墨西哥境內的毒販首腦動手」這個問題，拉丁時報報導，謝恩鮑姆說墨西哥沒有任何資訊、也沒有任何警告讓人可以推測會有美方介入，並強調雙邊安全合作是在墨西哥設定的原則下進行，其中包含尊重國家主權。\n\n在古巴議題上，她沒有退讓。CubaHeadlines 整理說，謝恩鮑姆政府對攻擊表達「強烈反對」，要求「無條件尊重古巴的主權與領土完整」，並呼籲聯合國介入維護和平；《理由報》報導說，她重申墨西哥對古巴的立場來自歷史與憲政原則，包括民族自決與不干涉，並提到她與古巴總統狄亞士－卡奈爾通過話，對方強調國際團結的重要性。她也舉出兩段墨西哥外交史的先例，用來解釋為何在壓力下仍要發聲；報導另說，古巴總統公開透過社群訊息感謝謝恩鮑姆在美方攻擊後對古巴的支持。墨方對古巴的具體援助項目與數量，本批未見可驗證的官方統計；墨國外交部被點名的第 276/2026 號聲明，本批在墨國外交部官網未能定位（官網首頁可達但找不到該文件），因此聲明內容以 CubaHeadlines 轉述為準，屬單一來源、待後續複核。\n\n政治上的難題被她自己講了出來。《理由報》與 SDP Noticias 都報導，墨西哥同時是美國的安全合作對象與關稅威脅的目標，而美方今年已對向古巴輸油的國家祭出惩罚性關稅，墨西哥也在被點名之列；她選擇以「我們正在做我們的工作」回應，把重點放在可被數字檢驗的治安成果，而不是在言辞上升級。這份策略能不能撐過 1 月的關稅與「陸上行動」壓力，目前只能算是觀察中的問題，本批沒有任何可驗證的前瞻依據可引用。",
+      "body_en": "Mexican President Claudia Sheinbaum answered President Donald Trump the next morning at her daily news conference. \"We are doing our job,\" she said, according to La Razón, adding that bilateral cooperation on security \"does not imply keeping silent\" about differences, and separating the relationship into two parallel tracks: cooperation against organised crime, and Mexico's right to state its own position internationally. She also said her administration would publish the year's public-security results and the 2027 work plan in the second week of January, framing the goal as continuing to reduce violence and strengthen institutional capacity.\n\nThe exchange began with Trump's remarks after the Cuba strikes. SDP Noticias reported that, asked at Mar-a-Lago about Sheinbaum's condemnation of US intervention in Cuba, Trump called her \"a friend\" and \"a very nice person\" but said she \"should mind her own business, because Mexico is totally controlled by the cartels\". The Latin Times, covering the same news conference, noted his claim that sea-borne drug flows were \"97 per cent down\" and his statement that the campaign would now move onto land. Asked whether Washington could use the same national-security argument against cartels inside Mexico, Sheinbaum said Mexico had no information, no warning and nothing that would suggest a US intervention, and stressed that bilateral security cooperation proceeds under principles Mexico itself has set, including respect for national sovereignty.\n\nOn Cuba she did not move. CubaHeadlines summarised the Mexican government's position as \"strong opposition\" to the attack, demanding \"unconditional respect for the sovereignty and territorial integrity of Cuba\" and calling on the United Nations to act for peace. La Razón reported that she restated Mexico's stance as grounded in historical and constitutional principles, including self-determination and non-intervention, and said she had spoken by phone with Cuban President Miguel Díaz-Canel, who stressed the importance of international solidarity; the paper also noted she cited two episodes of Mexican diplomatic history to explain why Mexico speaks out under pressure, and that Díaz-Canel publicly thanked her for Mexico's backing after the strikes. Concrete Mexican aid items and volumes were not available in verifiable official statistics this batch, and the Statement No. 276/2026 attributed to Mexico's foreign ministry could not be located on the ministry's own site (the homepage is reachable but the document was not found), so that attribution rests on a single source pending re-check.\n\nSheinbaum also named the political bind. La Razón and SDP both note that Mexico is simultaneously a US security partner and a target of tariff threats, and that Washington has already imposed punitive tariffs on countries that ship oil to Cuba, Mexico among them. Her answer — \"we are doing our job\" — shifted emphasis to measurable public-security results rather than escalating rhetoric. Whether that holds through January's tariff deadline and the threat of land operations is an open question; this batch found no verifiable basis for any forward-looking assessment, so none is offered.",
+      "body_status": "查證紀錄：謝恩鮑姆「我們正在做我們的工作」與「合作不等於沉默」兩句以《理由報》為主、SDP Noticias 與拉丁時報兩家交叉；川普「應該管好自己的事」「完全被毒販集團控制」「97%」「要在陸地上行動」由 SDP Noticias 與拉丁時報兩家獨立轉述，但「97%」查無獨立數據可對接，屬單方宣稱（另一處記載見本洲 N-04）。「墨西哥未收到美方介入的任何資訊或警告」出自拉丁時報對記者會的報導，屬她本人的說法。「強烈反對」與「無條件尊重主權」等措辭以 CubaHeadlines 整理為據，墨國外交部第 276/2026 號聲明在其官網未定位到，屬單一來源、待後續複核。墨古兩者通話與狄亞士－卡奈爾感謝的內容只有《理由報》一家寫出細節，尚無第二家或官方通稿驗證；1 月第二週公布治安成果為她本人宣布的規画，屬未來事项。"
+    }
+  }
+}

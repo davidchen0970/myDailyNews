@@ -1,0 +1,1132 @@
+{
+  "stories": {
+    "A-01": {
+      "headline_zh": "英國通報兩起油輪中彈：荷姆茲海峽一艘遭不明彈體擊中、沙烏地吉贊煉油廠泊地一艘",
+      "headline_en": "UKMTO reports tankers struck in Strait of Hormuz and at Saudi Arabia's Jazan refinery berth",
+      "deck_zh": "英國海事貿易行動處接連發布兩則通報：一艘油輪 12 月 29 日以進港航渡通過荷姆茲海峽時被不明彈體擊中，另一艘 12 月 30 日 01:46 UTC 在沙烏地吉贊煉油廠泊地中彈；兩起事件船員均報平安、未見環境影響，該處未公布船名，也未指認攻擊方",
+      "deck_en": "Two UKMTO advisories within hours: a tanker hit by an unknown projectile on inbound transit through Hormuz on 29 December, and another struck at the Jazan refinery berth at 01:46 GMT on 30 December; crews reported safe, no environmental impact, vessel identities and responsibility undisclosed",
+      "coverage": [
+        "英國海事貿易行動處（UKMTO，官方通報彙整頁站方擋爬）",
+        "路透社（Reuters，稿件由沙特《阿拉伯新聞》刊出）",
+        "安那杜通訊社（Anadolu Agency）",
+        "法新社（AFP，稿件由《印度教徒報》刊出）",
+        "《杜拜灣報》（Gulf News 戰爭即時報導網）",
+        "巴基斯坦《新聞報》（The News International，引述伊朗革命衛隊海軍聲明）",
+        "《德干先驅報》英文版（Deccan Chronicle）",
+        "《土耳其今日》（Türkiye Today）"
+      ],
+      "links": [
+        {
+          "outlet": "英國海事貿易行動處（UKMTO）通報彙整頁",
+          "url": "https://www.ukmto.org/latest-information/advisories",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:20:28Z",
+          "note": "站方以防火牆擋爬，本批取不到內容；通報文字改由三家媒體稿件逐字轉述後交叉比對"
+        },
+        {
+          "outlet": "沙特《阿拉伯新聞》（Arab News，引述路透社）",
+          "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:30Z",
+          "note": "站方自報發布時間 2026-12-29T22:20:24Z，與記錄層時間戳一致"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/middle-east/tanker-struck-by-unknown-projectile-at-saudi-arabia-s-jizan-refinery-ukmto/4175190",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:34Z",
+          "note": "吉贊事件時刻寫為 0146 GMT，與《杜拜灣報》的阿聯酋時間上午 5 時 46 分相符"
+        },
+        {
+          "outlet": "《印度教徒報》（The Hindu，引述法新社）",
+          "url": "https://www.thehindu.com/news/international/tanker-at-saudi-refinery-hit-by-projectile-maritime-agency/article71871453.ece",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:35Z",
+          "note": "逐字引用英國海事貿易行動處在社群平台的通報，並給出吉贊煉油廠產能與位置"
+        },
+        {
+          "outlet": "《杜拜灣報》（Gulf News）戰爭即時報導網",
+          "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:35Z",
+          "note": "唯一寫出通報編號（荷姆茲 279-26、吉贊 280-26）的來源，編號部分尚無第二家驗證"
+        },
+        {
+          "outlet": "巴基斯坦《新聞報》（The News International）",
+          "url": "https://tribune.com.pk/story/2648098/irans-revolutionary-guard-navy-says-2-tankers-caught-fire-in-strait-of-hormuz",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:35Z",
+          "note": "伊朗革命衛隊海軍聲明的轉述來源，屬單方說法，聲明未附船名、原因或傷亡"
+        },
+        {
+          "outlet": "《德干先驅報》英文版（Deccan Chronicle）",
+          "url": "https://www.deccanchronicle.com/world/tanker-hit-by-unidentified-projectile-at-saudi-arabias-jazan-refinery-2018621",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:21:02Z",
+          "note": "以「未辨識的彈體」描述吉贊事件，用詞與安那杜通訊社、法新社一致"
+        },
+        {
+          "outlet": "《土耳其今日》（Türkiye Today）",
+          "url": "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:16:49Z",
+          "note": "補充胡塞發言人薩雷點名的 4 处目標與吉贊港區泊位規模；泊位數字僅此一家，尚無第二家驗證"
+        }
+      ],
+      "body_zh": "英國海事貿易行動處在不到一天內接連通報兩起油輪遭彈體擊中的事件，一起發生在荷姆茲海峽，另一起發生在沙烏地阿拉伯西南部紅海海岸的吉贊煉油廠泊地。\n\n沙特《阿拉伯新聞》引述路透社報導，英國海事貿易行動處接獲通報，一艘油輪 12 月 29 日以進港航渡通過荷姆茲海峽時遭不明彈體擊中；該處援引「經查證的消息來源」說，船員全數平安，未見環境影響。《杜拜灣報》的戰爭即時報導網寫明這起事件見於該處第 279-26 號事件通報，同一編號在本批查證中只有這一家寫出，尚無獨立驗證。\n\n第二起在 12 月 30 日發生。安那杜通訊社報導，英國海事貿易行動處在通報中指出，停靠在吉贊煉油廠泊地的一艘油輪於 01:46 UTC 遭不明彈體擊中，船員報平安、未見環境影響；該處未說明船舶識別，也未指認攻擊方，僅建議過往船舶提高警覺並回報可疑動態。法新社稿件同樣寫出該處在社群平台的原文：「經查證的消息來源回報一艘油輪遭不明彈體擊中，船員全數平安，未發現環境影響。」《杜拜灣報》把這起事件對到第 280-26 號通報，並把時刻寫為阿聯酋時間上午 5 時 46 分、沙烏地時間上午 4 時 46 分，與安那杜通訊社的 01:46 UTC 相符；《德干先驅報》英文版也以「未辨識的彈體」描述同一事件。\n\n吉贊煉油廠的位置與規模決定了這起事件的敏感度。法新社報導，這座煉油廠位於紅海海岸、距離葉門邊界約 70 公里，是國家石油公司沙烏地阿美的重要下游工業園區之一，依該公司資料每日可處理原油 400,000 桶，產品包括汽油、超低硫柴油與石化原料。《土耳其今日》（Türkiye Today）另稱該廠港區設有 3 座油輪泊位與可停靠超大型油輪的外海碼頭，這一項細節在本批未取得第二家獨立來源。法新社同時指出，自今年夏季衝突再起，沙烏地持續轟炸胡塞武裝控制區，胡塞則以能源設施、機場與高層建築為報復目標，並在紅海沿岸奪取新地盤、收緊對曼德海峽的控制。\n\n責任歸屬目前只有宣稱。安那杜通訊社報導，葉門胡塞武裝發言人葉海亞·薩雷聲稱攻擊奈季蘭一處能源儲存設施、吉贊省馬達亞另一處能源設施、延布以東的一處沙烏地阿美輸油站與艾卜哈國際機場，並稱前兩處起火；沙烏地尚未證實這些說法，也沒有把上述攻擊與 12 月 30 日的油輪事件連結。沙烏地民間防衛單位先前在吉贊省發布緊急警報，隨後宣布危險解除，但未說明威脅性質，也未證實是否有設施遭擊中。\n\n德黑蘭另給出一種版本。巴基斯坦《新聞報》引述伊朗伊斯蘭革命衛隊海軍聲明，稱 12 月 30 日有兩艘油輪在荷姆茲海峽東部與西部發生爆炸並起火，一艘位在阿曼穆桑代姆半島附近的東側水域、另一艘在西側水域，並指控這些船舶自拂曉起經海峽南側「未獲授權的路線」走私原油。該份聲明沒有公布船名、沒有解釋爆炸原因，也沒有提供傷亡資訊；其所述數量、位置與「起火」情節，與英國海事貿易行動處兩起「船員平安、未見環境影響」的通報並不完全重疊，本批無證據顯示兩者是同一批事件，伊朗方面的說法屬單方宣稱、尚無獨立驗證。\n\n就已被通報的兩起事件而論，目前可驗證的是「有船舶中彈、船員平安、未見環境影響」；船舶識別、彈體來源與攻擊者身分仍待權責機關公布。英國海事貿易行動處在兩則通報中都建議船舶緩行並回報可疑動態，說明調查由相關機關進行。",
+      "body_en": "The United Kingdom Maritime Trade Operations agency issued two advisories inside 24 hours, one for the Strait of Hormuz and one for a refinery berth on Saudi Arabia's Red Sea coast.\n\nArab News, citing Reuters, reported that UKMTO received a report of a tanker struck by an unknown projectile on 29 December while conducting an inbound transit through the strait, and that the agency, citing a verified source, said the crew were safe and no environmental impact was reported. Gulf News' war live blog ties that incident to UKMTO incident alert 279-26; no second source in this batch reproduced the numbering.\n\nThe second case came on 30 December. Anadolu reported that UKMTO said a tanker berthed at the Jazan refinery was struck by an unknown projectile at 01:46 GMT, that the crew were reported safe and no environmental impact was identified, and that the agency neither named the vessel nor pointed to any party, advising ships to transit with caution and report suspicious activity. An AFP story carried in The Hindu quotes the agency's own post: \"A verified source reports a Tanker has been struck by an unknown projectile. The crew are reported as safe and no environmental impact has been identified.\" Gulf News links that case to warning 280-26 and puts it at 05:46 UAE time, 04:46 in Saudi Arabia, consistent with Anadolu's 01:46 GMT; Deccan Chronicle describes the same incident with the phrase \"unidentified projectile\".\n\nJazan's geography and scale set the stakes. AFP says the refinery sits on the Red Sea about 70 kilometres north of the Yemeni border and is one of the main industrial complexes of state oil giant Saudi Aramco, processing 400,000 barrels of crude a day according to the company, with gasoline, ultra-low-sulphur diesel and petrochemical feedstock among its output. Gulf News adds that the marine terminal has three tanker berths plus an offshore terminal able to take very large crude carriers; that detail was not corroborated by a second source here. AFP also notes that since the conflict resumed this summer Saudi Arabia has repeatedly struck Houthi-held positions, while the Houthis have hit energy facilities, airports and towers and seized new ground along the Red Sea to tighten their grip on the Bab al-Mandeb strait.\n\nResponsibility rests on claims. Anadolu reports that Houthi military spokesman Yahya Saree claimed attacks on an energy storage facility in Najran, another at Al-Madaya in Jazan province, a Saudi Aramco pumping station east of Yanbu and Abha International Airport, saying the first two caused fires; Saudi Arabia has not confirmed those claims, and no link has been established with the tanker incident. Saudi Civil Defence issued an emergency alert for Jazan province and later said the danger had passed, without describing the threat or confirming that a facility was hit.\n\nTehran offered a different account. The News International, quoting a statement from Iran's Islamic Revolutionary Guard Corps Navy, said two tankers exploded and caught fire in the eastern and western parts of the Strait of Hormuz on 30 December, one near Oman's Musandam Peninsula, and accused the vessels of smuggling oil through \"unauthorised routes\" in the southern part of the strait since dawn. The statement named no vessel, gave no cause and no casualty figures, and its counts and locations only partly overlap with UKMTO's two advisories, which reported no fire. The Iranian claim is unverified.\n\nWhat can be verified about the two reported cases is that vessels were struck, the crew were safe and no environmental damage was identified. Ship identities, the origin of the projectiles and who fired them are still for the competent authorities to publish.",
+      "body_status": "查證紀錄：一手來源為英國海事貿易行動處，官方通報彙整頁實測回 403（站方擋爬、取不到內容），因此通報文字改由三家各自引述該處通報的稿件逐字比對：沙特《阿拉伯新聞》引述路透社（荷姆茲事件、進港航渡、船員平安、無環境影響）、安那杜通訊社（吉贊事件 0146 UTC、未指認攻擊方）、法新社經《印度教徒報》刊出（逐字引用該處社群平台原文、煉油廠產能與位置）。時刻與通報編號由《杜拜灣報》即時報導網補強，用詞與胡塞攻擊點名由《德干先驅報》英文版、《土耳其今日》再核，8 條連結全數實際請求過。單方宣稱已在全文標明：胡塞武裝的 4 次攻擊宣稱（沙烏地未證實、與油輪事件無已建立的連結）、伊朗革命衛隊海軍的「兩艘油輪爆炸起火」宣稱（未附船名、原因與傷亡，且與官方通報情節不完全重疊）。尚無獨立驗證的項目：通報編號 279-26 與 280-26 僅一家寫出；吉贊港區 3 座油輪泊位與外海碼頭僅《土耳其今日》寫出。兩艘涉案船舶的船名、國籍與貨物查無可靠來源，相關欄位一律留白未填。記錄層來源欄標為「安納杜魯通訊社（anews）」的那條網址，實測回 404、找不到原文，屬軟失效，未列入連結；改列同一事件的安那杜通訊社原文，該社與 anews 是否同一家由編採裁定。"
+    },
+    "A-02": {
+      "headline_zh": "金正恩譴責美軍空襲古巴是侵犯主權的粗暴行為，稱擴充核武是自衛之道，並說對川普仍懷好感",
+      "headline_en": "Kim Jong-un condemns US strikes on Cuba as barbaric, vows nuclear build-up, cites good feelings toward Trump",
+      "deck_zh": "南韓韓聯社與美聯社都引述朝鮮中央通訊社報導，金正恩 12 月 29 日在最高人民會議演說中，把美軍對古巴的空襲定調為繼委內瑞拉、伊朗之後「今年第三次」動武；他稱非核化要求是「披著政治說辭的軍事威脅」，並說美國若放棄敵視政策，朝美「沒有理由不友好相處」",
+      "deck_en": "Yonhap and AP, citing KCNA, report Kim spoke to the Supreme People's Assembly on 29 December, called the Cuba strikes the third US use of force this year after Venezuela and Iran, dismissed denuclearisation demands, and said coexistence is possible only if Washington drops its hostile policy",
+      "coverage": [
+        "朝鮮中央通訊社（KCNA，演說內容的唯一直接來源，官網本批連不上）",
+        "南韓韓聯社（Yonhap News Agency）",
+        "美聯社（AP，經《東國報》英文版與《興都斯坦時報》刊出）",
+        "安那杜通訊社（Anadolu Agency）",
+        "每日新聞英文版（Mainichi Shimbun，站方擋爬）",
+        "《日本時報》（The Japan Times，站方擋爬）",
+        "路透社（Reuters，需付費或登入）"
+      ],
+      "links": [
+        {
+          "outlet": "南韓韓聯社（Yonhap News Agency）",
+          "url": "https://en.yna.co.kr/view/AEN20261230001152315",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:43Z",
+          "note": "站方自報發布時間 2026-12-30T12:13:24+09:00，與記錄層時間戳一致；全文引語逐字取自該稿"
+        },
+        {
+          "outlet": "《東國報》英文版（Asharq Al-Awsat，刊出美聯社稿件）",
+          "url": "https://english.aawsat.com/world/5358364-north-korean-leader-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:45Z",
+          "note": "自報發布時間 2026-12-30T07:33:54+0000；提供美聯社版本的多段直接引語"
+        },
+        {
+          "outlet": "《興都斯坦時報》（Hindustan Times，刊出美聯社稿件）",
+          "url": "https://www.hindustantimes.com/world-news/north-korea-kim-jong-un-condemns-us-over-cuba-says-nuclear-weapons-expansion-protects-his-country-101798608762077.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:55Z",
+          "note": "與《東國報》英文版為同一美聯社稿件，內容互核一致"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/americas/north-korea-s-kim-retains-good-feelings-toward-trump-warns-against-hostile-us-policy/4175184",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:54Z",
+          "note": "補充 2018 年 6 月新加坡峰會與 2019 年 2 月河內會談破裂的背景"
+        },
+        {
+          "outlet": "《新印度快報》（The New Indian Express，古巴空襲背景稿）",
+          "url": "https://www.newindianexpress.com/world/2026/Dec/28/us-strikes-military-targets-in-cuba-trump-warns-worse-if-havana-retaliates",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:20:39Z",
+          "note": "自報發布時間 2026-12-28T08:03:19Z，用於核對金正恩所譴責的空襲事件本身"
+        },
+        {
+          "outlet": "每日新聞英文版（Mainichi Shimbun）",
+          "url": "https://mainichi.jp/english/articles/20261230/p2g/00m/0in/012000c",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:21:00Z",
+          "note": "雲端分發層擋爬，本批取不到內文；該稿標題見於搜尋索引，未以其內容作為事實依據"
+        },
+        {
+          "outlet": "《日本時報》（The Japan Times）",
+          "url": "https://www.japantimes.co.jp/news/2026-12-30/japan/north-korea-kim-speech-japan/",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:20:55Z",
+          "note": "站方擋爬，瀏覽器通常可開；本批未取到內容，全文不引用其說法"
+        },
+        {
+          "outlet": "路透社（Reuters）",
+          "url": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-says-he-has-good-feelings-towards-trump-state-media-reports-2026-12-29/",
+          "status": "restricted",
+          "status_code": "401",
+          "checked_at": "2026-12-30T08:20:55Z",
+          "note": "需付費或登入，回應碼不支持內容取得，保留供讀者自行開通核對"
+        }
+      ],
+      "body_zh": "北韓領導人金正恩 12 月 29 日在平壤對最高人民會議發表演說，把美國軍方本月對古巴的空襲定性為「侵略性、野蠻的」主權侵犯，同時宣稱擴充核武力量是保家衛國之道。南韓韓聯社 12 月 30 日引述朝鮮中央通訊社報導，金正恩說美國「今年繼委內瑞拉、伊朗之後，第三次對一個主權國家動用武力」，等於違反國際法與聯合國憲章的根本宗旨與原則，「嚴重威脅拉丁美洲的和平與穩定」，並指美方再度「跨過國際關係的紅線」。美聯社稿件把他的用詞寫為「暴虐而猖獗」的動武。\n\n演說中最受關注的是他對美國總統川普的個人表態。金正恩說：「我對川普仍懷有好感，因此可以說我跟他個人之間維持極佳的關係。」他同時為重啟對話設下條件：「如果美國尊重我們現行憲法所確立的現狀地位，並放棄對我國的敵視政策，我們就沒有理由不與美國友好相處。」他並把非核化的要求斥為「披著政治說辭的軍事威脅」。美聯社報導，他說只要美方維持「惡意且本質上敵對的政策」，北韓就會持續對抗。\n\n金正恩以古巴事件為軍備擴張辯護。美聯社報導，他誓言進一步擴張核武力量、把北韓「永久固化」為核武國家，稱持續擴充的核武投送載具包括可能威脅美國本土的長程武器，能讓北韓免於同樣的攻擊；他說：「主權對無法讓侵略者付出無法承受代價的國家而言只是有條件的，只有具備充分反擊能力的國家才能行使先發制人的權利。」朝鮮中央通訊社引述他的話說，北韓今年已在三個方向部署車載與發射井式的洲際彈道飛彈系統，另有兩支新編成的戰略飛彈單位將自 2027 年 1 月起以車載洲際飛彈進入戰備狀態，他並把這形容為核戰態勢的「全面更新」。韓聯社指出，這番談話是在 12 月 29 日舉行的最高人民會議第二天會議上發表，由朝鮮中央通訊社於 12 月 30 日發布；上述部署方向與進入戰備的時間點只出自北韓官方通訊社，本批未取得獨立驗證。\n\n在對韓關係上，金正恩表示將「無條件」排斥南韓。他說「在我國的對外關係中，南韓是第一位需要警戒、必須無條件拒絕的對象」，並稱「以徹底的漠視與壓倒性的應對處理南韓，將是我們永恆的原則與方法」；他認為邊境軍事化工程完工後將有助於降低邊境衝突風險，這與北韓 2023 年把南北關係定調為「兩個敵對國家」的路線相銜接。\n\n演說也處理盟友與區域對手。韓聯社報導，金正恩把發展對華關係列為對外政策的首要戰略任務，稱要把兩國關係建成「最強大、面向未來」的社會主義國家關係；他誓言在政治與軍事上繼續支持俄羅斯，履行全面戰略夥伴關係下的義務。他以日本考慮引進核動力潛艦為由，把日本形容為東北亞「和平的毒瘤」，並稱已針對日本取得新生軍力的可能就增派兵力。美聯社報導，金正恩今年兩度與中國領導人會面，分別在平壤與北京，中國仍是北韓最大的經濟支柱。\n\n金正恩所回應的空襲事件另有來源可查。《新印度快報》12 月 28 日的報導寫明，美方當時稱攻擊對象是古巴的無人載具與飛彈相關設施，並警告若哈瓦那報復將有更大代價。至於北韓會不會因古巴議題調整對美姿態，各來源只有推論、沒有可驗證的事實，此處不寫入判斷。",
+      "body_en": "North Korean leader Kim Jong-un used a policy speech to the Supreme People's Assembly on 29 December to condemn Washington's airstrikes on Cuba as an \"aggressive and barbaric\" violation of sovereignty, while insisting that a larger nuclear arsenal is the way to defend his country.\n\nYonhap, citing the Korean Central News Agency, reported that Kim said the United States had, \"following Venezuela and Iran\", used armed force against a sovereign state for the third time this year, thereby violating international law and the purposes and principles of the UN Charter and \"gravely threatening peace and stability in Latin America\". AP's version has him calling the strikes a \"tyrannical and outrageous\" act.\n\nAbout the US president, Kim said: \"I still have good feelings toward Trump and therefore I can say I personally have excellent relations (with him).\" He attached conditions to any restart of dialogue: \"If the U.S. respects our current status enshrined in the constitution of the Democratic People's Republic of Korea and drops its hostile policy toward us, there is no reason for us not to get along with the U.S.\" He dismissed demands for denuclearisation as a \"military threat embellished with political rhetoric\", and AP reported that he promised continued confrontation as long as Washington keeps what he called a \"malicious and inherently hostile policy\".\n\nKim used Cuba to justify arms-building. AP reported he vowed to expand the nuclear force and \"permanently cement\" the country's status as a nuclear weapons state, arguing that only states able to impose an unbearable cost on an aggressor keep real sovereignty, and that only states with sufficient retaliatory capability can exercise a right of pre-emption. KCNA, as quoted by Yonhap, had him saying that mobile and silo-based intercontinental ballistic missile systems had been deployed in three directions this year, and that two newly organised strategic missile units would enter combat readiness with mobile ICBMs starting in January 2027 - a \"complete renewal\" of the nuclear posture. Those deployments and dates come only from North Korea's official agency and are not independently verified.\n\nOn inter-Korean ties Kim said South Korea would be rejected \"unconditionally\", calling it the foremost target of vigilance in the North's foreign relations and adding that \"utter neglect and overwhelming response\" is the permanent method of dealing with Seoul; he argued that the border fortification project, once completed, would reduce the risk of clashes, in line with Pyongyang's 2023 declaration of two hostile states.\n\nThe speech also restated alliance priorities. Yonhap reported Kim called building relations with China the first strategic task of foreign policy, to be the \"most powerful\" and \"future-oriented\" relationship between socialist states, and pledged continued political and military support for Russia under the comprehensive strategic partnership. Citing Tokyo's consideration of nuclear-powered submarines, he described Japan as a \"cancer-like\" threat to peace in North-East Asia and said forces had been added against that possibility. AP reported Kim met Chinese leader Xi Jinping twice this year, in Pyongyang and Beijing.\n\nThe strikes Kim reacted to are separately documented: The New Indian Express reported on 28 December that Washington said it had hit Cuban drone and missile-related facilities and warned of worse if Havana retaliated. Whether the North adjusts its posture toward the United States because of Cuba remains analysis rather than established fact.",
+      "body_status": "查證紀錄：演說全文只由朝鮮中央通訊社發布，該社官網與其在日本的轉播入口本批實測皆連不上（屬網路層失敗，不等同來源消失，故不列入連結，改以三家轉述稿件涵蓋），內容以南韓韓聯社逐字稿為主（自報時間與記錄層一致），另以美聯社稿件的兩個刊出版本（《東國報》英文版、《興都斯坦時報》）與安那杜通訊社交叉比對引語與時間點；空襲古巴一事本身另取《新印度快報》12 月 28 日報導核對。記錄層所列每日新聞英文版與《日本時報》兩條連結實測回 403，屬站方擋爬、非失效，保留但全文不引用其內容。尚無獨立驗證的內容：三個方向部署車載與發射井式洲際飛彈、兩支新編戰略飛彈單位自 2027 年 1 月進入戰備，以及「主權有條件」「先發制人」等引語的原文措辭，全部只能溯源到北韓官方通訊社的轉述版本。未補齊的部分：談話完整原文與逐段時間（各家皆為節錄），以及金正恩談話的逐字影像與原始語速資料。"
+    },
+    "A-03": {
+      "headline_zh": "美國國防部年度中國軍力報告：北京軍力擴張提高與美國及盟友爆發危機的風險",
+      "headline_en": "Pentagon's annual China military report says build-up raises crisis risk with US and allies",
+      "deck_zh": "報告原文寫明中國軍力與活動的成長「提高可能牽涉美國與區域盟友夥伴的危機」；報告並稱北京 2025 年企圖修復對新德里關係，但雅魯藏布江大壩與帕哈爾岡危機期間支持巴基斯坦讓努力受挫，對台的軍事壓力則持續上升",
+      "deck_en": "The report says China's growing capabilities and activity \"increase the potential for crises that could involve the United States and regional allies and partners\", and that dam building and support for Pakistan during the Pahalgam crisis undercut Beijing's 2025 outreach to New Delhi",
+      "coverage": [
+        "美國國防部《2026 年中國軍力報告》原文（送交國會之年報檔案）",
+        "《南華早報》（South China Morning Post，站方擋爬）",
+        "《印度時報》（The Times of India，站方擋爬）",
+        "《經濟時報》（The Economic Times）",
+        "安那杜通訊社（Anadolu Agency）",
+        "Scroll.in",
+        "Moneycontrol",
+        "《日本時報》（The Japan Times，站方擋爬）"
+      ],
+      "links": [
+        {
+          "outlet": "美國國防部《2026 年中國軍力報告》原文檔案",
+          "url": "https://media.defense.gov/2026/Dec/29/2004050646/-1/-1/1/2026-CHINA-MILITARY-POWER-REPORT.PDF",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:22:37Z",
+          "note": "本批已下載全文並逐段比對；網址路徑顯示發布日期為 2026 年 12 月 29 日"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/americas/pentagon-report-warns-of-chinas-expanding-military-capabilities-increasing-pressure-around-taiwan/4175153",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:15:29Z",
+          "note": "台灣防空識別區架次與海空聯合巡邏次數等數字，已與原文逐字核對一致"
+        },
+        {
+          "outlet": "《經濟時報》（The Economic Times）",
+          "url": "https://economictimes.indiatimes.com/news/defence/chinas-support-for-pakistan-post-pahalgam-attack-undercut-effort-to-improve-relations-with-india-pentagon-report/articleshow/137157641.cms",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:14:58Z",
+          "note": "自報發布時間 2026-12-30T09:21:32+05:30；引述報告對中印邊境與巴基斯坦的段落"
+        },
+        {
+          "outlet": "Scroll.in",
+          "url": "https://scroll.in/latest/1098096/china-sought-to-mend-india-ties-but-support-for-pakistan-during-op-sindoor-hurt-efforts-pentagon",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:22:39Z",
+          "note": "自報發布時間 2026-12-30T13:31:00+05:30；把報告所稱危機對到印度代號「辛杜爾行動」"
+        },
+        {
+          "outlet": "Moneycontrol",
+          "url": "https://www.moneycontrol.com/news/india/china-s-backing-of-pakistan-after-pahalgam-attack-strained-ties-with-india-pentagon-14113683.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:15:00Z",
+          "note": "自報發布時間 2026-12-30T13:04:12+05:30；補充帕哈爾岡攻擊日期與報告對解放軍高層整肅的評估"
+        },
+        {
+          "outlet": "《南華早報》（South China Morning Post）",
+          "url": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:14:58Z",
+          "note": "站方擋爬，本批取不到內文；記錄層引用的自報時間 2026-12-30T00:14:52+00:00 未能由內容端覆核"
+        },
+        {
+          "outlet": "《印度時報》（The Times of India）",
+          "url": "https://timesofindia.indiatimes.com/india/beijings-india-outreach-took-a-hit-after-op-sindoor-pentagon-flags-china-pakistan-ties-in-new-report/articleshow/137159006.cms",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:22:39Z",
+          "note": "站方擋爬（內容分發層拒絕），標題與《經濟時報》同類報導互核，內文未取得"
+        },
+        {
+          "outlet": "《日本時報》（The Japan Times）",
+          "url": "https://www.japantimes.co.jp/news/2026-12-30/asia-pacific/pentagon-china-military-power-2026-taiwan/",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:15:29Z",
+          "note": "站方擋爬，本批未取到內容，全文不引用其說法"
+        }
+      ],
+      "body_zh": "美國國防部 12 月 29 日公布並送交國會的最新一期中國軍力報告，把北京的軍力擴張直接與危機風險連在一起。報告原文寫道：「中國日益成長的軍事能力與活動頻率，提高了可能牽涉美國與區域盟友夥伴的危機風險。」報告同時說，中國領導人似乎判斷國際與內部趨勢對北京日益有利，因此正推動政策以掌握這些被視為優勢的條件。\n\n對台灣的軍事壓力是報告主軸。原文指出，2025 年全年解放軍在台海周邊提高海空巡邏頻率、舉行演練封鎖要素的演習，並在島嶼附近實施彈道飛彈實彈射擊，報告稱這是自 1996 年以來距離台灣最近的實彈演練；報告也寫明，2025 年在台灣防空識別區內被偵測到的解放軍機約 3,800 架，較 2024 年約 3,075 架增加 22%，全年解放軍在台海周邊舉行海空聯合巡邏 40 次。2025 年 12 月下旬的「正義使命—2025」演習模擬封鎖台灣主要港口、在島嶼北南兩側實施彈道飛彈實彈射擊；報告寫明中國是針對美方宣布的 111 億美元對台軍售而啟動這場演習。報告列舉北京持續精進的三種主要武力選項：聯合火力打擊、聯合封鎖與聯合登島作戰，並判斷中國領導人認為解放軍對台作戰能力的準備在 2025 年持續改善。\n\n報告也用一整段處理北京與新德里的關係。原文寫道，2025 年全年北京試圖改善對印度的關係，包括減少邊境部署兵力、恢復北京與新德里直飛，以及睽違 7 年邀請印度總理莫迪訪問；「然而，在印度上游興建雅魯藏布江大壩，以及在 2025 年 5 月帕哈爾岡危機期間支持巴基斯坦，抵消了這些努力」。《經濟時報》與 Scroll.in 的報導都把報告所稱的危機，對到帕哈爾岡攻擊之後、印度代號「辛杜爾行動」的印巴對峙；Moneycontrol 的報導寫明帕哈爾岡攻擊發生於 2025 年 4 月 22 日。\n\n核武與軍費部分，報告給出的數字帶有明確的不確定性。原文說中國核彈頭存量在 2025 年「小幅成長」但「仍維持在 600 餘枚」，彈頭產速較前幾年為低、原因不明；報告評估，中國若要在 2030 年達到 1,000 枚的估計目標，需要每年產製超過 100 枚。軍費方面，報告估算 2025 年中國防務支出約 3,240 億至 4,020 億美元，約佔國內生產毛額 1.7% 至 2.1%，比北京公布的 2,480 億美元防務預算高出 31% 至 63%；公布的預算經通膨調整後較 2024 年成長 6%，使中國成為僅次於美國的世界第二大軍費開支者。\n\n報告也把肅貪列為影響戰備的變數。原文寫道，中國共產黨的反腐行動貫穿 2025 年，導致「大多數解放軍高階領導人被去職」，並對近 100 萬名官員作出紀律處分；報告判斷這在近期對戰備、領導延續與現代化造成挑戰，但長期可能提升解放軍的專業性、制度紀律與對黨的服從。\n\n其餘觀察包括：解放軍 2025 年讓首艘彈射起飛型航母服役、六代戰機原型機試飛、擴充低軌衛星星座，並展示新的核武投送系統。南海部分，報告提到在羚羊礁擴大填海、對菲律賓在黃岩島的人道補給行動加壓、以實彈演習繞行澳洲並在塔斯曼海射擊，以及第 10 次中俄聯合轟炸機巡邏首次飛至日本東方。報告另把印度東北部由印度設立的阿魯納恰爾邦列入中國自我定義的「核心利益」，並記載日本首相高市早苗在 2025 年 11 月表示台灣緊急狀態可能構成日本的「存亡危機情勢」之後，中日關係惡化。",
+      "body_en": "The United States Defense Department's annual report to Congress on China's military power, released on 29 December, ties Beijing's build-up directly to the risk of miscalculation. \"China's growing military capabilities and operational activity increase the potential for crises that could involve the United States and regional allies and partners,\" the executive summary says, adding that Chinese leaders appear to judge global and domestic trends as increasingly favourable to Beijing and are pursuing policies to exploit those perceived advantages.\n\nPressure on Taiwan anchors the assessment. The PLA raised maritime and air patrol tempo near Taiwan through 2025, ran exercises simulating elements of a blockade and conducted ballistic-missile live-fire activities in the island's vicinity, described in the report as the closest live-fire exercises to Taiwan since 1996. Approximately 3,800 PLA aircraft were detected in Taiwan's air defence identification zone during 2025, a 22 percent increase from about 3,075 in 2024, and the PLA carried out 40 joint naval and air patrols near Taiwan. The JUSTICE MISSION-2025 exercise in late December 2025 simulated a blockade of Taiwan's key ports with ballistic live fire to the north and south, and the report sets it against Washington's announcement of an $11.1 billion arms sale to Taipei. Beijing is said to be refining three main force options - a joint firepower strike campaign, a joint blockade campaign and a joint island landing campaign - should its leaders conclude that force is required.\n\nThe report devotes a passage to Beijing's relations with New Delhi. \"Throughout 2025, Beijing sought to improve its relationship with India by reducing the number of troops deployed along the border, resuming direct flights between Beijing and New Delhi, and hosting Indian Prime Minister Narendra Modi for the first time in seven years,\" it says, before concluding: \"However, construction of a controversial Yarlung Tsangpo Dam upstream from India and PRC support to Pakistan during the May 2025 Pahalgam crisis undercut these efforts.\" The Economic Times, Scroll.in and Moneycontrol all tie that language to the April 2025 Pahalgam attack and India's subsequent Operation Sindoor confrontation with Pakistan.\n\nNuclear and spending figures come with stated uncertainty. China's nuclear stockpile \"grew slightly through 2025 but remained in the 600s\", with a lower warhead production rate than in previous years for reasons the report says are unclear; to reach an assessed target of 1,000 weapons by 2030, China would likely need to produce more than 100 warheads a year. Total defence spending in 2025 reached approximately $324-$402 billion, about 1.7-2.1 percent of GDP and 31-63 percent above Beijing's announced budget of $248 billion, which rose by an inflation-adjusted 6 percent over 2024, leaving China the world's second-largest military spender after the United States.\n\nAnti-corruption drives are treated as a readiness variable. The campaign \"resulted in the removal of most senior PLA leaders and formal disciplinary action against nearly one million officials\", creating near-term challenges for readiness, leadership continuity and modernisation, while over time possibly strengthening professionalism, institutional discipline and adherence to Party control.\n\nOther findings include the commissioning of China's first catapult-launch aircraft carrier, flight tests of sixth-generation fighter prototypes, expanded low-Earth-orbit satellite constellations and new nuclear delivery systems. In the South China Sea the report cites expanded reclamation at Antelope Reef, increased pressure on Philippine humanitarian resupplies at Scarborough Reef, a circumnavigation of Australia with live fire in the Tasman Sea, and a tenth China-Russia combined bomber patrol that flew east of Japan for the first time. It also lists India's north-eastern state of Arunachal Pradesh among Beijing's self-declared core interests, and records that relations with Japan deteriorated after Prime Minister Takaichi Sanae's November 2025 remarks that a Taiwan emergency could be a \"survival-threatening\" situation for Japan.",
+      "body_status": "查證紀錄：事實依據為美國國防部公布的《2026 年中國軍力報告》原文檔案，本批實際下載（回應碼 200、檔案約 8.9 MB）並逐段擷取，全文所有數字與引語都以原文段落為準；安那杜通訊社報導的「約 3,800 架、年增 22%、40 次海空聯合巡邏」等數字已與原文逐字核對一致。《經濟時報》、Scroll.in 與 Moneycontrol 三家各自引述原文對印度與巴基斯坦的段落，三家用詞一致。記錄層所列《南華早報》《印度時報》與《日本時報》三條連結實測回 403，屬站方擋爬、非失效，保留但內文未引用其內容；記錄層所列《興都斯坦時報》在本批未能找到可驗證的對應網址，故未列入連結。時序說明：本報告雖以 2026 為版次，內容回顧的是 2025 年的解放軍活動與 2025 年度防務預算，報告對北京支持巴基斯坦的表述寫的是「2025 年 5 月帕哈爾岡危機」，與印度媒體所稱「辛杜爾行動」期間相符，這與記錄層本列寫為「2026 年印巴衝突」不一致，已在工作報告點名、留由編採裁定，本檔未擅改記錄層文字。另需揭露：報告前言的發行署名為 Department of War，通訊社與新聞站多稱五角大廈或國防部，此處與記錄層一致寫「美國國防部」。"
+    },
+    "A-04": {
+      "headline_zh": "南韓情報院：北韓 2026 年竊得約 70 億美元加密貨幣、單年創新高",
+      "headline_en": "South Korea's NIS says North Korea took a record about 7 billion dollars in crypto in 2026",
+      "deck_zh": "南韓國家情報院 12 月 29 日公布年度網路威脅評估，估算北韓今年自海外虛擬資產業者竊得 9.3 兆韓元、依 12 月 28 日匯率約當 70 億美元，為單一年度最大；最大宗是 10 月 29 日幣安約 63.6 億美元遭竊案，美方與兩家鏈上偵測機構都指向北韓駭客；平壤否認，稱指控是荒謬言論",
+      "deck_en": "Seoul's National Intelligence Service put Pyongyang's 2026 crypto haul at 9.3 trillion won, about 7 billion dollars at 28 December rates, its largest ever, dominated by the 6.36 billion dollar Binance theft of 29 October; the FBI and two blockchain-intelligence firms point to North Korean hackers, while Pyongyang denies it",
+      "coverage": [
+        "南韓國家情報院（NIS，發布端；報告原文本批未取得）",
+        "連合新聞（Yonhap News Agency，韓國網與英文網）",
+        "亞洲新聞台（CNA，引述路透社）",
+        "半島電視台（Al Jazeera，引述法新社與路透社）",
+        "美國聯邦調查局（FBI，歸因說法经媒體轉述）",
+        "TRM Labs（鏈上偵測機構，經連合新聞英文網引述）",
+        "Chainalysis（鏈上偵測機構，經亞洲新聞台引述）",
+        "北韓金與正談話（否認方，經半島電視台與亞洲新聞台轉述）"
+      ],
+      "links": [
+        {
+          "outlet": "連合新聞韓國網（Yonhap News Agency）",
+          "url": "https://www.yna.co.kr/view/AKR20261229096200017",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:57Z",
+          "note": "情報院 12-29 發布《2026 年網路威脅評估與明年 5 大威脅展望》的原始報導，含 9.3 兆韓元數字與第 3 次長金昌燮談話；本站自報送稿時間 2026-12-29 13:58（韓國時間）"
+        },
+        {
+          "outlet": "連合新聞英文網（Yonhap News Agency）",
+          "url": "https://en.yna.co.kr/view/AEN20261216000200315",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:58Z",
+          "note": "TRM Labs 統計口徑：74.1 億美元、年增 307%、佔全球遭駭竊盜價值 83%，資料截止 12 月 7 日；幣安案寫為 63.6 億美元"
+        },
+        {
+          "outlet": "亞洲新聞台（CNA，引述路透社）",
+          "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:44:06Z",
+          "note": "站方自報 12 月 30 日 10:49（新加坡時間），與記錄層時間戳一致；Chainalysis 口徑（近 80 億美元、41 起攻擊、佔比 86%）與李在明談話出自此稿"
+        },
+        {
+          "outlet": "半島電視台（Al Jazeera，引述法新社與路透社）",
+          "url": "https://www.aljazeera.com/news/2026-12-30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:44:07Z",
+          "note": "金與正否認談話的英文原文與「荒謬言論」用詞出自此稿；青瓦台官員「70% 攻擊針對民間企業」的比例僅見於這一家，屬單方說法"
+        },
+        {
+          "outlet": "24 時訊（news24.com，轉載路透稿）",
+          "url": "https://news24.com/business/tech/north-korea-stole-a-record-7bn-in-cryptocurrency-in-2026-20261230",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:00Z",
+          "note": "路透電頭稿的轉載版本，僅供核對情報院說法的措辭，不另作事實依據"
+        }
+      ],
+      "body_zh": "南韓國家情報院 12 月 29 日公布《2026 年網路威脅評估與明年 5 大威脅展望》，估算北韓今年自海外虛擬資產（加密貨幣）業者竊得 9.3 兆韓元，依 12 月 28 日匯率約當 70 億美元，是該國單一年度的最高紀錄。連合新聞韓國網報導，情報院在報告中說，北韓「一貫把駭客作為迴避國際制裁、取得外匯的重要手段」，今年集中攻擊幣安（Binance）等海外虛擬資產業者。\n\n最大單一起案來自 10 月 29 日的幣安平台遭竊案。亞洲新聞台引述路透報導寫道，攻擊延續約 4 小時、規模約 60 億美元，美國聯邦調查局把它歸因於北韓關聯駭客；半島電視台引述法新社與路透報導指出，美方在 10 月點名與拉扎魯斯集團相關的「TraderTraitor」單位，區塊鏈偵測公司 TRM Labs 也以「高度信心」做同樣判斷。據幣安說明，攻擊者最早在 6 月便已踏出入侵的第一步，該公司承諾吸收全部損失。\n\n同一年北韓駭客竊案的總額，各家統計口徑並不一致。情報院給出 9.3 兆韓元、約 70 億美元；連合新聞英文網引述 TRM Labs 12 月 15 日的報告，以 12 月 7 日以前的資料估算北韓方面竊得 74.1 億美元、較前一年成長 307%，佔全球以駭客手法竊得加密貨幣價值的 83%，並說其中近 30 億美元已在 11 月前經執法單位協尋追回；亞洲新聞台引述的 Chainalysis 報告則稱北韓涉嫌在 41 起攻擊中取得近 80 億美元、佔比從 2021 年的 15% 升至 2026 年 12 月初的 86%。這三個數字出自不同機構、不同資料截止日與不同換算基礎，本批不把它們整合成單一數字。\n\n平壤否認全部指控。半島電視台與亞洲新聞台都轉述北韓領導人金正恩的妹妹金與正上月的談話：北韓「不把『幣安』駭客事件當成偶然、突發或單純民間社會的個案，而是華府對朝一貫敵視政策的延長」，並稱美方企圖「濫用此案取得政治與戰略利益，正在製造政治副作用」；半島電視台把平壤的立場寫成一句「荒謬言論」。\n\n情報院在同一份報告中把 2027 年的風險重心擺在人工智慧：該院認為「自主駭客的 AI」會擴散，生活家電等日常裝置也可能成為標的，當企業與機關把過多權限交給 AI、或接上安全性不足的外部服務時，駭入與故障會沿著服務鏈一環環蔓延；報告同時預判國家支持的駭客組織之間攻防會更激烈、北韓以斂財為目的的駭客活動將持續。第 3 次長金昌燮說，網路威脅已重組為「AI 主導的攻防形態」，該院將建構 AI 防禦體系。半島電視台另引述一名青瓦台高層官員表示，南韓約 70% 的網路攻擊針對民間企業、其餘 30% 針對政府機關；這個比例在本批只出現於該一家報導，尚無獨立驗證。\n\n背景方面，亞洲新聞台引述 2024 年聯合國報告指出，北韓網路攻擊的所得「據報」助長其大規模殺傷武器研發；TRM Labs 估計，以過去 5 年計，北韓佔全部加密貨幣駭案贓款約 60%，自 2017 年以來的累計金額約 128 億美元。南韓總統李在明在幣安案後呼籲強化數位基礎設施防護，認為以事後稽核與應變為主的安全體系已有明顯限制。",
+      "body_en": "South Korea's National Intelligence Service said on 29 December that North Korean hackers took cryptocurrency worth 9.3 trillion won from overseas virtual-asset companies in 2026 - about 7 billion dollars at 28 December exchange rates - the largest single-year haul attributed to Pyongyang. In the same assessment, the agency said North Korea has \"consistently exploited hacking as a key method to circumvent international sanctions and secure foreign currency\", according to Yonhap's Korean-language report.\n\nThe single biggest case was the 29 October theft from Binance. CNA, carrying a Reuters report, put the loss at about 6 billion dollars and said the attack unfolded over roughly four hours, with the FBI blaming North Korea-linked intruders; Al Jazeera, drawing on AFP and Reuters, noted that US authorities named the TraderTraitor group, associated with the Lazarus Group, and that blockchain-intelligence firm TRM Labs reached the same conclusion with high confidence. Binance said the intrusion began as early as June and that it would absorb all losses.\n\nThe yearly totals do not agree across sources, and the discrepancy matters for verification. The NIS figure is 9.3 trillion won (about 7 billion dollars). TRM Labs, cited by Yonhap, counted 7.41 billion dollars, up 307 percent year on year, equal to 83 percent of all crypto stolen by hackers worldwide on data through 7 December, and said close to 3 billion dollars of the Binance funds had been recovered. Chainalysis, cited by CNA, tied North Korea to nearly 8 billion dollars across 41 attacks and put its share of hack losses at 86 percent as of early December, up from 15 percent in 2021. The three numbers come from different firms, cut-off dates and conversion bases, so they are reported side by side rather than merged.\n\nPyongyang denies the accusations. Kim Yo Jong, the sister of leader Kim Jong Un, said last month that North Korea does not regard the Binance case as \"an accidental and sudden case or isolated private scheme\" but \"an extension of Washington's invariable hostile policy\", and argued that the US attempt to gain political and strategic profit from the case was producing a \"political side effect\", as carried by Al Jazeera and CNA.\n\nThe NIS report also made artificial intelligence the centre of its 2027 outlook, warning that autonomously operating hacking tools, \"AI worms\" and over-permissioned enterprise AI could produce cascading damage reaching household devices. Al Jazeera quoted a senior presidential office official saying about 70 percent of cyberattacks in South Korea targeted private companies and 30 percent government bodies; this ratio appeared in only one source in this batch and has not been independently verified. NIS third director Kim Chang-sub said the threat landscape had been reorganised into \"AI-driven offensive and defensive operations\", and that the agency would build AI-based defences.",
+      "body_status": "數字主軸取自連合新聞韓國網對情報院發布的直接報導（實測 200），再由亞洲新聞台所刊路透稿、半島電視台所刊法新社與路透稿交叉核對（皆實測 200）。9.3 兆韓元與約 70 億美元為情報院估算、換算基礎是 12 月 28 日匯率；74.1 億美元與 83% 出自 TRM Labs（資料至 12 月 7 日）、近 80 億美元與 41 起及 86% 出自 Chainalysis，三者統計範圍與截止日不同，正文採並列而不整合。幣安遭竊金額本身也有 60 億與 63.6 億兩種寫法，分別出自路透與 TRM Labs。青瓦台官員的 70% 比單方、未驗證。查證發現的歸屬問題：記錄層寫「統一部向國會報告」，本批 5 個來源一致把這組數字歸給國家情報院 12-29 發布的評估報告，未取到統一部向國會報告的獨立報導，正文因此以情報院發布為主體，已在回報中點名。情報院報告原文與統一部說明的官方檔案連結未取得。"
+    },
+    "A-05": {
+      "headline_zh": "胡塞聲稱對沙烏地能源設施與艾卜哈機場發動 4 次攻擊、點名 7 個紅海港口撤離",
+      "headline_en": "Houthis claim four strikes on Saudi energy sites and Abha airport, order evacuation of seven Red Sea ports",
+      "deck_zh": "胡塞發言人薩雷稱 12 月 29 日夜間打擊納季蘭與吉贊兩處儲能設施、延布以東的國家石油公司泵站位與艾卜哈國際機場；該組織「人道行動協調中心」接著要求吉達、阿都拉國王港、延布商業港、延布法赫德國王工業港、拉比格、吉贊與 NEOM 港即刻撤離；沙烏地當局未證實攻擊，民間防衛在吉贊發出潛在危險警報後數分鐘即宣布解除",
+      "deck_en": "Yahya Saree claimed hits on energy storage sites at Najran and Jazan, an Aramco pumping station east of Yanbu and Abha International Airport; the Houthi-run Humanitarian Operations Coordination Centre then ordered the evacuation of seven Red Sea ports; Saudi authorities did not confirm, and civil defence lifted its Jazan alert minutes after issuing it",
+      "coverage": [
+        "半島電視台（Al Jazeera）",
+        "安那杜通訊社（Anadolu Agency）",
+        "路透社（Reuters，稿件由巴基斯坦《新聞報》刊出）",
+        "《土耳其今日》（Türkiye Today）",
+        "胡塞武裝軍事發言人薩雷談話（攻擊方單方說法）",
+        "胡塞「人道行動協調中心」撤離通告（單方說法）",
+        "沙烏地民間防衛單位（透過路透報導）",
+        "沙特聯軍發言人馬利基（沙烏地一方說法）"
+      ],
+      "links": [
+        {
+          "outlet": "半島電視台（Al Jazeera）",
+          "url": "https://www.aljazeera.com/news/2026-12-30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:44:25Z",
+          "note": "站方自報發布日 12 月 30 日，與記錄層時間戳一致；4 處目標清單與「撤離紅海全部港口」的原文引語出自此稿"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://www.aa.com.tr/en/middle-east/yemen-s-houthis-claim-4-attacks-on-saudi-energy-facilities-airport/4175126",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:04Z",
+          "note": "確認 4 次攻擊的組成與「沙烏地未立即證實」；發言人薩雷的談話由其辦公室主任在社群平台 X 發文公布"
+        },
+        {
+          "outlet": "巴基斯坦《新聞報》（The News International，引述路透社）",
+          "url": "https://thenews.pk/story/1457442-houthis-raise-stakes-with-saudi-energy-strikes-threaten-seven-red-sea-ports",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:39Z",
+          "note": "7 個港口逐一命名的清單（吉達、阿都拉國王港、延布商業港、延布法赫德國王工業港、拉比格、吉贊、NEOM 港）與沙烏地民間防衛解除警報的細節出自此稿的路透電頭"
+        },
+        {
+          "outlet": "《土耳其今日》（Türkiye Today）",
+          "url": "https://www.turkiyetoday.com/region/houthis-claim-attacks-on-saudi-energy-sites-airport-as-tanker-hit-off-jazan-3235531",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:56Z",
+          "note": "把 4 次攻擊與同日吉贊煉油廠泊地油輪中彈事件放在同一脈絡報導"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency，12 月 14 日吉達港撤離通告）",
+          "url": "https://www.aa.com.tr/en/middle-east/houthis-call-for-immediate-evacuation-of-saudi-arabia-s-jeddah-port/4158511",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:52:33Z",
+          "note": "背景用稿：站方自報 12 月 14 日，胡塞當時已要求吉達港即刻撤離、並稱之為「合法目標」；12 月 20 日另有一稿記錄其聲稱攻擊吉達與吉贊港的 3 次行動"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency，12 月 20 日 3 次攻擊聲稱）",
+          "url": "https://aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:52:38Z",
+          "note": "站方自報 12 月 20 日：胡塞稱攻擊國家氣體與工業化公司及吉達港、吉贊港與利雅得區域的東西方石油管線泵站位，沙烏地當時未立即回應"
+        }
+      ],
+      "body_zh": "葉門胡塞武裝聲稱在 12 月 29 日深夜對沙烏地阿拉伯西部與西南部發動 4 次攻擊。半島電視台報導，胡塞軍事發言人薩雷說，打擊對象是納季蘭與吉贊的兩處儲能設施、國家石油公司（Aramco）位於延布以東的一處泵站位，以及西南方阿西爾省的艾卜哈國際機場；他把這些行動說明為對沙烏地聯軍空襲胡塞控制區石油設施的報復。安那杜通訊社同樣報導了這 4 起攻擊，並寫明沙烏地當局未立即證實。\n\n目標與損害都停留在攻擊方的說法。路透社稿（由巴基斯坦《新聞報》刊出全文）寫道，薩雷稱納季蘭的儲能設施遭襲後發生大火、吉贊的一處設施也起火，並稱打在泵站位的攻擊「達成目標」、艾卜哈機場的攻擊「干擾了飛航」；路透在同一段落明確標記「這些說法無法獨立驗證」。沙烏地能源部門未就損害發布完整說明。沙烏地民間防衛單位在吉贊發出「潛在危險」警報，數分鐘後又宣布威脅解除，未說明警報對應的具體事件。\n\n同一段期間，胡塞方面把威脅從攻擊點拉開到整個紅海航運。半島電視台報導，胡塞主宰的「人道行動協調中心」發布通告，要求「紅海沿岸所有沙烏地港口立即撤離」，並警告這些港口將成為「軍事作戰舞臺」；路透社稿把這份通告的適用港口逐一列出為吉達港、阿都拉國王港、延布商業港、延布法赫德國王工業港、拉比格港、吉贊港與 NEOM 港，共 7 處，並呼籲國際航商取消掛靠這些港口的航次、否則船艦可能被攻擊。胡塞說這是一次對「沙烏地攻擊葉門港口、並在拉斯 Isa 港攻擊民間商船」的回應。\n\n沙烏地一侧則回報對葉門境內的反制。半島電視台與路透社稿都寫到，沙特聯軍發言人馬利基表示聯軍戰機摧毀胡塞用來組裝彈道飛彈與無人機零組件、以及生產軍事用化學物質的設施；胡塞方面對聯軍空襲的傷亡與規模另有一說，雙方說法在本批都無第三方可驗證的數據。\n\n這批攻擊出現在紅海與荷姆茲海峽風險同步抬高的時刻。安那杜通訊社稍早報導，12 月 30 日凌晨一艘油輪在吉贊煉油廠泊地遭不明彈體擊中（英國海事貿易行動處通報，詳見本日第一則）；安那杜的另一份 12 月上旬稿件顯示，胡塞此前已先後要求吉達港撤離、並聲稱攻擊吉達與吉贊港。從本月數度發布港口撤離通告、到一次點名 7 港，可推斷胡塞對沙烏地港口的壓力是逐步擴大而非單點事件；這個趨勢是推斷，不是任何一方公布的計畫。",
+      "body_en": "Yemen's Houthi movement said it carried out four attacks in western and southwestern Saudi Arabia late on 29 December. Al Jazeera reported that military spokesman Yahya Saree claimed strikes on two energy storage facilities at Najran and Jazan, an Aramco pumping station east of Yanbu - the kingdom's key Red Sea oil export hub - and Abha International Airport in Asir province, describing them as retaliation for Saudi-led coalition air strikes on Houthi-controlled fuel infrastructure. Anadolu carried the same four-part claim and noted there was no immediate Saudi confirmation.\n\nDamage remains the attacker's assertion. A Reuters report, published in full by Pakistan's The News International, quoted Saree as saying the strike on Najran's storage facility caused a large fire, that another blaze broke out at Jazan, that the attack on the pumping station \"achieved its objective\" and that Abha airport's air traffic was disrupted; Reuters stated in the same passage that the claims could not be independently verified. Saudi authorities published no assessment of damage. Saudi civil defence issued a \"potential danger\" alert for Jazan and lifted it minutes later, without explaining what the alert referred to.\n\nThe Houthi warning also widened from individual sites to Red Sea shipping as a whole. Al Jazeera reported that the Houthi-run Humanitarian Operations Coordination Centre called for \"the immediate evacuation of all Saudi ports on the Red Sea\", warning they would become a \"theatre of military operations\". Reuters itemised the seven ports covered - Jeddah, King Abdullah Port, Yanbu Commercial Port, King Fahd Industrial Port in Yanbu, Rabigh, Jazan and the Port of NEOM - and said the group urged international shipowners to cancel voyages or risk being targeted, framing the notice as a response to what it called Saudi attacks on Yemeni ports and on a commercial vessel at Ras Isa.\n\nSaudi Arabia reported its own escalation inside Yemen. Al Jazeera and Reuters both quoted coalition spokesman Turki al-Maliki saying Saudi warplanes destroyed facilities used to assemble ballistic-missile and drone components and to manufacture chemical substances for military purposes. Casualty and damage figures from either side had no third-party verification in this batch.\n\nThe claims came as pressure on both Red Sea and Gulf of Aden routes grew. Anadolu reported that a tanker was struck by an unknown projectile at the Jazan refinery berth in the early hours of 30 December, as notified by the United Kingdom Maritime Trade Operations (see the day's first entry), and earlier Anadolu reporting shows the Houthis had already demanded the evacuation of Jeddah port and claimed attacks on Jeddah and Jazan. Taken together, the sequence suggests a widening pattern of port threats this month rather than a single incident; that reading is an inference, not a published plan by either party.",
+      "body_status": "4 次攻擊的組成（納季蘭與吉贊儲能設施、延布以東泵站位、艾卜哈機場）由半島電視台、安那杜通訊社與路透社稿三家一致（皆實測 200）。7 港名單的逐一命名僅見於路透社稿（由《新聞報》刊出），半島電視台只寫「所有紅海沿岸沙烏地港口」與「涵蓋 7 港」，因此港口名單屬單一路源的細項、已在備註標明。損害與火勢全部為胡塞單方宣稱，路透明寫無法獨立驗證，正文照實呈現；沙烏地端只有民間防衛發出又解除警報的公開動作、無損害說明。記錄層把機場寫成「吉贊機場」，三家來源一致作艾卜哈國際機場（阿西爾省），已在本回報點名、未改動記錄列。聯軍打擊成果出自沙烏地一方發言人的說法，未見獨立驗證。"
+    },
+    "A-06": {
+      "headline_zh": "南韓國會通過擴編海軍清海部隊任務範圍、護航水域推向荷姆茲海峽外側",
+      "headline_en": "South Korea's National Assembly widens the Cheonghae Unit's mission area towards the Strait of Hormuz",
+      "deck_zh": "國會 12 月 29 日以 215 贊成、14 反對、5 棄權（在場 234 人）通過修訂案，把清海部隊的活動海域自亞丁灣向外延伸至阿曼杜克姆港附近、距荷姆茲海峽約 650 公里，並把中東派駐延長到 2027 年底；新增 P-8A 海上巡邏機、無人掃海載具與爆彈處理隊、員額增 75 人；伊朗外交部斥此舉「既不負責也不具正當性」，南韓政府重申不介入戰爭的原則",
+      "deck_en": "Lawmakers voted 215-14 with five abstentions on 29 December to extend the anti-piracy force's operating area from the Gulf of Aden to waters off Duqm in Oman, about 650 km from the strait, and to keep the deployment until the end of 2027, adding a P-8A patrol aircraft, unmanned mine-countermeasure assets and an explosive-ordnance team; Tehran warned Seoul would bear the consequences",
+      "coverage": [
+        "南韓國會（表決端；議事紀錄與法條本批未取得）",
+        "連合新聞（Yonhap News Agency）",
+        "新華社英文網（Xinhua，引述連合新聞）",
+        "沙特《阿拉伯新聞》（Arab News，引述路透社）",
+        "《韓國時報》（The Korea Times）",
+        "KBS WORLD（伊朗外交部發言人巴加伊談話）",
+        "《首爾經濟日報》英文版 fnnews（國會本院辯論）",
+        "Aju Press（表決票數）"
+      ],
+      "links": [
+        {
+          "outlet": "連合新聞英文網（Yonhap News Agency）",
+          "url": "https://en.yna.co.kr/view/AEN20261230007400315",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:44:19Z",
+          "note": "南韓外交部 12-30 重申不介入戰爭原則、回應伊朗批評；本站自報 12-30 17:25（韓國時間）"
+        },
+        {
+          "outlet": "新華社英文網（Xinhua）",
+          "url": "https://english.news.cn/20261230/2aeab8b5c7734fcf98a5fe345c56ebbe/c.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:44:20Z",
+          "note": "任務編組前後對照（4,400 噸級驅逐艦、直昇機、硬底橡皮艇、員額 320 人；新增 P-8A、無人載具與爆彈處理隊）出自此稿；自報時間 2026-12-30 11:38（北京時間）"
+        },
+        {
+          "outlet": "沙特《阿拉伯新聞》（Arab News，引述路透社）",
+          "url": "https://www.arabnews.com/world/south-korea-to-expand-anti-piracy-unit-operations-closer-to-strait-of-hormuz-3009881",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:09Z",
+          "note": "杜克姆港距離荷姆茲海峽約 650 公里、增派 75 人、2025 年中東佔南韓石油進口 70%（引述產業通商資源部）等數字出自此稿；記錄層時間戳取自這一篇"
+        },
+        {
+          "outlet": "KBS WORLD",
+          "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=206462",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:44:23Z",
+          "note": "伊朗外交部發言人巴加伊的社群貼文全文轉錄，含「既不負責也不具正當性」與「改變部署名稱不會改變其性質」兩句"
+        },
+        {
+          "outlet": "《首爾經濟日報》英文版（fnnews）",
+          "url": "https://en.fnnews.com/news/202612291430041313",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:09Z",
+          "note": "本院表決前後關於附加意見有無法律拘束力的辯論（再建韓國黨議員金俊亨、國防委員長陳松俊），並列舉同時延長的其他派駐部隊"
+        },
+        {
+          "outlet": "《韓國時報》（The Korea Times）",
+          "url": "https://koreatimes.co.kr/southkorea/defense/20261230/korea-refutes-irans-criticism-over-cheonghae-units-expanded-mission",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:10Z",
+          "note": "南韓政府反駁伊朗批評的官方說法與駐伊朗代表處回應"
+        },
+        {
+          "outlet": "Aju Press",
+          "url": "https://ajupress.com/view/20261229163203521",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:09Z",
+          "note": "表決票數 215 贊成、14 反對、5 棄權（在場 234 人）的記錄"
+        }
+      ],
+      "body_zh": "南韓國會 12 月 29 日表決通過修訂案，擴大海軍「清海部隊」的任務範圍，把這支 2009 年起駐在亞丁灣、以反海盜與船舶護航為任務的部隊，活動海域向東北延伸到阿曼杜克姆港附近、更靠近荷姆茲海峽的水域，並將中東派駐期限延長至 2027 年 12 月 31 日。Aju Press 記錄表決結果為在場 234 人中 215 贊成、14 反對、5 棄權。\n\n編組同時升級。新華社英文網引述連合新聞報導，清海部隊過去的操作型態是一艘 4,400 噸級驅逐艦、搭配 1 架海上任務直昇機與至多 3 艘硬底橡皮艇、員額至多 320 人；依新通過的案子，南韓軍方將額外部署 1 架 P-8A 海上巡邏機，以及包含無人水下載具與無人水面載具在內的無人掃海能量，並編入操作這些載具的爆彈處理隊。《阿拉伯新聞》引述路透報導補充，員額將增加 75 人，並寫明杜克姆港一帶距離荷姆茲海峽約 650 公里。新華社也寫到，未具名的軍方官員表示將依相關規定與程序推動後續作業。\n\n首爾為何在此刻擴大派駐，各家報導指向美國壓力與能源進口結構。《阿拉伯新聞》引述路透報導指出，這項調整是在總統川普批評南韓對美方對伊朗作戰「支援不足」、並在夏季縮減韓美聯演之後出現；南韓高度依賴石油進口，依產業通商資源部的數字，2025 年約 70% 的石油來自中東，大部分必須經過荷姆茲海峽。同一稿件也提到，總統李在明 9 月 18 日曾表示不會以可能把南韓拖入衝突的方式在中東派軍。\n\n德黑蘭把这次表決定性為介入。KBS WORLD 報導，伊朗外交部發言人巴加伊 12 月 29 日在社群平台寫道，擴大清海部隊活動海域的決定「既不負責也不具正當性」，並說「改變部署的名稱不會改變其性質」，指這類行動違反國際法、實質上是在為美國的作戰行動出力，「無法以「海上安全」的名義包裝成中立」；他同時警告南韓政府必須為這個「目光短淺的決定」承擔後果。南韓外交部 12 月 30 日回應，重申不介入戰爭的原則，並透過駐伊朗代表處表達立場（連合新聞英文網、《韓國時報》）。\n\n國會本院的辯論集中在「附加意見」有沒有拘束力。《首爾經濟日報》英文版報導，执政黨與在野四黨都支持延長派駐，但反對籍議員質疑三項附加意見能否真正防止國軍被捲入戰爭：再建韓國黨議員金俊亨認為，需要另外寫下不參戰承諾本身，就說明這次部署不是單純反海盜，且附加意見不具法律效力，他甚至引用美國對古巴的空襲，指美方的單方決定可能把南韓軍隊拖入戰爭；國防委員會委員長、共同民主黨議員陳松俊則回答國防部已承諾遵守三項附加意見，「附加意見本身就具有政治上的拘束力」，並強調政府實地調查報告中提到「條件允許時需進入荷姆茲海峽」那段只是審查參考資料，不能作為部隊進入海峽的依據。同場表決也一併延長駐南蘇丹的漢比特部隊、駐黎巴嫩的東明部隊與駐阿聯酋的阿赫部隊等海外派駐。\n\n至於後續，修法與派駐延長既已經國會通過，軍方必須完成部內規定的執行作業；《阿拉伯新聞》在表決前的稿件寫到，相關方案需經總統與國務會議批准，因此程序上是以國務會議完成生效為最後一步。以本批取得的來源，尚無清海部隊實際進入荷姆茲海峽的執行時程或兵力調動的官方公告，這一塊保持空白。",
+      "body_en": "South Korea's National Assembly passed a revised motion on 29 December widening the mandate of the Cheonghae Unit, the anti-piracy force deployed to the Gulf of Aden since 2009, extending its operating area north-east to waters near the port of Duqm in Oman and prolonging the Middle East deployment until 31 December 2027. Aju Press recorded the vote at 215-14 with five abstentions among 234 lawmakers present.\n\nThe force itself is being reinforced. Xinhua, citing Yonhap, said the unit had operated a 4,400-ton destroyer with one maritime-patrol helicopter and up to three rigid-hull inflatable boats, manned by as many as 320 personnel; under the approved motion the military will add a P-8A maritime patrol aircraft, unmanned mine-countermeasure assets including unmanned underwater and surface vehicles, and an explosive-ordnance disposal team to operate them. Arab News, carrying a Reuters report, put the manpower increase at 75 and noted that Duqm lies about 650 km from the Strait of Hormuz. Xinhua quoted an unnamed military official saying follow-up steps would proceed under the relevant regulations.\n\nThe timing reflects pressure from Washington and the structure of South Korea's energy imports. Arab News and Reuters framed the move as coming after US President Donald Trump criticised Seoul for what he called insufficient support for the war with Iran and scaled back joint drills, and cited trade ministry figures showing the Middle East supplied 70 percent of South Korea's oil in 2025, most of it transiting Hormuz. The same report recalled President Lee Jae Myung's statement on 18 September that he would not deploy assets to the Middle East in a way that could draw the country into conflict.\n\nTehran treated the vote as taking sides. KBS WORLD reported that foreign ministry spokesman Esmaeil Baghaei said the decision was \"neither responsible nor justifiable\", that \"changing the name of the deployment would not alter its nature as an action that violates international law and contributes to US belligerency\", and that participation in a crisis caused by \"Washington's unlawful war of choice cannot be disguised as neutral under the banner of maritime security\"; he warned Seoul would be held responsible for the consequences. South Korea's foreign ministry reaffirmed its non-involvement principle on 30 December and conveyed its position through its mission in Tehran, according to Yonhap and The Korea Times.\n\nDebate in the chamber centred on whether three supplementary opinions attached to the motion could bind the executive. The Seoul Economic Daily's English service reported that Rebuilding Korea Party lawmaker Kim Jun-hyung argued that the very need for a separate no-participation pledge showed the deployment was not purely counter-piracy and that the opinions carried no legal force, while National Defence Committee chair Jin Sung-joon of the Democratic Party replied that the defence minister had pledged compliance and that the opinions \"clearly have political binding force in and of themselves\", adding that a government field report mentioning entry into Hormuz was reference material only. The plenary also extended the Hanbit Unit in South Sudan, the Dongmyeong Unit in Lebanon and the Akh Unit in the United Arab Emirates.\n\nNo official schedule for a transit of the Strait of Hormuz, nor for the specific force rotation, appeared in the sources verified in this batch, and those fields are left blank rather than estimated.",
+      "body_status": "表決結果、任務區延伸與編組增補由連合新聞英文網、新華社英文網、Aju Press 三家交叉（皆實測 200），距離與員額數字出自《阿拉伯新聞》所刊路透稿。伊朗方面說法以 KBS WORLD 轉錄的發言人貼文為準，南韓政府回應另見連合新聞與《韓國時報》，兩邊措辭不同處已分別標明出處。70% 石油進口依存度為南韓產業通商資源部的數字、由路透轉述，本批未取得該部原始新聞稿。「附加意見」的法律拘束力之爭出自《首爾經濟日報》英文版單一來源的本院報導，屬議事過程轉述。查證發現的問題：記錄層把此項表決敘述為「與美國對伊朗的軍事行動同步」，各家稿件一致寫成「在美國批評南韓支援不足、並縮減聯演之後」的政策調整，且南韓端反覆強調不參戰；正文採後者。國會議事紀錄與法條原文、國務會議生效日期未取得。"
+    },
+    "A-07": {
+      "headline_zh": "緬甸軍方在克耶邦洛伊考的和平會議遭自殺式無人機攻擊中斷",
+      "headline_en": "Suicide drones halt the Myanmar junta's peace conference in Loikaw, Kayah State",
+      "deck_zh": "與會者向《Eleven》表示，12 月 29 日上午 11 時至 11 時 30 分之間約 4 架無人機落在洛伊考的邦政廳會場、未傳傷亡，會議中斷；這場 12 月 28 至 30 日在 9 個城市舉行的會議由軍方主導、克耶邦主要抵抗武裝抵制，攻擊至今無任何陣營出面承認；同一個月軍方無人機屢襲克耶邦城鄉並造成平民死亡",
+      "deck_en": "Attendees said about four drones struck the State Hall in Loikaw between 11:00 and 11:30 on 29 December with no reported casualties, halting the second day of the regime's three-day conference held in nine cities; no faction has claimed the attack, which follows December junta drone strikes on civilian areas in the same state",
+      "coverage": [
+        "《Eleven》緬甸英文網（Eleven Media Group）",
+        "《緬甸伊洛瓦底》（The Irrawaddy，站方擋爬，本批取不到內容）",
+        "緬甸民主之聲（DVB，英語網與緬甸語網）",
+        "緬甸新聞資訊網（CNI）",
+        "亞洲新聞台（CNA）轉稿管道《星報》（The Star, Malaysia，本批取不到原文）",
+        "Radio Free Asia 緬甸語部（本批原列網址取不到內容）",
+        "《缅甸边界新闻》BNI（Burmese News International）",
+        "全緬甸民主學生陣線（ABSDF，聲明方）"
+      ],
+      "links": [
+        {
+          "outlet": "《Eleven》緬甸英文網（Eleven Media Group）",
+          "url": "https://elevenmyanmar.com/news/kayah-state-peace-conference-targeted-in-suicide-drone-attack",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:12Z",
+          "note": "站方自報發布日 12 月 29 日；攻擊時刻、無人機數量、無傷亡、部長們已離場等細節出自兩名與會者的直接說法，官方未聲明"
+        },
+        {
+          "outlet": "緬甸新聞資訊網（CNI）",
+          "url": "https://cnimyanmar.com/english-edition/41039-kayah-state-peace-conference-hit-by-drone-attack",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:14Z",
+          "note": "確認克耶邦戰事是軍方對上克倫尼民族進步黨、克倫尼民族防衛軍與各地人民防衛隊，為攻擊來源的背景脈絡"
+        },
+        {
+          "outlet": "《緬甸伊洛瓦底》（The Irrawaddy）",
+          "url": "https://www.irrawaddy.com/news/burma/myanmar-regimes-peace-conference-in-loikaw-halted-by-attack.html",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:47:59Z",
+          "note": "站方以機器人防護擋爬，本批取不到內容；記錄層引為來源之一，故保留連結，攻擊細節改以可開啟的《Eleven》與 DVB 為據"
+        },
+        {
+          "outlet": "緬甸民主之聲英語網（Democratic Voice of Burma）",
+          "url": "https://english.dvb.no/absdf-denounces-regime-nca-signatory-talks-in-karen-state-as-sham-peace-process",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:19Z",
+          "note": "同系列報導：克倫邦樂可丘（Hpa-An）場次的會談被 ABSDF 譏為「假和平進程」，並提到該場會址同遭無人機攻擊"
+        },
+        {
+          "outlet": "緬甸邊界新聞（BNI, Border News International）",
+          "url": "https://www.bnionline.net/en/news/myanmar-junta-suicide-drones-strike-two-villages-western-hpruso",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:56:18Z",
+          "note": "12 月軍方無人機攻擊洛伊考、德默索、普索三鎮的平民傷亡統計出自此稿，為「軍方同時空襲平民地區」的直接依據"
+        }
+      ],
+      "body_zh": "緬甸軍方主導的克耶邦和平會議在第二天遭到自殺式無人機攻擊而中斷。《Eleven》緬甸英文網以與會者多名受訪者說法寫道，這場會議 12 月 28 日在克耶邦首府洛伊考的邦政廳揭幕，攻擊發生在 12 月 29 日上午約 11 時至 11 時 30 分之間，「總共落下約 4 架無人機」「未傳傷亡」；另一名與會者說，聯邦部長們上午到場、約 10 時 30 分離開，事件發生在他們離場後不久。該稿同時寫明，當局尚未就此事發布正式說明。\n\n攻擊來源目前無人承認。《緬甸伊洛瓦底》的報導在本批因站方擋爬而取不到內容，但其標題與摘要顯示攻擊「迫使軍方主辦的會談中止」，而這場為期 3 天的會談遭到克耶邦主要抵抗團體抵制；緬甸民主之聲的緬甸語報導以「革命武裝發動無人機、軍方以火砲回擊」描述同一事件，消息來源為不具名的該媒體軍事線人，屬於單方說法，尚無獨立驗證。截至本批查證時間，沒有任何武裝組織公出面承認策劃這起攻擊。\n\n被攻擊的會議本身是一場規模不小的政治作業。依《緬甸伊洛瓦底》與緬甸民主之聲的報導，軍方在 12 月 28 至 30 日於 9 個城市同步舉辦此類會談，城市名單包括密支那、毛淡棉、樂可丘、洛伊考、東枝、錫杜、毛爾丁、法蘭與德沃伊；《Eleven》記錄到克耶邦場次的開幕由邦長 U Arnt Maw、邦議會議長 U Maw Rel、洛伊考地區軍事指揮官與邦高等法院院長等人共同剪綵，由合作社與農村發展部長 U Myo Zaw Thein 主持開啟。以與會名單來看，這場會議的性質是軍方主導的體制內協商，而非各黨派平等對話；這個判斷是依據公開名單的推斷。\n\n反對陣營把會議直接定性為合法性操作。緬甸民主之聲英語網報導，全緬甸民主學生陣線（ABSDF）譴責軍方在克倫邦首府樂可丘與七個簽署《全國停火協議》組織的會談是「假和平進程」；該稿並提到樂可丘的會場同樣成為無人機攻擊的目標，也就是 12 月 29 日至 30 日的攻擊並非單一城市事件。\n\n與此同時，軍方在克耶邦的軍事行動並未停止。《緬甸邊界新聞》報導，光是 12 月，軍方無人機攻擊洛伊考、德默索與普索三鎮就已造成 3 名平民死亡、其中包括兒童，並摧毀民宅；緬甸新聞資訊網則寫明克耶邦境內軍方正與克倫尼民族進步黨、克倫尼民族防衛軍及各地上人民防衛隊交戰。「一邊空襲平民地區、一邊召開和平會議」的對照，是多家緬甸媒體本月報導的共同輪廓，而非某一方的單方修辭。\n本批未取得的項目包括：軍方是否以正式文書證實攻擊與損害、攻擊方身分的任何可驗證線索、以及會議後續是否改期續開。",
+      "body_en": "A suicide-drone attack interrupted the Myanmar military's peace conference in Kayah State on its second day. Eleven Media Group, quoting several attendees, reported that the conference opened on 28 December at the State Hall in Loikaw, the state capital, and that the attack came between about 11:00 and 11:30 on 29 December: \"It happened at around 11 to 11:30 am. About four drones fell in total. There were no casualties,\" one attendee said, while another said union ministers had left the venue at about 10:30. The report noted that the authorities had issued no official statement.\n\nNo faction has claimed responsibility. The Irrawaddy's account of the attack could not be retrieved in this batch because the site serves a bot-protection page, although its headline states the strike halted the regime-organised talks, which Karenni resistance groups boycotted. Democratic Voice of Burma's Burmese-language report described revolutionary forces launching the drone and the military returning fire with artillery, on the account of an unnamed military-affiliated source; that attribution is one-sided and has not been independently verified.\n\nThe targeted event was part of a wider exercise. Irrawaddy and DVB reporting place the talks on 28-30 December across nine venues, including Myitkyina, Hpa-An, Loikaw, Taunggyi, Sittwe, Mawlamyine, Falam and Dawei. Eleven recorded that Kayah State Chief Minister U Arnt Maw, state assembly speaker U Maw Rel, the Loikaw Regional Military Command commander and the state high court chief justice cut the ribbon at the opening, with union minister U Myo Zaw Thein declaring the conference open - a lineup indicating a regime-managed consultation rather than a negotiated dialogue among equals, which is an inference from the published attendee list.\n\nOpposition actors dismissed the process outright. DVB's English service reported that the All Burma Students' Democratic Front condemned the regime's meeting with seven Nationwide Ceasefire Agreement signatories in Hpa-An as a \"sham peace process\", and that the venue there was also struck by drones, showing the attacks of 29-30 December were not confined to one city.\n\nMilitary operations in the same state continued. Border News International reported that junta drone strikes on Loikaw, Demoso and Hpruso townships killed three civilians, including children, during December and damaged homes, while the Myanmar News Information website describes ongoing fighting in Kayah between the army and the Karenni National Progressive Party, the Karenni Nationalities Defence Force and local People's Defence Forces. Notability of a conference held while airstrikes continue is therefore documented by several Burmese outlets rather than one party's rhetoric.\n\nUnverified in this batch: any official confirmation from the military of damage or casualties from the attack, any verifiable lead on who flew the drones, and whether the conference reconvened after being suspended.",
+      "body_status": "攻擊時刻、無人機數量、無傷亡與「官方未聲明」3 項關鍵事實出自《Eleven》的直接引語（實測 200），會場與戰事背景經緬甸新聞資訊網交叉（實測 200），克倫邦場次與 ABSDF 聲明經緬甸民主之聲英語網交叉（實測 200），12 月平民傷亡出自《緬甸邊界新聞》（實測 200）。《緬甸伊洛瓦底》為記錄層來源之一，站方回 403 擋爬，連結保留但內容未取；《星報》（The Star, Malaysia）與 Radio Free Asia 緬甸語部的記錄層／搜尋網址在本批分別回 404 與 404，屬無法定位原文，已從連結清單剔除並在回報中點名，未把它們當成失蹤的報導。查證發現的問題：記錄層把地點寫成「克耶邦首府東谷」，東谷是撣邦首府，克耶邦首府為洛伊考，各家來源一致，已在本回報點名、未改記錄列。攻擊來源尚無承認，正文不寫攻擊方身分。"
+    },
+    "A-08": {
+      "headline_zh": "北京批民進黨配合美方晶片出口管制、稱其「背叛台灣自身利益」",
+      "headline_en": "Beijing says Taiwan's ruling party betrays its own interests by complying with US chip curbs",
+      "deck_zh": "國務院台灣事務辦公室發言人朱鳳蓮 12 月 30 日說，民主進步黨當局「不但不反對損害台灣利益的做法、反而強調必須配合」，是「討好美國、背叛台灣產業的利益」；美國國會通過的出口管制法案限制先進人工智慧晶片輸往中國大陸，北京揚言反制，川普則表示會讓該法案不經他簽署成為法律",
+      "deck_en": "Taiwan Affairs Office spokeswoman Zhu Fenglian said on 30 December that the DPP authorities \"emphasised the need to comply\" with US export controls rather than opposing them, calling it a betrayal of Taiwan's industry; the criticism followed Congress's approval of AI chip export limits that President Trump said he would let become law without signing",
+      "coverage": [
+        "中國大陸國務院台灣事務辦公室（朱鳳蓮談話，官方發布端；官網原文本批未取得）",
+        "路透社（Reuters，稿件由亞洲新聞台、《洛杉磯時報》英文網與《商業周刊》亞洲版刊出）",
+        "亞洲新聞台（CNA）",
+        "德國之聲（DW）",
+        "美國貿易代表署（USTR，2 月美台對等貿易協議事實說明）",
+        "全國廣播公司新聞（NBC News）",
+        "台北美國商會（12 月 28 日關稅形勢分析）",
+        "《南華早報》（South China Morning Post，站方擋爬，本批取不到內容）"
+      ],
+      "links": [
+        {
+          "outlet": "亞洲新聞台（CNA，引述路透社）",
+          "url": "https://www.channelnewsasia.com/east-asia/china-blames-taiwan-over-us-semiconductor-chip-bill-6742456",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:18Z",
+          "note": "站方自報 12 月 30 日 14:13（新加坡時間）、更新於 14:55，與記錄層時間戳一致；朱鳳蓮談話的英文全文與「川普將讓法案不經簽署成為法律」出自此稿"
+        },
+        {
+          "outlet": "《洛杉磯時報》英文網（LA Times，刊路透社稿）",
+          "url": "https://www.lapost.com/content/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:19Z",
+          "note": "同一路透稿的美國刊出版本，供逐字比對「pandering to the US and betraying the interests of Taiwan's industry」一句"
+        },
+        {
+          "outlet": "《商業周刊》亞洲版（AsiaOne，引述路透社）",
+          "url": "https://asiaone.com/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:21Z",
+          "note": "站方自報 12 月 30 日 15:24；三家刊出版本的朱鳳蓮引語一致"
+        },
+        {
+          "outlet": "德國之聲（DW）",
+          "url": "https://www.dw.com/en/us-house-approves-restrictions-on-chip-exports/a-80273290",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:23Z",
+          "note": "美國國會通過人工智慧晶片出口管制法案的時序，與北京外交部門稱將採取「堅決措施」的說法出自此稿"
+        },
+        {
+          "outlet": "美國貿易代表署（USTR，美台對等貿易協議事實說明）",
+          "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/february/fact-sheet-us-taiwan-agreement-reciprocal-trade",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:27Z",
+          "note": "一手官方文件：15% 的稅率結構、2024 年雙向商品與服務貿易超過 1,850 億美元，以及以備忘錄支持半導體、電子製造與能源投資的架構"
+        },
+        {
+          "outlet": "全國廣播公司新聞（NBC News）",
+          "url": "https://www.nbcnews.com/world/asia/trump-administration-reaches-trade-deal-lower-taiwans-tariff-barriers-rcna258887",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:28Z",
+          "note": "寫明 15% 稅率與日本、南韓相同，簽約由美國在台協會與台北經濟文化代表處承辦，貿易代表葛瑞與商務部長盧特尼克出席"
+        },
+        {
+          "outlet": "台北美國商會（Taiwan American Chamber of Commerce）",
+          "url": "https://topics.amcham.com.tw/2026/12/tariff-turbulence-tests-u-s-taiwan-trade-momentum",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:31Z",
+          "note": "12 月 28 日分析稿：美國最高法庭以 6 比 3 判決依《國際緊急經濟權力法》課徵的對等關稅逾越授權，讓 2 月簽署的協議正面臨重新設計"
+        },
+        {
+          "outlet": "《南華早報》（South China Morning Post，盧特尼克談話稿）",
+          "url": "https://www.scmp.com/news/us/politics/article/3340075/lutnick-warns-taiwan-keep-trump-happy-us500-billion-chip-deal-draws-china-rebuke",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:47:23Z",
+          "note": "站方擋爬、本批取不到內容；標題提及的「5,000 億美元」投資規模未能在其他可開啟來源驗證，因此不寫進正文"
+        }
+      ],
+      "body_zh": "中國大陸國務院台灣事務辦公室發言人朱鳳蓮 12 月 30 日在例行新聞會上，把批評的矛頭從華府轉向台北。亞洲新聞台引述路透報導寫道，朱鳳蓮說：「民主進步黨當局不但不反對損害台灣利益的做法、反而強調必須加以配合」，並稱這「完全是出於其無所節制的謀『獨』立場，討好美國、背叛台灣產業的利益」；她同時說，任何「台獨」推動都在「死路」上，並指民進黨無視她所稱台灣屬於中國的歷史與法律事實。同場談話也把美方對先進人工智慧晶片的出口管制，定性為「必然」會衝擊台灣自身半導體供應鏈的措施。\n\n這條批評的直接背景是華府的立法動作。德國之聲報導，美國國會 12 月 22 日通過限制先進人工智慧晶片輸出的法案，中國外交部稱相關措施性質惡劣、擾亂國際經濟與貿易秩序，並揚言若法案實施將採取「堅決措施」；中國商務部門則說這會打亂全球半導體產業與供應鏈的穩定。亞洲新聞台與路透寫到，總統川普表明會讓該法案不經他簽署成為法律，並另外警告這可能使中國對台用兵「無可避免」；台北稱這番話錯誤、無助於台灣，同時強調與華府長年緊密的夥伴關係是對抗北京「威權擴張主義」「最重要的嚇阻力」。\n\n北京的論述把晶片管制與關稅、投資綁在一起講，而那層安排的法律基礎此刻並不安穩。美國貿易代表署公布的美台對等貿易協議事實說明寫明，台灣原產地商品的關稅稅率為 15%，由最惠國稅率與對等稅率組成，另有部分產品免於對等稅；文件也記錄 2024 年台美商品與服務雙向貿易超過 1,850 億美元，並描述一份備忘錄，讓台灣業者顯著增加在美國半導體供應鏈、含人工智慧應用的電子製造、能源與其他領域的投資、由台灣方面提供財務支持。全國廣播公司新聞報導，15% 的稅率讓台灣與日本、南韓站在同一個基礎上，協議的美方簽署由貿易代表葛瑞與商務部長盧特尼克出席，體制上循美國在台協會與台北經濟文化代表處進行。\n不過，台北美國商會在 12 月 28 日的分析中指出，美國最高法庭已在數週前以 6 比 3 判決，總統依《國際緊急經濟權力法》所課的對等關稅逾越授權、下級法院見解獲維持，讓這紙協議的支柱產生疑義；該會並說美方現在試圖改採其他關稅法律依據重建方案，原先設計是涵蓋超過 2,000 項豁免、不疊加的 15% 稅率。這意味著「以半導體投資換取關稅減讓」的交易本身正處於重新談判的狀態，而北京 12 月 30 日的談話並未直接點名這層關聯。\n\n因此，這則新聞可驗證的核心是兩件事：其一，北京把「配合美方出口管制」定性為背叛台灣產業利益，並且是在國台辦的例行發言人層級說出；其二，美方對中國晶片管制的立法與美台關稅投資協議同時並行，後者的法律基礎因美國最高法庭判決而不確定。記錄層把朱鳳蓮的談話寫成是對「以半導體投資換取關稅減讓」的回應，本批三家可開啟的路透稿都未見這樣的對應表述，已在備註與回報中點名。",
+      "body_en": "The criticism from Beijing's Taiwan Affairs Office on 30 December was aimed as much at Taipei as at Washington. In a Reuters report carried by CNA, the LA Times and AsiaOne - all three reachable in this batch, with identical wording - spokeswoman Zhu Fenglian said that \"rather than opposing actions that harm Taiwan's interests, the Democratic Progressive Party authorities have instead emphasised the need to comply with them\", and called this \"entirely driven by their unscrupulous pursuit of independence, pandering to the US and betraying the interests of Taiwan's industry\". Zhu added that any push for Taiwan's independence was at a \"dead end\". The same briefing framed US export controls on advanced AI chips as measures that would \"inevitably\" hit Taiwan's own semiconductor supply chain.\n\nThe immediate trigger was legislation in Washington. DW reported that the US Congress approved restrictions on exports of advanced artificial-intelligence chips on 22 December, that China's foreign ministry called the measures egregious and warned of \"resolute measures\" if they were implemented, and that Chinese commerce authorities said the bill would disrupt the global semiconductor industry. CNA and Reuters reported that President Donald Trump said he would let the bill become law without his signature, and that Trump separately warned the bill could make a Chinese attack on Taiwan \"inevitable\" - remarks Taipei called \"erroneous\" and unhelpful, while stressing that its partnership with Washington remained \"the most vital deterrent\" against Beijing's \"authoritarian expansionism\".\n\nBeijing ties the chip curbs to the tariff and investment layer, and that layer is itself legally unsettled. The United States Trade Representative's fact sheet on the Agreement on Reciprocal Trade with Taiwan, published in February 2026 and verified as reachable, records a 15 percent rate assembled from the most-favoured-nation rate plus a reciprocal component, with certain products exempted from the reciprocal element; it notes two-way trade in goods and services with Taiwan exceeding 185 billion dollars in 2024, and describes a memorandum of understanding under which Taiwanese companies would significantly expand investment in US semiconductor supply chains, electronics manufacturing including AI applications, energy and other sectors, with financial support from the Taiwan side. NBC News reported that the 15 percent rate puts Taiwan on the same footing as Japan and South Korea, and that the signing was handled under the auspices of the American Institute in Taiwan and the Taipei Economic and Cultural Representative Office, with Trade Representative Jamieson Greer and Commerce Secretary Howard Lutnick attending.\n\nAs of late December, however, that architecture rests on a contested legal base. The Taiwan American Chamber of Commerce wrote on 28 December that the US Supreme Court had ruled 6-3 that tariffs imposed under the International Emergency Economic Powers Act exceeded the president's authority, casting doubt on the agreement's underpinnings, and that the US government is now exploring a replacement arrangement under other tariff statutes; the chamber also noted the original design was a non-stacked 15 percent rate covering more than 2,000 exemptions.\n\nTwo figures circulating in public discussion are omitted here because they could not be verified: the 500 billion dollar scale of Taiwanese investment in the United States, which appeared only in a headline behind a bot-protection wall, and any quantified estimate of how much advanced-chip capacity the export-control bill would remove from the mainland market.",
+      "body_status": "朱鳳蓮談話的英文逐字以亞洲新聞台、《洛杉磯時報》英文網與《商業周刊》亞洲版三家刊出的路透稿比對一致（皆實測 200），法案時序與北京外交、商務兩端的說法經德國之聲交叉（實測 200）。關稅與投資背景以美國貿易代表署事實說明（實測 200，一手官方文件）與全國廣播公司新聞（實測 200）為主，最高法庭判決對協議的衝擊取台北美國商會 12-28 分析稿（實測 200）。查證發現的歸屬問題：記錄層把北京的批評寫成「針對以半導體投資換取關稅減讓的安排」、並寫成「讓台積電等優勢被掏空」，但本批三家可開啟的路透稿都把談話對象寫成美國出口管制法案與民進黨「配合出口管制」，未見「以投資換關稅」出現在該談話中，已在回報點名、未改記錄列。「5,000 億美元」投資規模與「台積電優勢被掏空」的說法因來源擋爬或未見於當日原文，未寫入正文。朱鳳蓮談話的中文原文與國台辦官網稿件未取得。"
+    },
+    "A-09": {
+      "headline_zh": "蒙古立 11 歲美國出生男孩為藏傳佛教最高領袖、中國籲蒙方重視中方立場",
+      "headline_en": "Mongolia enthrones an 11-year-old US-born boy as its top Buddhist leader, drawing a warning from Beijing",
+      "deck_zh": "12 月 29 日在烏蘭巴托甘丹寺坐床的男孩被認定為第 10 世哲布尊丹巴呼圖克圖、蒙古通稱「博達」，其轉世身分由達賴喇嘛 2016 年訪問蒙古時認定、2023 年才公開；他 2015 年 5 月出生於美國、與雙胞胎兄弟一同接受宗教教育，對外只知道名字 A. Altannar；中國外交部發言人毛寧說「注意到相關進展」，呼籲蒙方「重視中方立場、堅定抵制外部勢力干預」；蒙古政府官員未出席典禮",
+      "deck_en": "A boy born in the United States in May 2015 was installed on 29 December at Gandantegchinlen monastery as the 10th Jebtsundamba Khutuktu, a recognition the Dalai Lama made in 2016 and disclosed in 2023; Beijing's foreign ministry urged Mongolia to resist \"interference by external forces\", and no Mongolian government officials attended",
+      "coverage": [
+        "英國廣播公司（BBC News）",
+        "《海峽時報》（The Straits Times）",
+        "美聯社（AP，稿件由 Yahoo 新聞刊出）",
+        "中國外交部發言人毛寧（談話經美聯社與《日本時報》轉述；官方彙整頁本批連線逾時）",
+        "《金融時報》（Financial Times，站方付費牆，本批取不到內容）",
+        "《日本時報》（The Japan Times，站方擋爬，本批取不到內容）",
+        "法國新聞社（AFP，站方擋爬，本批取不到內容）",
+        "歐洲新聞臺（Euronews，伺服器拒絕本批請求）"
+      ],
+      "links": [
+        {
+          "outlet": "英國廣播公司（BBC News）",
+          "url": "https://www.bbc.com/news/articles/cm0rrz0pxwe2o",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:05Z",
+          "note": "站方自報 12 月 30 日；出生月份、雙胞胎、儀式現場與兩段直接引語出自此稿"
+        },
+        {
+          "outlet": "《海峽時報》（The Straits Times）",
+          "url": "https://www.straitstimes.com/asia/mongolia-enthrones-11-year-old-boy-as-buddhist-spiritual-leader",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:27Z",
+          "note": "父母身分（父親為蒙古國立大學數學學者、母親為 MonPolymet Group 執行長）與「無政府官員出席」的觀察出自此稿"
+        },
+        {
+          "outlet": "美聯社（AP，稿件由 Yahoo 新聞刊出）",
+          "url": "https://news.yahoo.com/mongolia-enthrones-11-old-boy-082943614.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:06Z",
+          "note": "烏蘭巴托電；毛寧談話的英文引語與達賴喇嘛 2023 年公開認定的時序出自此稿"
+        },
+        {
+          "outlet": "中國外交部駐洛杉磯總領事館（發言人談話彙整頁）",
+          "url": "https://losangeles.china-consulate.gov.cn/eng/confenrence",
+          "status": "timeout",
+          "status_code": "",
+          "checked_at": "2026-12-30T08:48:11Z",
+          "note": "本批 30 秒內未取得回應，屬連線逾時而非消失；該頁是中方發言人談話的官方彙整，故保留連結，引語改以美聯社稿為準"
+        },
+        {
+          "outlet": "《金融時報》（Financial Times）",
+          "url": "https://www.ft.com/content/5f964324-92e3-4fca-937a-4e2c3e077e8c",
+          "status": "restricted",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:48:10Z",
+          "note": "付費牆與安全驗證頁，本批取不到內文；記錄層列為來源之一，連結保留"
+        },
+        {
+          "outlet": "《日本時報》（The Japan Times）",
+          "url": "https://www.japantimes.co.jp/news/2026-12-30/asia-pacific/politics/mongolia-buddhist-leader-china",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:47:26Z",
+          "note": "站方機器人防護擋爬；其對中方「注意到」與「堅定抵制外部勢力干預」的用詞僅能由搜尋摘要比對，未取全文"
+        },
+        {
+          "outlet": "法國新聞社（AFP）",
+          "url": "https://www.afp.com/en/mongolia-enthrones-boy-buddhist-leader-risking-china-ire",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:48:08Z",
+          "note": "站方回「Access Denied」，本批取不到內容；連結保留供後續複核"
+        },
+        {
+          "outlet": "歐洲新聞臺（Euronews）",
+          "url": "https://www.euronews.com/2026-12-29/an-11-year-old-boy-is-mongolias-new-spiritual-leader",
+          "status": "blocked",
+          "status_code": "406",
+          "checked_at": "2026-12-30T08:47:28Z",
+          "note": "伺服器以 406 拒絕本批的請求格式，屬站方擋爬；其引述的毛寧談話與美聯社稿相同"
+        }
+      ],
+      "body_zh": "蒙古 12 月 29 日在烏蘭巴托的甘丹寺為新任藏傳佛教最高領袖舉行坐床典禮，獲立者是一名 11 歲、出生在美國的男孩。英國廣播公司報導，他被認定為第 10 世哲布尊丹巴呼圖克圖、蒙古通稱「博達」（Bogd Gegeen）；典禮中他身著金紅法衣、在多位高僧環繞下坐上法座，信眾獻上佛經與供品，全程全國轉播。該稿寫明，他出生於 2015 年 5 月、是雙胞胎之一，對外只知道名字叫 A. Altannar。\n\n這個人選的認證出自達賴喇嘛。英國廣播公司與美聯社都報導，達賴喇嘛在 2016 年訪問蒙古期間已認定這個男孩為第 10 世博達，但直到 2023 年才對外公開；中方主張藏傳佛教大活佛的轉世須經中國政府認定，因此這次公開與坐床都直接挑戰那套主張。《海峽時報》報導，儀式現場沒有蒙古政府官員或政治人物出席，只有大批信眾。\n\n中方的回應停在發言人層級。美聯社烏蘭巴托電報導，中國外交部發言人毛寧說北京「注意到相關進展」，並呼籲「蒙古一方重視中方在這問題上的立場、堅定抵制外部勢力特別是達賴集團的干預」；《日本時報》與歐洲新聞臺的稿件使用同一組措辭，但那兩站在本批都取不到全文。本批未見中國更高層級的官方文件，也未見中方對蒙古採取具體措置的公告，因此「下一步是什麼」在本文保持空白。\n\n宗教繼承之外，這次的認定觸及更敏感的一題。英國廣播公司報導，達賴喇嘛去年已確認他自身的轉世將由他所創立的信託安排，這被視為與北京在宗教繼承上的正面對決；蒙古這次坐床等於在中國境外完成一次關鍵活佛的認定。《海峽時報》把風險擺在蒙中關係的現實面，報導提到過去達賴喇嘛訪問蒙古曾引發中方的貿易施壓。\n\n家世與修學是報導中少數可交叉的具體細節。《海峽時報》報導，男孩的父親 Altannar Chinchuluun 是蒙古國立大學的數學學者、母親 Munkhnasan Narmandakh 是起家於金礦、後來跨入建築材料的 MonPolymet Group 執行長；家族與佛教界並未對外說明雙胞胎之中哪一位是博達，兩名男孩都在接受宗教教育。英國廣播公司報導，男孩在典禮上說：「我會努力不辜負你們的信任，並全心投入學習」，也為蒙古脫離清朝統治 115 周年向國人祝賀；蒙古佛教中央辦事處負責人、同時是該寺住持的 Javzandorj Dulamragchaa 說：「我們等這一天等了很多年。」\n\n本批未能驗證的事項包括：坐床典禮的官方文件與儀程、蒙古政府與中國官方之間除發言人談話外的公開交涉紀錄，以及達賴喇嘛辦公室對此的正式聲明原文。",
+      "body_en": "Mongolia installed its new head of Tibetan Buddhism on 29 December at Gandantegchinlen monastery in Ulaanbaatar, and the person enthroned is an 11-year-old boy born in the United States. The BBC reported that he was recognised as the 10th in the line of the Jebtsundamba Khutuktu, known in Mongolia as the Bogd, dressed in gold and red robes and invested before a large crowd in a ceremony broadcast nationwide; the boy, born in May 2015, is one of twins and is publicly identified only as A. Altannar.\n\nThe recognition came from the Dalai Lama. Both the BBC and the Associated Press reported that he identified the boy as the 10th Bogd during his 2016 visit to Mongolia but that the decision was disclosed only in 2023 - a sequence Beijing objected to, since it claims authority over the recognition of Tibetan Buddhist reincarnations. The Straits Times reported that no Mongolian government officials or politicians attended the enthronement.\n\nBeijing's response stayed at the spokesman level. The AP, filing from Ulaanbaatar, quoted foreign ministry spokeswoman Mao Ning as saying China had \"noted the enthronement\" and urging \"the Mongolian side to attach importance to China's position on this issue and to firmly resist interference by external forces, especially the Dalai Lama clique\"; The Japan Times and Euronews carried the same formulation, though neither could be retrieved in full in this batch. No higher-level Chinese document, and no announcement of concrete measures against Ulaanbaatar, appeared in the verified sources, so what Beijing does next is left blank rather than inferred.\n\nThe enthronement also intersects with a harder question: the Dalai Lama's own succession. The BBC noted that the Dalai Lama confirmed last year that his successor would be appointed by the trust he founded, setting up a confrontation with Beijing, which insists the next Dalai Lama will be born inside China and must be approved by the government; recognising so senior a figure outside China is a further challenge to that claim. The Straits Times put the practical risk in bilateral terms, recalling that earlier Dalai Lama visits to Mongolia triggered Chinese trade pressure.\n\nFamily details are among the few specifics that cross-check. The Straits Times reported that the boy's father, Altannar Chinchuluun, is a mathematician and academic at the National University of Mongolia, and his mother, Munkhnasan Narmandakh, is chief executive of MonPolymet Group, a company that began in gold mining and expanded into construction materials; the family and Buddhist leaders have not said which twin is the Bogd, and both have been receiving religious instruction. The BBC quoted the boy telling attendees, \"I will strive to live up to your trust and devote myself to my studies,\" and congratulating Mongolians on 115 years of independence from the Qing dynasty, while Javzandorj Dulamragchaa, head of the Centre of Mongolian Buddhists and the monastery's chief abbot, said, \"We have waited for this day for many years.\"\n\nLeft unverified in this batch: the official ceremony documents and protocol, any public record of bilateral representations beyond the spokesman's remarks, and the text of any formal statement by the Dalai Lama's office.",
+      "body_status": "坐床日期、地點、世系與「達賴喇嘛 2016 年認定、2023 年公開」的時序由英國廣播公司、美聯社稿與《海峽時報》三家一致（皆實測 200）。毛寧的引語以美聯社稿為準；《日本時報》與歐洲新聞臺在本批因擋爬取不到全文，其一致部分僅能由搜尋摘要比對，已在備註寫明；中國官方彙整頁連線逾時，因此中方說法在本文屬「經通訊社轉述的官方發言人談話」，不是直接取自中方檔案。父母姓名與公司名僅見於《海峽時報》，屬單一路源細項；「無官員出席」由《海峽時報》與英國廣播公司兩家一致。《金融時報》為記錄層來源之一、因付費牆取不到內文。未驗證事項（官方儀程、雙方交涉紀錄、達賴喇嘛辦公室聲明）在正文末尾點名。"
+    },
+    "A-10": {
+      "headline_zh": "中國 2027 年車購補貼：油車出局、直接新購新能源車補 6%、報舊換新補 12%",
+      "headline_en": "China's 2027 car subsidies drop petrol cars, paying 6 percent on direct EV buys and 12 percent on scrappage swaps",
+      "deck_zh": "國家發展改革委與財政部訂於 12 月 28 日、對外公布於 12 月 29 日的「大規模設備更新與消費品以舊換新」調整案，把補貼資格集中在新能源車：報廢本人名下乘用車或貨卡、改購新能源車者補車價 12%（上限 2 萬人民幣）、以舊換新補 8%（上限 1.5 萬）、不汰換而直接新購者補 6%（上限 1.3 萬）；燃油乘用車自 2027 年資格中移除，新能源貨卡則首次納入",
+      "deck_en": "A joint NDRC and Ministry of Finance notice dated 28 December and released on 29 keeps subsidies inside the new-energy camp: 12 percent of the price, capped at 20,000 yuan, for scrapping an old vehicle and buying a new-energy one; 8 percent, capped at 15,000 yuan, for a trade-in; and 6 percent, capped at 13,000 yuan, for a direct purchase, with petrol cars dropped and new-energy pickups added",
+      "coverage": [
+        "中國國家發展改革委員會（發文端；公告原文與文號本批未取得）",
+        "中國財政部（會同發文端）",
+        "《中國日報》（China Daily）",
+        "CnEVPost（汽車產業專業媒體，逐條對照補助表）",
+        "《南華早報》（South China Morning Post，站方擋爬，本批取不到內容）",
+        "中國汽車銷量官方統計（本批未取得，相關影響未寫入正文）"
+      ],
+      "links": [
+        {
+          "outlet": "新華社英文網（Xinhua）",
+          "url": "https://english.news.cn/20261229/78fb550cecbb4716ab86d2f799583261/c.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:00:31Z",
+          "note": "新華社北京 12 月 29 日電，與中國政府網同稿；可確認發布時點與「以舊換新政策自 2024 年實施」的背景"
+        },
+        {
+          "outlet": "中國政府網英文網（www.gov.cn，國務院批准的官方發布）",
+          "url": "https://english.www.gov.cn/news/202612/30/content_WS6b346bacc6d00ca5f9a0f278.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:00:29Z",
+          "note": "站方自報 12 月 30 日、北京 12 月 29 日電：寫明此案由國務院批准、由國家發展改革委與財政部發出通知，並列出 2027 年消費品端支持的類別；該稿未逐項寫出補貼百分比與上限"
+        },
+        {
+          "outlet": "《中國日報》（China Daily）",
+          "url": "https://global.chinadaily.com.cn/a/202612/29/WS6b33bc7de4b03ebf851a50ef.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:34Z",
+          "note": "三級補貼率與上限（12% 上限 2 萬、8% 上限 1.5 萬、6% 上限 1.3 萬人民幣）、清潔機器人 15%（上限 500 元）與設備更新細項出自此稿，並附發改委的政策說明"
+        },
+        {
+          "outlet": "CnEVPost",
+          "url": "https://cnevpost.com/2026-12-29/china-steps-up-nev-purchase-subsidies-for-2027/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:33Z",
+          "note": "寫明發改委與財政部的通知訂於 12 月 28 日、12 月 29 日公布，並指出「直接新購」首次納入中央補貼、燃油乘用車被移出資格"
+        },
+        {
+          "outlet": "《南華早報》（South China Morning Post）",
+          "url": "https://www.scmp.com/business/china-business/article/3379710/china-offers-first-time-ev-buyers-12-subsidy-revive-slowing-car-market",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:47:32Z",
+          "note": "記錄層唯一來源，站方擋爬、本批取不到內文；其標題把「首次購車者」與 12% 綁在一起，與《中國日報》和 CnEVPost 讀到的補助表不一致，待人工覆核"
+        }
+      ],
+      "body_zh": "中國 2027 年的汽車消費補貼把錢集中到新能源車，並把燃油車從資格表裡移除。《中國日報》報導，國家發展改革委與財政部 12 月 29 日公布的「大規模設備更新與消費品以舊換新」政策調整，對個人消費者設計三級補貼：報廢本人名下乘用車或貨卡、改購新能源乘用車或新能源貨卡者，補新車售價的 12%、每輛上限 2 萬人民幣；以本人名下車輛換購新能源車者，補 8%、上限 1.5 萬人民幣；沒有汰換、直接新購新能源乘用車或貨卡者，補 6%、上限 1.3 萬人民幣。CnEVPost 讀到同樣的三級設計，並指出「直接新購」這一站是新納入中央補貼、燃油乘用車自 2027 年資格中移除、新能源貨卡則新列入可領項目。\n\n時序上，CnEVPost 寫明這份通知由發改委與財政部在 12 月 28 日會同訂定、12 月 29 日對外發布。本批未取得發改委官網的公告原文（實測只取到該部官網首頁），因此文件的正式名稱與發文字號在本文保持空白，不以轉述版本填補。\n\n同一份政策也把補貼延伸到家電與住家。《中國日報》報導，購買掃地機器人或擦窗機器人的消費者可獲售價 15% 的補貼、每件上限 500 人民幣，每位消費者每類產品限領一件；其他納入項目包括與安全、節能與高齡友善居住有關的家庭改善，以及北方「煤改氣」家戶的壁掛式燃氣鍋爐更換。設備更新那一路大致延續 2026 年範圍並加細項，重點包括住宅電梯更新與老舊社區加裝電梯、傳統貨車與船舶改採新能源、產業設備升級，以及工作場所安全、消防救災與檢驗檢測；新增項目涵蓋住宅二次供水設施更新與城市管理養護車輛。\n\n發改委在說明中把消費品端的調整理由講成兩層：既要促進消費，也要讓政策更多服務節能減碳、智慧化升級、家庭安全與民生改善。從資格設計來看，這個說法與實際做法方向一致——補貼集中在電氣化、而非全面搶銷量；至於這會拉動多少銷量，本批未取得官方銷售統計或機構估算，因此不寫具體預期，也不採「消化產能」這類沒有來源支撐的解讀。\n\n官方發布端說明了這份文件的層級與範圍。中國政府網英文網與新華社英文網 12 月 29 日的稿件寫明，這案由國務院批准、由國家發展改革委與財政部發出通知，內容細分 2027 年的支持範圍、補助標準與執行措施；消費品端將調整可領項目的類別，支持把傳統乘用車換為新能源車、與安全節能及高齡友善有關的家庭改善、家用清潔機器人，以及北方的潔淨供暖設備，並同時完善廢舊產品與設備的回收體系、更新設備與消費品的標準。該稿也把這套政策放回 2024 年以來的擴大內需脈絡。必須留意的是：這兩份官方稿只寫類別、未逐項列出補助百分比與上限，本文的三級數字因此仍以讀到補助表的《中國日報》與 CnEVPost 為據。\n\n需要人工覆核的一處落差：記錄層沿用《南華早報》標題，把補貼寫成「對首次購車者提供約 12%」；但本批兩家可開啟的來源都把 12% 對應到「報廢舊車換新能源車」，把直接新購（也就是沒有舊車可換的首次購車者）對應到 6%、上限 1.3 萬人民幣。這個數字是讀者最容易引用的部分，因此正文採兩家可驗證來源的寫法；南華早報的連結因擋爬保留、但不作為數字依據。",
+      "body_en": "China's 2027 vehicle subsidy programme keeps public money inside the new-energy camp and removes petrol cars from the eligible list. China Daily reported that the adjustment to the large-scale equipment renewal and consumer goods trade-in policy, published on 29 December by the National Development and Reform Commission and the Ministry of Finance, sets three tiers for individual buyers: 12 percent of the purchase price, capped at 20,000 yuan, for someone who scraps a privately registered passenger car or pickup and buys a new-energy one; 8 percent, capped at 15,000 yuan, for a trade-in into a new-energy vehicle; and 6 percent, capped at 13,000 yuan, for a direct purchase of a new-energy car or pickup with no scrapping or trade-in. CnEVPost read the same three tiers and noted that the direct-purchase tier is newly covered by central subsidies, that conventional petrol passenger cars have been dropped from eligibility, and that new-energy pickups were added.\n\nOn timing, CnEVPost says the joint notice is dated 28 December and was released on 29 December. The NDRC's own announcement page could not be located in this batch - only the commission's home page was reachable - so the document's formal title and reference number are left blank here rather than copied from a secondary account.\n\nThe same policy extends subsidies beyond cars. China Daily reported that buyers of robotic vacuum cleaners or window-cleaning robots receive 15 percent of the selling price, capped at 500 yuan per item, one item per category per consumer, and that eligible spending also includes household improvements related to safety, energy efficiency and age-friendly living, plus replacement of wall-mounted gas boilers in northern households converted from coal to gas. On equipment renewal, the programme broadly continues the 2026 scope with added emphasis on replacing residential elevators and fitting lifts in older estates, converting trucks and vessels to new energy, upgrading industrial equipment, workplace safety, fire and rescue services and inspection and testing, with new support for secondary water-supply facilities in residential buildings and urban maintenance vehicles.\n\nThe NDRC's stated rationale is dual: promote consumption while giving more weight to energy saving and carbon reduction, intelligent upgrading, household safety and livelihood improvements. That matches the design, which concentrates subsidies on electrification rather than buying volume across the board, but the sources verified in this batch contain no official sales statistics or institutional forecasts, so no impact estimate is offered and no claim is made about absorbing excess capacity.\n\nThe official releases establish the document's status and scope. A Xinhua dispatch dated Beijing, 29 December, carried by the State Council's English portal and by Xinhua's own service, says the notice was issued by the National Development and Reform Commission and the Ministry of Finance with the approval of the State Council, setting out the scope of support, subsidy standards and implementation measures for 2027. On the consumer side it says eligible categories will be adjusted to support replacing conventional passenger cars with new-energy alternatives, household improvements for safety, energy efficiency and elderly-friendly living, household cleaning robots and clean heating equipment in northern China, alongside better recycling systems and updated standards, and it places the programme in the continuum of the equipment-upgrade and trade-in drive running since 2024. Both official texts list categories only, without the percentages or caps, which is why the three-tier numbers above still rest on China Daily and CnEVPost, the two sources that read the subsidy table.\n\nOne discrepancy needs editorial attention. The record layer, following the South China Morning Post headline, describes the scheme as about 12 percent for first-time buyers, whereas the two sources readable in this batch assign 12 percent to scrapping-and-replacing and 6 percent, capped at 13,000 yuan, to a direct purchase without a trade-in. Because this is the number readers are most likely to quote, the text follows the two verifiable sources; the blocked newspaper link is retained for cross-checking but is not used as the basis for any figure.",
+      "body_status": "補貼率、上限與資格變動由《中國日報》（實測 200，中國官方英語媒體）與 CnEVPost（實測 200）兩家一致，兩家對三級數字與「油車出局、新購納入、貨卡列入」的說法相同。發文與公布日期採 CnEVPost 的寫法（12-28 訂定、12-29 公布）。發改委公告原文與文號未取得，本文不寫文號。《南華早報》為記錄層唯一來源、站方擋爬（403），其標題的「首次購車者 12%」與兩家可開啟來源不一致，正文未採其寫法，已在回報與正文末段點名。正文刻意不寫的部分：銷量影響估算與「消化產能」的解讀，因本批無可驗證來源。"
+    },
+    "A-11": {
+      "headline_zh": "南韓公正會否准 NAVER 金融以約 113 億美元收購 Upbit 營運商 Dunamu",
+      "headline_en": "South Korea's antitrust watchdog blocks Naver Financial's about-11-billion-dollar takeover of Upbit operator Dunamu",
+      "deck_zh": "公正交易委員會 12 月 30 日公布決定，禁止 NAVER 金融以 15.1 兆韓元（約 113 億至 114 億美元）全股票交換方式把 Dunamu 變成全資子公司，理由是結合後在線上搜尋、小額支付與加密貨幣交易等 10 組垂直與關係市場可能限制競爭，且這個決定推翻審議官「附條件核准」的建議；消息公布後，Dunamu 在未上櫃行情平台的價格 12 時 49 分報 11.5 萬韓元、較參考價下跌 24.84%，盤中最深跌近 30%",
+      "deck_en": "The KFTC on 30 December prohibited Naver Financial from acquiring Dunamu, operator of Upbit, in a 15.1 trillion won all-share deal, citing competition risks across ten vertical and conglomerate overlaps from search and payments to won stablecoins, and overturning an examiner's conditional-approval recommendation; Dunamu's over-the-counter quote fell 24.84 percent by midday and almost 30 percent at its worst",
+      "coverage": [
+        "南韓公正交易委員會（裁定端；審決書原文本批未取得）",
+        "連合新聞（Yonhap News Agency，世宗電）",
+        "《韓國日報》英文版（The Korea Herald）",
+        "首爾廣播公司英文網（SBS English）",
+        "彭博新聞（Bloomberg，稿件由新加坡《商業時報》刊出）",
+        "Odaily（引用 NAVER Pay 未上櫃行情，原文為 Digital Asset）",
+        "News1 英文版（站方擋爬，本批取不到內容）",
+        "NAVER 金融與 Dunamu（當事兩公司的聲明）"
+      ],
+      "links": [
+        {
+          "outlet": "連合新聞英文網（Yonhap News Agency，世宗電）",
+          "url": "https://en.yna.co.kr/view/AEN20261230003500320",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:49Z",
+          "note": "換股比例（1 股 Dunamu 換約 2.54 股 NAVER 金融）、10 組垂直與關係結合、推翻審議官附條件核准建議等關鍵事實出自此稿"
+        },
+        {
+          "outlet": "《韓國日報》英文版（The Korea Herald）",
+          "url": "https://koreaherald.com/article/10984177",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:51Z",
+          "note": "同一決定的另一家獨立報導，站方自報發布 12 月 30 日 13:26、更新 13:27；用於核對換股比例與裁決理由措辭"
+        },
+        {
+          "outlet": "首爾廣播公司英文網（SBS English）",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008916350",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:50:55Z",
+          "note": "三個市場的市佔數字（搜尋 62%、NAVER Pay 小額支付 59%、Upbit 加密貨幣交易 70%）、13 個月審查期間與合計企業價值 20 兆韓元出自此稿"
+        },
+        {
+          "outlet": "新加坡《商業時報》（The Business Times，引述彭博）",
+          "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/south-korea-blocks-navers-takeover-top-crypto-exchange",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:47:38Z",
+          "note": "15.1 兆韓元（約 114 億美元）的案值、NAVER 股價在韓國交易所抹去漲勢一度跌 2%、兩家公司可在收到正式通知後 30 日內向首爾高等法院起訴等細節出自此稿"
+        },
+        {
+          "outlet": "Odaily（引用 NAVER Pay 未上櫃行情，原文為 Digital Asset）",
+          "url": "https://odaily.news/en/newsflash/552336",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:52:47Z",
+          "note": "Dunamu 未上櫃行情：12 時 49 分報 11.5 萬韓元、較參考價 15.3 萬跌 24.84%，盤中最深 10.8 萬韓元、跌 29.41% 創 52 週低，以及市值估算出自此稿"
+        },
+        {
+          "outlet": "News1 英文版",
+          "url": "https://news1.kr/en/economy/1000024709",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:52:45Z",
+          "note": "站方回「Access Denied」，本批取不到內文；其報導的同日更早時點行情（9 時 35 分報 12.6 萬韓元、跌 17.65%）僅能由搜尋摘要比對，故不寫入正文數字"
+        }
+      ],
+      "body_zh": "南韓公正交易委員會 12 月 30 日做出決定，禁止 NAVER 金融以全股票交換方式取得 Dunamu 全部股份、把它變成全資子公司。連合新聞世宗電報導，這樁 15.1 兆韓元規模、2025 年 11 月公開的合併案，在歷經 13 個月審查後被否准；依原規劃，1 股 Dunamu 可換得約 2.54 股 NAVER 金融。公正會在裁決說明中說，這次作為「阻止了一樁可能破壞線上搜尋、支付服務與數位資產交易市場競爭的結合」，並認為本案會形成 10 組垂直與關係結合、在從小額支付、搜尋入口到加密貨幣交易的多個市場造成排除競爭的疑慮。\n\n裁決的另一個重點在程序：公正會這次推翻審議官先前「附條件核准」的建議。連合新聞報導，負責本案的審議官原建議批准合併、但要求兩家公司實施維護競爭的矯正措施；公正會常任委員 Lee Soon-mi 說，光靠矯正措施「難以即時且有效監督並防止限制競爭的行為」，也認為必須「從企業集團整體的角度」檢視市場界定與限制競爭效果，最終結論是「從源頭消除競爭疑慮」才是保護市場競爭的最佳做法。\n\n審查關注的機制被講得很具體。首爾廣播公司英文網報導，NAVER 在線上搜尋市場有 62% 的市佔、NAVER Pay 在小額支付市場有 59%、Upbit 在加密貨幣交易市場有 70%，公正會認為結合後的實體可以用「讓 Upbit 排在搜尋結果前面」或「在 Upbit 每筆交易都給 NAVER Pay 積分」這類方式吸引用戶，進而排擠競爭者、減少消費者選擇；該稿並寫明，兩家公司申報結合時的合計企業價值達 20 兆韓元，且公正會特別關注韓元計價的穩定幣市場。連合新聞也提到，大型用戶群與資料的整併「無可避免地會一起發生」，會把既有競爭者擋在市場之外。市佔的三個百分比在本批只有這一家完整列出，屬單一路源。\n\n當事兩家公司都表達遺憾。彭博稿（由新加坡《商業時報》刊出）報導，NAVER 金融與 Dunamu 表示將審視決定與理由、設法把對未來營運的影響降到最低，並對「歷經約一年的審查後，國內企業結合實力、在國際市場競爭的機會被讓出」深感遺憾；同一稿寫明，依南韓公平交易法，兩家公司可在收到正式通知後 30 日內向首爾高等法院提起撤銷裁決之訴，其後上訴直接由大法院審理。《商業時報》並引述公正會常任委員的說法指出，即便合併被擋下，兩家公司仍可透過事業合作與協議維持綜效、並在未來參與韓元穩定幣發行。\n\n資本市場的跌勢集中在未上櫃那一側。彭博稿報導，NAVER 股價在韓國交易所抹去早盤漲勢、一度下跌 2%。Odaily 引用 NAVER Pay 未上櫃股票市場的行情報導，Dunamu 在 12 月 30 日韓國時間 12 時 49 分報 11.5 萬韓元、較參考價 15.3 萬韓元下跌 24.84%，盤中最深跌到 10.8 萬韓元、跌幅 29.41%、創下 52 週低；以當時價格估算的市值約 5.3361 兆韓元、單日市值蒸發約 1.7633 兆韓元，且該報價較 52 週高點 44.46 萬韓元低約 74.13%、較原協議的換股價格 43.9252 萬韓元低約 73.82%。這裡要講清楚兩件事：這些是未上櫃行情平台的報價、不是上市股價；同一天的跌幅會因取價時點而不同（News1 報導上午 9 時 35 分的跌幅是 17.65%，該站在本批取不到原文）。至於流傳較廣的「收盤報 11.4 萬韓元、跌 25.49%」，本批只能看到一家媒體的轉述摘要、原文頁取不到，因此不寫進本文。\n\n被擋下的這樁案子，原本要打造的是橫跨搜尋、購物、支付與加密貨幣的平台；從裁決理由看，監管者選擇的不是事後矯正、而是禁止結合本身。這個選擇對南韓數位金融與穩定幣政策的後續影響，本批沒有可驗證的第三方研究，因此不做判斷。",
+      "body_en": "South Korea's Fair Trade Commission on 30 December prohibited Naver Financial from acquiring all of Dunamu, operator of the Upbit exchange, ending a 15.1 trillion won all-share transaction announced in November 2025 after a 13-month review. Yonhap, filing from Sejong, reported that under the plan each Dunamu share would have been exchanged for about 2.54 Naver Financial shares, making Upbit's operator a wholly owned subsidiary. The commission said the measure \"blocked a merger that could have undermined competition in the markets for online search, payment services and digital asset trading\", and counted ten vertical and conglomerate combinations with potential anticompetitive effects.\n\nThe decision also overturned an examiner's recommendation. Yonhap reported that the reviewing examiner had proposed approving the deal subject to corrective measures, a path the commission rejected: standing commissioner Lee Soon-mi said remedies alone would make it \"difficult to promptly and effectively monitor and prevent anticompetitive practices\", that the merger had to be assessed from the perspective of the business group as a whole, and that blocking it was \"the best way to protect competition in the relevant markets\".\n\nThe mechanics of the concern were spelled out. SBS English reported market shares of 62 percent for Naver in online search, 59 percent for Naver Pay in simple payments and 70 percent for Upbit in cryptocurrency trading, and said the commission feared the combined firm could steer users to Upbit through search placement or award Naver Pay points on every Upbit trade, squeezing rivals and narrowing consumer choice; the same report put the two companies' combined value at 20 trillion won when the deal was notified and said the won-denominated stablecoin market drew particular attention. Those three market-share figures appeared in only one source in this batch.\n\nBoth companies regretted the outcome. A Bloomberg report, published by The Business Times, quoted Naver Financial and Dunamu as saying they would examine the decision and its grounds and minimise the impact on future operations, and lamented that after a year-long review \"opportunities for domestic companies to combine their capabilities and compete globally have been lost\". Under Korean antitrust law, the report noted, the companies have 30 days from formal notice to sue at the Seoul High Court, with any appeal going directly to the Supreme Court; the commission's standing commissioner added that even without the merger the two firms could pursue partnerships and take part in future won-denominated stablecoin issuance.\n\nThe sharpest price move was in the unlisted market. Bloomberg reported that Naver shares erased gains on the Korea Exchange and fell as much as 2 percent. Odaily, citing quotes on Naver Pay's unlisted-share platform, reported Dunamu at 115,000 won as of 12:49 Korea time on 30 December, down 24.84 percent from a reference price of 153,000 won, with an intraday low of 108,000 won - a 29.41 percent drop and a 52-week low - valuing the company at about 5.3361 trillion won after roughly 1.7633 trillion won of value evaporated in a day, and leaving the quote about 73.8 percent below the agreed swap price of 439,252 won. Two cautions belong with these numbers: they are platform quotes for unlisted shares rather than an exchange closing price, and intraday figures differ by snapshot - News1's report, which the site blocked from retrieval in this batch, showed a 17.65 percent decline at 09:35 local time. A widely repeated closing figure of 114,000 won, down 25.49 percent, could not be verified against a retrievable original in this batch and is therefore not stated as fact.\n\nWhat the blocked deal was meant to build - a single platform spanning search, commerce, payments and digital assets - is now on hold, and the commission's choice to prohibit rather than impose remedies is the substantive regulatory signal. The sources verified in this batch contain no independent study of the downstream effect on South Korea's stablecoin and digital-finance policy, so no assessment of that is offered here.",
+      "body_status": "否准決定、案值、換股比例與「推翻審議官附條件核准」由連合新聞與《韓國日報》英文版兩家獨立報導交叉（皆實測 200）；三個市場的市佔百分比與 20 兆韓元的合計企業價值出自首爾廣播公司英文網（實測 200），本批只有這一家完整列出市佔數字，屬單一路源、已在備註標示。案值的美元換算在彭博稿作 114 億美元、連合新聞標題性寫法作 110 多億美元，正文採韓元原值並標註約當美元。未上櫃行情的全部數字出自 Odaily（加密媒體、轉引 Digital Asset 對 NAVER Pay 未上櫃行情的報導，實測 200），同日另一讀值（9 時 35 分、跌 17.65%）出自 News1 但站方擋爬，兩者可互相印證跌勢方向、無法互校收盤值；「收盤 11.4 萬韓元、跌 25.49%」僅見於單一媒體摘要、原文頁取不到，正文不寫。公正會審決書原文與兩家公司完整聲明稿未取得，救濟期限的寫法依彭博稿對南韓公平交易法的轉述。"
+    },
+    "A-12": {
+      "headline_zh": "喀什米爾山谷 10 年最盛降雪、印度鐵路以輕型機車與除雪機搶通線路",
+      "headline_en": "Kashmir Valley buries under its heaviest snow in a decade as Indian Railways runs light engines and snow cutters",
+      "deck_zh": "印度鐵路部 12 月 27 日新聞稿寫明 12 月 26 至 27 日兩天搭載超過 2.5 萬名旅客、加開 7 班專列，巴爾穆拉至馬扎馬（Baramulla-Mazhama）路段積雪 1 至 2 呎；《印度快報》12 月 30 日報導，12 月 26 至 28 日三天共運 4.2 萬人以上、該路段積雪增至 2 至 3 呎，道岔反覆被雪卡住、由人員以人力清除；《印度斯坦時報》報導同一波降雪伴隨的山崩與落石已造成多人死亡",
+      "deck_en": "The railways ministry said on 27 December that more than 25,000 passengers travelled on 26-27 December with seven special trains, and 1-2 feet of snow lay between Baramulla and Mazhama; The Indian Express reported on 30 December that 42,000 people rode over 26-28 December, snow on that section had reached 2-3 feet, and points were being cleared by hand as avalanches and rockfalls killed people",
+      "coverage": [
+        "印度鐵路部（通過印度新聞資訊局 PIB 發布，一手官方新聞稿）",
+        "《印度快報》（Indian Express）",
+        "《印度斯坦時報》（Hindustan Times）",
+        "法新社（AFP，稿件由 Yahoo 新聞新加坡版刊出）",
+        "《印度今日》（India Today）",
+        "Mid-Day（引述印度氣象局與地方官員說法）",
+        "《印度電視台》（NDTV，站方擋爬，本批取不到內容）",
+        "《旁遮普每日訊報》（Daily Excelsior，本批連線逾時）"
+      ],
+      "links": [
+        {
+          "outlet": "印度新聞資訊局（PIB，印度鐵路部新聞稿）",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355719",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:43Z",
+          "note": "一手官方稿：站方自報發布 12 月 27 日 18:28（印度時間），含 25,000 人、7 班專列、各路段積雪深度與道岔人力清除的說明"
+        },
+        {
+          "outlet": "《印度快報》（Indian Express）",
+          "url": "https://indianexpress.com/article/india/railways-snow-cutters-light-engines-track-clearance-kashmir-11026483",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:44Z",
+          "note": "站方自報更新 12 月 30 日 12:12（印度時間），記錄層時間戳與此一致；42,000 人、2 至 3 呎積雪與輕型機車、除雪機的配置出自此稿"
+        },
+        {
+          "outlet": "《印度斯坦時報》（Hindustan Times）",
+          "url": "https://www.hindustantimes.com/cities/chandigarh-news/jk-reels-from-heavy-snowfall-rain-10-killed-road-air-traffic-disrupted-101798397237310.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:46Z",
+          "note": "死亡人數、山崩與落石地點（古雷茲、德拉斯、巴尼哈爾一帶）與「12 月以來 3 日降水為 35 年多見」的氣象說法出自此稿"
+        },
+        {
+          "outlet": "法新社（AFP，稿件由 Yahoo 新聞新加坡版刊出）",
+          "url": "https://sg.news.yahoo.com/kashmir-hit-heaviest-snowfall-decade-200750812.html",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:47Z",
+          "note": "以「10 年最盛」描述斯利那加的降雪，並記錄樹木倒下壓損車輛、房船受困與電力中斷的現場情況"
+        },
+        {
+          "outlet": "《印度今日》（India Today）",
+          "url": "https://www.indiatoday.in/amp/india/story/jammu-kashmir-snowfall-thousands-stranded-rescue-weather-vaishno-devi-srinagar-3069496-2026-12-27",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:05Z",
+          "note": "軍方與警方以簡易擔架徒步送醫的救護案例（洛拉布、班迪波拉、索波爾、什班等地）出自此稿"
+        },
+        {
+          "outlet": "Mid-Day",
+          "url": "https://mid-day.com/news/india-news/article/jammu-and-kashmir-sonamarg-receives-nearly-15-feet-of-snow-as-harsh-winter-grips-kashmir-23665966",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:01Z",
+          "note": "索尼馬格積雪近 15 呎、約 600 名旅客受困，以及 12 月 28 日斯利那加機場恢復起降的說法出自此稿（站方自報更新 12 月 29 日 08:51，印度時間）"
+        },
+        {
+          "outlet": "《印度電視台》（NDTV）",
+          "url": "https://www.ndtv.com/india-news/villagers-carry-patient-on-cot-for-5-km-through-knee-deep-snow-in-jammu-and-kashmis-doda-jammu-kashmir-snowfall-12528877",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:50:33Z",
+          "note": "站方擋爬、本批取不到內文；「卡哈拉村村民抬著病床在及膝積雪中步行近 5 公里」這句話只出現在該站標題與摘要，正文未把它當成已驗證事實"
+        },
+        {
+          "outlet": "《旁遮普每日訊報》（Daily Excelsior）",
+          "url": "https://dailyexcelsior.com/police-rescue-pregnant-women-patients-amid-heavy-snowfall",
+          "status": "timeout",
+          "status_code": "",
+          "checked_at": "2026-12-30T08:50:36Z",
+          "note": "本批 30 秒內未取得回應，屬連線逾時而非消失；連結保留供後續複核，其內容未寫進正文"
+        }
+      ],
+      "body_zh": "喀什米爾山谷在 12 月下旬迎來近 10 年最盛的降雪，鐵路成為少數還在運轉的聯外管道。印度鐵路部透過新聞資訊局發布的新聞稿寫明，在道路與航空同時受阻的情況下，12 月 26 與 27 兩天共協助超過 2.5 萬名旅客乘車，其中 26 日超過 1.1 萬人、27 日約 1.4 萬人；為疏解人潮，加開 7 班專列，包括 26 日 2 班斯利那加對卡特拉（Srinagar-Katra）、27 日 5 班同區間，以及 27 日 2 班卡特拉對新德里，3 組 Vande Bharat 列車兩天都有行駛。該稿同時寫出積雪分布：巴爾穆拉至馬扎馬路段 1 至 2 呎、布德岡（Budgam）10 吋、斯利那加 4 至 5 吋，且「雖已常態清理，積雪仍在持續堆疊」。\n\n《印度快報》12 月 30 日的追蹤報導給出更新後的規模：12 月 26 至 28 日三天共有超過 4.2 萬名旅客乘車，各日分別約 1.1 萬、1.4 萬與近 1.7 萬人；巴爾穆拉至馬扎馬路段軌道上的積雪增至 2 至 3 呎，潘波爾（Pampore）1 至 1.5 呎、布德岡 10 至 11 吋、斯利那加 4 至 5 吋。該稿寫明鐵路單位已投入輕型機車與除雪機清軌，並引用鐵路部聲明：「道岔反覆被雪影響，都由鐵路人員以人力清除；能見度不佳、車站進出站端積雪，以及巴尼哈爾至卡西古德（Banihal-Qazigund）路段因融雪造成的軌道下沉，都構成重大作業挑戰。」該稿另寫到，北部鐵路總監 Rajesh Kumar Pandey 於 12 月 29 日巡檢卡特拉至斯利那加區間，檢視軌道、號誌與通訊設施。\n\n降雪同時帶來人命損失。《印度斯坦時報》報導，古雷茲（Gurez）的 Angaikote 村與德拉斯（Drass）的 Minimarg 因山崩造成 5 人死亡；另在 12 月 28 日凌晨約零時 20 分，斯利那加至查謨國道上的一輛車在巴尼哈爾附近 Chamalwas 遭落石擊中，4 名來自奧里薩邦的旅客死亡、4 人輕重傷送醫；該稿以「10 人」為當時的彙總死亡數，並引述官方說法稱「過去 3 天的降水量是 12 月中 35 年多見」。法新社稿則以「10 年最盛」描述斯利那加的降雪，記錄樹木壓損車輛（含一輛救護車）、部分區域電力中斷與旅客徒步找路的畫面。\n\n積雪的極端值出現在山區。Mid-Day 報導，貢德巴爾縣（Ganderbal）的觀光地索尼馬格（Sonamarg）累計積雪近 15 呎、其中 12 月 26 日以來新增約 7 至 8 呎，約 600 名旅客滯留當地旅館，業者把人員自 1 樓移往高樓層；斯利那加機場在 12 月 28 日恢復運作。《印度斯坦時報》也寫到古雷茲、Minimarg 與索尼馬格在 3 天內都录得 6 呎以上降雪。\n\n醫療與救援是這波降雪最被反覆記錄的環節。《印度今日》報導，在北部喀什米爾的洛拉布（Lolab），軍方人員把一名 70 歲男子以簡易擔架抬著、在約 2 呎深的雪中步行近 1 公里就醫，該名患者自達拉姆瓦里（Daramwari）送出、送到索甘（Sogam）的分區醫院；在班迪波拉（Bandipora），巡邏警力發現一名昏迷婦女由家人以徒步方式抬往地區醫院、因無車輛可用而協助派車；在索波爾（Sopore），警方連夜把一名高燒的 6 歲兒童送醫；警方發言人並說什班（Shopian）、Kralgund 與庫爾格姆（Kulgam）各有一名孕婦被送往醫院。斯利那加車站則在 12 月 27 日湧入數千名滯留旅客，鐵道單位臨時再加開 2 班斯利那加對卡特拉專列。\n\n有一項流傳較廣的細節，本批無法驗證：記錄層寫「村民以擔架抬著病患在及膝積雪中步行約 5 公里求醫」，這句話出現在《印度電視台》的標題與摘要（地點是查謨一側的多達縣卡哈拉村，不在喀什米爾山谷內），但該站在本批回 403 擋爬、取不到內文，也沒有第二家可開啟的來源寫到同一件事，因此正文不把它寫成已查證事實，改以上述可驗證的救援案例呈現同類處境。",
+      "body_en": "The Kashmir Valley took its heaviest snowfall in about a decade in late December, and the railway became one of the few working links out. A Ministry of Railways press release issued through the Press Information Bureau on 27 December said more than 25,000 passengers were carried on 26 and 27 December - over 11,000 and about 14,000 respectively - while roads and air services were disrupted, and that seven special trains were run, including two Srinagar-Katra services on 26 December, five on 27 December and two Katra-New Delhi services on 27 December, with all three pairs of Vande Bharat trains operating. The same release set out the snow load: 1 to 2 feet between Baramulla and Mazhama, 10 inches at Budgam and 4 to 5 inches at Srinagar, with snow continuing to build up despite regular clearance.\n\nThe Indian Express, updated on 30 December, put the running total at more than 42,000 passengers over 26-28 December, roughly 11,000, 14,000 and nearly 17,000 by day, and said snow on the Baramulla-Mazhama section had reached 2 to 3 feet, with 1 to 1.5 feet at Pampore, 10 to 11 inches at Budgam and 4 to 5 inches at Srinagar. Light engines and snow-cutters were deployed, and the ministry's statement quoted in the report said points and crossings were \"repeatedly affected by snow and were cleared manually by railway staff\", while poor visibility, snow-filled station approaches and track sinking in the Banihal-Qazigund section due to melting snow \"posed major operational challenges\". Northern Railway General Manager Rajesh Kumar Pandey inspected the Katra-Srinagar section on 29 December.\n\nThe snow also killed. Hindustan Times reported that five people died in avalanches at Angaikote village in Gurez and at Minimarg in Drass, and that four tourists from Odisha were killed and four injured late on 27 December when a boulder struck their vehicle at Chamalwas near Banihal on the Srinagar-Jammu national highway; the report put the toll at 10 at the time of writing and quoted the meteorological department's line that precipitation over the preceding three days was among the highest for December in more than 35 years. An AFP report, published by Yahoo News Singapore, described the Srinagar snowfall as the heaviest in a decade, with fallen trees damaging vehicles including an ambulance, power interruptions and travellers pushing stranded cars.\n\nThe most extreme accumulations were at altitude. Mid-Day reported nearly 15 feet of snow at Sonamarg in Ganderbal district, including 7 to 8 feet of fresh fall since 26 December, with around 600 tourists stranded in resorts and moved from ground floors to upper floors, and said flight operations at Srinagar airport resumed on 28 December. Hindustan Times likewise recorded more than six feet in three days at Gurez, Minimarg and Sonamarg.\n\nMedical evacuations dominate the verified accounts. India Today reported that in Lolab in north Kashmir, army personnel carried a 70-year-old man on a makeshift stretcher for nearly a kilometre through two feet of snow from Daramwari to the sub-district hospital at Sogam; in Bandipora, patrolling officers found an unconscious woman being carried on foot to the district hospital because no transport was available and arranged a vehicle; in Sopore a six-year-old with a high fever was taken to hospital overnight, and three pregnant women were evacuated from Shopian, Kralgund and Kulgam, according to a police spokesperson. Thousands of stranded travellers crowded Srinagar railway station on 27 December, prompting two more special trains to Katra.\n\nOne widely repeated detail could not be verified in this batch. The record layer describes villagers carrying a patient on a cot for about five kilometres through knee-deep snow; that account appears in an NDTV headline and summary - set in Kahara village in Doda district, on the Jammu side rather than in the Kashmir Valley - but the site returned a 403 bot-protection page, and no second retrievable source carried the same episode. It is therefore excluded from the verified narrative above, which uses the documented rescues instead.",
+      "body_status": "旅客數、專列數與各路段積雪深度以印度鐵路部 PIB 新聞稿（實測 200，一手官方）為主，《印度快報》（實測 200）給出 12 月 26 至 28 日的更新數字與除雪機、輕型機車配置，兩者對「巴爾穆拉至馬扎馬積雪」的讀值不同（1 至 2 呎對 2 至 3 呎），差異是觀測日不同所致、正文分別標日期呈現。死亡人數與山崩地點出自《印度斯坦時報》（實測 200），該稿自己的標題作 10 人、內文一處作「近 9 人」，屬同稿內部不一致，正文採「當時彙總為 10 人」並保留其 35 年說法；「10 年最盛」來自法新社稿（實測 200）與 Mid-Day（實測 200）的敘述，兩者與前述 3 日降水 35 年紀錄是不同指標，已在正文分開寫。救援案例出自《印度今日》（實測 200）。NDTV 為記錄層來源之一、站方回 403，其 5 公里抬病人物未寫入正文；《每日訊報》連線逾時、未使用。印度氣象局的官方觀測表與各站累計數據未取得，因此不寫該局的正式排名。"
+    },
+    "A-13": {
+      "headline_zh": "孟加拉就哈西納陸路口岸返國舉傳召印度高專、重提引渡要求",
+      "headline_en": "Bangladesh summons India's high commissioner over Hasina's staged border return bid and renews extradition demand",
+      "deck_zh": "達卡 12 月 29 日在國賓館帕德馬館傳召印度高級專員特里維迪（Dinesh Trivedi），外交部同日發表聲明，對前總理哈西納在貝納波爾─彼得羅波爾陸路口岸「精心安排的事件」表達嚴重關切、質疑印方協助的程度，並重申依雙邊引渡條約處理；孟國外交國務部長科比爾說「我們就稱它為傳召」、並稱印方保證不會再發生；新德里則說她是自願前往邊境、且被孟方拒絕入境",
+      "deck_en": "Dhaka summoned High Commissioner Dinesh Trivedi to the Padma state guesthouse on 29 December, and a foreign ministry statement expressed grave concern over the \"carefully staged event\" at the Benapole-Petrapole crossing, questioned the extent of Indian facilitation and repeated its extradition request under the bilateral treaty; New Delhi said she went to the border of her own will and was not allowed in",
+      "coverage": [
+        "孟加拉外交部（聲明發布端；官網原文本批未取得）",
+        "《每日星報》英文版（The Daily Star）",
+        "《普拉通阿洛》英文版（Prothom Alo）",
+        "印度外交部發言人賈斯瓦爾（Randhir Jaiswal）談話（經《普拉通阿洛》記錄）",
+        "安那杜通訊社（Anadolu Agency）",
+        "《印度教徒報》（The Hindu）",
+        "《印度斯坦時報》（Hindustan Times，記錄層來源；本批以其他可開啟來源重建內容）",
+        "《日本時報》（The Japan Times，站方擋爬，本批取不到內容）"
+      ],
+      "links": [
+        {
+          "outlet": "《普拉通阿洛》英文版（Prothom Alo）",
+          "url": "https://en.prothomalo.com/bangladesh/fkos5bp0ri",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:49Z",
+          "note": "記錄層所述「外交部傳召高專」的第一手孟加拉語媒體報導，含召見地點在國賓館帕德馬館與孟方提出抗議的經過"
+        },
+        {
+          "outlet": "《普拉通阿洛》英文版（Prothom Alo，印度外交部回應）",
+          "url": "https://en.prothomalo.com/bangladesh/s3lcb82rn6",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:50Z",
+          "note": "印度外交部發言人賈斯瓦爾的逐字回應，含「她 12 月 24 日致函印度外交秘書表示想自願返國」「邊境另一側有槍聲與丟擲石塊」兩段"
+        },
+        {
+          "outlet": "《每日星報》英文版（The Daily Star）",
+          "url": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/extradite-hasina-stop-repeat-border-drama-4373191",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:52Z",
+          "note": "站方自報發布 12 月 30 日、更新 10:29；外交部聲明全文用詞（「精心安排的事件」、質疑協助程度、重申引渡）與國務部長科比爾的談話出自此稿"
+        },
+        {
+          "outlet": "安那杜通訊社（Anadolu Agency）",
+          "url": "https://aa.com.tr/en/world/bangladesh-summons-indian-envoy-over-ousted-premier-hasina-s-staged-return-bid/4174443",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:08Z",
+          "note": "外電角度的一致報導：孟方抗議印方協助、並要求立即引渡"
+        },
+        {
+          "outlet": "《印度教徒報》（The Hindu）",
+          "url": "https://www.thehindu.com/news/international/bangladesh-slams-sheikh-hasinas-attempt-to-return-renews-extradition-demand/article71867526.ece",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:06Z",
+          "note": "站方自報發布 12 月 29 日 11:03（印度時間）；寫明孟方指這是「精心安排的事件」、並點名印方協助程度受到質疑"
+        },
+        {
+          "outlet": "《印度教徒報》（The Hindu，貝納波爾口岸恢復通關）",
+          "url": "https://www.thehindu.com/news/national/bangladesh-summons-indian-envoy-over-hasinas-unsuccessful-attempt-to-return-home/article71867721.ece",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:57Z",
+          "note": "站方自報 12 月 29 日 13:05（印度時間），發爾塔與戈查丹加陸路口岸在事件隔天恢復通關；並寫明哈西納是在 12 月 28 日嘗試入境被拒"
+        },
+        {
+          "outlet": "《德干先驅報》英文版（Deccan Chronicle）",
+          "url": "https://www.deccanchronicle.com/world/neighbours/bangladesh-summons-indian-high-commissioner-over-sheikh-hasinas-return-bid-2018317",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:15Z",
+          "note": "第三家一致記錄孟方外交部的聲明措辭與傳召動作"
+        },
+        {
+          "outlet": "德國之聲（DW，即時頁）",
+          "url": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:51:16Z",
+          "note": "彙整兩方說法與貝納波爾─彼得羅波爾口岸的時序，供交叉比對"
+        },
+        {
+          "outlet": "《日本時報》（The Japan Times）",
+          "url": "https://www.japantimes.co.jp/news/2026-12-30/asia-pacific/politics/bangladesh-india-hasina-return/",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:48:51Z",
+          "note": "站方機器人防護擋爬，本批取不到內容；記錄層未列此站，連結不作為事實依據"
+        }
+      ],
+      "body_zh": "孟加拉 12 月 29 日傳召印度駐達卡高級專員特里維迪，就前總理哈西納試圖從陸路口岸返國一事提出抗議。《普拉通阿洛》英文版報導，召見在達卡的國賓館帕德馬館進行，孟方對哈西納出現在彼得羅波爾邊境一事表達抗議；《每日星報》報導，外交部在聲明中對這起「精心安排的事件」表達嚴重關切，並質疑印度當局在她移動過程中協助到什麼程度。\n\n孟方的主張有兩層。第一層是這件事的性質：《每日星報》引述的外交部聲明說，這起事件發生在貝納波爾─彼得羅波爾口岸的印度一側，事前與當場都伴隨暴力與人命損失，而引渡長期延宕，會動搖兩國既有雙邊機制與承諾的可信度、讓達卡與新德里之間的關係更緊繃。第二層是返國管道：同一份稿件寫明，孟方重申依兩國的引渡條約處理，並對「多次透過外交管道正式提出仍未獲解決」表達失望，呼籲印方盡速處理。\n\n印度方面的說法把責任推回給哈西納本人與孟方邊境。《普拉通阿洛》記錄印度外交部發言人賈斯瓦爾的說法：哈西納 12 月 24 日致函印度外交秘書，表示希望自願返回孟加拉，印方隨即通報孟方；她是應孟加拉政府請求、搭孟加拉空軍專機抵達印度， 「抵達」一節屬合法，且印度是民主國家、未對她的居留與行動設限。被問到為何在特殊維安下把她從新德里送到彼得羅波爾，賈斯瓦爾說「她的安全存在疑慮，西孟加拉邦也逮捕了數名嫌疑人」，因此必須確保她安全；他並說「邊境另一側有槍聲、還有石塊與磚塊丟擲」。他的結論是：「她想回去、但她不被允許進入。」\n\n達卡的政治定性更直接。《每日星報》報導，外交國務部長科比爾把哈西納的行為描述為企圖以恐怖主義手段破壞孟加拉穩定，並說她「在孟加拉已沒有政治意義」，只能透過引渡條約回來；被問到這是「早餐會」還是正式傳召，科比爾回答「我們就稱它為傳召」。該稿也記錄到，科比爾說印方保證不會讓這類邊境事件重演，並在被問到哈西納可能在一月再度前往邊境時回答「是的，他們給了保證」；同場受訪中，他說雙方同意繼續外交接觸，包含討論總理塔里克·拉曼訪問印度的可能，並在一月成行的說法下補充「我們會重建這段關係」，同時否認達卡會與新德里斷絕外交關係。\n\n口岸的經濟代價立即顯現。《印度教徒報》報導，哈西納 12 月 28 日在彼得羅波爾嘗試入境被拒後，西孟加拉邦北 24 帕爾加納斯區的彼得羅波爾與戈查丹加陸路口岸在 12 月 29 日恢復通關，先前因緊張情勢而中斷的貨運重新啟動。\n\n本批未能驗證者：孟加拉外交部聲明全文與官網連結未取得，正文以《每日星報》與《普拉通阿洛》所刊聲明內容為據；哈西納陣營的回應與她是否會在 1 月再度前往邊境，本批沒有可開啟的後續報導。另需人工複核：記錄層的時間戳是 12 月 28 日 15:59（世界標準時間），而「傳召高專」與外交部聲明依《印度教徒報》《每日星報》與安那杜通訊社都發生在 12 月 29 日，12 月 28 日是哈西納出現在邊境的當日。",
+      "body_en": "Bangladesh summoned India's High Commissioner in Dhaka, Dinesh Trivedi, on 29 December to protest ousted prime minister Sheikh Hasina's attempt to re-enter the country at a land crossing. Prothom Alo reported the meeting was held at the Padma state guesthouse, where Dhaka lodged its protest over Hasina's appearance at Petrapole; The Daily Star reported that a foreign ministry statement expressed grave concern over the \"carefully staged incident\" on the Indian side of the Benapole-Petrapole border and questioned how far the Indian authorities had facilitated her movement.\n\nDhaka's case has two layers. On the nature of the episode, the statement quoted by The Daily Star argued that the incident, \"preceded and accompanied by violence and loss of life\", together with the continued delay in Hasina's extradition, could undermine confidence in existing bilateral mechanisms and risk further straining relations. On the channel of return, the same statement reiterated the demand for extradition under the two countries' extradition treaty, expressed disappointment that repeated formal approaches through diplomatic channels had not resolved the request, and urged India to \"act expeditiously\".\n\nNew Delhi's account put the onus on Hasina and on Bangladesh's own border conduct. Prothom Alo recorded foreign ministry spokesperson Randhir Jaiswal saying Hasina had written to India's foreign secretary on 24 December expressing her wish to return voluntarily, that India had immediately informed Bangladesh, and that she had arrived in India aboard a Bangladesh Air Force aircraft at Dhaka's request, making her presence legal in a democracy that imposed no restrictions on her movement. Asked why she was taken from Delhi to Petrapole under special security, Jaiswal cited security concerns, including arrests of suspects in West Bengal, and said \"there was firing from across the border\" and \"stones and bricks were also thrown\". His conclusion: \"She wanted to go, but she was not allowed to enter.\"\n\nDhaka's political framing was blunter. The Daily Star reported that Minister of State for Foreign Affairs Humaiun Kobir described Hasina's move as an attempt to destabilise Bangladesh through terrorism, said she had no political relevance left and could return only through the extradition treaty, and - asked whether the encounter was the \"breakfast meeting\" some Indian outlets described or a formal summons - replied, \"We'll call it a summons.\" The same report said Kobir confirmed India had given an assurance against a repeat, including when asked whether Hasina might approach the border again in January, and that diplomatic engagement would continue, with a possible visit by Prime Minister Tarique Rahman discussed for January; he dismissed suggestions that Bangladesh would sever ties with India.\n\nThe crossing's economic cost appeared within a day. The Hindu reported that Hasina was refused entry at Petrapole on 28 December, and that freight resumed on 29 December at the Petrapole and Ghojadanga land ports in West Bengal's North 24 Parganas district after cargo movement had been disrupted by the tension.\n\nUnverified in this batch: the full text of the Bangladeshi foreign ministry statement and its official web address, so the account rests on The Daily Star and Prothom Alo; and any response from Hasina's camp or reporting on whether she would approach the border again in January. One point needs editorial review: the record layer's timestamp is 28 December 15:59 GMT, while The Hindu, The Daily Star and Anadolu all date the summons and the statement to 29 December; 28 December is the day Hasina appeared at the border.",
+      "body_status": "傳召的地點與經過出自《普拉通阿洛》（實測 200，孟加拉原報導），孟方聲明的關鍵措辭「精心安排的事件」「嚴重關切」「重申引渡」由《每日星報》（實測 200）、《印度教徒報》（實測 200）與安那杜通訊社（實測 200）、《德干先驅報》（實測 200）四家一致；印方說法全部出自《普拉通阿洛》記錄的發言人逐字回應，為單一方立場、正文以引語呈現。口岸恢復通關出自《印度教徒報》（實測 200）。孟加拉外交部官網聲明與引渡條約文本未取得。《日本時報》為本次查證額外找到的來源、站方回 403，未使用其內容。時間戳問題已在正文末段與回報中點名：記錄層把此列標為 12-28，傳召事實上是 12-29。"
+    },
+    "A-14": {
+      "headline_zh": "泰柬中三國領袖在中國桂林會談、同意以外交與國防頻道穩住邊境停火",
+      "headline_en": "Thai, Cambodian and Chinese leaders meet in Guilin and agree to keep border talks on foreign and defence channels",
+      "deck_zh": "泰國總理安努廷、柬埔寨總理洪馬內與中國國務院總理李強 12 月 28 日在廣西桂林舉行三方領袖會談，場合是第五次蘭滄江─湄公河合作領袖會議；泰國外交部會後說明了論題是「全面邊境安全」與邊境居民生命財產，途徑是讓兩國外長與防長對口、並為未來的邊境聯合委員會與聯合邊界委員會技術層級會議鋪路；中方則稱邊境停火持續維持、雙邊關係回到穩定",
+      "deck_en": "Anutin Charnvirakul, Hun Manet and Li Qiang met in Guilin on 28 December on the sidelines of the fifth Lancang-Mekong Cooperation summit; Thailand's foreign ministry said the trilateral track covered comprehensive border security and the safety of border communities through foreign and defence minister-level engagement, laying groundwork for future GBC and JBC meetings, while Beijing said the ceasefire in border areas was holding",
+      "coverage": [
+        "泰國外交部（會後官方說明，一手發布）",
+        "中國常駐柬埔寨大使館（中方新聞稿，一手發布）",
+        "泰國政府公報處英文網（PRD）",
+        "JIJI 通訊社英文網（JIJI Press，引述泰國國家電視台 MCOT）",
+        "柬埔寨國家新聞社（AKP，柬方官方通訊社）（站方擋爬，本批取不到內容）",
+        "《高棉時報》（The Khmer Times，站方擋爬，本批取不到內容）",
+        "泰國總理府與柬埔寨總理府（未取得官網稿）"
+      ],
+      "links": [
+        {
+          "outlet": "泰國外交部（Ministry of Foreign Affairs, Kingdom of Thailand）",
+          "url": "https://www.mfa.go.th/en/content/thai-cambodia-china-trilateral-meeting-mlc-2026",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:48:59Z",
+          "note": "一手官方稿：站方自輸入與更新日期 12 月 28 日，寫明與會名單（含副總理兼外長西哈帕基提科）、論題為全面邊境安全與邊民生命財產、以及為 GBC 與 JBC 技術層級會議鋪路"
+        },
+        {
+          "outlet": "中國常駐柬埔寨大使館（中方新聞稿）",
+          "url": "https://ir.china-embassy.gov.cn/eng/zyxw/202612/t20261228_12087574.htm",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:00Z",
+          "note": "一手官方稿：李強稱去年 5 月邊境衝突以來中方促進和談、停火持續維持、柬泰關係回到穩定，並希望兩方「相向而行」"
+        },
+        {
+          "outlet": "JIJI 通訊社英文網（JIJI Press，引述 MCOT）",
+          "url": "https://jen.jiji.com/partners/tna/20261230MCOT-178251",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:02Z",
+          "note": "寫明三方談的是陸域與海域邊境安全、北京扮演促成者，並記錄泰國在峰會上提出跨境水污染聯合科學稽查、必要時暫停涉污礦業活動、成立打擊跨國犯罪專責小組等倡議"
+        },
+        {
+          "outlet": "泰國政府公報處英文網（Public Relations Department）",
+          "url": "https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/572999",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:05Z",
+          "note": "官方管道的一致報導：12 月 28 日桂林三方會談結束、三方同意落實邊境安全合作的後續作為"
+        },
+        {
+          "outlet": "柬埔寨國家新聞社（AKP）",
+          "url": "https://akp.gov.kh/post/detail/390820",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:49:04Z",
+          "note": "站方擋爬、本批取不到內文；這是柬方官方的發布端，故保留連結待後續複核"
+        },
+        {
+          "outlet": "《高棉時報》（The Khmer Times）",
+          "url": "https://www.khmertimeskh.com/502081948/cambodia-thailand-agree-to-consolidate-ceasefire-with-china-backing-talks/",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:49:04Z",
+          "note": "站方擋爬、本批取不到內文；其標題所示的「鞏固停火、中方支持對話」未能由本批內容驗證"
+        }
+      ],
+      "body_zh": "泰國、柬埔寨與中國的三國領袖 12 月 28 日在中國廣西桂林舉行三方會談，場合是第五次蘭滄江─湄公河合作（MLC）領袖會議。泰國外交部會後發布的說明寫明，總理安努廷與中國國務院總理李強、柬埔寨總理洪馬內，以及副總理兼外長西哈帕基提科（Sihasak Phuangketkeow）等高階代表與會；泰國對中方提供這個對話場合表達感謝，雙方承諾依照泰柬聯合聲明的框架維持正向動能，並承接兩國稍早在河內出席 ACMECS 峰會期間的雙邊討論。\n\n會談的實質內容集中在邊境。泰國外交部的說明寫道，雙方將透過外長與防長對口，強化「全面邊境安全」以及邊境居民的生命財產安全，並「為未來在技術層級召開邊境聯合委員會（GBC）與聯合邊界委員會（JBC）會議鋪路」；該稿也重申，泰國願意在既有雙邊機制下、本於誠意善意與相互尊重解決未決議題，以降低緊張、恢復互信。JIJI 通訊社英文網報導，三方討論的範圍包含陸域與海域邊境安全，北京扮演促成曼谷與金邊關係轉圜的角色。\n\n中方的版本把焦點放在「停火守住了」。中國常駐柬埔寨大使館公布的新聞稿寫明，李強指出自去年 5 月柬泰邊境衝突爆發以來，中方依全球安全倡議與兩方保持密切溝通、積極促進和談，「在各方的共同努力下，邊境地區停火持續維持，柬泰兩國的各層級往來已恢復，雙邊關係正回到穩定並持續改善」；他並希望兩國繼續展現善意、相向而行，透過對話累積解決問題的條件與環境。這段說法的中方定性（停火維持、關係回穩）在泰方稿中對應的措辭是「維持正向動能」，兩者方向一致但強度不同，本文各自標明出處。\n\n同場的區域峰會另外談到跨界環境與犯罪議題。JIJI 通訊社英文網報導，泰國在峰會上提議以聯合科學稽查處理跨界水污染、必要時在調查期間暫停疑似造成污染的礦業活動，並倡議潔淨水計畫與打擊跨國犯罪的專責小組；安努廷並在峰會成果文件通過後，把 MLC 共同主席輪值交給越南總理，另外與李強舉會談，討論擴大經濟合作與泰國農產品輸中。\n\n需要人工複核的兩處落差：其一，記錄層把這則新聞的地點寫成「泰國曼谷、柬埔寨金邊」，但泰國外交部與中方新聞稿都寫明會談在中國桂林舉行；其二，柬方官方（柬埔寨國家新聞社）與《高棉時報》的稿件在本批都回 403，未取得柬方自己的文字版本，因此柬埔寨一侧的表述目前只能依靠泰方與中方兩份官方稿，以及擋爬連結待補。另：本批未取到三方會談的共同成果文件或「桂林共識」之類Named 文件，正文不寫該名稱。",
+      "body_en": "The leaders of Thailand, Cambodia and China met on 28 December in Guilin, in China's Guangxi region, on the sidelines of the fifth Lancang-Mekong Cooperation leaders' meeting. Thailand's Ministry of Foreign Affairs said afterwards that Prime Minister Anutin Charnvirakul met Chinese Premier Li Qiang and Cambodian Prime Minister Hun Manet, with Deputy Prime Minister and Foreign Minister Sihasak Phuangketkeow and other senior Thai officials attending; Bangkok thanked Beijing for providing the occasion for dialogue and both sides committed to maintaining positive momentum in line with the Thai-Cambodian joint statement, building on discussions held earlier in Hanoi.\n\nThe substance centred on the border. Thailand's ministry said the two countries would work through foreign and defence minister-level engagement to strengthen \"comprehensive border security\" and the safety of the lives and property of border communities, \"with a view to laying the groundwork for future GBC and JBC meetings at the technical level\" - referring to the General Border Committee and the Joint Boundary Commission - and restated that Thailand would resolve outstanding issues through existing bilateral mechanisms on the basis of sincerity, good faith and mutual respect, with the aim of de-escalating tensions and restoring trust. Jiji reported that the trilateral discussion covered both land and maritime border security, with Beijing acting as a facilitator between Bangkok and Phnom Penh.\n\nBeijing's version stressed that the ceasefire had held. A Chinese embassy release said Li Qiang told the meeting that since the Cambodia-Thailand border conflict began in May last year China had maintained close communication with both sides and actively promoted peace talks under the Global Security Initiative, and that \"the ceasefire continues to hold in the border areas\", engagement had resumed at various levels and the bilateral relationship was \"returning to stability and steadily improving\"; he urged both countries to keep showing goodwill, enhance mutual trust through dialogue and resolve differences by meeting each other halfway. Thailand's communique used the weaker formulation of maintaining \"positive momentum\", so the two official texts are reported separately rather than merged into one claim.\n\nThe wider summit produced other proposals. Jiji reported that Thailand proposed joint scientific inspections to address cross-border water pollution, the temporary suspension of mining activities suspected of causing contamination during investigations if necessary, a clean-water initiative for quality monitoring and early warning, and a dedicated task force against transnational crime; after the summit's outcome documents were adopted, Anutin handed the rotating MLC co-chairmanship to Vietnam and held separate talks with Li Qiang on expanding economic cooperation and Thai agricultural exports to China.\n\nTwo points need editorial review. The record layer gives the location as Bangkok and Phnom Penh, while both official texts place the meeting in Guilin. And Cambodia's own accounts - the state news agency AKP and The Khmer Times - both returned 403 responses in this batch, so Phnom Penh's wording is not yet represented from a retrievable source; the links are kept for follow-up. No jointly issued document or named outcome text from the trilateral meeting was retrieved, so no such name is used in this entry.",
+      "body_status": "與會名單、時間、地點與論題由泰國外交部（實測 200，一手）與中國常駐柬埔寨大使館稿（實測 200，一手）雙邊交叉，泰國政府公報處英文網（實測 200）與 JJI 通訊社英文網（實測 200）為第三方一致記錄；「停火持續維持」是中方的說法、「維持正向動能」是泰方的說法，兩者在正文分開歸屬，不合併成一句共同結論。柬埔寨一侧的官方文字未取得（AKP 與《高棉時報》皆 403），是本則最大缺口，已點名。記錄層的地點欄與三家來源不一致（寫成曼谷與金邊，實為桂林），已在本回報點名、未改記錄列。三方是否發表共同成果文件、以及「桂林共識」一類名稱，本批無可驗證來源，正文不寫。"
+    },
+    "A-15": {
+      "headline_zh": "菲律賓海警反駁中國智庫報告、稱指漁民蒐集情報「毫無證據」",
+      "headline_en": "Philippine coast guard rejects Chinese think-tank claim that fishers gather intelligence, saying it offers no evidence",
+      "deck_zh": "華陽海洋合作與治理研究中心 12 月 28 日報告指「新英雄漁民計畫」（KBBM）的漁船除象徵性捕撈外、還執行情報蒐集並替公務船掩護；菲律賓海警南海發言人塔里埃拉 12 月 29 日回稱，該報告「沒有證據：沒有名字、沒有船、沒有文件，只是另一個謊言」，並警告把漁民描述為情報人員可能成為傷害或騷擾他們的藉口",
+      "deck_en": "A Huayang Center report released on 28 December said vessels enrolled in the Kadiwa ng Bagong Bayaning Mangingisda programme were tasked with intelligence collection and cover for government ships; PCG West Philippine Sea spokesman Rear Adm. Jay Tarriela replied on 29 December that the report \"offers no evidence: no name, no boat, no document\", and warned the framing could become a pretext for harassing fishers",
+      "coverage": [
+        "菲律賓海岸防衛隊南海發言人塔里埃拉少將（官方回應端；該隊官網本批未取到對應稿件）",
+        "《每日詢問者報》（Philippine Daily Inquirer）",
+        "華陽海洋合作與治理研究中心（指控方；報告原文本批未取得）",
+        "中國南海研究院（該中心創辦人吳士存的所屬機構）",
+        "SeaLight 基金會（反駁指控的第三方）",
+        "亞洲海事透明倡議（AMTI，中方海上民兵數據的出處）",
+        "《馬尼拉時報》（The Manila Times，本批原列網址回 404，未取到原文）",
+        "《每日詢問者報》即時資訊網參議院回應稿（站方擋爬，本批取不到內容）",
+        "ASTIG（菲律賓地方整理站，屬轉載性質，僅記錄報告自身的宣稱）"
+      ],
+      "links": [
+        {
+          "outlet": "《每日詢問者報》（Philippine Daily Inquirer）",
+          "url": "https://www.inquirer.net/500347/pcg-rebuts-chinese-think-tanks-spying-claims-vs-filipino-fishers/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:07Z",
+          "note": "記錄層來源之一；塔里埃拉的回應全文與「這些是在 KBBM 之前就在這些水域捕魚的父親與兒子」一語出自此稿"
+        },
+        {
+          "outlet": "《每日詢問者報》（Philippine Daily Inquirer，智庫報告內容）",
+          "url": "https://www.inquirer.net/500319/chinese-think-tank-accuses-filipino-fishers-of-intelligence-gathering/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:08Z",
+          "note": "站方自報 12 月 29 日 14:50（菲律賓時間）；報告名稱、發布日與「象徵性捕撈之外執行情報蒐集並掩護公船」的原文引語出自此稿"
+        },
+        {
+          "outlet": "《每日詢問者報》（Philippine Daily Inquirer，海警與 SeaLight 回應整理）",
+          "url": "https://www.inquirer.net/500331/hink-tanks-spying-claims-vs-ph-fishers/",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T08:49:10Z",
+          "note": "补充 KBBM 計畫的運作細節（政府在海上直購漁獲、提供油料與冰塊）、MV Mamalakaya 首次部署採購 20.3 公噸漁獲，以及 2025 年平均每日 241 艘中方海上民兵船的統計出處"
+        },
+        {
+          "outlet": "《每日詢問者報》即時資訊網（Inquirer 參議員回應稿）",
+          "url": "https://newsinfo.inquirer.net/2365224/china-think-tanks-unfounded-spy-claim-dangerous-for-fishers-de-lima",
+          "status": "blocked",
+          "status_code": "403",
+          "checked_at": "2026-12-30T08:51:19Z",
+          "note": "站方擋爬、本批取不到內文；標題所示的回應者職銜與談話無法驗證，因此未寫進正文"
+        },
+        {
+          "outlet": "ASTIG（菲律賓地方新聞整理站，引述《每日詢問者報》與《馬尼拉時報》）",
+          "url": "https://astig.ph/huayang-center-kadiwa-fishers-spying-tarriela-2026",
+          "status": "ok",
+          "status_code": "200",
+          "checked_at": "2026-12-30T09:00:33Z",
+          "note": "本站屬整理性質、不單獨作為事實依據；此處只用它記錄報告自身的數字宣稱（超過 30 艘漁船全年在黃岩島、Sabina 淺灘、Sandy Cay 與第二湯瑪斯淺灘附近作業、計畫自 2025 年 6 月起約每月一次），該等宣稱未見菲方官方文件背書"
+        }
+      ],
+      "body_zh": "一個中國的海事研究機構指控菲律賓漁民在爭議海域替政府蒐集情報，馬尼拉的回應是把這句話定性為沒有證據的謊言。《每日詢問者報》報導，華陽海洋合作與治理研究中心 12 月 28 日在北京發布題為《菲律賓的南海政策及其海上行動》的報告，屬該機構「南海安全報告（2025 至 2026）」系列的一部分，內容把菲律賓的「新英雄漁民生活計畫」（Kadiwa ng Bagong Bayaning Mangingisda，簡稱 KBBM）描述為灰色地帶戰略的一環。報告的原文寫道：「參與船隻除了象徵性捕撈，還被賦予情報蒐集的任務，並為海警與其他公務船發動的單邊挑釁提供掩護。」該報導並指出，報告未提出支持這段話的證據。\n\n菲律賓海岸防衛隊南海發言人塔里埃拉少將 12 月 29 日在社群平台回應。《每日詢問者報》引述他的原話：「它的報告沒有證據：沒有名字、沒有船、沒有文件，只是另一個謊言。」他把這個指控解釋為北京把自己的海上民兵做法投射到菲律賓身上，並引述亞洲海事透明倡議的統計說，2025 年平均每天有 241 艘中方海上民兵船被記錄在案、是該研究機構記錄到的最高年度平均值；他說中方並把漁船派往南海多處島礁以及在越南、馬來西亞、汶萊的專屬經濟海域集結。他並寫道：「我們是民主國家，我們不會把人民當成盾牌。我們站在他們身邊，而且會一直這樣做。」\n\n塔里埃拉同時指出這個論述的危險之處。《每日詢問者報》報導，他警告把菲律賓漁民描述成參與情報行動，可能成為傷害或騷擾他們的藉口；並在談到計畫本質時說，「這些是在 KBBM 存在之前就已在這些水域捕魚的父親與兒子」。\n\n被指控的計畫是什麼，報導給出可查的細節。《每日詢問者報》寫到，菲律賓海岸防衛隊與漁業及水產資源局在 2025 年推出 Kadiwa 計畫，目的在提高漁民收入、穩固糧食供給並鼓勵在南海（菲方稱西菲律賓海）作業；依該計畫，政府直接在海上向漁民收購漁獲，減少返岸賣魚的運輸成本與漁損，並提供油料、冰塊與食物以降低作業開支。該稿並引述塔里埃拉的說法，漁運船 MV Mamalakaya 首次在黃岩島（菲方稱 Panatag、亦稱 Bajo de Masinloc，美方稱 Scarborough Shoal）部署時採購了 20.3 公噸新鮮漁獲。\n\n指控的來源結構也被記錄下來。《每日詢問者報》報導，華陽中心由吳士存主持，他是中國南海研究院的創設院長，該研究院隸屬海南省政府；該報導並指出，這份報告同時否定 2016 年南海仲裁案裁決，而該裁決認定中國過去剝奪菲律賓漁民在黃岩島的傳統捕魚權利。SeaLight 基金會對該報告提出反駁，把菲律賓的生活補助計畫與中國海上民兵的部署型態對照；該報導並提到，中國官媒今年已多次以類似說法描述這個計畫，《中國日報》2 月稱其為「國家支持的海上民兵倡議」、中國國際廣播電台 5 月把參與漁民比擬為國家編制的民兵。另需說明：《每日詢問者報》另有一篇以參議員之名回應該報導「對漁民危險」的稿件，本批因站方擋爬取不到內文、無法確認發言人身分與職銜，因此未寫入正文；記錄層所稱「菲外長也批評」同樣在本批無可開啟的來源可驗證。\n\n報告自身的量化宣稱也被記錄下來。菲律賓地方整理站 ASTIG（引述《每日詢問者報》與《馬尼拉時報》）把報告的說法整理成：超過 30 艘菲律賓漁船全年在黃岩島、Sabina 淺灘、Sandy Cay 與第二湯瑪斯淺灘附近作業、該生活計畫自 2025 年 6 月開始、活動頻率約每月一次，並稱參與漁民領取物質獎勵、海軍與海警及漁業主管機關還與地方政府、公民團體與随船記者協調行動。這些是報告單方的描述，本批沒有任何菲方文件或第三方可驗證資料可以背書；該整理站本身屬轉載性質，這裡只用它記錄「報告說了什麼」，不用它證明「事實是什麼」。\n\n本批未驗證的事項包括：華陽中心報告的原文與發布頁、菲律賓海岸防衛隊官網的對應新聞稿，以及菲律賓外交部是否另有正式立場文件。",
+      "body_en": "A China-based maritime research centre accused Filipino fishers of collecting intelligence for the state, and Manila's coast guard answered by calling the claim baseless. The Philippine Daily Inquirer reported that the Huayang Center for Maritime Cooperation and Ocean Governance released a report in Beijing on 28 December titled \"The Philippines' South China Sea Policy and Its Maritime Actions\", part of its South China Sea Security Report (2025-2026), which described the Kadiwa ng Bagong Bayaning Mangingisda livelihood programme as an element of Manila's alleged gray-zone strategy. The report said: \"In addition to engaging in token fishing activity, participating vessels are tasked with intelligence collection and with providing cover for unilateral provocations carried out by coast guard and other public vessels\" - an allegation the Inquirer noted was presented without evidence.\n\nRear Adm. Jay Tarriela, the Philippine Coast Guard's spokesman for the West Philippine Sea, replied on 29 December in a social media post. \"Its report offers no evidence: no name, no boat, no document, just another lie,\" he wrote, according to the Inquirer, which reported that he described the accusation as Beijing projecting its own maritime-militia practice onto the Philippines. Citing the Asia Maritime Transparency Initiative, he said an average of 241 Chinese maritime militia vessels were recorded per day in 2025, the highest annual average documented by that project, and accused China of sending fishing vessels to swarm features in the disputed sea and the exclusive economic zones of Vietnam, Malaysia and Brunei. \"We are a democracy. We do not use our people as shields. We stand beside them, and we will keep doing so!\" he wrote.\n\nTarriela also spelt out the risk in the framing. Portraying Filipino fishers as participants in intelligence operations could serve as a pretext for harming or harassing them, the Inquirer reported, and of the fishermen themselves he said: \"These are fathers and sons who fished these waters long before KBBM existed.\"\n\nThe programme at issue is documented in the same reporting. The coast guard and the Bureau of Fisheries and Aquatic Resources launched Kadiwa in 2025 to raise fishers' income, support food security and encourage fishing in the West Philippine Sea; under it the government buys the fresh catch at sea, cutting transport costs and post-harvest losses, and supplies fuel, ice and food. The Inquirer quoted Tarriela saying the fish carrier MV Mamalakaya bought 20.3 metric tons of fresh fish on its first deployment to Panatag (Scarborough) Shoal.\n\nThe provenance of the accusation was also recorded. The Inquirer reported that the Huayang Center is chaired by Wu Shicun, founding president of the National Institute for South China Sea Studies, which sits under the Hainan provincial government, and that the same report rejected the 2016 arbitral award, which found China had unlawfully prevented Filipino fishers from exercising traditional fishing rights at Scarborough Shoal. The SeaLight Foundation disputed the think tank's characterisation, contrasting a livelihood programme with China's militia deployment, and the Inquirer noted that Chinese state media had used similar framing through 2026 - China Daily calling the programme \"a state-backed maritime militia initiative\" in February and China Radio International likening participating fishers to a state-run militia in May.\n\nThe report's own quantitative claims were recorded by a local Philippine summary site, ASTIG, which cites the Inquirer and the Manila Times: more than 30 Filipino fishing vessels operating year-round near Scarborough Shoal, Sabina Shoal, Sandy Cay and Second Thomas Shoal; a programme that began in June 2025 with activity roughly monthly; material incentives paid to participating fishers; and coordination involving the navy, the coast guard, the fisheries bureau, local governments, civil society groups and embedded journalists. These are the report's characterisations alone - no Philippine document or third-party dataset verified in this batch corroborates them, and ASTIG is a summary outlet, used here only to record what the report claims rather than to establish what happened.\n\nTwo claims could not be verified and are therefore left out of the narrative: a further Inquirer article, headlined as a lawmaker's response calling the spy claim dangerous for fishers, was behind a bot-protection page, so the speaker's identity and office could not be confirmed, and the record layer's statement that the Philippine foreign minister also criticised the report had no retrievable source in this batch. Also unverified: the Huayang Center's own report text and publication page, a coast guard official press release, and any formal position paper from the Department of Foreign Affairs.",
+      "body_status": "報告名稱、發布日與關鍵引語出自《每日詢問者報》兩篇（實測 200，分別寫報告內容與海警回應），塔里埃拉的逐字回應另見同報第三篇（實測 200），三篇對引語一致；海警官網的新聞稿未取得，因此菲方立場在本文屬「經本國媒體轉述的官方發言人談話」。241 艘海上民兵船的數字是塔里埃拉引述亞洲海事透明倡議的說法，本批未取得 AMTI 原始頁面，屬經轉述的第二手統計。KBBM 的運作細節與 20.3 公噸採購為同報記錄、屬單一方（海警發言人）提供的事實，正文明確標為其說明。《馬尼拉時報》的相關報導在本批回 404（無法定位原文），未列入連結；參議員回應稿因站方擋爬未寫入正文，記錄層「菲外長批評」一說同理未能驗證，已在本回報點名。"
+    }
+  }
+}
