@@ -496,8 +496,17 @@
     const deck = pick(it, "deck");
     const c = contOf(it.continent);
 
-    const leadIsZh = hasChinese(it.event);
-    const body = (S.lang === "zh" ? it.body_zh : it.body_en) || "";
+    let lead = it.event;
+    let body = (S.lang === "zh" ? it.body_zh : it.body_en) || "";
+    if (S.lang === "en") {
+      const paras = (it.body_en || "").split(/\n+/)
+        .map((p) => p.trim()).filter(Boolean);
+      if (paras.length) {
+        lead = paras[0];
+        body = paras.slice(1).join("\n\n");
+      }
+    }
+    const leadIsZh = hasChinese(lead);
 
     let html = `
       <div class="sec-rule">
@@ -528,7 +537,7 @@
         <span class="mono">${esc(it.time_raw)}</span>
         ${timeLine(it)}
       </div>
-      <div class="lead"><p>${hl(it.event)}</p></div>`;
+      <div class="lead"><p>${hl(lead)}</p></div>`;
 
     if (S.lang === "en" && leadIsZh) html += `<p class="ft-note">${esc(t("leadNote"))}</p>`;
 
